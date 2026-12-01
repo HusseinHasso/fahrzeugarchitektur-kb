@@ -4,7 +4,7 @@
   "artikeltyp": "blatt",
   "titel": "ROV (ferngesteuertes Unterwasserfahrzeug)",
   "betrachtungsumfang": "Generische Referenzarchitektur des schiffsgestützten, über Versorgungskabel und Tether ferngesteuerten Unterwasserfahrzeugs (ROV) vom mittelgroßen Inspektions-ROV mit offenem Rahmen bis zum schweren Arbeits-ROV, einschließlich Versorgungskabel, Tether-Management (frei schwimmend, Garage, Top-Hat, Zweikörpersystem mit Begleitfahrzeug), Leitstand, Oberflächenstromversorgung sowie Aussetz- und Bergeeinrichtung mit Kabelwinde. Betrachtete Antriebsarten: elektrisch (Energiequelle Oberflächenstromversorgung über das Versorgungskabel, kein Energiespeicher an Bord; Energiewandler Traktionsmaschine mit Motorregler im elektrischen Thrusterantrieb) und elektrohydraulisch (Energiequelle Oberflächenstromversorgung; Energiewandler Hydraulikaggregat mit Pumpenmotor und Hydraulikpumpe sowie Hydraulikmotoren im hydraulischen Thrusterantrieb). Ausdrücklich ausgeschlossen sind batteriegespeiste und hybride ROV mit Energiespeicher an Bord, kleine tragbare Micro- und Mini-ROV (eigener Artikel Unterwasserdrohne), autonome Unterwasserfahrzeuge (eigener Artikel AUV), geschleppte ROTV ohne eigenen Antrieb, Graben- und Kabelverlegefahrzeuge sowie Kettenfahrzeuge am Meeresboden, bemannte Tauchboote und das Trägerschiff selbst.",
-  "status": "in_arbeit",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -227,7 +227,7 @@
         },
         {
           "absatz_id": "P9",
-          "text": "Das Antriebssystem besteht aus Horizontalthrustern, Vertikalthrustern und je nach Leistungsart dem elektrischen oder dem hydraulischen Thrusterantrieb. Beim elektrischen Thrusterantrieb speist je Thruster ein Motorregler eine Traktionsmaschine, die den Propeller dreht. Beim hydraulischen dosiert meist ein Servoventil oder Proportionalventil je Thruster den Ölstrom zum Hydraulikmotor. Die Schubsollwerte errechnet der Steuerrechner. Anzahl und Anordnung der Thruster bestimmen regelbare Freiheitsgrade und Leistungsbedarf.",
+          "text": "Das Antriebssystem besteht aus Horizontalthrustern, Vertikalthrustern und je nach Leistungsart dem elektrischen oder dem hydraulischen Thrusterantrieb. Beim elektrischen Thrusterantrieb speist je Thruster ein Motorregler die Traktionsmaschine des Propellers. Beim hydraulischen dosiert meist ein Servoventil oder Proportionalventil je Thruster den Ölstrom zum Hydraulikmotor. Die Schubsollwerte errechnet der Steuerrechner. Anzahl und Anordnung der Thruster bestimmen regelbare Freiheitsgrade und Leistungsbedarf.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -264,7 +264,7 @@
         },
         {
           "absatz_id": "P11",
-          "text": "Das Energieversorgungssystem gliedert sich in Oberflächenstromversorgung und fahrzeugseitige Energiewandlung. An der Oberfläche hebt ein Aufwärtstransformator die Bordnetzspannung des Trägerschiffs an, bei Gleichstromübertragung erzeugt ein Gleichrichter die Übertragungsspannung. Am Fahrzeug speisen bei Wechselstrom Abwärtstransformator und fahrzeugseitiger Gleichrichter die Gleichspannungswandler, bei Gleichstrom wandeln diese die Übertragungsspannung direkt; den Pumpenmotor speist der Abwärtstransformator oder ein Umrichter am Gleichstromzwischenkreis. Die Übertragungsart bestimmt Leiterquerschnitt, Kabelgewicht und Störabstand der Datenleitungen.",
+          "text": "Das Energieversorgungssystem gliedert sich in Oberflächenstromversorgung und fahrzeugseitige Energiewandlung. An der Oberfläche hebt ein Aufwärtstransformator die Bordnetzspannung des Trägerschiffs an, bei Gleichstromübertragung erzeugt ein Gleichrichter die Übertragungsspannung. Am Fahrzeug speisen bei Wechselstrom Abwärtstransformator und fahrzeugseitiger Gleichrichter die Gleichspannungswandler, bei Gleichstrom wandeln diese die Übertragungsspannung direkt; den Pumpenmotor speist der Abwärtstransformator oder ein Umrichter am Gleichstromzwischenkreis.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -275,7 +275,7 @@
               "Ohne Speicher an Bord gibt es keine Energiereserve nach Unterbrechung der Zuleitung",
               "Ein Gleichspannungswandler nimmt nur Gleichstrom auf; Wechselstrom muss vorher gleichgerichtet werden"
             ],
-            "schluss": "Zweiteilige Energieversorgung mit Wandlern an beiden Kabelenden; am Fahrzeug Abwärtstransformator und Gleichrichter vor den Gleichspannungswandlern bei Wechselstromübertragung, Gleichspannungswandler direkt am Tether bei Gleichstromübertragung; die Übertragungsart wirkt auf Kabel und Datenübertragung."
+            "schluss": "Zweiteilige Energieversorgung mit Wandlern an beiden Kabelenden; am Fahrzeug Abwärtstransformator und Gleichrichter vor den Gleichspannungswandlern bei Wechselstromübertragung, Gleichspannungswandler direkt am Tether bei Gleichstromübertragung."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -354,7 +354,7 @@
         },
         {
           "absatz_id": "P15",
-          "text": "Das Nutzlastsystem gliedert sich in Interventionsausrüstung mit Manipulator und Werkzeugschlitten, Probenahmeausrüstung mit Probenbehältern, Wasserschöpfer und Saugprobennehmer, Inspektionssensorik mit Vermessungssonar, Magnetometer, Korrosionsschutzsonde und Wanddickenmessgerät sowie die CTD-Sonde. Bei Arbeits-ROVs versorgt der Ventilblock Manipulator und Werkzeuge hydraulisch, bei Inspektions-ROVs der Stromverteiler elektrisch. Wissenschaftliche ROVs betonen Probenahme und Messung, industrielle Werkzeuge und Inspektion. Jeder Ausrüstungswechsel ändert Masse, Auftrieb und Trimmung.",
+          "text": "Das Nutzlastsystem gliedert sich in Interventionsausrüstung (Manipulator, Werkzeugschlitten), Probenahmeausrüstung (Probenbehälter, Wasserschöpfer, Saugprobennehmer), Inspektionssensorik (Vermessungssonar, Magnetometer, Korrosionsschutzsonde, Wanddickenmessgerät) und CTD-Sonde. Bei Arbeits-ROVs speist der Ventilblock Manipulator und Werkzeuge hydraulisch, bei Inspektions-ROVs der Stromverteiler elektrisch. Wissenschaftliche ROVs betonen Probenahme und Messung, industrielle Werkzeuge und Inspektion. Jeder Ausrüstungswechsel ändert Masse und Trimmung.",
           "begruendung": "gemischt",
           "belege": [
             {
@@ -422,7 +422,7 @@
         },
         {
           "absatz_id": "P18",
-          "text": "Die Fahrzeugsteuerung und Information gliedert sich in das Fahrzeugmanagement mit Steuerrechner und Telemetrieeinheit, die Navigationssensorik mit Kompass, Drucksensor, Höhenmesser, Trägheitsnavigationsanlage und Doppler-Geschwindigkeitslog sowie die Unterwasserpositionierung. Die Telemetrieeinheit bündelt Befehle, Video und Sensordaten auf die Tetherleiter. Der Steuerrechner verteilt Sollwerte an Thruster, Ventile, Leuchten und Kameras und nutzt die Navigationsdaten zur Kurs-, Tiefen- und Positionshaltung. Bei Ultrakurzbasis-Ortung antwortet ihr Transponder einem Wandler am Schiff, andere Verfahren nutzen Transponder am Meeresboden.",
+          "text": "Die Fahrzeugsteuerung und Information gliedert sich in das Fahrzeugmanagement mit Steuerrechner und Telemetrieeinheit, die Navigationssensorik mit Kompass, Drucksensor, Höhenmesser, Trägheitsnavigationsanlage und Doppler-Geschwindigkeitslog sowie die Unterwasserpositionierung. Die Telemetrieeinheit bündelt Befehle, Video und Sensordaten auf die Tetherleiter. Der Steuerrechner verteilt Sollwerte an Thruster, Ventile, Leuchten und Kameras und nutzt die Navigationsdaten zur Kurs-, Tiefen- und Positionshaltung. Bei Ultrakurzbasis-Ortung antwortet der Positioniertransponder einem Wandler am Schiff, andere Verfahren nutzen Transponder am Meeresboden.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -722,7 +722,7 @@
       "absaetze": [
         {
           "absatz_id": "P31",
-          "text": "Energie fließt über Schleifring, Versorgungskabel und Tether, bei Wechselstrom über Abwärtstransformator und fahrzeugseitigen Gleichrichter, zu Gleichspannungswandlern, Stromverteiler und Verbrauchern, zum Pumpenmotor direkt oder über einen Umrichter; Drucköl von der Hydraulikpumpe zu Servoventilen und Ventilblock; Kräfte von Thrustern und Auftriebskörpern in den Rahmen, die Hebelast über Verriegelung und Kabel zur Winde. Befehle laufen über Oberflächenrechner, Kabel und Telemetrieeinheit zum Steuerrechner, Video und Zustandsdaten zurück zum Leitstand.",
+          "text": "Energie fließt über Schleifring, Versorgungskabel und Tether, bei Wechselstrom über Abwärtstransformator und fahrzeugseitigen Gleichrichter, zu Gleichspannungswandlern, Stromverteiler und Verbrauchern, zum Pumpenmotor direkt oder über Umrichter; Drucköl von der Hydraulikpumpe zu Servoventilen und Ventilblock; Kräfte von Thrustern und Auftriebskörpern in den Rahmen, die Hebelast über Verriegelung und Kabel zur Winde. Befehle laufen über Kabel und Telemetrieeinheit zum Steuerrechner, Video und Zustandsdaten zurück zum Leitstand.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
