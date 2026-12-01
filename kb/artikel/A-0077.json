@@ -154,18 +154,19 @@
       "absaetze": [
         {
           "absatz_id": "P4",
-          "text": "Die Fahrzeugstruktur trägt alle Lasten und bildet den wasserdichten Auftriebskörper. Zum Rumpf gehören Außenhaut und Doppelboden; Wasserdichte Schotten gliedern ihn in Abteilungen, für Polareinsätze erhält die Außenhaut eine Eisverstärkung. Die Aufbauten umfassen das Deckshaus mit Brücke, Laboren und Unterkünften, auf großen Schiffen auch ein Hubschrauberdeck. Lasten aus Winden, Kran und Containern laufen über Decks und Spanten in den Rumpf. Kennzeichnend sind Rumpföffnungen für die Wissenschaft: Der Moonpool führt Geräte geschützt ins Wasser, Ausfahrkiel und Sensorgondel bringen hydroakustische Schwinger unter den Rumpf. Strukturändernd sind Eisauslegung und Einbauort der Schwinger.",
+          "text": "Die Fahrzeugstruktur trägt alle Lasten und bildet den wasserdichten Auftriebskörper. Zum Rumpf gehören Außenhaut und Doppelboden; Wasserdichte Schotten gliedern ihn in Abteilungen, für Polareinsätze erhält die Außenhaut eine Eisverstärkung. Die Aufbauten umfassen das Deckshaus mit Brücke, Laboren und Unterkünften, auf großen Schiffen auch ein Hubschrauberdeck. Zu den Aufbauten zählt der A-Rahmen am Heck, ein schwenkbarer Portalrahmen, über den Forschungswinden ihr Seil umlenken; er leitet die Hängelast in Deck und Rumpf. Lasten aus Winden, Kran und Containern laufen über Decks und Spanten in den Rumpf. Kennzeichnend sind Rumpföffnungen für die Wissenschaft: Der Moonpool führt Geräte geschützt ins Wasser, Ausfahrkiel und Sensorgondel bringen hydroakustische Schwinger unter den Rumpf. Strukturändernd sind Eisauslegung und Einbauort der Schwinger.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P5",
               "Q6, Abschnitt Forschungseinrichtungen: Landeplattform und Hangar für Hubschrauber am Heck",
+              "Q6, Abschnitt Forschungseinrichtungen: schwenkbarer A-Rahmen am Heck",
               "Q4, Kapitel 2: Unterteilung und Leckstabilität von Spezialschiffen",
               "Auftrieb entsteht durch die verdrängte Wassermenge eines wasserdichten Rumpfs (Funktionsprinzip)",
               "Annahme ohne Quelle: Doppelboden als Regelbauteil des Rumpfs"
             ],
-            "schluss": "Rumpf, Aufbauten und Rumpföffnungen bilden die Fahrzeugstruktur; Eisauslegung und Einbauort der Schwinger ändern ihren Aufbau."
+            "schluss": "Rumpf, Aufbauten mit A-Rahmen und Rumpföffnungen bilden die Fahrzeugstruktur; Eisauslegung und Einbauort der Schwinger ändern ihren Aufbau."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -325,7 +326,7 @@
         },
         {
           "absatz_id": "P13",
-          "text": "Aufbau und Ladung bilden die Missionsausrüstung. Der Laborbereich umfasst Trockenlabor, Nasslabor und Laborcontainer. Das Arbeitsdeck nimmt Geräte auf, Containerstellplätze und Laschpunkte sichern sie. Die Aussetz- und Bergeeinrichtungen bestehen aus Forschungswinden mit Windensteuerung, A-Rahmen und Kran: Das Gerät hängt am Seil, das über A-Rahmen oder Kran läuft, die Last geht in Deck und Rumpf. Die Hydroakustik mit Fächerecholot, Sedimentecholot, Fischereiecholot, Strömungsprofilmesser und Unterwasserortungsanlage sitzt am Rumpf; die Dauermesssysteme mit Thermosalinograph und Wettersensoren messen während der Fahrt. Der Wohnbereich bietet Kabinen und Messe. Strukturändernd sind Forschungsschwerpunkt und Windenbauart.",
+          "text": "Aufbau und Ladung bilden die Missionsausrüstung. Der Laborbereich umfasst Trockenlabor, Nasslabor und Laborcontainer. Das Arbeitsdeck nimmt Geräte auf, Containerstellplätze und Laschpunkte sichern sie. Die Aussetz- und Bergeeinrichtungen bestehen aus Forschungswinden mit Windensteuerung und Kran: Das Gerät hängt am Seil, das über den Kran oder den A-Rahmen der Fahrzeugstruktur läuft, die Last geht in Deck und Rumpf. Die Hydroakustik mit Fächerecholot, Sedimentecholot, Fischereiecholot, Strömungsprofilmesser und Unterwasserortungsanlage sitzt am Rumpf; die Dauermesssysteme mit Thermosalinograph und Wettersensoren messen während der Fahrt. Der Wohnbereich bietet Kabinen und Messe. Strukturändernd sind Forschungsschwerpunkt und Windenbauart.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -696,7 +697,7 @@
       {"id": "E59", "name": "Laschpunkte", "typ": "komponente", "eltern_id": "E57", "absatz_ids": ["P13"]},
       {"id": "E60", "name": "Aussetz- und Bergeeinrichtungen", "typ": "subsystem", "eltern_id": "E52", "absatz_ids": ["P13", "P25"]},
       {"id": "E61", "name": "Forschungswinden", "typ": "komponente", "eltern_id": "E60", "absatz_ids": ["P13", "P25", "P26"]},
-      {"id": "E62", "name": "A-Rahmen", "typ": "komponente", "eltern_id": "E60", "absatz_ids": ["P13", "P11", "P23", "P26"]},
+      {"id": "E62", "name": "A-Rahmen", "typ": "komponente", "eltern_id": "E8", "absatz_ids": ["P4", "P13", "P11", "P23", "P26"]},
       {"id": "E63", "name": "Kran", "typ": "komponente", "eltern_id": "E60", "absatz_ids": ["P13", "P23"]},
       {"id": "E64", "name": "Windensteuerung", "typ": "komponente", "eltern_id": "E60", "absatz_ids": ["P13"]},
       {"id": "E65", "name": "Hydroakustik", "typ": "subsystem", "eltern_id": "E52", "absatz_ids": ["P13", "P17"]},
@@ -838,7 +839,7 @@
       {"id": "S12", "von": "E82", "nach": "E61", "art": "elektrisch", "medium": "Windenantriebsstrom", "absatz_ids": ["P14", "P26"], "schnittstelle": "Windenversorgung"},
       {"id": "S13", "von": "E82", "nach": "E56", "art": "elektrisch", "medium": "stabilisierte Laborspannung", "absatz_ids": ["P12", "P14", "P26"], "schnittstelle": "Containeranschluss an Deck"},
       {"id": "S14", "von": "E133", "nach": "E62", "art": "hydraulisch", "medium": "Hydrauliköl", "absatz_ids": ["P23", "P26"], "schnittstelle": "Hydraulikanschluss A-Rahmen"},
-      {"id": "S15", "von": "E61", "nach": "E62", "art": "mechanisch", "medium": "Seilkraft", "absatz_ids": ["P13"]},
+      {"id": "S15", "von": "E61", "nach": "E62", "art": "mechanisch", "medium": "Seilkraft", "absatz_ids": ["P13", "P4"], "schnittstelle": "Seilumlenkung am A-Rahmen"},
       {"id": "S16", "von": "E92", "nach": "E91", "art": "information", "medium": "Positionsdaten", "absatz_ids": ["P17", "P26"]},
       {"id": "S17", "von": "E91", "nach": "E27", "art": "information", "medium": "Schubvorgabe", "absatz_ids": ["P17", "P26"], "schnittstelle": "Bussystem"},
       {"id": "S18", "von": "E66", "nach": "E101", "art": "information", "medium": "Tiefen- und Rückstreudaten", "absatz_ids": ["P17", "P26"], "schnittstelle": "Wissenschaftliches Datennetz"},
@@ -1036,7 +1037,8 @@
         "auswirkungen": [
           {"element_id": "E77", "beschreibung": "Elektrischer Antrieb erhöht den Leistungsbedarf an der Wissenschaftsstromversorgung."},
           {"element_id": "E118", "beschreibung": "Hydrauliköl oder Umrichter der Windenantriebe müssen gekühlt werden."},
-          {"element_id": "E52", "beschreibung": "Windensteuerung und Anschlusspunkte an A-Rahmen und Kran ändern sich."}
+          {"element_id": "E52", "beschreibung": "Windensteuerung und Anschlusspunkte am Kran ändern sich."},
+          {"element_id": "E2", "beschreibung": "Antrieb und Anschlusspunkte des A-Rahmens an den Aufbauten ändern sich."}
         ],
         "absatz_ids": ["P23"]
       }
@@ -1057,7 +1059,7 @@
       {"id": "K13", "frage": "In welchen Bereichen wird nachts gearbeitet, und dürfen Licht oder Blendung bestimmte Messungen stören?", "element_ids": ["E112", "E115"], "anlass": "betrieb", "relevanz": "Die Antwort bestimmt Anordnung und Schaltbarkeit der Scheinwerfer an Arbeitsdeck und Bordwand."},
       {"id": "K14", "frage": "Welche Temperaturen müssen Kühlräume und Labore halten, und in welchen Klimazonen wird das Schiff eingesetzt?", "element_ids": ["E118", "E123", "E122"], "anlass": "anforderung", "relevanz": "Davon hängen Kühlleistung, Deckheizung und die Auslegung der Heiz- und Klimaanlage ab."},
       {"id": "K15", "frage": "Welche größten Lasten sollen über Seite und Heck gehievt werden, und welche Krängung ist dabei zulässig?", "element_ids": ["E125", "E130", "E126"], "anlass": "anforderung", "relevanz": "Die Antwort bestimmt Ballastanlage, Schlingerdämpfungsanlage und die Stabilitätsnachweise im Beladungsrechner."},
-      {"id": "K16", "frage": "Sollen A-Rahmen, Kran und Winden hydraulisch oder elektrisch angetrieben werden?", "element_ids": ["E131", "E132", "E61"], "anlass": "architekturentscheidung", "relevanz": "Davon hängen Hydraulikanlage, Leistungsbedarf der Wissenschaftsstromversorgung und das Lärmverhalten an Deck ab.", "variante_ids": ["V8"]}
+      {"id": "K16", "frage": "Sollen A-Rahmen, Kran und Winden hydraulisch oder elektrisch angetrieben werden?", "element_ids": ["E131", "E132", "E61", "E62"], "anlass": "architekturentscheidung", "relevanz": "Davon hängen Hydraulikanlage, Leistungsbedarf der Wissenschaftsstromversorgung und das Lärmverhalten an Deck ab.", "variante_ids": ["V8"]}
     ],
     "anforderungsthemen": [
       {"id": "R1", "element_ids": ["E2", "E3"], "thema": "Stabilität, Unterteilung und Eisfestigkeit", "kenngroessen": ["Intaktstabilität", "Leckstabilität", "Abteilungsgrenzen", "Eisklasse"], "regelwerke": [

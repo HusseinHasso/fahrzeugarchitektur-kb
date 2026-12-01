@@ -1,0 +1,2989 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0082",
+  "artikeltyp": "blatt",
+  "titel": "U-Boot",
+  "betrachtungsumfang": "Bemannte, konventionell (nicht nuklear) angetriebene militärische U-Boote mit Druckkörper bei Atmosphärendruck für Überwasser-, Schnorchel- und Tauchfahrt. Betrachtete Antriebsarten: dieselelektrischer Antrieb (Energiespeicher Kraftstoffanlage und Traktionsbatterie, Energiewandler Verbrennungsmotor mit Generator und Traktionsmaschine) sowie dieselelektrischer Antrieb mit außenluftunabhängiger Brennstoffzellenanlage (Energiespeicher Wasserstoffspeicher und Sauerstoffspeicher, Energiewandler Brennstoffzellensystem). Ausgeschlossen sind Nuklearantrieb, Stirlingmotor, Kreislaufdiesel, Kreislaufdampfturbine und Walter-Antrieb, zivile Forschungs-, Passagier- und Rettungs-U-Boote sowie ferngesteuerte und autonome Unterwasserfahrzeuge. Die Waffenanlage und Missionsausrüstung wird nur als Block mit ihren Schnittstellen betrachtet.",
+  "status": "in_arbeit",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "U-Boot",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://de.wikipedia.org/wiki/U-Boot",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Submarine",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://en.wikipedia.org/wiki/Submarine",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "U-Boot-Klasse 212A",
+      "urheber": "Bundeswehr (Ausrüstung und Technik, Dimension See)",
+      "stand": "Veröffentlichungsdatum 25.11.2019",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/seesysteme-bundeswehr/u-boot-klasse-212-a",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Rules for the Classification of Naval Ships, Chapter 111 – Submarines",
+      "urheber": "Türk Loydu (Klassifikationsgesellschaft)",
+      "stand": "Ausgabe Januar 2022",
+      "url": "https://turkloydu.org/pdf-files/turk-loydu-kurallari/cilt-e/Chapter-111-naval-ship-technology-Submarines-2022.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Air-independent propulsion",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://en.wikipedia.org/wiki/Air-independent_propulsion",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "nachschlagewerk"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Ein U-Boot ist ein Schiff, das für die Unterwasserfahrt gebaut wurde. An der Oberfläche ist es wie ein normales Schiff leichter als das umgebende Wasser; zur Tauchfahrt flutet es Ballasttanks und sinkt, getaucht soll seine Masse der des verdrängten Wassers gleichen, sodass es schwebt. Die Stärke militärischer U-Boote liegt im verdeckten Operieren, deshalb sollen sie so leise wie möglich sein.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung; Abschnitt Technik, Statisches und dynamisches Tauchen; Abschnitt Militärische U-Boote, Einleitungsabsätze"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Architekturell ist das U-Boot ein Gesamtsystem ohne Fahrwerk: Ein druckfester Rumpf hält die Besatzung bei Atmosphärendruck, das Auftriebs- und Trimmsystem stellt den Schwebezustand ein, ein elektrischer Fahrantrieb bewegt das Boot. Die Hauptsysteme koppeln über mechanische, elektrische, hydraulische, pneumatische, stoffliche, thermische und informationstechnische Schnittstellen. Die folgenden Abschnitte zerlegen das Boot in Hauptsysteme, Subsysteme und Komponenten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P3",
+              "P9",
+              "P12",
+              "Funktionsprinzip: Ein getauchtes Fahrzeug ohne Bodenkontakt wird vom Gleichgewicht aus Gewicht und Auftrieb getragen."
+            ],
+            "schluss": "Druckrumpf, Auftriebsbilanz und elektrischer Fahrantrieb ersetzen Fahrwerk und Räder; die Hauptsysteme koppeln über die genannten Flussarten."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E2",
+      "absaetze": [
+        {
+          "absatz_id": "P3",
+          "text": "Moderne U-Boote haben eine Tropfenform, die den Widerstand unter Wasser senkt. Die Druckhülle besteht meist aus dickem hochfestem Stahl, ist durch wasserdichte Schotten in Abteilungen geteilt und liefert getaucht den größten Teil des Auftriebs; innen herrscht Atmosphärendruck. Westliche Boote sind überwiegend Einhüllenboote mit leichten Hüllenabschnitten an Bug und Heck für die Hauptballasttanks, schwere sowjetische und russische Boote Zweihüllenboote.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Technology, Hull: Overview, Single and double hulls, Pressure hull"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Technik, Schiffsrumpf"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P4",
+          "text": "Die Klassifikationsregeln von Türk Loydu für bemannte militärische U-Boote definieren den Druckkörper als Teil, der die Besatzung bei Atmosphärendruck aufnimmt und dem Tauchdruck standhält, die Außenstruktur als Verkleidung, Tragwerk und Anbauten außerhalb davon, nicht für den Tauchdruck ausgelegt. Sie soll bei Kollisionen nachgeben, ohne den Druckkörper zu beschädigen; Ein- und Ausstiegsluken müssen von beiden Seiten bedienbar sein.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Section 2, B.8 Exostructure und B.15 Pressure Hull; Section 3, D.1; Section 6, B.4"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Die Fahrzeugstruktur gliedert sich damit in den Druckkörper mit Druckkörperschale, Schotten, Ein- und Ausstiegsluken und Druckkörperdurchführungen sowie die Außenstruktur aus Verkleidung und Turmaufbau. Jede Luke und Durchführung unterbricht die tragende Schale und ist eine Schwachstelle der Druckgrenze; der Propellerschub wird über das Drucklager in den Druckkörper geleitet. Die Hüllenbauweise bestimmt, wo die Tauchzellen liegen und wie viel Bauraum außerhalb des Druckkörpers bleibt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P4",
+              "Physik: Der hydrostatische Druck wirkt allseitig und wächst mit der Tauchtiefe.",
+              "Q4: Section 11, B.1.6 und B.1.7 (Drucklager, Wellendurchführung)"
+            ],
+            "schluss": "Druckgrenze und Außenstruktur sind getrennte Subsysteme; die Hüllenbauweise verschiebt Tauchzellen und Bauraum."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Auftriebs- und Trimmsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E11",
+      "absaetze": [
+        {
+          "absatz_id": "P6",
+          "text": "Tauchzellen werden zum Tauchen mit Wasser und zum Auftauchen mit Luft gefüllt, das Füllen mit Luft heißt Anblasen; getaucht bleiben sie meist geflutet. Druckfeste Regelzellen stellen die Bootsmasse fein ein, denn ein getauchtes U-Boot ist im labilen Gleichgewicht und neigt etwa bei Dichteänderungen des Wassers zum Steigen oder Fallen. Trimmzellen vorn und achtern verlagern eine feste Wassermenge mit Druckluft oder Pumpe, um das Boot auf ebenen Kiel zu steuern.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Technik, Steuerung, Aufzählung Tauchzellen, Regelzellen, Trimmzellen"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Technology, Buoyancy and trim"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Nach den Klassifikationsregeln muss das Boot in jeder Betriebsphase stabil sein, bis zur Nenntauchtiefe austariert und getrimmt werden und jederzeit sicher auftauchen können, bei Ausfall des Regelsystems durch Ballastabwurf oder Notanblasen der Tauchzellen. Ein Notanblassystem ist vorzusehen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Section 7, B.1; Section 16, B.5"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Das Auftriebs- und Trimmsystem besteht damit aus Tauchzellen, Regelzellen und Trimmzellen; Druckluft und Pumpen liefern die Neben- und Versorgungssysteme. Zum Tauchen fluten die Tauchzellen, getaucht gleichen die Regelzellen Masseänderungen durch Verbrauch, Dichte oder ausgestoßene Nutzlast aus, die Trimmzellen korrigieren die Längsneigung, in Fahrt halten die Tiefenruder die Tiefe. Zum Auftauchen bläst die Druckluftanlage die Tauchzellen an.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P7",
+              "P15",
+              "Q1: Abschnitt Technik, Steuerung, Torpedozellen (Ausgleich ausgestoßener Waffenmasse)"
+            ],
+            "schluss": "Tauch-, Regel- und Trimmzellen wirken nacheinander auf Auftriebsbilanz und Längsneigung und hängen von Druckluftanlage und Lenksystem ab."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Antriebssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E15",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Fast alle nichtatomar betriebenen U-Boote fahren mit einem Elektroantrieb mit Akkumulatoren, die ein Verbrennungsmotor bei Überwasser- oder Schnorchelfahrt auflädt. Bei der dieselelektrischen Übertragung wandelt ein eigener Generator die Arbeit des Dieselmotors in elektrische Energie, der Elektromotor treibt den Propeller stets an. Das senkt den abgestrahlten Lärm, erhöht die Tauchbereitschaft und erleichtert das Einbinden außenluftunabhängiger Energiequellen. Auf Sehrohrtiefe führt der Schnorchel den Dieseln Luft zu.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Technik, Antrieb, Punkt Elektroantrieb mit Akkumulatoren"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Technology, Propulsion, Diesel–electric transmission und Snorkel"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Das Antriebssystem gliedert sich in den Fahrantrieb aus Traktionsmaschine, Antriebswelle und Propeller und die Verbrennungskraftanlage aus Verbrennungsmotor, Abgasanlage und Schnorchelmast. Fahrstrom speist die Traktionsmaschine, die über die Antriebswelle den Propeller dreht. Der Verbrennungsmotor treibt dieselelektrisch nur den Generator; bei mechanischer Kopplung liegen Motor, Elektromaschine und Welle über Kupplungen in einer Linie, was Anordnung und Schallentkopplung im Druckkörper ändert.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "Q4: Section 11, B.1.4 und B.1.7 (Schnorchelmast, Abgasabsperrung, Wellendurchführung)",
+              "Q2: Abschnitt Technology, Propulsion (Anordnung mit zwei Kupplungen auf einer Welle)"
+            ],
+            "schluss": "Fahrantrieb und Verbrennungskraftanlage sind über die Stromerzeugung entkoppelt oder über Kupplungen mechanisch verbunden."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Energieversorgungssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E24",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Die U-Boote der Klasse 212A der Deutschen Marine kombinieren Dieselgenerator, Brennstoffzelle, Fahrbatterie und Elektromotor zu einem weitgehend außenluftunabhängigen Antrieb; reiner Sauerstoff und Wasserstoff werden in großen Behältern mitgeführt, einziges Abfallprodukt ist Wasser, die Tauchzeiten sind viel länger als bei rein dieselelektrischen Booten. Außenluftunabhängige Anlagen ergänzen meist den Dieselantrieb und erzeugen Strom für Fahrmotor oder Batterieladung.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Der Brennstoffzellen-Antrieb der U-Boot-Klasse 212A"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Einleitung, dritter Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Die Klassifikationsregeln verlangen eine Leistungsbilanz für Überwasser-, Schnorchel-, Tauch- und Notbetrieb und eine Hauptstromquelle aus mindestens zwei unabhängigen Systemen, etwa Generatorsätzen, Batterien oder Brennstoffzellensystemen. Die Notstromquelle versorgt alle zum Auftauchen nötigen Verbraucher, darunter die Magnetventile zum Anblasen der Tauchzellen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Section 12, C.1.2, C.2.1.2, C.2.2.1"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P14",
+          "text": "Das Energieversorgungssystem umfasst damit die dieselelektrische Stromerzeugung aus Generator und Kraftstoffanlage, die außenluftunabhängige Energieanlage aus Brennstoffzellensystem, Wasserstoffspeicher und Sauerstoffspeicher sowie die Batterieanlage aus Traktionsbatterie und Ladeeinrichtung. Die Traktionsbatterie puffert die Energie für Tauchfahrt und Bordverbraucher. Die Antriebsart entscheidet über Gasspeicher, Bauraum im Druckkörper, Abwärme und Tauchdauer.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "P12",
+              "P13",
+              "Funktionsprinzip: Ein elektrischer Antrieb braucht Energiespeicher, Wandler und Wärmeabfuhr."
+            ],
+            "schluss": "Drei Subsysteme speisen die Traktionsbatterie oder die Stromverteilung; die Brennstoffzellenanlage ist eine strukturändernde Variante."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Lenksystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E35",
+      "absaetze": [
+        {
+          "absatz_id": "P15",
+          "text": "Tiefenruder erzeugen bei ausreichender Fahrt hydrodynamische Kräfte; die vorderen sitzen bei neueren Entwürfen oft am Turm. Am Heck dominierte lange die Kreuzanordnung aus waagerechten Rudern für Trimm und Tiefe und senkrechten für Seitenbewegungen. Das X-Ruder verbessert die Manövrierfähigkeit, wird bei Grundberührung seltener beschädigt und bleibt bei einem klemmenden Ruder beherrschbar, erfordert aber einen Rechner zur Ansteuerung.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Technology, Control surfaces"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P17",
+          "text": "Das Lenksystem besteht damit aus Seitenruder, Tiefenruder und Rudermaschine. Die Hydraulikanlage liefert die Stellleistung, das Fahrzeugmanagement setzt Kurs- und Tiefenvorgaben in Ruderkommandos um. Beim X-Ruder wirkt jedes Ruder zugleich auf Kurs und Tiefe, die Ansteuerung ist daher rechnergestützt und stellt die Ruder einzeln; bei Stillstand wirkt kein Ruder, dann trägt allein das Auftriebs- und Trimmsystem.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P15",
+              "Q4: Section 11, B.2 (Notsteuereinrichtung, alternative Energieversorgung der Ruder)",
+              "Physik: Ruderkräfte wachsen mit der Anströmgeschwindigkeit."
+            ],
+            "schluss": "Rudermaschine, Hydraulik und Fahrzeugmanagement bilden den Stellpfad; die Heckanordnung ändert die Ansteuerung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Besatzungsraum",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E39",
+      "absaetze": [
+        {
+          "absatz_id": "P18",
+          "text": "Die Zentrale eines U-Boots der Klasse 212A vereint, was auf Schiffen Brücke, Operationszentrale und schiffstechnischer Leitstand sind. Die Klassifikationsregeln verlangen einen Kontrollstand mit Anzeigen aller wesentlichen Informationen über Boot, inneren Zustand und Hilfssysteme sowie allen Bedieneinrichtungen, angeordnet nach Sicherheitstechnik und Ergonomie; Besatzungsräume sind möglichst von Maschinen zu trennen und akustisch und thermisch zu isolieren.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Bildergalerie, Bildunterschrift zur Zentrale von U 35"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Section 13, B.2.1.1 und B.2.1.2; Section 4, B.2"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P19",
+          "text": "Der Besatzungsraum gliedert sich in die Zentrale mit Bedienelementen und Anzeigeelementen und den Unterkunftsbereich. Er liegt ganz im Druckkörper und hängt von den Neben- und Versorgungssystemen ab, die Atemluft, Frischwasser und Klimatisierung liefern. Über die Bedienelemente gehen Fahr-, Tauch- und Ruderkommandos an das Fahrzeugmanagement, die Anzeigeelemente zeigen Tiefe, Lage, Füllstände, Energie- und Atmosphärenwerte.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P18",
+              "Q4: Section 13, B.2.2 (Anzeigen am Kontrollstand)",
+              "Q4: Section 14, B.3 (Versorgung mit Wasser und Nahrung)"
+            ],
+            "schluss": "Zentrale und Unterkunft sind die Subsysteme des Besatzungsraums; seine Versorgung kommt aus anderen Hauptsystemen."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "funktion"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Waffenanlage und Missionsausrüstung",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E44",
+      "absaetze": [
+        {
+          "absatz_id": "P20",
+          "text": "Hauptaufgabe der U-Boote der Klasse 212A ist die Bekämpfung von Zielen über und unter Wasser, wichtigste Nebenaufgaben sind Aufklärung und der Einsatz von Kampfschwimmern. Torpedos sind die bekannteste Waffe militärischer U-Boote; sie werden über Torpedorohre aus dem Rumpf ausgestoßen, die Torpedoräume liegen meist im Bug.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Leise Jäger in der Tiefe, erster Absatz"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Militärische U-Boote, Bewaffnung, erster Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P21",
+          "text": "Die Waffenanlage und Missionsausrüstung wird hier nur als Block mit Torpedorohren und Waffenraum betrachtet. Architekturell zählen ihre Schnittstellen: Sie bezieht Energie aus der Stromverteilung und Daten vom Fahrzeugmanagement, belegt Bauraum im Bug und ändert beim Ausstoßen oder Laden die Bootsmasse, die das Auftriebs- und Trimmsystem ausgleicht.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P20",
+              "P8",
+              "Q1: Abschnitt Technik, Steuerung, Torpedozellen"
+            ],
+            "schluss": "Die Missionsausrüstung koppelt über Energie, Daten, Bauraum und Masse an die übrigen Hauptsysteme."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Elektrik und Elektronik",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E47",
+      "absaetze": [
+        {
+          "absatz_id": "P22",
+          "text": "Die Klassifikationsregeln zählen bei U-Booten Batterieladeeinrichtungen, Lüfter der Batterieräume, das Säureumwälz- und Kühlsystem und die Einrichtungen zur Überwachung und Aufbereitung der Atemluft zu den wesentlichen Verbrauchern. Diese sind redundant zu versorgen, etwa aus jeder Teilbatterie, und eine fortlaufende Isolationsüberwachung ist vorgeschrieben.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Section 12, B.1.2, C.5.1.1 und C.5.2.4"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P23",
+          "text": "Elektrik und Elektronik umfassen damit den Stromverteiler mit Haupt- und Notverteilung, den Leitungssatz mit den elektrischen Druckkörperdurchführungen und das Bussystem zwischen Sensoren, Steuergeräten und Bedienplätzen. Der Stromverteiler nimmt Energie aus Traktionsbatterie, Generator und Brennstoffzellensystem auf und verteilt sie an Fahrantrieb, Kompressor, Missionsausrüstung und Leuchten; die Teilung der Batterie bestimmt die Struktur der Verteilung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P13",
+              "P22",
+              "P14"
+            ],
+            "schluss": "Stromverteiler, Leitungssatz und Bussystem verbinden Erzeuger und Verbraucher redundant."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E51",
+      "absaetze": [
+        {
+          "absatz_id": "P24",
+          "text": "Militärische U-Boote navigieren getaucht mit einem Trägheitsnavigationssystem, dessen Drift die Besatzung gelegentlich mit einer GPS-Position korrigiert. Längstwellenfunk erreicht ein getauchtes Boot nur in geringer Tiefe; um größere Datenmengen zu senden, muss es die Oberfläche mit Antennenmasten oder Bojen durchdringen. Mit anderen U-Booten verständigt es sich über akustische Unterwassertelefonie.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Technology, Navigation und Communication"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Kommunikation und Navigation, Modulationsarten und neue Entwicklungen"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P25",
+          "text": "Rechnergestützte Systeme für Navigation, Steuerung und Überwachung sind nach den Klassifikationsregeln zulässig, automatische Regelungen müssen auf Handbetrieb umschaltbar sein. Vorzusehen sind Sprechfunk für die Überwasserverbindung und eine Unterwassertelefonanlage, soweit die Marinebehörde nichts anderes festlegt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Section 13, B.1.1.2, B.1.1.11, C.3.1 und C.4"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P26",
+          "text": "Die Fahrzeugsteuerung und Information besteht aus dem Fahrzeugmanagement für Antrieb, Energie, Tauchen, Trimm und Ruder, der Navigation und der Kommunikationsanlage mit Funk, Masten und Unterwassertelefon. Das Fahrzeugmanagement verknüpft Daten aus Navigation und Umfeldsensorik mit Kommandos aus der Zentrale und steuert über das Bussystem die Aktoren anderer Hauptsysteme.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P24",
+              "P25",
+              "P18"
+            ],
+            "schluss": "Ein Plattformleitsystem bündelt Navigation, Kommunikation und Steuerung der übrigen Hauptsysteme."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrerassistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E55",
+      "absaetze": [
+        {
+          "absatz_id": "P27",
+          "text": "Unter Wasser ortet ein U-Boot andere Schiffe akustisch mit Sonarsensoren, passiv über Hydrophone oder aktiv über Schallimpulse; der Hauptsensor sitzt im Bug, fern von Propeller und Antriebsanlage. Zur Rettung der Besatzung dienen unter anderem Rettungsbojen, Tauchretter für den Notaufstieg, wasserdichte Schotten gegen Wassereinbruch und das Notausblasen der Tauchzellen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Militärische U-Boote, Sensoren, erster bis vierter Absatz; Abschnitt Rettungsmittel"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P29",
+          "text": "Fahrerassistenz und Sicherheit umfassen damit die Umfeldsensorik mit Sonaranlage und Navigationsradar, das Rettungssystem mit Notanblaseinrichtung und Markierungsboje sowie die Brandschutzanlage. Die Umfeldsensorik meldet Kontakte an das Fahrzeugmanagement, das Rettungssystem wirkt im Notfall unmittelbar und unabhängig von der Hauptstromversorgung auf die Tauchzellen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P27",
+              "P13",
+              "Q4: Section 16, B.1 (Notgasversorgung, Markierungsboje, Andockflansch)",
+              "Q3: Technische Daten, Sensoren (Navigationsradar)",
+              "Q4: Section 15 (Brandschutz)"
+            ],
+            "schluss": "Sensorik, Rettung und Brandschutz bilden die Sicherheitsebene mit Schnittstellen zu Steuerung und Auftrieb."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Beleuchtung und Sicht",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E59",
+      "absaetze": [
+        {
+          "absatz_id": "P30",
+          "text": "Das Sehrohr erlaubt an oder dicht unter der Oberfläche eine optische Überprüfung des Nahbereichs, oft mit zuschaltbarem Nachtsichtgerät. Einige neuere Klassen nutzen statt druckkörperdurchdringender optischer Sehrohre Optronikmasten mit elektronischen Sensoren, die ebenfalls über die Oberfläche ausgefahren werden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Militärische U-Boote, Sensoren, Punkt Sehrohr"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Technology, Navigation"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P31",
+          "text": "Beleuchtung und Sicht umfassen damit das Sehrohr oder einen Optronikmast und Leuchten für Navigation und Signale an der Oberfläche, deren Zustand am Kontrollstand angezeigt wird. Das optische Sehrohr braucht eine Druckkörperdurchführung unter dem Turmaufbau und bindet die Zentrale an diese Lage; der Optronikmast überträgt Bilder elektrisch und verlangt Anzeigen und Bildverarbeitung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P30",
+              "P3",
+              "Q4: Section 13, B.2.2.2 (Navigations- und Signalleuchtenüberwachung)"
+            ],
+            "schluss": "Die Sehrohrbauart verschiebt Druckkörperdurchführungen, Lage der Zentrale und Datenschnittstellen."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Thermomanagement",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E62",
+      "absaetze": [
+        {
+          "absatz_id": "P32",
+          "text": "Das Thermomanagement führt die Abwärme von Traktionsmaschine, Verbrennungsmotor, Generator und Elektronik über einen Kühlkreislauf an das Seewasser ab, die einzige Wärmesenke unter Wasser. Die Batterietemperierung kühlt Batterieräume und Traktionsbatterie, die Heiz- und Klimaanlage temperiert und entfeuchtet die Luft im Besatzungsraum. Seewasserleitungen durchdringen den Druckkörper und müssen dem Tauchdruck standhalten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "Q4: Section 12, B.1.2 (Säureumwälz- und Kühlsystem als wesentlicher Verbraucher)",
+              "Q4: Section 4, B.1.3 (Kühlung der Batterieräume)",
+              "Physik: Getaucht steht als Wärmesenke nur das umgebende Wasser zur Verfügung."
+            ],
+            "schluss": "Kühlkreislauf, Batterietemperierung und Klimaanlage verbinden die Wärmequellen mit der Seewassersenke."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Neben- und Versorgungssysteme",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E66",
+      "absaetze": [
+        {
+          "absatz_id": "P33",
+          "text": "Im geschlossenen Boot verbraucht die Besatzung Sauerstoff und atmet Kohlendioxid aus; Sauerstoff muss ergänzt, Kohlendioxid entfernt werden. Moderne Anlagen reinigen die Luft fortlaufend mit einem Wäscher auf Basis von Monoethanolamin. Sauerstoff wird in Gasflaschen mitgeführt oder auf vielen modernen militärischen U-Booten durch Elektrolyse erzeugt; Frischwasser liefert ein Verdampfer oder eine Umkehrosmoseanlage.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Technik, Luftversorgung"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Technology, Life support systems"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P35",
+          "text": "Die Neben- und Versorgungssysteme gliedern sich damit in die Druckluftanlage aus Kompressor für Druckluft und Druckluftflaschen, das Lebenserhaltungssystem aus Sauerstoffanlage, Kohlendioxidabsorber und Atmosphärenüberwachung, die Hydraulikanlage für Ruder und Masten und den Frischwassererzeuger. Die Druckluftanlage speist das Anblasen der Tauch- und Regelzellen. Elektrolyse statt Flaschen tauscht Speicherbedarf gegen Strom- und Frischwasserbedarf.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P33",
+              "P6",
+              "P7",
+              "Q4: Section 14, C.1.1 (Belüftung über Luft- oder Schnorchelmast)"
+            ],
+            "schluss": "Druckluft, Lebenserhaltung, Hydraulik und Frischwasser sind die Versorgungspfade; die Sauerstoffquelle ist eine Variante."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P36",
+          "text": "Auf oberster Ebene besteht das U-Boot damit aus Fahrzeugstruktur, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Lenksystem, Besatzungsraum, Waffenanlage und Missionsausrüstung, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssystemen. Prägend sind die Druckgrenze, die Auftriebsbilanz und die Entkopplung von Energieerzeugung und Fahrantrieb über die Traktionsbatterie.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P8",
+              "P11",
+              "P14"
+            ],
+            "schluss": "Die Hauptsysteme bilden die oberste Ebene; Druckgrenze, Auftriebsbilanz und Batteriepuffer prägen die Kopplungen."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P37",
+          "text": "In SysML bildet der Block U-Boot das Gesamtsystem mit den Hauptsystemen als Teilen. Mehrstufige Pfade sind etwa Antriebssystem → Fahrantrieb → Traktionsmaschine, Energieversorgungssystem → außenluftunabhängige Energieanlage → Brennstoffzellensystem, Neben- und Versorgungssysteme → Lebenserhaltungssystem → Sauerstoffanlage und Fahrzeugstruktur → Druckkörper → Druckkörperdurchführungen. Jede Durchführung durch den Druckkörper wird ein Port mit Druckanforderung. Block Definition Diagrams zeigen die Struktur, Internal Block Diagrams die Flüsse, Zustandsdiagramme Überwasser-, Schnorchel- und Tauchfahrt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P11",
+              "P14",
+              "P35"
+            ],
+            "schluss": "Die Zerlegung lässt sich über drei Ebenen abbilden; die Druckgrenze ist die zentrale Portebene."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P38",
+          "text": "Kraftstoffanlage und Schnorchelmast versorgen den Verbrennungsmotor, der Abgas an die Abgasanlage und Wellenleistung an den Generator gibt. Generator, Brennstoffzellensystem und Ladeeinrichtung speisen Traktionsbatterie und Stromverteiler, Wasserstoffspeicher und Sauerstoffspeicher das Brennstoffzellensystem. Fahrstrom geht an die Traktionsmaschine, Drehmoment über die Antriebswelle zum Propeller, dessen Schub sich am Druckkörper abstützt. Druckluftflaschen und Rettungssystem blasen Tauchzellen und Regelzellen an, die Hydraulikanlage stellt die Rudermaschine. Bedienelemente, Navigation, Umfeldsensorik, Kommunikationsanlage und Bussystem speisen das Fahrzeugmanagement, das Rudermaschine und Anzeigen ansteuert. Lebenserhaltung, Frischwassererzeuger, Klimaanlage und Brandschutz versorgen den Besatzungsraum; Traktionsmaschine und Traktionsbatterie geben Wärme an Kühlkreislauf und Batterietemperierung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "P11",
+              "P14",
+              "P17",
+              "P26",
+              "P32",
+              "P35"
+            ],
+            "schluss": "Die Flüsse verbinden die Hauptsysteme über die im Modell benannten Schnittstellen."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P39",
+          "text": "Funktional ordnen sich zu: Fahrzeuglasten tragen der Fahrzeugstruktur; Auftrieb bereitstellen Tauchzellen, Regelzellen und Druckkörper; Fahrzeug stabilisieren Trimmzellen und Tiefenruder; Energie speichern Traktionsbatterie, Kraftstoffanlage, Wasserstoffspeicher und Sauerstoffspeicher; Elektrische Energie erzeugen Generator und Brennstoffzellensystem; Traktionsbatterie laden Generator und Ladeeinrichtung; Landstrom einspeisen der Ladeeinrichtung; Treibstoff fördern der Kraftstoffanlage; Antriebsleistung erzeugen Traktionsmaschine und Verbrennungsmotor; Drehmoment übertragen der Antriebswelle; Fahrzeug fortbewegen dem Propeller; Fahrzeug lenken Seitenruder, Tiefenruder und Rudermaschine; Elektrische Energie verteilen Stromverteiler und Leitungssatz; Daten übertragen Bussystem und Kommunikationsanlage; Fahrereingaben erfassen den Bedienelementen; Fahrerinformationen anzeigen den Anzeigeelementen; Fahrersicht sicherstellen dem Sehrohr; Lichtsignale abgeben den Leuchten; Fahrzeugzustand überwachen Fahrzeugmanagement und Atmosphärenüberwachung; Fahrzeugposition bestimmen der Navigation; Fahrzeugumfeld erfassen der Umfeldsensorik; Insassen schützen Druckkörper, Rettungssystem und Brandschutzanlage; Ziele bekämpfen der Waffenanlage und Missionsausrüstung; Druckluft bereitstellen der Druckluftanlage; Hydraulische Leistung bereitstellen der Hydraulikanlage; Atemluft aufbereiten dem Lebenserhaltungssystem; Frischwasser bereitstellen dem Frischwassererzeuger; Betriebstemperatur regeln Kühlkreislauf und Batterietemperierung; Innenraum klimatisieren der Heiz- und Klimaanlage.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P8",
+              "P11",
+              "P14",
+              "P17",
+              "P19",
+              "P23",
+              "P26",
+              "P29",
+              "P31",
+              "P32",
+              "P35"
+            ],
+            "schluss": "Jede Funktion des Modells hat ein ausführendes Element."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion"
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "U-Boot",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P2",
+          "P36"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P5",
+          "P36"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Druckkörper",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Druckkörperschale",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Schott",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P3",
+          "P5"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Ein- und Ausstiegsluken",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E7",
+        "name": "Druckkörperdurchführungen",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P5",
+          "P37"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Außenstruktur",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E9",
+        "name": "Verkleidung",
+        "typ": "komponente",
+        "eltern_id": "E8",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E10",
+        "name": "Turmaufbau",
+        "typ": "komponente",
+        "eltern_id": "E8",
+        "absatz_ids": [
+          "P5",
+          "P31"
+        ]
+      },
+      {
+        "id": "E11",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P8",
+          "P36"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E12",
+        "name": "Tauchzellen",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "E13",
+        "name": "Regelzellen",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "E14",
+        "name": "Trimmzellen",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "E15",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P11",
+          "P36"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E16",
+        "name": "Fahrantrieb",
+        "typ": "subsystem",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P11",
+          "P37"
+        ]
+      },
+      {
+        "id": "E17",
+        "name": "Traktionsmaschine",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P11",
+          "P37"
+        ]
+      },
+      {
+        "id": "E18",
+        "name": "Antriebswelle",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E19",
+        "name": "Propeller",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P9",
+          "P11"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "Verbrennungskraftanlage",
+        "typ": "subsystem",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E21",
+        "name": "Verbrennungsmotor",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P9",
+          "P11"
+        ]
+      },
+      {
+        "id": "E22",
+        "name": "Abgasanlage",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Schnorchelmast",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E24",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P14",
+          "P36"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E25",
+        "name": "Dieselelektrische Stromerzeugung",
+        "typ": "subsystem",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Generator",
+        "typ": "komponente",
+        "eltern_id": "E25",
+        "absatz_ids": [
+          "P9",
+          "P14"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Kraftstoffanlage",
+        "typ": "komponente",
+        "eltern_id": "E25",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E28",
+        "name": "Außenluftunabhängige Energieanlage",
+        "typ": "subsystem",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P14",
+          "P37"
+        ]
+      },
+      {
+        "id": "E29",
+        "name": "Brennstoffzellensystem",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P14",
+          "P37"
+        ]
+      },
+      {
+        "id": "E30",
+        "name": "Wasserstoffspeicher",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E31",
+        "name": "Sauerstoffspeicher",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E32",
+        "name": "Batterieanlage",
+        "typ": "subsystem",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Traktionsbatterie",
+        "typ": "komponente",
+        "eltern_id": "E32",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E34",
+        "name": "Ladeeinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E32",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E35",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P17",
+          "P36"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E36",
+        "name": "Seitenruder",
+        "typ": "komponente",
+        "eltern_id": "E35",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E37",
+        "name": "Tiefenruder",
+        "typ": "komponente",
+        "eltern_id": "E35",
+        "absatz_ids": [
+          "P15",
+          "P17"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Rudermaschine",
+        "typ": "komponente",
+        "eltern_id": "E35",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E39",
+        "name": "Besatzungsraum",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P19",
+          "P36"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E40",
+        "name": "Zentrale",
+        "typ": "subsystem",
+        "eltern_id": "E39",
+        "absatz_ids": [
+          "P18",
+          "P19"
+        ]
+      },
+      {
+        "id": "E41",
+        "name": "Bedienelemente",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E42",
+        "name": "Anzeigeelemente",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E43",
+        "name": "Unterkunftsbereich",
+        "typ": "komponente",
+        "eltern_id": "E39",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E44",
+        "name": "Waffenanlage und Missionsausrüstung",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P21",
+          "P36"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E45",
+        "name": "Torpedorohre",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P20",
+          "P21"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "Waffenraum",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E47",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P23",
+          "P36"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E48",
+        "name": "Stromverteiler",
+        "typ": "komponente",
+        "eltern_id": "E47",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
+        "id": "E49",
+        "name": "Leitungssatz",
+        "typ": "komponente",
+        "eltern_id": "E47",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
+        "id": "E50",
+        "name": "Bussystem",
+        "typ": "komponente",
+        "eltern_id": "E47",
+        "absatz_ids": [
+          "P23",
+          "P26"
+        ]
+      },
+      {
+        "id": "E51",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P26",
+          "P36"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E52",
+        "name": "Fahrzeugmanagement",
+        "typ": "komponente",
+        "eltern_id": "E51",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E53",
+        "name": "Navigation",
+        "typ": "komponente",
+        "eltern_id": "E51",
+        "absatz_ids": [
+          "P25",
+          "P26"
+        ]
+      },
+      {
+        "id": "E54",
+        "name": "Kommunikationsanlage",
+        "typ": "komponente",
+        "eltern_id": "E51",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E55",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P29",
+          "P36"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E56",
+        "name": "Umfeldsensorik",
+        "typ": "komponente",
+        "eltern_id": "E55",
+        "absatz_ids": [
+          "P29"
+        ]
+      },
+      {
+        "id": "E57",
+        "name": "Rettungssystem",
+        "typ": "komponente",
+        "eltern_id": "E55",
+        "absatz_ids": [
+          "P29"
+        ]
+      },
+      {
+        "id": "E58",
+        "name": "Brandschutzanlage",
+        "typ": "komponente",
+        "eltern_id": "E55",
+        "absatz_ids": [
+          "P29"
+        ]
+      },
+      {
+        "id": "E59",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P31",
+          "P36"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E60",
+        "name": "Sehrohr",
+        "typ": "komponente",
+        "eltern_id": "E59",
+        "absatz_ids": [
+          "P30",
+          "P31"
+        ]
+      },
+      {
+        "id": "E61",
+        "name": "Leuchten",
+        "typ": "komponente",
+        "eltern_id": "E59",
+        "absatz_ids": [
+          "P31"
+        ]
+      },
+      {
+        "id": "E62",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P32",
+          "P36"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E63",
+        "name": "Kühlkreislauf",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P32"
+        ]
+      },
+      {
+        "id": "E64",
+        "name": "Batterietemperierung",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P32"
+        ]
+      },
+      {
+        "id": "E65",
+        "name": "Heiz- und Klimaanlage",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P32"
+        ]
+      },
+      {
+        "id": "E66",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P35",
+          "P36"
+        ],
+        "kategorie": "nebensysteme"
+      },
+      {
+        "id": "E67",
+        "name": "Druckluftanlage",
+        "typ": "subsystem",
+        "eltern_id": "E66",
+        "absatz_ids": [
+          "P35"
+        ]
+      },
+      {
+        "id": "E68",
+        "name": "Kompressor für Druckluft",
+        "typ": "komponente",
+        "eltern_id": "E67",
+        "absatz_ids": [
+          "P35"
+        ]
+      },
+      {
+        "id": "E69",
+        "name": "Druckluftflaschen",
+        "typ": "komponente",
+        "eltern_id": "E67",
+        "absatz_ids": [
+          "P35"
+        ]
+      },
+      {
+        "id": "E70",
+        "name": "Lebenserhaltungssystem",
+        "typ": "subsystem",
+        "eltern_id": "E66",
+        "absatz_ids": [
+          "P35",
+          "P37"
+        ]
+      },
+      {
+        "id": "E71",
+        "name": "Sauerstoffanlage",
+        "typ": "komponente",
+        "eltern_id": "E70",
+        "absatz_ids": [
+          "P35",
+          "P37"
+        ]
+      },
+      {
+        "id": "E72",
+        "name": "Kohlendioxidabsorber",
+        "typ": "komponente",
+        "eltern_id": "E70",
+        "absatz_ids": [
+          "P35"
+        ]
+      },
+      {
+        "id": "E73",
+        "name": "Atmosphärenüberwachung",
+        "typ": "komponente",
+        "eltern_id": "E70",
+        "absatz_ids": [
+          "P35"
+        ]
+      },
+      {
+        "id": "E74",
+        "name": "Hydraulikanlage",
+        "typ": "komponente",
+        "eltern_id": "E66",
+        "absatz_ids": [
+          "P17",
+          "P35"
+        ]
+      },
+      {
+        "id": "E75",
+        "name": "Frischwassererzeuger",
+        "typ": "komponente",
+        "eltern_id": "E66",
+        "absatz_ids": [
+          "P35"
+        ]
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P3",
+          "P5",
+          "P39"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E12",
+          "E13",
+          "E3"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8",
+          "P39"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E14",
+          "E37"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P15",
+          "P39"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E33",
+          "E27",
+          "E30",
+          "E31"
+        ],
+        "absatz_ids": [
+          "P12",
+          "P14",
+          "P39"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E26",
+          "E29"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P12",
+          "P39"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Traktionsbatterie laden",
+        "ausgefuehrt_von": [
+          "E26",
+          "E34"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P14",
+          "P39"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Landstrom einspeisen",
+        "ausgefuehrt_von": [
+          "E34"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P14",
+          "P39"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Treibstoff fördern",
+        "ausgefuehrt_von": [
+          "E27"
+        ],
+        "absatz_ids": [
+          "P38",
+          "P39"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E17",
+          "E21"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P11",
+          "P39"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Drehmoment übertragen",
+        "ausgefuehrt_von": [
+          "E18"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P39"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E19"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P11",
+          "P39"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E36",
+          "E37",
+          "E38"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P17",
+          "P39"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E48",
+          "E49"
+        ],
+        "absatz_ids": [
+          "P22",
+          "P23",
+          "P39"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E50",
+          "E54"
+        ],
+        "absatz_ids": [
+          "P24",
+          "P26",
+          "P39"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E41"
+        ],
+        "absatz_ids": [
+          "P19",
+          "P39"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E42"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P39"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E60"
+        ],
+        "absatz_ids": [
+          "P30",
+          "P31",
+          "P39"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E61"
+        ],
+        "absatz_ids": [
+          "P31",
+          "P39"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E52",
+          "E73"
+        ],
+        "absatz_ids": [
+          "P25",
+          "P26",
+          "P39"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E53"
+        ],
+        "absatz_ids": [
+          "P24",
+          "P39"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Fahrzeugumfeld erfassen",
+        "ausgefuehrt_von": [
+          "E56"
+        ],
+        "absatz_ids": [
+          "P27",
+          "P29",
+          "P39"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E57",
+          "E58"
+        ],
+        "absatz_ids": [
+          "P27",
+          "P29",
+          "P39"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Ziele bekämpfen",
+        "ausgefuehrt_von": [
+          "E44"
+        ],
+        "absatz_ids": [
+          "P20",
+          "P39"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Druckluft bereitstellen",
+        "ausgefuehrt_von": [
+          "E67"
+        ],
+        "absatz_ids": [
+          "P35",
+          "P39"
+        ]
+      },
+      {
+        "id": "F25",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E74"
+        ],
+        "absatz_ids": [
+          "P35",
+          "P39"
+        ]
+      },
+      {
+        "id": "F26",
+        "name": "Atemluft aufbereiten",
+        "ausgefuehrt_von": [
+          "E70"
+        ],
+        "absatz_ids": [
+          "P33",
+          "P35",
+          "P39"
+        ]
+      },
+      {
+        "id": "F27",
+        "name": "Frischwasser bereitstellen",
+        "ausgefuehrt_von": [
+          "E75"
+        ],
+        "absatz_ids": [
+          "P33",
+          "P35",
+          "P39"
+        ]
+      },
+      {
+        "id": "F28",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E63",
+          "E64"
+        ],
+        "absatz_ids": [
+          "P32",
+          "P39"
+        ]
+      },
+      {
+        "id": "F29",
+        "name": "Innenraum klimatisieren",
+        "ausgefuehrt_von": [
+          "E65"
+        ],
+        "absatz_ids": [
+          "P32",
+          "P39"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E27",
+        "nach": "E21",
+        "art": "stoff",
+        "medium": "Dieselkraftstoff",
+        "absatz_ids": [
+          "P38"
+        ],
+        "schnittstelle": "Kraftstoffanschluss Verbrennungsmotor"
+      },
+      {
+        "id": "S2",
+        "von": "E23",
+        "nach": "E21",
+        "art": "stoff",
+        "medium": "Verbrennungsluft",
+        "absatz_ids": [
+          "P9",
+          "P38"
+        ]
+      },
+      {
+        "id": "S3",
+        "von": "E21",
+        "nach": "E22",
+        "art": "stoff",
+        "medium": "Abgas",
+        "absatz_ids": [
+          "P11",
+          "P38"
+        ]
+      },
+      {
+        "id": "S4",
+        "von": "E21",
+        "nach": "E26",
+        "art": "mechanisch",
+        "medium": "Wellenleistung",
+        "absatz_ids": [
+          "P11",
+          "P38"
+        ],
+        "schnittstelle": "Generatorkupplung"
+      },
+      {
+        "id": "S5",
+        "von": "E26",
+        "nach": "E33",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P14",
+          "P38"
+        ]
+      },
+      {
+        "id": "S6",
+        "von": "E30",
+        "nach": "E29",
+        "art": "stoff",
+        "medium": "Wasserstoff",
+        "absatz_ids": [
+          "P12",
+          "P38"
+        ]
+      },
+      {
+        "id": "S7",
+        "von": "E31",
+        "nach": "E29",
+        "art": "stoff",
+        "medium": "Sauerstoff",
+        "absatz_ids": [
+          "P12",
+          "P38"
+        ]
+      },
+      {
+        "id": "S8",
+        "von": "E29",
+        "nach": "E48",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P14",
+          "P38"
+        ],
+        "schnittstelle": "Einspeisung Hauptverteilung"
+      },
+      {
+        "id": "S9",
+        "von": "E33",
+        "nach": "E48",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P23",
+          "P38"
+        ],
+        "schnittstelle": "Batterieanschluss Hauptverteilung"
+      },
+      {
+        "id": "S10",
+        "von": "E34",
+        "nach": "E33",
+        "art": "elektrisch",
+        "medium": "Landstrom",
+        "absatz_ids": [
+          "P14",
+          "P38"
+        ]
+      },
+      {
+        "id": "S11",
+        "von": "E48",
+        "nach": "E17",
+        "art": "elektrisch",
+        "medium": "Fahrstrom",
+        "absatz_ids": [
+          "P11",
+          "P23",
+          "P38"
+        ],
+        "schnittstelle": "Fahrstromanschluss Traktionsmaschine"
+      },
+      {
+        "id": "S12",
+        "von": "E17",
+        "nach": "E18",
+        "art": "mechanisch",
+        "medium": "Drehmoment",
+        "absatz_ids": [
+          "P11",
+          "P38"
+        ]
+      },
+      {
+        "id": "S13",
+        "von": "E18",
+        "nach": "E19",
+        "art": "mechanisch",
+        "medium": "Drehmoment",
+        "absatz_ids": [
+          "P11",
+          "P38"
+        ]
+      },
+      {
+        "id": "S14",
+        "von": "E19",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Schub",
+        "absatz_ids": [
+          "P5",
+          "P38"
+        ],
+        "schnittstelle": "Drucklager und Wellendurchführung"
+      },
+      {
+        "id": "S15",
+        "von": "E69",
+        "nach": "E12",
+        "art": "pneumatisch",
+        "medium": "Druckluft",
+        "absatz_ids": [
+          "P8",
+          "P35",
+          "P38"
+        ],
+        "schnittstelle": "Anblasventile Tauchzellen"
+      },
+      {
+        "id": "S16",
+        "von": "E69",
+        "nach": "E13",
+        "art": "pneumatisch",
+        "medium": "Druckluft",
+        "absatz_ids": [
+          "P35",
+          "P38"
+        ],
+        "schnittstelle": "Ausdrückleitung Regelzellen"
+      },
+      {
+        "id": "S17",
+        "von": "E57",
+        "nach": "E12",
+        "art": "pneumatisch",
+        "medium": "Notanblasgas",
+        "absatz_ids": [
+          "P29",
+          "P38"
+        ],
+        "schnittstelle": "Notanblaseinrichtung"
+      },
+      {
+        "id": "S18",
+        "von": "E74",
+        "nach": "E38",
+        "art": "hydraulisch",
+        "medium": "Hydrauliköl",
+        "absatz_ids": [
+          "P17",
+          "P38"
+        ],
+        "schnittstelle": "Hydraulikanschluss Rudermaschine"
+      },
+      {
+        "id": "S19",
+        "von": "E52",
+        "nach": "E38",
+        "art": "information",
+        "medium": "Ruderkommandos",
+        "absatz_ids": [
+          "P17",
+          "P38"
+        ],
+        "schnittstelle": "Ruderansteuerung"
+      },
+      {
+        "id": "S20",
+        "von": "E41",
+        "nach": "E52",
+        "art": "information",
+        "medium": "Bedienkommandos",
+        "absatz_ids": [
+          "P19",
+          "P38"
+        ],
+        "schnittstelle": "Bedienplatz Zentrale"
+      },
+      {
+        "id": "S21",
+        "von": "E52",
+        "nach": "E42",
+        "art": "information",
+        "medium": "Zustandsdaten",
+        "absatz_ids": [
+          "P19",
+          "P38"
+        ]
+      },
+      {
+        "id": "S22",
+        "von": "E53",
+        "nach": "E52",
+        "art": "information",
+        "medium": "Positionsdaten",
+        "absatz_ids": [
+          "P26",
+          "P38"
+        ]
+      },
+      {
+        "id": "S23",
+        "von": "E56",
+        "nach": "E52",
+        "art": "information",
+        "medium": "Kontaktdaten",
+        "absatz_ids": [
+          "P29",
+          "P38"
+        ],
+        "schnittstelle": "Sensordatenschnittstelle"
+      },
+      {
+        "id": "S24",
+        "von": "E54",
+        "nach": "E52",
+        "art": "information",
+        "medium": "Nachrichten",
+        "absatz_ids": [
+          "P26",
+          "P38"
+        ]
+      },
+      {
+        "id": "S25",
+        "von": "E50",
+        "nach": "E52",
+        "art": "information",
+        "medium": "Sensordaten",
+        "absatz_ids": [
+          "P23",
+          "P26",
+          "P38"
+        ],
+        "schnittstelle": "Bordnetzwerk"
+      },
+      {
+        "id": "S26",
+        "von": "E60",
+        "nach": "E42",
+        "art": "information",
+        "medium": "Bild",
+        "absatz_ids": [
+          "P31"
+        ],
+        "schnittstelle": "Bildschnittstelle Zentrale"
+      },
+      {
+        "id": "S27",
+        "von": "E48",
+        "nach": "E61",
+        "art": "elektrisch",
+        "medium": "Bordnetzstrom",
+        "absatz_ids": [
+          "P23",
+          "P31"
+        ],
+        "schnittstelle": "Bordnetzanschluss Leuchten"
+      },
+      {
+        "id": "S28",
+        "von": "E48",
+        "nach": "E44",
+        "art": "elektrisch",
+        "medium": "Bordnetzstrom",
+        "absatz_ids": [
+          "P21",
+          "P23"
+        ],
+        "schnittstelle": "Energieanschluss Missionsausrüstung"
+      },
+      {
+        "id": "S29",
+        "von": "E52",
+        "nach": "E44",
+        "art": "information",
+        "medium": "Führungsdaten",
+        "absatz_ids": [
+          "P21"
+        ],
+        "schnittstelle": "Datenschnittstelle Missionsausrüstung"
+      },
+      {
+        "id": "S30",
+        "von": "E70",
+        "nach": "E39",
+        "art": "stoff",
+        "medium": "Atemluft",
+        "absatz_ids": [
+          "P19",
+          "P38"
+        ],
+        "schnittstelle": "Luftverteilung Besatzungsraum"
+      },
+      {
+        "id": "S31",
+        "von": "E39",
+        "nach": "E72",
+        "art": "stoff",
+        "medium": "Raumluft",
+        "absatz_ids": [
+          "P35"
+        ],
+        "schnittstelle": "Luftrückführung"
+      },
+      {
+        "id": "S32",
+        "von": "E75",
+        "nach": "E39",
+        "art": "stoff",
+        "medium": "Trinkwasser",
+        "absatz_ids": [
+          "P19",
+          "P38"
+        ],
+        "schnittstelle": "Frischwasserleitung"
+      },
+      {
+        "id": "S33",
+        "von": "E65",
+        "nach": "E39",
+        "art": "thermisch",
+        "medium": "temperierte Luft",
+        "absatz_ids": [
+          "P32",
+          "P38"
+        ],
+        "schnittstelle": "Lüftungskanäle"
+      },
+      {
+        "id": "S34",
+        "von": "E58",
+        "nach": "E39",
+        "art": "stoff",
+        "medium": "Löschmittel",
+        "absatz_ids": [
+          "P29",
+          "P38"
+        ],
+        "schnittstelle": "Löschmittelleitung"
+      },
+      {
+        "id": "S35",
+        "von": "E17",
+        "nach": "E63",
+        "art": "thermisch",
+        "medium": "Abwärme",
+        "absatz_ids": [
+          "P32",
+          "P38"
+        ],
+        "schnittstelle": "Kühlmittelanschluss Traktionsmaschine"
+      },
+      {
+        "id": "S36",
+        "von": "E33",
+        "nach": "E64",
+        "art": "thermisch",
+        "medium": "Abwärme",
+        "absatz_ids": [
+          "P32",
+          "P38"
+        ],
+        "schnittstelle": "Batterieraumkühlung"
+      },
+      {
+        "id": "S37",
+        "von": "E48",
+        "nach": "E68",
+        "art": "elektrisch",
+        "medium": "Bordnetzstrom",
+        "absatz_ids": [
+          "P23",
+          "P35"
+        ],
+        "schnittstelle": "Bordnetzanschluss Kompressor"
+      },
+      {
+        "id": "S38",
+        "von": "E68",
+        "nach": "E69",
+        "art": "pneumatisch",
+        "medium": "Druckluft",
+        "absatz_ids": [
+          "P35"
+        ]
+      },
+      {
+        "id": "S39",
+        "von": "E73",
+        "nach": "E52",
+        "art": "information",
+        "medium": "Atmosphärenwerte",
+        "absatz_ids": [
+          "P35"
+        ],
+        "schnittstelle": "Atmosphärenalarm"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "Ein eigenes Bremssystem fehlt: Verzögert wird durch Umsteuern der Traktionsmaschine und den Fahrtwiderstand, das Festhalten übernehmen an der Oberfläche Anker und Festmacher."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E15",
+        "bezeichnung": "Antriebsart",
+        "alternativen": [
+          "dieselelektrischer Antrieb mit Traktionsbatterie",
+          "dieselelektrischer Antrieb mit zusätzlicher außenluftunabhängiger Brennstoffzellenanlage"
+        ],
+        "auswahlkriterien": [
+          "geforderte Tauchdauer ohne Schnorcheln",
+          "Signaturanforderungen",
+          "Bauraum und Verdrängung",
+          "Logistik für Wasserstoff und Sauerstoff",
+          "Beschaffungs- und Betriebskosten"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E28",
+            "beschreibung": "Die außenluftunabhängige Energieanlage mit Wasserstoff- und Sauerstoffspeicher kommt hinzu oder entfällt."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Der Druckkörper braucht zusätzlichen Bauraum für Brennstoffzellen und Speicher."
+          },
+          {
+            "element_id": "E63",
+            "beschreibung": "Menge und Quelle der abzuführenden Wärme ändern sich."
+          },
+          {
+            "element_id": "E70",
+            "beschreibung": "Längere getauchte Phasen erhöhen den Bedarf an Atemluftaufbereitung."
+          },
+          {
+            "element_id": "E52",
+            "beschreibung": "Das Energiemanagement muss eine weitere Stromquelle führen."
+          }
+        ],
+        "absatz_ids": [
+          "P2",
+          "P12",
+          "P14"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E20",
+        "bezeichnung": "Kopplung von Verbrennungsmotor und Propellerwelle",
+        "alternativen": [
+          "dieselelektrische Übertragung über eigenen Generator",
+          "mechanische Kopplung von Verbrennungsmotor, Elektromaschine und Welle über Kupplungen"
+        ],
+        "auswahlkriterien": [
+          "Schallabstrahlung",
+          "Wirkungsgrad",
+          "Tauchbereitschaft",
+          "Bauraum und Anordnung im Druckkörper",
+          "Wartungsaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E26",
+            "beschreibung": "Bei dieselelektrischer Übertragung ist ein eigener Generator nötig, sonst arbeitet die Elektromaschine als Generator."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Mechanische Kopplung zwingt Motor, Maschine und Welle in eine Linie."
+          },
+          {
+            "element_id": "E52",
+            "beschreibung": "Die Steuerung von Kupplungen und Fahrstufen ändert sich."
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P11"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E2",
+        "bezeichnung": "Hüllenbauweise",
+        "alternativen": [
+          "Einhüllenboot mit leichten Hüllenabschnitten an Bug und Heck",
+          "Zweihüllenboot"
+        ],
+        "auswahlkriterien": [
+          "Masse und Verdrängung",
+          "Bauraum zwischen den Hüllen",
+          "Schutz des Druckkörpers",
+          "Fertigungsaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E12",
+            "beschreibung": "Die Tauchzellen liegen in den Enden oder zwischen den Hüllen entlang des Rumpfs."
+          },
+          {
+            "element_id": "E44",
+            "beschreibung": "Außerhalb des Druckkörpers steht unterschiedlich viel Bauraum für Ausrüstung zur Verfügung."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Die Verkleidung wird zur vollständigen Außenhülle oder bleibt auf die Enden beschränkt."
+          }
+        ],
+        "absatz_ids": [
+          "P3",
+          "P5"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E35",
+        "bezeichnung": "Heckruderanordnung",
+        "alternativen": [
+          "Kreuzruder",
+          "X-Ruder"
+        ],
+        "auswahlkriterien": [
+          "Manövrierfähigkeit",
+          "Schadensanfälligkeit bei Grundberührung",
+          "Verhalten bei klemmendem Ruder",
+          "Aufwand der rechnergestützten Ansteuerung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E52",
+            "beschreibung": "Beim X-Ruder muss das Fahrzeugmanagement die Ruder rechnergestützt mischen."
+          },
+          {
+            "element_id": "E38",
+            "beschreibung": "Die Rudermaschine stellt jedes Ruder einzeln oder je Ebene paarweise."
+          },
+          {
+            "element_id": "E41",
+            "beschreibung": "Die Bedienelemente geben Kurs und Tiefe statt einzelner Ruderlagen vor."
+          },
+          {
+            "element_id": "E74",
+            "beschreibung": "Zahl und Anordnung der hydraulischen Stellantriebe ändern sich."
+          }
+        ],
+        "absatz_ids": [
+          "P15",
+          "P17"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E60",
+        "bezeichnung": "Bauart des Sehrohrs",
+        "alternativen": [
+          "optisches Sehrohr mit Druckkörperdurchführung",
+          "Optronikmast ohne Druckkörperdurchdringung"
+        ],
+        "auswahlkriterien": [
+          "Zahl der Druckkörperdurchführungen",
+          "freie Anordnung der Zentrale",
+          "Bildqualität und Sensorumfang",
+          "Verhalten bei Stromausfall"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E7",
+            "beschreibung": "Das optische Sehrohr braucht eine große Druckkörperdurchführung."
+          },
+          {
+            "element_id": "E40",
+            "beschreibung": "Die Zentrale muss beim optischen Sehrohr unter dem Turmaufbau liegen."
+          },
+          {
+            "element_id": "E42",
+            "beschreibung": "Der Optronikmast verlangt Bildanzeigen in der Zentrale."
+          },
+          {
+            "element_id": "E50",
+            "beschreibung": "Bilddaten des Optronikmasts laufen über das Bussystem."
+          }
+        ],
+        "absatz_ids": [
+          "P30",
+          "P31"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E70",
+        "bezeichnung": "Sauerstoffquelle",
+        "alternativen": [
+          "Sauerstoff aus Gasflaschen",
+          "Sauerstoff aus Elektrolyse"
+        ],
+        "auswahlkriterien": [
+          "Tauchdauer",
+          "elektrischer Energiebedarf",
+          "Frischwasserbedarf",
+          "Bauraum",
+          "Brand- und Explosionsschutz"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E75",
+            "beschreibung": "Elektrolyse erhöht den Frischwasserbedarf."
+          },
+          {
+            "element_id": "E48",
+            "beschreibung": "Elektrolyse belastet die Stromverteilung dauerhaft."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Flaschengruppen brauchen Bauraum, möglichst außerhalb des Druckkörpers."
+          }
+        ],
+        "absatz_ids": [
+          "P33",
+          "P35"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das U-Boot rein dieselelektrisch oder mit zusätzlicher außenluftunabhängiger Brennstoffzellenanlage ausgeführt werden?",
+        "element_ids": [
+          "E15",
+          "E24"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Energiespeicher, Bauraum im Druckkörper, Abwärme und Tauchdauer ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Soll der Verbrennungsmotor nur einen Generator antreiben oder auch mechanisch mit der Propellerwelle gekoppelt werden?",
+        "element_ids": [
+          "E20",
+          "E26"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Generator, Kupplungen, Anordnung und Schallentkopplung ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Wird das Boot als Einhüllenboot mit leichten Enden oder als Zweihüllenboot ausgeführt?",
+        "element_ids": [
+          "E2",
+          "E12"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Lage der Tauchzellen und Bauraum außerhalb des Druckkörpers ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Welche Nenntauchtiefe und wie viele Tauchzyklen muss der Druckkörper über die Lebensdauer ertragen?",
+        "element_ids": [
+          "E3"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Werkstoff, Wanddicke, Masse und Prüfumfang des Druckkörpers ab."
+      },
+      {
+        "id": "K5",
+        "frage": "Welche Masseänderungen durch Verbrauch, Beladung und ausgestoßene Nutzlast müssen die Regelzellen während eines Einsatzes ausgleichen?",
+        "element_ids": [
+          "E11",
+          "E13"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Größe der Regelzellen und Leistung der Druckluftanlage ab."
+      },
+      {
+        "id": "K6",
+        "frage": "Welche Tauchdauer und welche Fahrstufe sollen allein aus der Traktionsbatterie möglich sein?",
+        "element_ids": [
+          "E24",
+          "E33"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Batteriekapazität, Ladeleistung und Schnorchelanteil ab."
+      },
+      {
+        "id": "K7",
+        "frage": "Soll das Heck mit Kreuzruder oder mit X-Ruder ausgeführt werden?",
+        "element_ids": [
+          "E35",
+          "E38"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Ruderansteuerung, Bedienkonzept und Ausfallverhalten ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K8",
+        "frage": "Wie groß ist die Besatzung, und welche Wachstationen muss die Zentrale bieten?",
+        "element_ids": [
+          "E39",
+          "E40"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Automatisierungsgrad, Unterkunftsbereich und Lebenserhaltung ab."
+      },
+      {
+        "id": "K9",
+        "frage": "Welche Einsatzaufgaben neben der Hauptaufgabe, etwa Aufklärung oder Kampfschwimmereinsatz, muss die Missionsausrüstung unterstützen?",
+        "element_ids": [
+          "E44"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Bauraum, Schleusen, Energie- und Datenschnittstellen der Missionsausrüstung ab."
+      },
+      {
+        "id": "K10",
+        "frage": "In wie viele unabhängige Teile wird die Traktionsbatterie aufgeteilt, und welche Verbraucher muss jeder Teil versorgen?",
+        "element_ids": [
+          "E47",
+          "E48",
+          "E33"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Struktur der Stromverteilung und Redundanz der wesentlichen Verbraucher ab."
+      },
+      {
+        "id": "K11",
+        "frage": "Welche Kommunikationswege sollen getaucht, auf Sehrohrtiefe und aufgetaucht verfügbar sein?",
+        "element_ids": [
+          "E51",
+          "E54"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Masten, Antennen, Bojen und Unterwassertelefonie ab."
+      },
+      {
+        "id": "K12",
+        "frage": "Mit welchen externen Rettungssystemen muss das U-Boot andocken können?",
+        "element_ids": [
+          "E55",
+          "E57"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Andockflansch, Lukenlage und Rettungsabläufe ab."
+      },
+      {
+        "id": "K13",
+        "frage": "Sollen optische Sehrohre mit Druckkörperdurchführung oder Optronikmasten eingesetzt werden?",
+        "element_ids": [
+          "E59",
+          "E60"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Druckkörperdurchführungen, Lage der Zentrale und Bildschnittstellen ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K14",
+        "frage": "In welchen Seegebieten und bei welchen Seewassertemperaturen muss die Kühlung die volle Abwärme abführen?",
+        "element_ids": [
+          "E62",
+          "E63"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Größe von Kühlkreislauf, Wärmetauschern und Klimaanlage ab."
+      },
+      {
+        "id": "K15",
+        "frage": "Soll der Sauerstoff aus Gasflaschen bereitgestellt oder an Bord durch Elektrolyse erzeugt werden?",
+        "element_ids": [
+          "E66",
+          "E70"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Speicherbauraum, Energie- und Frischwasserbedarf ab.",
+        "variante_ids": [
+          "V6"
+        ]
+      },
+      {
+        "id": "K16",
+        "frage": "Wie lange muss das Lebenserhaltungssystem die Besatzung ohne Belüftung über den Schnorchelmast versorgen?",
+        "element_ids": [
+          "E66",
+          "E70"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Sauerstoffvorrat, Absorberkapazität und Überwachung ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2",
+          "E3",
+          "E7"
+        ],
+        "thema": "Druckfestigkeit und Tauchtiefe",
+        "kenngroessen": [
+          "Nenntauchtiefe",
+          "Prüftauchtiefe",
+          "Kollapstauchtiefe",
+          "Zahl der Tauchzyklen"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Türk Loydu, Rules for the Classification of Naval Ships, Chapter 111 – Submarines (Klassifikationsregeln für bemannte militärische U-Boote, die Türk Loydu klassifiziert, für Bauverträge ab Januar 2022; nationale Vorschriften bleiben unberührt)",
+            "quellen_id": "Q4",
+            "fundstelle": "Section 2, B.4, B.12, B.15 und B.19; Section 4"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E11",
+          "E12",
+          "E13",
+          "E14"
+        ],
+        "thema": "Auftriebsbilanz und Notauftauchen",
+        "kenngroessen": [
+          "Reserveauftrieb",
+          "Kapazität der Regelzellen",
+          "Trimmmoment",
+          "Notanblasvolumen"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Türk Loydu, Rules for the Classification of Naval Ships, Chapter 111 – Submarines (Klassifikationsregeln für bemannte militärische U-Boote, die Türk Loydu klassifiziert, für Bauverträge ab Januar 2022; nationale Vorschriften bleiben unberührt)",
+            "quellen_id": "Q4",
+            "fundstelle": "Section 7, B; Section 16, B.5"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E15",
+          "E16"
+        ],
+        "thema": "Fahrleistung und Geräuscharmut",
+        "kenngroessen": [
+          "Höchstgeschwindigkeit getaucht",
+          "Schleichfahrtgeschwindigkeit",
+          "abgestrahlter Schall",
+          "Wellenleistung"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Türk Loydu, Rules for the Classification of Naval Ships, Chapter 111 – Submarines (Klassifikationsregeln für bemannte militärische U-Boote, die Türk Loydu klassifiziert, für Bauverträge ab Januar 2022; nationale Vorschriften bleiben unberührt)",
+            "quellen_id": "Q4",
+            "fundstelle": "Section 3, C; Section 11, B.1"
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E24",
+          "E33",
+          "E28"
+        ],
+        "thema": "Energieausdauer",
+        "kenngroessen": [
+          "Batteriekapazität",
+          "Tauchdauer ohne Schnorcheln",
+          "Ladezeit",
+          "Notstromdauer"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Türk Loydu, Rules for the Classification of Naval Ships, Chapter 111 – Submarines (Klassifikationsregeln für bemannte militärische U-Boote, die Türk Loydu klassifiziert, für Bauverträge ab Januar 2022; nationale Vorschriften bleiben unberührt)",
+            "quellen_id": "Q4",
+            "fundstelle": "Section 12, C.1 und C.2"
+          }
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E35",
+          "E38"
+        ],
+        "thema": "Manövrierfähigkeit",
+        "kenngroessen": [
+          "Ruderlegezeit",
+          "Drehkreis",
+          "Tiefenhaltegenauigkeit"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Türk Loydu, Rules for the Classification of Naval Ships, Chapter 111 – Submarines (Klassifikationsregeln für bemannte militärische U-Boote, die Türk Loydu klassifiziert, für Bauverträge ab Januar 2022; nationale Vorschriften bleiben unberührt)",
+            "quellen_id": "Q4",
+            "fundstelle": "Section 11, B.2"
+          }
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E39",
+          "E40"
+        ],
+        "thema": "Ergonomie und Bewohnbarkeit",
+        "kenngroessen": [
+          "Zahl der Arbeitsplätze",
+          "Schallpegel in Unterkünften",
+          "Raum je Besatzungsmitglied"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Türk Loydu, Rules for the Classification of Naval Ships, Chapter 111 – Submarines (Klassifikationsregeln für bemannte militärische U-Boote, die Türk Loydu klassifiziert, für Bauverträge ab Januar 2022; nationale Vorschriften bleiben unberührt)",
+            "quellen_id": "Q4",
+            "fundstelle": "Section 13, B.2.1; Section 4, B.2"
+          }
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E44"
+        ],
+        "thema": "Integration der Missionsausrüstung",
+        "kenngroessen": [
+          "Bauraum",
+          "Masse",
+          "Energiebedarf",
+          "Datenschnittstellen"
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E47",
+          "E48"
+        ],
+        "thema": "Elektrische Sicherheit und Redundanz",
+        "kenngroessen": [
+          "Isolationswiderstand",
+          "Schutzart",
+          "Zahl unabhängiger Versorgungswege"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Türk Loydu, Rules for the Classification of Naval Ships, Chapter 111 – Submarines (Klassifikationsregeln für bemannte militärische U-Boote, die Türk Loydu klassifiziert, für Bauverträge ab Januar 2022; nationale Vorschriften bleiben unberührt)",
+            "quellen_id": "Q4",
+            "fundstelle": "Section 12, B.5 und C.5"
+          }
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E51",
+          "E52",
+          "E54",
+          "E53"
+        ],
+        "thema": "Steuerung, Navigation und Kommunikation",
+        "kenngroessen": [
+          "Automatisierungsgrad",
+          "Navigationsgenauigkeit getaucht",
+          "Reichweite der Unterwassertelefonie",
+          "Alarmierung"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Türk Loydu, Rules for the Classification of Naval Ships, Chapter 111 – Submarines (Klassifikationsregeln für bemannte militärische U-Boote, die Türk Loydu klassifiziert, für Bauverträge ab Januar 2022; nationale Vorschriften bleiben unberührt)",
+            "quellen_id": "Q4",
+            "fundstelle": "Section 13, B, C und D"
+          }
+        ]
+      },
+      {
+        "id": "R10",
+        "element_ids": [
+          "E55",
+          "E57",
+          "E58"
+        ],
+        "thema": "Rettung und Brandschutz",
+        "kenngroessen": [
+          "Zeit bis zum Notauftauchen",
+          "Zahl der Rettungsausrüstungen",
+          "Branderkennungszeit"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Türk Loydu, Rules for the Classification of Naval Ships, Chapter 111 – Submarines (Klassifikationsregeln für bemannte militärische U-Boote, die Türk Loydu klassifiziert, für Bauverträge ab Januar 2022; nationale Vorschriften bleiben unberührt)",
+            "quellen_id": "Q4",
+            "fundstelle": "Section 15; Section 16"
+          }
+        ]
+      },
+      {
+        "id": "R11",
+        "element_ids": [
+          "E59",
+          "E60"
+        ],
+        "thema": "Sicht über Wasser",
+        "kenngroessen": [
+          "Sehrohrtiefe",
+          "Ausfahrhöhe",
+          "Nachtsichtfähigkeit"
+        ]
+      },
+      {
+        "id": "R12",
+        "element_ids": [
+          "E62",
+          "E63",
+          "E64"
+        ],
+        "thema": "Wärmeabfuhr",
+        "kenngroessen": [
+          "abzuführende Wärmeleistung",
+          "Auslegungs-Seewassertemperatur",
+          "Batterietemperatur",
+          "Raumtemperatur"
+        ]
+      },
+      {
+        "id": "R13",
+        "element_ids": [
+          "E66",
+          "E70",
+          "E75"
+        ],
+        "thema": "Lebenserhaltung",
+        "kenngroessen": [
+          "Sauerstoffpartialdruck",
+          "Kohlendioxidpartialdruck",
+          "Versorgungsdauer",
+          "Frischwassermenge"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Türk Loydu, Rules for the Classification of Naval Ships, Chapter 111 – Submarines (Klassifikationsregeln für bemannte militärische U-Boote, die Türk Loydu klassifiziert, für Bauverträge ab Januar 2022; nationale Vorschriften bleiben unberührt)",
+            "quellen_id": "Q4",
+            "fundstelle": "Section 14, B und C"
+          }
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Glossarvorschlag: Atemluft aufbereiten (Sauerstoff zuführen und Kohlendioxid entfernen im geschlossenen Druckkörper; bereits in A-0083 vorgeschlagen, noch nicht in den Glossarvorgaben).",
+    "Glossarvorschlag: Hauptsystemnamen der Kategorien bedienraum und aufbau_nutzlast für militärische U-Boote; die Vorgaben nennen Besatzungsraum sowie Waffenanlage und Missionsausrüstung nur für gepanzerte Gefechtsfahrzeuge, verwendet wurden diese Namen wie in A-0083 und A-0080.",
+    "Zuordnung: Verbrennungsmotor und Schnorchelmast stehen nach der Zuordnungsliste im Antriebssystem, obwohl der Verbrennungsmotor dieselelektrisch nur den Generator des Energieversorgungssystems antreibt und der Schnorchelmast auch den Besatzungsraum belüftet; keine Abweichung, aber bei der Modellierung zu beachten.",
+    "Recherche Norm: Türk Loydu, Rules for the Classification of Naval Ships, Chapter 113 – Air Independent Power Systems for Underwater Use, um P14 und Variante V1 zu belegen.",
+    "Recherche Norm: Klassifikationsregeln weiterer Gesellschaften für Marine-U-Boote (Suchbegriffe: DNV naval submarines rules, Lloyd's Register rules naval submarines), um die Reichweite der Regelwerksangaben zu erweitern.",
+    "Recherche Fachliteratur: Burcher und Rydill, Concepts in Submarine Design (Cambridge University Press), für Thermomanagement, Hydraulikanlage und Druckluftanlage, um P32 und P35 zu belegen.",
+    "Recherche Behörde: Handbuch DTIC ADA059747 zum U-Boot-Entwurf (Ballast-, Regel- und Trimmzellen, Druckkörperfestigkeit) und die Fact Files der US Navy zu U-Booten; beide Abrufe scheiterten mit 403.",
+    "Recherche: Der Virginia-Tech-Entwurfsbericht zum Littoral Warfare Submarine wurde gelesen, aber nicht verwendet, weil er einen studentischen Einzelentwurf beschreibt."
+  ]
+}

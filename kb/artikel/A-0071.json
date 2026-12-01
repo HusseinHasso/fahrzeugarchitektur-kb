@@ -3,7 +3,7 @@
   "artikel_id": "A-0071",
   "artikeltyp": "blatt",
   "titel": "Ausflugsschiff",
-  "betrachtungsumfang": "Generische Referenzarchitektur des Ausflugsschiffs als motorisch angetriebenes Tagesausflugsschiff der Binnenschifffahrt auf Flüssen, Seen und Kanälen, also eines Fahrgastschiffs für mehr als zwölf Fahrgäste ohne Kabinen für die Übernachtung, in Einrumpf- oder Katamaranbauweise aus Stahl, Aluminiumlegierung oder faserverstärktem Kunststoff, mit Propeller und Ruder, Ruderpropeller oder Schaufelrad. Betrachtete Antriebsarten: dieselmechanisch (Energiespeicher Kraftstofftank, Wandler Verbrennungsmotor), dieselelektrisch (Energiespeicher Kraftstofftank, Wandler Verbrennungsmotor mit Generator und Traktionsmaschine) und batterieelektrisch (Energiespeicher Traktionsbatterie mit Ladeeinrichtung für Landstrom, Wandler Traktionsmaschine). Ausgeschlossen sind der Dampfantrieb historischer Raddampfer, Wasserstoff-, Brennstoffzellen- und Flüssiggasantriebe, Segelfahrgastschiffe, Kabinenschiffe, Fähren, Personenbarkassen und schnelle Schiffe sowie seegehende Ausflugs- und Seebäderschiffe; sie dienen nur der Abgrenzung. Regelwerksangaben beziehen sich auf den ES-TRIN, Ausgabe 2025/1, der über die Richtlinie (EU) 2016/1629 und die Rheinschiffsuntersuchungsordnung auf den Wasserstraßen der EU und dem Rhein gilt.",
+  "betrachtungsumfang": "Generische Referenzarchitektur des Ausflugsschiffs als motorisch angetriebenes Tagesausflugsschiff der Binnenschifffahrt auf Flüssen, Seen und Kanälen, also eines Fahrgastschiffs für mehr als zwölf Fahrgäste ohne Kabinen für die Übernachtung, in Einrumpf- oder Katamaranbauweise aus Stahl, Aluminiumlegierung oder faserverstärktem Kunststoff, mit Propeller und Ruder, Ruderpropeller oder Schaufelrad. Betrachtete Antriebsarten: dieselmechanisch (Energiespeicher Kraftstofftank, Wandler Verbrennungsmotor), dieselelektrisch (Energiespeicher Kraftstofftank, Wandler Verbrennungsmotor mit Generator und Traktionsmaschine), batterieelektrisch (Energiespeicher Traktionsbatterie mit Ladeeinrichtung für Landstrom, Wandler Traktionsmaschine) und hybrid (Energiespeicher Kraftstofftank und Traktionsbatterie mit Ladeeinrichtung für Landstrom, Wandler Verbrennungsmotor mit Generator und Traktionsmaschine). Ausgeschlossen sind der Dampfantrieb historischer Raddampfer, Wasserstoff-, Brennstoffzellen- und Flüssiggasantriebe, Segelfahrgastschiffe, Kabinenschiffe, Fähren, Personenbarkassen und schnelle Schiffe sowie seegehende Ausflugs- und Seebäderschiffe; sie dienen nur der Abgrenzung. Regelwerksangaben beziehen sich auf den ES-TRIN, Ausgabe 2025/1, der über die Richtlinie (EU) 2016/1629 und die Rheinschiffsuntersuchungsordnung auf den Wasserstraßen der EU und dem Rhein gilt. Für Ausflugsschiffe auf Gewässern außerhalb der Wasserstraßen der EU und des Rheins, etwa vielen Seen, können abweichende nationale oder regionale Vorschriften gelten; die Regelwerksangaben dieses Artikels gelten dort nur, soweit diese Vorschriften den ES-TRIN übernehmen.",
   "status": "in_arbeit",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
@@ -205,18 +205,19 @@
         },
         {
           "absatz_id": "P6",
-          "text": "Das Auftriebs- und Trimmsystem umfasst neben der Verdrängung des Schiffskörpers Ballasttanks, bei kleinen Schiffen Auftriebskörper, und den Tiefgangsanzeiger. Sammeln sich Fahrgäste an einer Seite, entsteht ein krängendes Moment, dem die Formstabilität des Rumpfes entgegenwirkt. Verbrauch von Kraftstoff und Frischwasser und das Füllen der Abwassertanks ändern Tiefgang und Trimm während der Fahrt; Ballast gleicht dies aus.",
+          "text": "Das Auftriebs- und Trimmsystem umfasst neben der Verdrängung des Schiffskörpers bei kleinen Schiffen Auftriebskörper und den Tiefgangsanzeiger. Je nach Bauweise kommen Ballasttanks oder fester Ballast hinzu, die eine ungünstige Schwerpunktlage oder Trimm ausgleichen. Sammeln sich Fahrgäste an einer Seite, entsteht ein krängendes Moment, dem die Formstabilität des Rumpfes entgegenwirkt. Verbrauch von Kraftstoff und Frischwasser und das Füllen der Abwassertanks ändern Tiefgang und Trimm während der Fahrt; Ballast kann dies ausgleichen, sofern vorhanden.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P5",
               "Eine seitliche Verlagerung beweglicher Massen erzeugt ein krängendes Moment.",
-              "Eine Massenänderung in Tanks verändert Verdrängung, Tiefgang und Trimm."
+              "Eine Massenänderung in Tanks verändert Verdrängung, Tiefgang und Trimm.",
+              "Annahme: Ballasttanks oder fester Ballast sind von der Bauweise abhängig und nicht bei jedem Ausflugsschiff vorhanden."
             ],
-            "schluss": "Auftrieb und Schwimmlage werden über Verdrängung, Ballasttanks, Auftriebskörper und Tiefgangskontrolle gesichert und hängen von Fahrgastverteilung und Tankfüllständen ab."
+            "schluss": "Auftrieb und Schwimmlage werden über Verdrängung, Auftriebskörper und Tiefgangskontrolle, je nach Bauweise auch über Ballasttanks oder festen Ballast, gesichert und hängen von Fahrgastverteilung und Tankfüllständen ab."
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
         }
@@ -242,7 +243,7 @@
         },
         {
           "absatz_id": "P8",
-          "text": "Das Hauptantriebssystem besteht aus dem Energiewandler, also Verbrennungsmotor mit Abgasanlage oder Traktionsmaschine mit Leistungselektronik, dem Getriebe zur Untersetzung und Umsteuerung, der Antriebswelle und dem Propulsionsorgan, das Drehmoment in Schub wandelt, den der Schiffskörper aufnimmt. Ein Bremssystem fehlt; verzögert wird durch Rückwärtsschub. Das zweite unabhängige Antriebssystem ist ein getrennter Antriebsstrang mit eigenem Wandler.",
+          "text": "Das Hauptantriebssystem besteht aus dem Energiewandler, also Verbrennungsmotor mit Abgasanlage oder Traktionsmaschine mit Leistungselektronik, dem Getriebe zur Untersetzung und Umsteuerung, der Antriebswelle und dem Propulsionsorgan, das Drehmoment in Schub wandelt, den der Schiffskörper aufnimmt. Ein Bremssystem fehlt; verzögert wird durch Rückwärtsschub. Das zweite unabhängige Antriebssystem steht in einem getrennten Raum und kann als zweiter Hauptantrieb, als Hilfsantrieb oder über eine Querstrahlsteueranlage ausgeführt sein.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -251,7 +252,7 @@
               "Ein Wasserfahrzeug erzeugt Vortrieb nur über ein Organ, das Wasser beschleunigt; die Reaktionskraft muss in den Rumpf eingeleitet werden.",
               "Ein Motor braucht zur Anpassung an das Propulsionsorgan und zur Umsteuerung ein Getriebe oder eine regelbare elektrische Maschine."
             ],
-            "schluss": "Der Antriebsstrang führt vom Energiewandler über Getriebe und Welle zum Propulsionsorgan; Verzögerung erfolgt durch Umsteuern statt durch ein Bremssystem."
+            "schluss": "Der Antriebsstrang führt vom Energiewandler über Getriebe und Welle zum Propulsionsorgan; Verzögerung erfolgt durch Umsteuern statt durch ein Bremssystem. Das zweite unabhängige Antriebssystem liegt in einem getrennten Raum, seine Ausführung ist eine Variante."
           },
           "sicherheit": "hoch",
           "aussagetyp": "funktion",
@@ -284,7 +285,7 @@
         },
         {
           "absatz_id": "P10",
-          "text": "Dieselelektrisch kommen Generatoren hinzu, und die Motoren lassen sich unabhängig von der Welle aufstellen; batterieelektrisch ersetzen Traktionsbatterie und Ladeeinrichtung die Kraftstoffanlage, Batterietemperierung und Ladepausen an der Anlegestelle werden nötig. Ein Ruderpropeller lässt die Ruderanlage entfallen, ein Schaufelrad verlangt Radkästen und eignet sich für flache Gewässer.",
+          "text": "Dieselelektrisch kommen Generatoren hinzu, und die Motoren lassen sich unabhängig von der Welle aufstellen; batterieelektrisch ersetzen Traktionsbatterie und Ladeeinrichtung die Kraftstoffanlage, Batterietemperierung und Ladepausen an der Anlegestelle werden nötig. Beim Hybridantrieb bleiben Kraftstoffanlage und Generator erhalten, die Traktionsbatterie ermöglicht emissionsfreie Abschnitte und Lastspitzenausgleich, das Fahrzeugmanagement koordiniert beide Energiepfade. Ruderpropeller, Zykloidalpropeller und Wasserstrahlantrieb lassen die Ruderanlage entfallen, ein Schaufelrad verlangt Radkästen und eignet sich für flache Gewässer.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -292,11 +293,14 @@
               "P9",
               "Q5: Schaufelräder erreichen auch bei geringem Tiefgang gute Wirkungsgrade.",
               "Q8: Akkumulatoren werden am Liegeplatz aus dem Landnetz geladen.",
-              "Elektrische Leistungsübertragung über Kabel bindet den Aufstellort des Generatorsatzes nicht an die Wellenachse."
+              "Elektrische Leistungsübertragung über Kabel bindet den Aufstellort des Generatorsatzes nicht an die Wellenachse.",
+              "P12",
+              "Ein Hybridantrieb vereint die Energiepfade des dieselelektrischen und des batterieelektrischen Antriebs, die gemeinsam gesteuert werden müssen.",
+              "Q1, Artikel 6.06 und Artikel 19.15 Nr. 5 Buchstabe a: Ruderpropeller, Zykloidalpropeller und Wasserstrahlantrieb sind Hauptantriebe mit Richtungsänderung des Schubes."
             ],
-            "schluss": "Die Wahl von Antriebsart und Propulsionsorgan verändert Energieversorgung, Thermomanagement, Lenksystem und Fahrzeugstruktur."
+            "schluss": "Die Wahl von Antriebsart, einschließlich Hybridantrieb, und Propulsionsorgan verändert Energieversorgung, Fahrzeugsteuerung, Thermomanagement, Lenksystem und Fahrzeugstruktur."
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "aussagetyp": "variante",
           "herangezogene_artikel_ids": []
         }
@@ -476,7 +480,7 @@
         },
         {
           "absatz_id": "P20",
-          "text": "Elektrik und Elektronik umfasst das Bordnetz mit der Hauptschalttafel als Stromverteiler, Leitungssatz und Sicherungen sowie ein Bussystem für Maschinen-, Alarm- und Navigationsdaten. Die Hauptschalttafel verteilt Energie von Generator, Traktionsbatterie oder Landanschluss an alle Verbraucher. Weil Haupt- und Notstromanlage einander nicht beeinflussen dürfen, trennt das Bordnetz eine Haupt- und eine Notversorgungsebene.",
+          "text": "Elektrik und Elektronik umfasst das Bordnetz mit dem Landanschluss als Einspeiseeinheit für Landstrom, der Hauptschalttafel als Stromverteiler, Leitungssatz und Sicherungen sowie ein Bussystem für Maschinen-, Alarm- und Navigationsdaten. Die Hauptschalttafel verteilt Energie von Generator, Traktionsbatterie oder Landanschluss an alle Verbraucher und speist bei elektrischem Antrieb die Ladeeinrichtung. Weil Haupt- und Notstromanlage einander nicht beeinflussen dürfen, trennt das Bordnetz eine Haupt- und eine Notversorgungsebene.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -485,7 +489,7 @@
               "P19",
               "Q1, Artikel 19.10 Nr. 11: Störungen in Haupt- oder Notstromanlage dürfen sich nicht gegenseitig beeinflussen."
             ],
-            "schluss": "Das Bordnetz verteilt die Energie aller Quellen über die Hauptschalttafel und ist in Haupt- und Notversorgung getrennt."
+            "schluss": "Das Bordnetz nimmt Landstrom über den Landanschluss auf, verteilt die Energie aller Quellen über die Hauptschalttafel und ist in Haupt- und Notversorgung getrennt."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -626,16 +630,17 @@
         },
         {
           "absatz_id": "P28",
-          "text": "Das Thermomanagement umfasst die Motorkühlung mit Kühlkreislauf, Kühlmittelpumpe und Wärmetauscher, der Motorwärme an das Fahrwasser abgibt, die Heiz- und Klimaanlage für Salon und Steuerhaus, die Lüftungsanlage und bei batterieelektrischem Antrieb die Batterietemperierung. Da brennstoffbetriebene Einzelheizgeräte weitgehend ausscheiden, wird mit Motorabwärme oder elektrisch geheizt, was die Bordnetzlast erhöht.",
+          "text": "Das Thermomanagement umfasst die Motorkühlung mit Kühlkreislauf, Kühlmittelpumpe und Wärmetauscher, der Motorwärme an das Fahrwasser abgibt, die Heiz- und Klimaanlage für Salon und Steuerhaus, die Lüftungsanlage und bei batterieelektrischem Antrieb die Batterietemperierung. Geheizt wird mit Motorabwärme, elektrisch oder mit ölbefeuerten Warmwasser- oder Luftheizgeräten; Öfen mit Verdampfungsbrennern und Festbrennstoffheizungen scheiden auf Fahrgastschiffen aus, Flüssiggasheizungen sind nur auf kleineren Schiffen mit Warneinrichtungen zulässig. Die elektrische Heizung erhöht die Bordnetzlast, die ölbefeuerte braucht eine Kraftstoffleitung zum Heizgerät.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P27",
               "P16",
-              "Verbrennungsmotoren und Traktionsbatterien geben Verlustwärme ab, die an eine Wärmesenke abgeführt werden muss; das Fahrwasser steht stets zur Verfügung."
+              "Verbrennungsmotoren und Traktionsbatterien geben Verlustwärme ab, die an eine Wärmesenke abgeführt werden muss; das Fahrwasser steht stets zur Verfügung.",
+              "Q1, Artikel 19.01 Nr. 2: Verboten sind nur die dort genannten Einrichtungen nach 16.02, 16.04, 16.07 und Kapitel 17."
             ],
-            "schluss": "Motorkühlung, Heiz- und Klimaanlage, Lüftungsanlage und Batterietemperierung bilden das Thermomanagement; die Heizart koppelt es an Antrieb und Bordnetz."
+            "schluss": "Motorkühlung, Heiz- und Klimaanlage, Lüftungsanlage und Batterietemperierung bilden das Thermomanagement; die Heizart koppelt es an Antrieb, Kraftstoffanlage und Bordnetz."
           },
           "sicherheit": "gering",
           "aussagetyp": "loesung",
@@ -735,7 +740,7 @@
       "absaetze": [
         {
           "absatz_id": "P33",
-          "text": "Kraftstoff fließt vom Kraftstofftank zu Verbrennungsmotor und Generator, Strom von Generator und Ladeeinrichtung zum Stromverteiler und von der Traktionsbatterie zur Leistungselektronik. Drehmoment läuft über Getriebe und Antriebswelle zum Propulsionsorgan. Bedienelemente steuern über das Fahrzeugmanagement Antrieb und Ruder; Brandmeldeanlage, Niveaualarm und Navigationsradaranlage melden an die Anzeigeelemente. Trinkwasser fließt zur Bordküche, Abwasser in den Abwassersammeltank, Fahrgäste kommen über den Landsteg.",
+          "text": "Kraftstoff fließt vom Kraftstofftank zu Verbrennungsmotor und Generator, Strom von Generator und Landanschluss zum Stromverteiler, von dort zur Ladeeinrichtung und von der Traktionsbatterie zur Leistungselektronik. Drehmoment läuft über Getriebe und Antriebswelle zum Propulsionsorgan. Bedienelemente steuern über das Fahrzeugmanagement Antrieb und Ruder; Brandmeldeanlage, Niveaualarm und Navigationsradaranlage melden an die Anzeigeelemente. Trinkwasser fließt zur Bordküche, Abwasser in den Abwassersammeltank, Fahrgäste kommen über den Landsteg.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -762,7 +767,7 @@
       "absaetze": [
         {
           "absatz_id": "P34",
-          "text": "Die funktionale Perspektive ordnet jede Funktion ihren Trägern zu. Fahrzeuglasten tragen: Fahrzeugstruktur. Auftrieb bereitstellen: Schiffskörper, Auftriebskörper. Fahrzeug stabilisieren: Ballasttanks. Antriebsleistung erzeugen: Verbrennungsmotor, Traktionsmaschine. Drehmoment übertragen: Getriebe, Antriebswelle. Fahrzeug fortbewegen: Propulsionsorgan, zweites Antriebssystem. Fahrzeug verzögern: Hauptantriebssystem. Fahrzeug lenken: Ruderanlage. Fahrzeug manövrieren: Querstrahlsteueranlage. Energie speichern: Kraftstofftank, Traktionsbatterie. Treibstoff fördern: Kraftstoffanlage. Elektrische Energie erzeugen: Generator, Notstromquelle. Traktionsbatterie laden: Ladeeinrichtung. Elektrische Energie verteilen: Bordnetz. Daten übertragen: Bussystem. Fahrereingaben erfassen: Bedienelemente. Fahrerinformationen anzeigen: Anzeigeelemente. Fahrersicht sicherstellen: Steuerhaus, Sichthilfen. Fahrgäste aufnehmen: Fahrgastbereiche, Fahrgastübergang. Fahrgäste versorgen: Bordgastronomie. Fahrgäste informieren: Lautsprecheranlage. Fahrzeugposition bestimmen: Navigation, Inland-AIS-Gerät. Fahrzeugumfeld erfassen: Navigationsradaranlage. Fahrzeugzustand überwachen: Alarmsystem, Fahrzeugmanagement. Insassen schützen: Rettungsmittel. Brand bekämpfen: Brandbekämpfung. Lichtsignale abgeben: Signalleuchten. Akustische Signale abgeben: Schallgeräte. Fahrzeugumgebung ausleuchten: Scheinwerfer. Betriebstemperatur regeln: Motorkühlung, Batterietemperierung. Innenraum klimatisieren: Heiz- und Klimaanlage, Lüftungsanlage. Wasser lenzen: Lenzanlage. Fahrzeug festhalten: Anker- und Festmacheinrichtung. Frischwasser bereitstellen: Trinkwasseranlage. Abwasser sammeln: Abwassersammeltank, Bordkläranlage.",
+          "text": "Die funktionale Perspektive ordnet jede Funktion ihren Trägern zu. Fahrzeuglasten tragen: Fahrzeugstruktur. Auftrieb bereitstellen: Schiffskörper, Auftriebskörper. Fahrzeug stabilisieren: Schiffskörper, Ballasttanks. Antriebsleistung erzeugen: Verbrennungsmotor, Traktionsmaschine. Drehmoment übertragen: Getriebe, Antriebswelle. Fahrzeug fortbewegen: Propulsionsorgan, zweites Antriebssystem. Fahrzeug verzögern: Hauptantriebssystem. Fahrzeug lenken: Ruderanlage. Fahrzeug manövrieren: Querstrahlsteueranlage. Energie speichern: Kraftstofftank, Traktionsbatterie. Treibstoff fördern: Kraftstoffanlage. Elektrische Energie erzeugen: Generator, Notstromquelle. Traktionsbatterie laden: Ladeeinrichtung. Elektrische Energie verteilen: Bordnetz. Daten übertragen: Bussystem. Fahrereingaben erfassen: Bedienelemente. Fahrerinformationen anzeigen: Anzeigeelemente. Fahrersicht sicherstellen: Steuerhaus, Sichthilfen. Fahrgäste aufnehmen: Fahrgastbereiche, Fahrgastübergang. Fahrgäste versorgen: Bordgastronomie. Fahrgäste informieren: Lautsprecheranlage. Fahrzeugposition bestimmen: Navigation, Inland-AIS-Gerät. Fahrzeugumfeld erfassen: Navigationsradaranlage. Fahrzeugzustand überwachen: Alarmsystem, Fahrzeugmanagement. Insassen schützen: Rettungsmittel. Brand bekämpfen: Brandbekämpfung. Lichtsignale abgeben: Signalleuchten. Akustische Signale abgeben: Schallgeräte. Fahrzeugumgebung ausleuchten: Scheinwerfer. Betriebstemperatur regeln: Motorkühlung, Batterietemperierung. Innenraum klimatisieren: Heiz- und Klimaanlage, Lüftungsanlage. Wasser lenzen: Lenzanlage. Fahrzeug festhalten: Anker- und Festmacheinrichtung. Frischwasser bereitstellen: Trinkwasseranlage. Abwasser sammeln: Abwassersammeltank, Bordkläranlage.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -1379,6 +1384,17 @@
         ]
       },
       {
+        "id": "E119",
+        "name": "Landanschluss",
+        "typ": "komponente",
+        "eltern_id": "E57",
+        "absatz_ids": [
+          "P19",
+          "P20",
+          "P33"
+        ]
+      },
+      {
         "id": "E61",
         "name": "Bussystem",
         "typ": "komponente",
@@ -1961,6 +1977,7 @@
         "id": "F3",
         "name": "Fahrzeug stabilisieren",
         "ausgefuehrt_von": [
+          "E3",
           "E9",
           "E10"
         ],
@@ -2385,13 +2402,14 @@
       },
       {
         "id": "S4",
-        "von": "E29",
+        "von": "E119",
         "nach": "E58",
         "art": "elektrisch",
         "medium": "Landstrom",
         "absatz_ids": [
           "P19",
-          "P20"
+          "P20",
+          "P33"
         ],
         "schnittstelle": "Landanschluss Hauptschalttafel"
       },
@@ -2792,6 +2810,18 @@
           "P22"
         ],
         "schnittstelle": "Navigationsanzeige"
+      },
+      {
+        "id": "S40",
+        "von": "E58",
+        "nach": "E29",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P20",
+          "P33"
+        ],
+        "schnittstelle": "Versorgung Ladeeinrichtung"
       }
     ],
     "entfallene_kategorien": [
@@ -2808,7 +2838,8 @@
         "alternativen": [
           "dieselmechanischer Antrieb",
           "dieselelektrischer Antrieb",
-          "batterieelektrischer Antrieb mit Laden am Liegeplatz"
+          "batterieelektrischer Antrieb mit Laden am Liegeplatz",
+          "Hybridantrieb aus Dieselgenerator und Traktionsbatterie mit Landstromladung"
         ],
         "auswahlkriterien": [
           "Fahrprogramm und Tagesfahrstrecke",
@@ -2824,7 +2855,7 @@
           },
           {
             "element_id": "E28",
-            "beschreibung": "Traktionsbatterie und Ladeeinrichtung kommen beim batterieelektrischen Antrieb hinzu."
+            "beschreibung": "Traktionsbatterie und Ladeeinrichtung kommen beim batterieelektrischen Antrieb und beim Hybridantrieb hinzu."
           },
           {
             "element_id": "E27",
@@ -2836,7 +2867,7 @@
           },
           {
             "element_id": "E63",
-            "beschreibung": "Das Fahrzeugmanagement übernimmt bei elektrischen Antrieben das Energiemanagement."
+            "beschreibung": "Das Fahrzeugmanagement übernimmt bei elektrischen Antrieben das Energiemanagement, beim Hybridantrieb die Koordination von Dieselgenerator und Traktionsbatterie."
           }
         ],
         "absatz_ids": [
@@ -2852,6 +2883,8 @@
         "alternativen": [
           "Propeller mit Ruderanlage",
           "Ruderpropeller",
+          "Zykloidalpropeller",
+          "Wasserstrahlantrieb",
           "Schaufelrad seitlich oder am Heck"
         ],
         "auswahlkriterien": [
@@ -2863,7 +2896,7 @@
         "auswirkungen": [
           {
             "element_id": "E34",
-            "beschreibung": "Beim Ruderpropeller entfällt die Ruderanlage, die Lenkfunktion geht in das Antriebssystem über."
+            "beschreibung": "Bei Ruderpropeller, Zykloidalpropeller und Wasserstrahlantrieb entfällt die Ruderanlage, die Lenkfunktion geht in das Antriebssystem über."
           },
           {
             "element_id": "E38",
@@ -3020,12 +3053,51 @@
           "P11",
           "P12"
         ]
+      },
+      {
+        "id": "V7",
+        "element_id": "E22",
+        "bezeichnung": "Ausführung der Antriebsredundanz",
+        "alternativen": [
+          "Zweischraubenanlage mit zwei Hauptantrieben in getrennten Maschinenräumen",
+          "Hauptantrieb mit elektrischem Hilfsantrieb in eigenem Betriebsraum",
+          "Hauptantrieb mit als Hilfsantrieb nutzbarer Bugstrahl- oder Pumpjetanlage",
+          "kein zweites Antriebssystem (Schiffe bis zur Längengrenze des Regelwerks)"
+        ],
+        "auswahlkriterien": [
+          "Länge in der Wasserlinie",
+          "Raumangebot im Schiffskörper",
+          "Manövrieranforderungen an Anlegestellen",
+          "Kosten"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E5",
+            "beschreibung": "Getrennte Maschinen- oder Betriebsräume verlangen eine zusätzliche Schottteilung."
+          },
+          {
+            "element_id": "E38",
+            "beschreibung": "Die Querstrahlsteueranlage kann als Hilfsantrieb dienen und muss dann für den Vortrieb ausgelegt werden."
+          },
+          {
+            "element_id": "E23",
+            "beschreibung": "Das zweite Antriebssystem braucht eine vom Hauptantrieb getrennte Energieversorgung."
+          },
+          {
+            "element_id": "E57",
+            "beschreibung": "Ein elektrischer Hilfsantrieb wird aus getrennten Schalttafeln versorgt."
+          }
+        ],
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
       }
     ],
     "klaerungsfragen": [
       {
         "id": "K1",
-        "frage": "Welche Antriebsart soll das Ausflugsschiff erhalten: dieselmechanisch, dieselelektrisch oder batterieelektrisch mit Laden am Liegeplatz?",
+        "frage": "Welche Antriebsart soll das Ausflugsschiff erhalten: dieselmechanisch, dieselelektrisch, batterieelektrisch mit Laden am Liegeplatz oder hybrid aus Dieselgenerator und Traktionsbatterie mit Landstromladung?",
         "element_ids": [
           "E13"
         ],
@@ -3050,7 +3122,7 @@
       },
       {
         "id": "K3",
-        "frage": "Soll das Schiff mit Propeller und Ruder, mit Ruderpropellern oder mit Schaufelrädern fahren?",
+        "frage": "Soll das Schiff mit Propeller und Ruder, mit Ruderpropellern, mit Zykloidalpropellern, mit Wasserstrahlantrieb oder mit Schaufelrädern fahren?",
         "element_ids": [
           "E21",
           "E34"
@@ -3163,7 +3235,7 @@
         "frage": "Welche Stromart, Spannung und Absicherung bieten die Landanschlüsse an den Anlegestellen?",
         "element_ids": [
           "E56",
-          "E57"
+          "E119"
         ],
         "anlass": "schnittstelle",
         "relevanz": "Davon hängen Einspeiseeinheit, Schutzeinrichtungen und Ladeeinrichtung ab."
@@ -3236,6 +3308,28 @@
         ],
         "anlass": "anforderung",
         "relevanz": "Davon hängen Einstiegsbreiten, Verkehrswege, Toiletten und Aufstiegshilfen ab."
+      },
+      {
+        "id": "K21",
+        "frage": "Wie soll das zweite unabhängige Antriebssystem ausgeführt werden: als zweiter Hauptantrieb, als elektrischer Hilfsantrieb oder über die Querstrahlsteueranlage?",
+        "element_ids": [
+          "E22",
+          "E13"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Maschinenraumteilung, getrennte Energieversorgung, Auslegung der Querstrahlsteueranlage und Versorgung aus getrennten Schalttafeln ab.",
+        "variante_ids": [
+          "V7"
+        ]
+      },
+      {
+        "id": "K22",
+        "frage": "In welchem Fahrgebiet soll das Schiff verkehren, nach welchem Regelwerk wird es zugelassen, und welche Länge in der Wasserlinie ist vorgesehen?",
+        "element_ids": [
+          "E1"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängt ab, ob zweites Antriebssystem, volle Leckstabilität und Flüssiggasverbot gelten und welche Abmessungen Schleusen und Liegeplätze zulassen."
       }
     ],
     "anforderungsthemen": [
@@ -3275,9 +3369,9 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.03 Stabilität und 19.05 Höchstzulässige Zahl der Fahrgäste",
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.03 Stabilität und 19.05 Höchstzulässige Zahl der Fahrgäste (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein; Ausnahme nach Artikel 19.15 Nr. 1: vereinfachter Leckstabilitätsnachweis für Schiffe mit weniger als 50 Fahrgästen bis 25 m Länge in der Wasserlinie)",
             "quellen_id": "Q1",
-            "fundstelle": "Artikel 19.03 und 19.05"
+            "fundstelle": "Artikel 19.03 und 19.05; Artikel 19.15 Nr. 1"
           }
         ]
       },
@@ -3298,9 +3392,9 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Kapitel 5 Manövriereigenschaften und Artikel 19.07 Antriebssystem",
+            "bezeichnung": "ES-TRIN 2025/1, Kapitel 5 Manövriereigenschaften und Artikel 19.07 Antriebssystem (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein; Artikel 19.07 gilt nach Artikel 19.15 Nr. 9 Buchstabe d nicht für Fahrgastschiffe bis 25 m Länge in der Wasserlinie)",
             "quellen_id": "Q1",
-            "fundstelle": "Kapitel 5, Artikel 5.06 bis 5.10; Artikel 19.07"
+            "fundstelle": "Kapitel 5, Artikel 5.06 bis 5.10; Artikel 19.07; Artikel 19.15 Nr. 9 Buchstabe d"
           }
         ]
       },
@@ -3320,7 +3414,7 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Artikel 10.02 Energieversorgungssysteme und 19.10 Elektrische Anlagen",
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 10.02 Energieversorgungssysteme und 19.10 Elektrische Anlagen (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein)",
             "quellen_id": "Q1",
             "fundstelle": "Artikel 10.02 Nr. 1 und 2; Artikel 19.10 Nr. 4 bis 8"
           }
@@ -3340,7 +3434,7 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Kapitel 6 Steuereinrichtungen",
+            "bezeichnung": "ES-TRIN 2025/1, Kapitel 6 Steuereinrichtungen (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein)",
             "quellen_id": "Q1",
             "fundstelle": "Artikel 6.01, 6.02, 6.06 und 6.07"
           }
@@ -3363,12 +3457,12 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.06 Fahrgasträume und -bereiche",
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.06 Fahrgasträume und -bereiche (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein)",
             "quellen_id": "Q1",
             "fundstelle": "Artikel 19.06 Nr. 3 bis 8"
           },
           {
-            "bezeichnung": "ES-TRIN 2025/1, Artikel 7.02 Freie Sicht und 19.01 Nr. 4 bis 6",
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 7.02 Freie Sicht und 19.01 Nr. 4 bis 6 (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein)",
             "quellen_id": "Q1",
             "fundstelle": "Artikel 7.02; Artikel 19.01 Nr. 4 bis 6"
           }
@@ -3389,7 +3483,7 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.06 Nr. 12 und 19.08 Nr. 8",
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.06 Nr. 12 und 19.08 Nr. 8 (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein)",
             "quellen_id": "Q1",
             "fundstelle": "Artikel 19.06 Nr. 12; Artikel 19.08 Nr. 8"
           }
@@ -3399,7 +3493,7 @@
         "id": "R8",
         "element_ids": [
           "E56",
-          "E57"
+          "E119"
         ],
         "thema": "Landanschluss und Bordnetz",
         "kenngroessen": [
@@ -3410,7 +3504,7 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Artikel 10.08 Anschluss an Land oder andere externe Netze",
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 10.08 Anschluss an Land oder andere externe Netze (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein)",
             "quellen_id": "Q1",
             "fundstelle": "Artikel 10.08"
           }
@@ -3430,7 +3524,7 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.08 Nr. 1 und 2 und Artikel 7.06",
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.08 Nr. 1 und 2 und Artikel 7.06 (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein)",
             "quellen_id": "Q1",
             "fundstelle": "Artikel 19.08 Nr. 1 und 2; Artikel 7.06"
           }
@@ -3454,7 +3548,7 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.08, 19.09, 19.11 und 19.12",
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.08, 19.09, 19.11 und 19.12 (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein)",
             "quellen_id": "Q1",
             "fundstelle": "Artikel 19.08 Nr. 3 und 4; Artikel 19.09; Artikel 19.11 Nr. 18; Artikel 19.12 Nr. 1 bis 9"
           }
@@ -3474,7 +3568,7 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.10 Nr. 1 bis 5 und 19.06 Nr. 6 und 7",
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.10 Nr. 1 bis 5 und 19.06 Nr. 6 und 7 (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein)",
             "quellen_id": "Q1",
             "fundstelle": "Artikel 19.10 Nr. 1 bis 5; Artikel 19.06 Nr. 6 Buchstabe f und Nr. 7"
           }
@@ -3494,7 +3588,7 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.01 Nr. 2 und 19.15 Nr. 8",
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.01 Nr. 2 und 19.15 Nr. 8 (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein)",
             "quellen_id": "Q1",
             "fundstelle": "Artikel 19.01 Nr. 2; Artikel 19.15 Nr. 8"
           }
@@ -3517,9 +3611,36 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.08 Nr. 5 und 6, 19.14, 13.01 und 13.02",
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 19.08 Nr. 5 und 6, 19.14, 13.01 und 13.02 (Fahrgastschiffe auf Binnenwasserstraßen der EU und dem Rhein)",
             "quellen_id": "Q1",
             "fundstelle": "Artikel 19.08 Nr. 5 und 6; Artikel 19.14; Artikel 13.01 Nr. 2; Artikel 13.02 Nr. 3"
+          }
+        ]
+      },
+      {
+        "id": "R14",
+        "element_ids": [
+          "E13",
+          "E15",
+          "E16"
+        ],
+        "thema": "Abgas- und Geräuschemissionen",
+        "kenngroessen": [
+          "Abgasemissionen des Antriebsmotors",
+          "Schalldruckpegel in Fahrgastbereichen",
+          "Außengeräusch",
+          "emissionsfreie Fahrstrecke"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "ES-TRIN 2025/1, Kapitel 9 Emission von gasförmigen Schadstoffen und luftverunreinigenden Partikeln von Verbrennungsmotoren, mit Verweis auf Verordnung (EU) 2016/1628 (Verbrennungsmotoren ab 19 kW Bezugsleistung an Bord von Fahrzeugen auf Binnenwasserstraßen der EU und dem Rhein)",
+            "quellen_id": "Q1",
+            "fundstelle": "Artikel 9.01 Nr. 1 und 2"
+          },
+          {
+            "bezeichnung": "ES-TRIN 2025/1, Artikel 8.10 Geräusch der Schiffe (Fahrgeräusch und Geräusch liegender Schiffe auf Binnenwasserstraßen der EU und dem Rhein)",
+            "quellen_id": "Q1",
+            "fundstelle": "Artikel 8.10 Nr. 1 bis 3"
           }
         ]
       }
@@ -3528,6 +3649,7 @@
   "offene_punkte": [
     "Recherche Norm: Richtlinie (EU) 2016/1629 auf EUR-Lex (CELEX 32016L1629), Artikel zum Anwendungsbereich; EUR-Lex lieferte in diesem Lauf leere Antworten, der Geltungsbereich des ES-TRIN ist nur über die CESNI-Seite (Q2) belegt.",
     "Recherche Norm: Binnenschiffsuntersuchungsordnung auf gesetze-im-internet.de für nationale Abweichungen auf Binnengewässern außerhalb des Rheins und auf Seen; der Abruf scheiterte in diesem Lauf an einem Verbindungsabbruch.",
+    "Recherche Norm: Bodensee-Schiffsuntersuchungsordnung und Landesschifffahrtsverordnungen für Seen (Suchbegriff: Schiffsuntersuchung Fahrgastschiff See Landesverordnung), um die Reichweite der Regelwerksangaben für Ausflugsschiffe auf Seen außerhalb der Wasserstraßen der EU und des Rheins zu klären.",
     "Recherche Behörde: Bundesministerium für Wirtschaft und Energie, Die wirtschaftlichen Potenziale des Wassertourismus in Deutschland (2016), als Primärquelle der Schiffstypdefinitionen in Q4; im Lauf nicht abgerufen.",
     "Recherche Fachliteratur: Hotellast und Energiebedarf von Tagesausflugsschiffen (Suchbegriff: Fahrgastschiff Energiebedarf Hotelbetrieb Bordnetz), um P12 und P20 zu belegen.",
     "Recherche Fachliteratur: Motorkühlung von Binnenschiffen mit Kielkühler oder Kastenkühler (Suchbegriff: Kielkühler Binnenschiff Kühlwasser), um P28 zu belegen.",
