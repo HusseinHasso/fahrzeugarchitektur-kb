@@ -240,7 +240,7 @@
         },
         {
           "absatz_id": "P8",
-          "text": "Das Antriebssystem gliedert sich in die Hauptmaschinenanlage mit Antriebsdieselmotor, gegebenenfalls Gasturbine oder elektrischem Fahrmotor, die Kraftübertragung mit Getriebe und Antriebswelle, den Propulsor, die Abgasanlage und das Bugstrahlruder. Der Motor wandelt Kraftstoff in Drehmoment, das Getriebe setzt die Drehzahl herab und fasst bei kombinierten Anlagen die Maschinen zusammen, die Antriebswelle treibt den Propulsor, dessen Schub über das Drucklager in den Schiffskörper geht. Ein Verstellpropeller kehrt den Schub ohne Drehrichtungswechsel um und verzögert so das Schiff. Beim integrierten elektrischen Antrieb speist der Dieselgenerator den Fahrmotor.",
+          "text": "Das Antriebssystem gliedert sich in die Hauptmaschinenanlage mit Antriebsdieselmotor, gegebenenfalls Gasturbine oder elektrischem Fahrmotor mit Fahrumrichter, die Kraftübertragung mit Getriebe und Antriebswelle, den Propulsor, die Abgasanlage und das Bugstrahlruder. Der Motor wandelt Kraftstoff in Drehmoment, das Getriebe setzt die Drehzahl herab und fasst bei kombinierten Anlagen die Maschinen zusammen, die Antriebswelle treibt den Propulsor, dessen Schub über das Drucklager in den Schiffskörper geht. Ein Verstellpropeller kehrt den Schub ohne Drehrichtungswechsel um und verzögert so das Schiff. Beim integrierten elektrischen Antrieb speisen die Dieselgeneratoren über die Hauptschaltanlage und den Fahrumrichter den Fahrmotor.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -248,7 +248,8 @@
               "P6",
               "P7",
               "Ein Propulsor braucht eine Kraftquelle, eine Übertragung und eine Abstützung des Schubs am Rumpf",
-              "Ein Verstellpropeller ändert die Schubrichtung über den Steigungswinkel"
+              "Ein Verstellpropeller ändert die Schubrichtung über den Steigungswinkel",
+              "Ein drehzahlgeregelter elektrischer Fahrmotor braucht Leistungselektronik zwischen Bordnetz und Motor"
             ],
             "schluss": "Hauptmaschinenanlage, Kraftübertragung, Propulsor, Abgasanlage und Bugstrahlruder bilden das Antriebssystem; Verzögern erfolgt über den Propulsor."
           },
@@ -278,7 +279,7 @@
         },
         {
           "absatz_id": "P10",
-          "text": "Das Energieversorgungssystem gliedert sich in die Kraftstoffanlage mit Kraftstofftank, Kraftstoffaufbereitung und Seeversorgungsstation sowie die Stromerzeugung mit mehreren Dieselgeneratoren. Kraftstoff gelangt über die Seeversorgungsstation in die Tanks und über die Aufbereitung zu Hauptmaschinenanlage und Dieselgenerator; für Bordhubschrauber kommt Flugkraftstoff hinzu. Die Generatoren speisen die Hauptschaltanlage und stehen in getrennten Abteilungen, damit ein Treffer die Versorgung nicht vollständig ausschaltet. Beim integrierten elektrischen Antrieb wächst die Stromerzeugung auf die gesamte Antriebsleistung.",
+          "text": "Das Energieversorgungssystem gliedert sich in die Kraftstoffanlage mit Kraftstofftank, Kraftstoffaufbereitung und Seeversorgungsstation sowie die Stromerzeugung mit mehreren Dieselgeneratoren. Kraftstoff gelangt über die Seeversorgungsstation in die Tanks und über die Aufbereitung zu Hauptmaschinenanlage und Dieselgenerator; für Bordhubschrauber kommt Flugkraftstoff hinzu. Die Generatoren speisen die Hauptschaltanlage und stehen in getrennten Abteilungen, damit ein Treffer die Versorgung nicht vollständig ausschaltet. Ein Notstromaggregat in eigener Abteilung speist nach Generatorausfall kritische Verbraucher über die Hauptschaltanlage; im Hafen speist sie der Landanschluss. Beim integrierten elektrischen Antrieb wächst die Stromerzeugung auf die gesamte Antriebsleistung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -286,9 +287,11 @@
               "P9",
               "P7",
               "Q3 (Abschnitt „Hubschrauberdeck und Minendeck“: Betankung von Hubschraubern an Bord)",
-              "Jeder Energiewandler braucht einen Speicher und eine Zuführung"
+              "Jeder Energiewandler braucht einen Speicher und eine Zuführung",
+              "Kritische Verbraucher müssen auch nach Ausfall der Hauptstromerzeugung versorgt bleiben",
+              "Im Hafen kann das Schiff Strom von Land beziehen, ohne Generatoren zu betreiben"
             ],
-            "schluss": "Kraftstoffanlage und verteilte Dieselgeneratoren bilden das Energieversorgungssystem; beim elektrischen Antrieb trägt es die Antriebsleistung."
+            "schluss": "Kraftstoffanlage, verteilte Dieselgeneratoren, Notstromaggregat und Landanschluss bilden das Energieversorgungssystem; beim elektrischen Antrieb trägt es die Antriebsleistung."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -426,17 +429,19 @@
         },
         {
           "absatz_id": "P17",
-          "text": "Die Waffenanlage und Missionsausrüstung gliedert sich in die Sensoranlage mit Multifunktionsradar, Feuerleitanlage, Aufklärungsanlage und gegebenenfalls Sonaranlage, die Wirkmittel mit Hauptgeschütz, Flugkörperstarter und Minenschienen, den Selbstschutz mit Nahbereichsflugabwehr und Täuschkörperwurfanlage sowie die Bordflugeinrichtung mit Hubschrauberdeck und Hangar. Der Wirkzusammenhang verläuft vom Sensor über das Führungssystem, das Ziele zuweist, zum Starter oder Geschütz. Alle Module brauchen Fundament, Strom, Kühlung und Netzanschluss. Der Missionsschwerpunkt ändert Sonar, Startanlagen sowie Leistungs- und Kühlbedarf.",
+          "text": "Die Waffenanlage und Missionsausrüstung gliedert sich in die Sensoranlage mit Multifunktionsradar, Feuerleitanlage, Aufklärungsanlage und gegebenenfalls Sonaranlage, die Wirkmittel mit Hauptgeschütz, Flugkörperstarter, Minenschienen, gegebenenfalls U-Jagd-Waffenanlage mit Torpedorohren und Munitionskammern, den Selbstschutz mit Nahbereichsflugabwehr und Täuschkörperwurfanlage sowie die Bordflugeinrichtung mit Hubschrauberdeck und Hangar. Der Wirkzusammenhang verläuft vom Sensor über das Führungssystem, das Ziele zuweist, zum Starter oder Geschütz. Die Munitionskammern liegen zwischen Querschotten und brauchen Flutung und Sprühschutz. Alle Module brauchen Fundament, Strom, Kühlung und Netzanschluss. Statt fest eingebauter Anlagen lassen sich Waffen, Masten und Missionsausrüstung auch als austauschbare Module auf genormten Fundamenten und Paletten einrüsten; Anschlüsse und Raumreserven je Modulplatz liegen dann vorab fest. Der Missionsschwerpunkt ändert Sonar, Startanlagen sowie Leistungs- und Kühlbedarf.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
+              "P3",
               "P15",
               "P16",
               "P20",
-              "Jede Waffe braucht Zieldaten, Zuweisung und Energie"
+              "Jede Waffe braucht Zieldaten, Zuweisung und Energie",
+              "Munition ist brand- und explosionsgefährdet und wird geschützt im Schiffskörper gelagert"
             ],
-            "schluss": "Sensoranlage, Wirkmittel, Selbstschutz und Bordflugeinrichtung bilden die Subsysteme; der Missionsschwerpunkt ist eine strukturändernde Variante."
+            "schluss": "Sensoranlage, Wirkmittel, Selbstschutz und Bordflugeinrichtung bilden die Subsysteme; Missionsschwerpunkt und modulare oder feste Integration der Missionsausrüstung sind strukturändernde Varianten."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -546,7 +551,7 @@
         },
         {
           "absatz_id": "P23",
-          "text": "Fahrerassistenz und Sicherheit schützen Schiff und Besatzung gegen Kollision, Brand, Wassereinbruch und Seenot. Dazu gehören die Umfeldsensorik mit Navigationsradar und Echolot, die Schiffssicherungsanlage mit Feuerlöschanlage und Lenzanlage sowie die Rettungsmittel. Brand- und Leckmeldungen laufen über das Plattformmanagementsystem; die Lenzanlage fördert eingedrungenes Wasser außenbords. Schutz gegen Gefechtsschäden und Kampfstoffe wirkt über Abschnittsbildung und Schutzlüftung auf Fahrzeugstruktur und Thermomanagement.",
+          "text": "Fahrerassistenz und Sicherheit schützen Schiff und Besatzung gegen Kollision, Brand, Wassereinbruch und Seenot. Dazu gehören die Umfeldsensorik mit Navigationsradar und Echolot, die Schiffssicherungsanlage mit Feuerlöschanlage und Lenzanlage sowie die Rettungsmittel. Brand- und Leckmeldungen laufen über das Plattformmanagementsystem; die Lenzanlage fördert eingedrungenes Wasser außenbords. Bei Stahlrümpfen senkt eine magnetische Eigenschutzanlage mit Spulen im Schiffskörper, gespeist aus der Energieverteilung, die Magnetsignatur gegen Seeminen. Schutz gegen Gefechtsschäden und Kampfstoffe wirkt über Abschnittsbildung und Schutzlüftung auf Fahrzeugstruktur und Thermomanagement.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -554,7 +559,9 @@
               "P22",
               "P20",
               "P4",
-              "Ein bemanntes Seefahrzeug braucht Mittel gegen Brand, Wassereinbruch und Seenot"
+              "Ein bemanntes Seefahrzeug braucht Mittel gegen Brand, Wassereinbruch und Seenot",
+              "P3",
+              "Ein Stahlrumpf ist magnetisierbar; Spulen erzeugen ein Gegenfeld, das die Magnetsignatur ausgleicht"
             ],
             "schluss": "Umfeldsensorik, Schiffssicherungsanlage und Rettungsmittel bilden das Hauptsystem; Schutz gegen Gefechtsschäden wirkt auf Struktur und Lüftung."
           },
@@ -587,7 +594,7 @@
       "absaetze": [
         {
           "absatz_id": "P25",
-          "text": "Das Thermomanagement führt Verlustwärme von Motoren, Generatoren, Getrieben und Elektronik ab und klimatisiert die Räume. Ein Seewasserkreis kühlt über Wärmetauscher den Kühlkreislauf der Maschinen und der Elektronik, Kühlmittelpumpen fördern das Kühlmittel. Die Heiz- und Klimaanlage temperiert Operationszentrale, Brücke und Unterkünfte und hält bei Schutzlüftung Überdruck. Seewasser für die Abgasanlage koppelt es an die Infrarotsignatur; ein elektrischer Antrieb erhöht den Kühlbedarf.",
+          "text": "Das Thermomanagement führt Verlustwärme von Motoren, Generatoren, Getrieben und Elektronik ab und klimatisiert die Räume. Ein Seewasserkreis nimmt über Wärmetauscher die Wärme der Maschinenkühlkreisläufe und der Kaltwasseranlage auf, Kühlmittelpumpen fördern das Kühlmittel. Die Kaltwasseranlage kühlt Elektronik, Sensoren und die Heiz- und Klimaanlage. Die Heiz- und Klimaanlage temperiert Operationszentrale, Brücke und Unterkünfte und hält bei Schutzlüftung Überdruck. Seewasser für die Abgasanlage koppelt es an die Infrarotsignatur; ein elektrischer Antrieb erhöht den Kühlbedarf.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -595,11 +602,12 @@
               "P6",
               "Q7 (Absatz zu den Detailanalysen: Wärmeabfuhr und Maschinenraumlüftung beim integrierten elektrischen Antrieb)",
               "Jeder Energiewandler erzeugt Verlustwärme, die abgeführt werden muss",
-              "Ein Schiff kann Seewasser als Wärmesenke nutzen"
+              "Ein Schiff kann Seewasser als Wärmesenke nutzen",
+              "Elektronik und Sensoren brauchen einen geregelten, vom Seewasser getrennten Kühlkreis"
             ],
-            "schluss": "Kühlkreislauf mit Kühlmittelpumpen und Heiz- und Klimaanlage bilden das Thermomanagement; es ist mit Antrieb und Signatur gekoppelt."
+            "schluss": "Kühlkreislauf mit Kühlmittelpumpen, Kaltwasseranlage und Heiz- und Klimaanlage bilden das Thermomanagement; es ist mit Antrieb, Missionsausrüstung und Signatur gekoppelt."
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "aussagetyp": "loesung",
           "herangezogene_artikel_ids": []
         }
@@ -714,7 +722,7 @@
       "absaetze": [
         {
           "absatz_id": "P30",
-          "text": "Fahrzeuglasten tragen: Fahrzeugstruktur; Signaturen vermindern: Fahrzeugstruktur, Abgasanlage; Auftrieb bereitstellen und Fahrzeug stabilisieren: Auftriebs- und Trimmsystem, Ruderregelung. Energie speichern: Kraftstofftank; Treibstoff fördern: Kraftstoffanlage; Elektrische Energie erzeugen: Dieselgenerator; Elektrische Energie verteilen: Energieverteilung. Antriebsleistung erzeugen: Hauptmaschinenanlage; Drehmoment übertragen: Kraftübertragung; Fahrzeug fortbewegen und Fahrzeug verzögern: Propulsor; Fahrzeug manövrieren: Bugstrahlruder, Propulsor; Fahrzeug lenken: Lenksystem. Fahrereingaben erfassen und Fahrerinformationen anzeigen: Integrierte Brücke, Operationszentrale; Fahrersicht sicherstellen: Scheibenreinigung. Ziele erfassen: Sensoranlage; Waffe richten: Feuerleitanlage, Hauptgeschütz; Ziele bekämpfen: Wirkmittel; Bedrohungen abwehren: Selbstschutz; Nutzlast aussetzen: Minenschienen; Bordluftfahrzeuge betreiben: Bordflugeinrichtung. Daten übertragen: Datennetz, Fernmeldeanlage; Fahrzeugzustand überwachen: Plattformmanagementsystem; Fahrzeugposition bestimmen: Navigationsanlage. Fahrzeugumfeld erfassen: Umfeldsensorik; Brand bekämpfen: Feuerlöschanlage; Rumpf lenzen: Lenzanlage; Insassen schützen: Schiffssicherungsanlage, Rettungsmittel. Lichtsignale abgeben: Signalleuchten; Akustische Signale abgeben: Signalhorn; Fahrzeugumgebung ausleuchten: Scheinwerfer. Betriebstemperatur regeln: Kühlkreislauf, Kühlmittelpumpe; Innenraum klimatisieren: Heiz- und Klimaanlage. Fahrzeug festhalten: Ankeranlage, Festmachewinden; Fahrzeug aussetzen und bergen: Beiboot; Druckluft bereitstellen: Druckluftanlage; Hydraulische Leistung bereitstellen: Hydraulikaggregat; Frischwasser bereitstellen: Frischwassererzeuger; Abwasser sammeln: Abwasseranlage.",
+          "text": "Fahrzeuglasten tragen: Fahrzeugstruktur; Signaturen vermindern: Fahrzeugstruktur, Abgasanlage, Eigenschutzanlage; Auftrieb bereitstellen und Fahrzeug stabilisieren: Auftriebs- und Trimmsystem, Ruderregelung. Energie speichern: Kraftstofftank; Treibstoff fördern: Kraftstoffanlage; Elektrische Energie erzeugen: Dieselgenerator, Notstromaggregat; Landstrom einspeisen: Landanschluss; Elektrische Energie verteilen: Energieverteilung. Antriebsleistung erzeugen: Hauptmaschinenanlage; Drehmoment übertragen: Kraftübertragung; Fahrzeug fortbewegen und Fahrzeug verzögern: Propulsor; Fahrzeug manövrieren: Bugstrahlruder, Propulsor; Fahrzeug lenken: Lenksystem. Fahrereingaben erfassen und Fahrerinformationen anzeigen: Integrierte Brücke, Operationszentrale; Fahrersicht sicherstellen: Scheibenreinigung. Ziele erfassen: Sensoranlage; Waffe richten: Feuerleitanlage, Hauptgeschütz; Ziele bekämpfen: Wirkmittel, U-Jagd-Waffenanlage; Bedrohungen abwehren: Selbstschutz; Nutzlast aussetzen: Minenschienen; Bordluftfahrzeuge betreiben: Bordflugeinrichtung. Daten übertragen: Datennetz, Fernmeldeanlage; Fahrzeugzustand überwachen: Plattformmanagementsystem; Fahrzeugposition bestimmen: Navigationsanlage. Fahrzeugumfeld erfassen: Umfeldsensorik; Brand bekämpfen: Feuerlöschanlage; Rumpf lenzen: Lenzanlage; Insassen schützen: Schiffssicherungsanlage, Rettungsmittel. Lichtsignale abgeben: Signalleuchten; Akustische Signale abgeben: Signalhorn; Fahrzeugumgebung ausleuchten: Scheinwerfer. Betriebstemperatur regeln: Kühlkreislauf, Kühlmittelpumpe, Kaltwasseranlage; Innenraum klimatisieren: Heiz- und Klimaanlage. Fahrzeug festhalten: Ankeranlage, Festmachewinden; Fahrzeug aussetzen und bergen: Beiboot; Druckluft bereitstellen: Druckluftanlage; Hydraulische Leistung bereitstellen: Hydraulikaggregat; Frischwasser bereitstellen: Frischwassererzeuger; Abwasser sammeln: Abwasseranlage.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -874,6 +882,15 @@
         ]
       },
       {
+        "id": "E92",
+        "name": "Fahrumrichter",
+        "typ": "komponente",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
         "id": "E14",
         "name": "Kraftübertragung",
         "typ": "subsystem",
@@ -991,6 +1008,24 @@
         "absatz_ids": [
           "P7",
           "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "E93",
+        "name": "Notstromaggregat",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E94",
+        "name": "Landanschluss",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
           "P10"
         ]
       },
@@ -1172,6 +1207,24 @@
         "eltern_id": "E40",
         "absatz_ids": [
           "P15",
+          "P17"
+        ]
+      },
+      {
+        "id": "E95",
+        "name": "U-Jagd-Waffenanlage",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E96",
+        "name": "Munitionskammern",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
           "P17"
         ]
       },
@@ -1439,6 +1492,15 @@
         ]
       },
       {
+        "id": "E98",
+        "name": "Magnetische Eigenschutzanlage",
+        "typ": "komponente",
+        "eltern_id": "E65",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
         "id": "E71",
         "name": "Beleuchtung und Sicht",
         "typ": "hauptsystem",
@@ -1524,6 +1586,15 @@
       {
         "id": "E80",
         "name": "Heiz- und Klimaanlage",
+        "typ": "komponente",
+        "eltern_id": "E77",
+        "absatz_ids": [
+          "P25"
+        ]
+      },
+      {
+        "id": "E97",
+        "name": "Kaltwasseranlage",
         "typ": "komponente",
         "eltern_id": "E77",
         "absatz_ids": [
@@ -1650,11 +1721,13 @@
         "name": "Signaturen vermindern",
         "ausgefuehrt_von": [
           "E2",
-          "E18"
+          "E18",
+          "E98"
         ],
         "absatz_ids": [
           "P3",
           "P6",
+          "P23",
           "P30"
         ]
       },
@@ -1710,7 +1783,8 @@
         "id": "F7",
         "name": "Elektrische Energie erzeugen",
         "ausgefuehrt_von": [
-          "E25"
+          "E25",
+          "E93"
         ],
         "absatz_ids": [
           "P9",
@@ -1862,7 +1936,8 @@
         "id": "F20",
         "name": "Ziele bekämpfen",
         "ausgefuehrt_von": [
-          "E40"
+          "E40",
+          "E95"
         ],
         "absatz_ids": [
           "P17",
@@ -2024,7 +2099,8 @@
         "name": "Betriebstemperatur regeln",
         "ausgefuehrt_von": [
           "E78",
-          "E79"
+          "E79",
+          "E97"
         ],
         "absatz_ids": [
           "P25",
@@ -2106,6 +2182,17 @@
         ],
         "absatz_ids": [
           "P26",
+          "P30"
+        ]
+      },
+      {
+        "id": "F42",
+        "name": "Landstrom einspeisen",
+        "ausgefuehrt_von": [
+          "E94"
+        ],
+        "absatz_ids": [
+          "P10",
           "P30"
         ]
       }
@@ -2441,6 +2528,72 @@
           "P29"
         ],
         "schnittstelle": "Stabilisatorfundament"
+      },
+      {
+        "id": "S29",
+        "von": "E52",
+        "nach": "E92",
+        "art": "elektrisch",
+        "medium": "Fahrstrom",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Fahrstromeinspeisung"
+      },
+      {
+        "id": "S30",
+        "von": "E92",
+        "nach": "E13",
+        "art": "elektrisch",
+        "medium": "Fahrstrom",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "S31",
+        "von": "E93",
+        "nach": "E52",
+        "art": "elektrisch",
+        "medium": "Notstrom",
+        "absatz_ids": [
+          "P10"
+        ],
+        "schnittstelle": "Notstromeinspeisung Hauptschaltanlage"
+      },
+      {
+        "id": "S32",
+        "von": "E94",
+        "nach": "E52",
+        "art": "elektrisch",
+        "medium": "Landstrom",
+        "absatz_ids": [
+          "P10"
+        ],
+        "schnittstelle": "Landstromeinspeisung Hauptschaltanlage"
+      },
+      {
+        "id": "S33",
+        "von": "E97",
+        "nach": "E34",
+        "art": "thermisch",
+        "medium": "Kaltwasser",
+        "absatz_ids": [
+          "P17",
+          "P25"
+        ],
+        "schnittstelle": "Kaltwasseranschluss Missionsmodule"
+      },
+      {
+        "id": "S34",
+        "von": "E51",
+        "nach": "E98",
+        "art": "elektrisch",
+        "medium": "Bordnetzstrom",
+        "absatz_ids": [
+          "P23"
+        ],
+        "schnittstelle": "Einspeisung Eigenschutzanlage"
       }
     ],
     "entfallene_kategorien": [
@@ -2481,12 +2634,16 @@
             "beschreibung": "Beim elektrischen Antrieb tragen die Dieselgeneratoren die gesamte Antriebsleistung."
           },
           {
+            "element_id": "E92",
+            "beschreibung": "Beim elektrischen Antrieb kommt der Fahrumrichter zwischen Hauptschaltanlage und Fahrmotor hinzu."
+          },
+          {
             "element_id": "E51",
             "beschreibung": "Antriebsleistung läuft beim elektrischen Antrieb über die Energieverteilung."
           },
           {
             "element_id": "E78",
-            "beschreibung": "Kühl- und Lüftungsbedarf ändern sich mit Maschinenart und Leistungselektronik."
+            "beschreibung": "Kühl- und Lüftungsbedarf ändern sich mit der Maschinenart; Fahrumrichter und Fahrmotor erhöhen den Kühlbedarf."
           }
         ],
         "absatz_ids": [
@@ -2563,11 +2720,16 @@
           {
             "element_id": "E10",
             "beschreibung": "Geringeres Gewicht senkt die nötige Antriebsleistung."
+          },
+          {
+            "element_id": "E98",
+            "beschreibung": "Ein amagnetischer Faserverbundrumpf verkleinert die magnetische Eigenschutzanlage oder macht sie entbehrlich."
           }
         ],
         "absatz_ids": [
           "P3",
-          "P4"
+          "P4",
+          "P23"
         ]
       },
       {
@@ -2605,12 +2767,29 @@
           {
             "element_id": "E8",
             "beschreibung": "Senkrechtstart verlangt engere Bewegungsgrenzen und stärkere Stabilisierung."
+          },
+          {
+            "element_id": "E95",
+            "beschreibung": "U-Jagd-Waffenanlage mit Torpedorohren nur bei U-Jagd-Schwerpunkt."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Art und Menge der Munition bestimmen Lage und Größe der Munitionskammern zwischen den Querschotten."
+          },
+          {
+            "element_id": "E68",
+            "beschreibung": "Munitionskammern brauchen Flutung und Sprühanlage."
+          },
+          {
+            "element_id": "E97",
+            "beschreibung": "Zusätzliche Sensoren und Elektronik erhöhen die Last der Kaltwasseranlage."
           }
         ],
         "absatz_ids": [
           "P15",
           "P16",
-          "P17"
+          "P17",
+          "P25"
         ]
       },
       {
@@ -2750,6 +2929,47 @@
           "P5",
           "P11",
           "P12"
+        ]
+      },
+      {
+        "id": "V9",
+        "element_id": "E34",
+        "bezeichnung": "Integration der Missionsausrüstung",
+        "alternativen": [
+          "Fest eingebaute Waffen- und Sensoranlagen",
+          "Modulare Waffen-, Mast- und Missionsmodule auf genormten Fundamenten und Paletten"
+        ],
+        "auswahlkriterien": [
+          "Umrüstbarkeit zwischen Missionen",
+          "Raum- und Gewichtsreserven",
+          "Lebenszykluskosten und Kampfwertsteigerung",
+          "Integrations- und Zulassungsaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Fundamente und Modulplätze in den Decksaufbauten werden vorgehalten."
+          },
+          {
+            "element_id": "E51",
+            "beschreibung": "Jeder Modulplatz erhält eine genormte Einspeisung."
+          },
+          {
+            "element_id": "E55",
+            "beschreibung": "Jeder Modulplatz erhält genormte Netzanschlüsse."
+          },
+          {
+            "element_id": "E97",
+            "beschreibung": "Jeder Modulplatz erhält einen Kaltwasseranschluss."
+          },
+          {
+            "element_id": "E60",
+            "beschreibung": "Das Führungssystem muss wechselnde Module in seine Funktionsketten einbinden."
+          }
+        ],
+        "absatz_ids": [
+          "P3",
+          "P17"
         ]
       }
     ],
@@ -2927,6 +3147,28 @@
         ],
         "anlass": "betrieb",
         "relevanz": "Davon hängt ab, ob Bugstrahlruder und schnelle Rudermaschinen erforderlich sind."
+      },
+      {
+        "id": "K17",
+        "frage": "Soll die Missionsausrüstung fest eingebaut oder in austauschbaren Modulen auf genormten Fundamenten untergebracht werden?",
+        "element_ids": [
+          "E34"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Modulplätze, Raumreserven sowie Energie-, Kühl- und Netzanschlüsse je Modulplatz ab.",
+        "variante_ids": [
+          "V9"
+        ]
+      },
+      {
+        "id": "K18",
+        "frage": "Nach welchen Bauvorschriften und welchem Schock- und Standkraftniveau soll die Korvette ausgelegt werden: militärische Vorgaben oder Marineregeln einer Klassifikationsgesellschaft?",
+        "element_ids": [
+          "E2",
+          "E65"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Strukturauslegung, Schockfundamente, Abschottung und Redundanz der Versorgungssysteme ab."
       }
     ],
     "anforderungsthemen": [
@@ -2988,7 +3230,8 @@
           "Kraftstoffvorrat",
           "Generatorleistung",
           "Redundanzgrad der Stromerzeugung",
-          "Seeausdauer ohne Versorgung"
+          "Seeausdauer ohne Versorgung",
+          "Notstromdauer"
         ]
       },
       {
@@ -3102,6 +3345,21 @@
           "Abwasserspeichervolumen",
           "Anlassluftvorrat",
           "Ankerhaltekraft"
+        ]
+      },
+      {
+        "id": "R14",
+        "element_ids": [
+          "E34",
+          "E50",
+          "E4"
+        ],
+        "thema": "Elektromagnetische Verträglichkeit und Topside-Integration",
+        "kenngroessen": [
+          "Entkopplung zwischen Antennen",
+          "Störfestigkeit",
+          "Abstrahlungsgrenzen für Personal und Munition",
+          "Sichtsektoren der Sensoren"
         ]
       }
     ]

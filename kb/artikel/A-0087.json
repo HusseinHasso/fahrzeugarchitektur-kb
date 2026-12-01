@@ -120,7 +120,7 @@
         },
         {
           "absatz_id": "P4",
-          "text": "Die Fahrzeugstruktur hat kein Fahrwerk. Ihre Rumpfplattform ist die tragende Hartstruktur: Sie nimmt Maschinen, Fahrerhaus und Ladedeck auf, trägt am Rand die Schürze und nimmt an der Unterseite den Kissendruck auf. Weil das Fahrzeug bei stehendem Gebläse schwimmen muss, enthält sie Auftriebskörper, die durch Schotte in Abteilungen gegliedert sind; an Land setzt sie mit dem Rumpfboden auf. Die Wahl zwischen starrer und dauerhaft aufgeblasener Struktur ändert Auftriebskörper, Schürzenbefestigung und Stabilitätsnachweis.",
+          "text": "Die Fahrzeugstruktur hat kein Fahrwerk. Ihre Rumpfplattform ist die tragende Hartstruktur: Sie nimmt Maschinen, Fahrerhaus und Ladedeck auf, trägt am Rand die Schürze und an der Unterseite den Kissendruck. Weil das Fahrzeug bei stehendem Gebläse schwimmen muss, enthält sie durch Schotte abgeteilte Auftriebskörper. An Land setzt sie mit Aufsetzkufen oder Landepolstern auf; Hebe- und Anschlagpunkte nehmen Kran- und Aufbocklasten auf. Starre oder dauerhaft aufgeblasene Struktur ändert Auftriebskörper, Schürzenbefestigung und Stabilitätsnachweis.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -128,9 +128,11 @@
               "P1",
               "P3",
               "Q5 Abschnitte 11.6, 11.9 und 12: Schwimmstabilität, Reserveauftrieb und Freibord bei nicht laufendem Hubsystem",
-              "Der Kissendruck wirkt auf die Rumpfunterseite"
+              "Der Kissendruck wirkt auf die Rumpfunterseite",
+              "Q5 Abschnitt 4.6.3: Lastfälle Parking and Mooring sowie Slinging and Jacking für Small Hovercraft",
+              "Q5 Abschnitt 4.8.5: Belastung der Schürzenbefestigung durch skid stops an Land"
             ],
-            "schluss": "Die Rumpfplattform trägt Kissendruck und Einbauten und muss mit Auftriebskörpern schwimmfähig sein."
+            "schluss": "Die Rumpfplattform trägt Kissendruck und Einbauten, muss mit Auftriebskörpern schwimmfähig sein und braucht Aufsetz- sowie Hebe- und Anschlagpunkte für Absetzen und Kranen."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -179,7 +181,7 @@
         },
         {
           "absatz_id": "P7",
-          "text": "Im Auftriebs- und Trimmsystem fördert der Hubventilator Umgebungsluft über die Luftverteilung in den Schürzenbeutel am Rumpfrand; von dort strömt sie durch die Schürzenfinger in den Kissenraum und entweicht unter dem Saum. Die Schürzenbefestigung leitet die Schürzenkräfte in die Rumpfplattform. Getrimmt wird über die Lage von Ladung und Personen und über die Unterteilung des Kissens, die bei Neigung aufrichtende Druckunterschiede erzeugt. Eine umlaufende Beutel-und-Finger-Schürze und eine Schürze aus mehreren Zellen verlangen unterschiedliche Luftverteilung, Befestigungspunkte und Entwässerung.",
+          "text": "Der Hubventilator fördert Umgebungsluft über die Luftverteilung in den Schürzenbeutel, von dort durch die Schürzenfinger in den Kissenraum; sie entweicht unter dem Saum. Die Schürzenbefestigung leitet die Schürzenkräfte in die Rumpfplattform. Kissenunterteilung und Schürzengeometrie erzeugen bei Neigung aufrichtende Druckunterschiede; sie sichern die Stabilität auf dem Kissen, trimmen aber nicht.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -187,13 +189,33 @@
               "P5",
               "P6",
               "Q2 Abschnitt „Basic calculations“: nötiger Kissendruck gleich Gewicht durch Kissenfläche",
-              "Q5 Abschnitt 11.5.3: Entwässerung der Schürze"
+              "Q5 Abschnitt 11.1.2: aufrichtendes Moment des Schürzensystems in Nick- und Rollrichtung"
             ],
-            "schluss": "Luft fließt vom Hubventilator über Verteilung, Beutel und Finger ins Kissen; Kissenunterteilung und Lastlage bestimmen die Trimmung."
+            "schluss": "Luft fließt vom Hubventilator über Verteilung, Beutel und Finger ins Kissen; Kissenunterteilung und Schürzengeometrie erzeugen aufrichtende Momente, die Stabilität und nicht Trimmung bewirken."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
-          "aussagetyp": "variante"
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P32",
+          "text": "Getrimmt wird über die Lage von Ladung und Personen, bei größeren Fahrzeugen über eine Trimmeinrichtung, die Kraftstoff oder Ballast zwischen Tanks umlagert, und über Schürzenverstellung. Mögliche Schürzenbauarten sind Beutelschürze, segmentierte Fingerschürze, Beutel-und-Finger-Schürze und durch Kiele unterteiltes Kissen; sie unterscheiden sich in Luftverteilung, Befestigung, Entwässerung, Reparierbarkeit und Gischtbildung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P14: Lage und Füllstand der Tanks verschieben den Schwerpunkt",
+              "P17: Zuladung und Lastlage wirken auf die Trimmung",
+              "Q5 Abschnitt 9.1.3: Schürzenverlagerung (skirt shift) bei leichten Hovercraft",
+              "Q5 Abschnitt 4.8.4: Nähte an Beutel oder Schlaufe (bag or loop)",
+              "Q5 Abschnitt 11.5.3: Entwässerung der Schürze",
+              "Annahme ohne Quelle: Kraftstoff- oder Ballastumlagerung bei größeren Fahrzeugen sowie segmentierte Schürzen und Kielunterteilung"
+            ],
+            "schluss": "Die Trimmlage wird über Lastlage, Umlagerung zwischen Tanks und Schürzenverstellung eingestellt; die Schürzenbauart bestimmt Luftverteilung, Befestigung und Instandhaltung."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
         }
       ]
     },
@@ -204,12 +226,12 @@
       "absaetze": [
         {
           "absatz_id": "P8",
-          "text": "Hovercraft haben einen oder mehrere Motoren. Kleinere Fahrzeuge haben meist einen Motor, dessen Leistung über ein Getriebe aufgeteilt wird; bei mehreren Motoren treibt meist einer den Ventilator für den Auftrieb, weitere erzeugen Schub. Manche Fahrzeuge leiten über Kanäle einen Teil der Luft eines Motors zur Schürze und den Rest nach hinten. Beim SR.N1 erwies sich ein einziger Motor für Hubluft und Vortrieb als zu kompromissbehaftet. Die meisten Motoren laufen mit fossilen Kraftstoffen; kleine elektrische und hybride Hovercraft werden entwickelt.",
+          "text": "Kleinere Hovercraft wie die SR.N6 haben meist einen Motor, dessen Leistung über ein Getriebe aufgeteilt wird; leichte Einsitzer haben dagegen überwiegend getrennte Motoren für Hub und Vortrieb. Bei mehreren Motoren treibt meist einer den Hubventilator, weitere erzeugen Schub. Manche Fahrzeuge leiten über Kanäle einen Teil der Luft eines Motors zur Schürze und den Rest nach hinten. Beim SR.N1 erwies sich ein einziger Motor für Hubluft und Vortrieb als zu kompromissbehaftet. Die meisten Motoren laufen mit fossilen Kraftstoffen; kleine elektrische und hybride Hovercraft werden entwickelt.",
           "begruendung": "belegt",
           "belege": [
             {
               "quellen_id": "Q2",
-              "fundstelle": "Abschnitt „Design and function“, Absatz 1; Abschnitt „Skirts and other improvements“, Absatz 1; Abschnitt „Power sources“, Absatz 1"
+              "fundstelle": "Abschnitt „Design and function“, Absatz 1; Abschnitt „Skirts and other improvements“, Absatz 1; Abschnitt „Power requirements in practice and efficiency“; Abschnitt „Power sources“, Absatz 1"
             }
           ],
           "herangezogene_artikel_ids": [],
@@ -234,7 +256,7 @@
         },
         {
           "absatz_id": "P10",
-          "text": "Das Antriebssystem gliedert sich in Antriebsmaschine, Kraftübertragung und Vortriebseinheit. Die Antriebsmaschine ist ein Verbrennungsmotor oder eine Gasturbine mit Abgasanlage. Die Kraftübertragung führt die Leistung über Getriebe oder Riementrieb und Antriebswelle zum Luftpropeller und, je nach Anordnung, zum Hubventilator; der Luftpropeller läuft hinter einem Propellerschutz. Ein integrierter Antrieb spart Masse, koppelt aber Hubluft und Schub; getrennte Maschinen brauchen eigene Fahrhebel und Kraftstoffleitungen. Eine Bremse fehlt: Verzögert wird durch Gaswegnahme, Luftwiderstand, umgekehrten Schub oder Absetzen des Rumpfes.",
+          "text": "Das Antriebssystem gliedert sich in Antriebsmaschine, Kraftübertragung und Vortriebseinheit. Die Antriebsmaschine ist ein Verbrennungsmotor oder eine Gasturbine mit Abgasanlage. Die Kraftübertragung führt die Leistung über Getriebe oder Riementrieb und Antriebswelle zum Luftpropeller und, je nach Anordnung, zum Hubventilator. Vortriebseinheit ist ein offener Luftpropeller hinter einem Propellerschutz, ein ummantelter Propeller oder ein Impeller; ein Festpropeller schiebt nur vorwärts, ein Verstellpropeller mit Propellerverstellung liefert auch Umkehrschub. Eine Bremse fehlt: Verzögert wird durch Gaswegnahme, Luftwiderstand, Umkehrschub oder Absetzen des Rumpfes.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -243,9 +265,11 @@
               "P9",
               "Q5 Abschnitte 6.1, 7.4–7.6: Verbrennungsmaschinen, Propellerschutz, Riemen und Wellen",
               "Q2 Abschnitt „SR.N1“: Schub nach vorn oder hinten richtbar",
-              "Q5 Abschnitt 11.2.1.1: Eintauchen des Rumpfes als Bremsmanöver"
+              "Q5 Abschnitt 11.2.1.1: Eintauchen des Rumpfes als Bremsmanöver",
+              "Q1 Abschnitt „Technik – Vollhovercraft“: Propeller oder Impeller im Luftstrom",
+              "Q5 Annex 4A: Fest-, Einstell- und Verstellpropeller sowie Propeller für Betrieb mit Umkehrsteigung"
             ],
-            "schluss": "Antriebsmaschine, Kraftübertragung und Vortriebseinheit bilden die Leistungskette; ihre Anordnung koppelt Antrieb und Auftrieb."
+            "schluss": "Antriebsmaschine, Kraftübertragung und Vortriebseinheit bilden die Leistungskette; ihre Anordnung koppelt Antrieb und Auftrieb, die Bauart der Vortriebseinheit entscheidet über Umkehrschub als einzige aktive Verzögerung."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -348,14 +372,14 @@
       "absaetze": [
         {
           "absatz_id": "P15",
-          "text": "Das Fahrerhaus bildet den Fahrstand der führenden Person mit freier Sicht. Es umfasst Sitze, Bedienelemente für Hub- und Vortriebsleistung, Ruder und Schalter sowie Anzeigeelemente für Drehzahlen, Temperaturen, Kurs und Position. Bei getrennten Antrieben gibt es getrennte Fahrhebel. Ein offener Fahrstand verlangt einen Notstoppschalter mit Reißleine; ein geschlossenes Fahrerhaus braucht eine fest eingebaute Funkanlage, Scheibenwischer und Heizung und schützt vor Gischt.",
+          "text": "Das Fahrerhaus bildet den Fahrstand der führenden Person mit freier Sicht. Es umfasst Sitze, Bedienelemente für Hub- und Vortriebsleistung, Ruder und Schalter sowie Anzeigeelemente für Drehzahlen, Temperaturen, Kurs und Position; bei getrennten Antrieben gibt es getrennte Fahrhebel. Ein offener Fahrstand verlangt einen Notstoppschalter mit Reißleine; ein geschlossenes Fahrerhaus braucht Scheibenwischer und Heizung und schützt vor Gischt. Eine fest eingebaute Funkanlage braucht jedes geschlossene Fahrerhaus und nach dem Hovercraft Code jedes kleine Fahrzeug, auch mit offenem Fahrstand.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "Q5 Abschnitt 9.1.2: Steuerposition mit freier Sicht",
               "Q5 Abschnitt 6.5.4: Reißleine bei nicht geschlossener Steuerposition",
-              "Q5 Abschnitt 16.2.4: feste Funkanlage bei geschlossener Steuerposition",
+              "Q5 Abschnitt 16.2.4: feste Funkanlage bei Small Hovercraft und bei geschlossener Steuerposition",
               "P10"
             ],
             "schluss": "Der Fahrstand bündelt Eingaben und Anzeigen; offene und geschlossene Ausführung ändern die Sicherheits- und Sichtausrüstung."
@@ -425,7 +449,7 @@
             ],
             "schluss": "Das Niedervolt-Bordnetz verteilt die Bordenergie abgesichert an alle elektrischen Verbraucher."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "loesung"
         }
@@ -438,12 +462,12 @@
       "absaetze": [
         {
           "absatz_id": "P19",
-          "text": "Der Hovercraft Code verlangt einen Kompass oder ein anderes von der Hauptstromversorgung unabhängiges Mittel zur Kursbestimmung mit Anzeige am Steuerstand. Kleine Hovercraft im Fahrtgebiet der Kategorie 2 führen ein Mittel zur laufenden Positionsbestimmung, etwa einen Satellitennavigationsempfänger. Die Funkausrüstung muss den Not- und Sicherheitsverkehr der beabsichtigten Fahrt abdecken.",
+          "text": "Der Hovercraft Code verlangt einen Kompass oder ein anderes von der Hauptstromversorgung unabhängiges Mittel zur Kursbestimmung mit Anzeige am Steuerstand. Kleine Hovercraft im Fahrtgebiet der Kategorie 2 führen ein Mittel zur laufenden Positionsbestimmung, etwa einen Satellitennavigationsempfänger, ein Radar mit automatischer Zielverfolgung und einen AIS-Transponder der Klasse B. Die Funkausrüstung muss den Not- und Sicherheitsverkehr der beabsichtigten Fahrt abdecken.",
           "begruendung": "belegt",
           "belege": [
             {
               "quellen_id": "Q5",
-              "fundstelle": "Abschnitte 16.1, 18.1.1 und 18.4.1"
+              "fundstelle": "Abschnitte 16.1, 18.1.1 und 18.4.1–18.4.3"
             }
           ],
           "herangezogene_artikel_ids": [],
@@ -451,7 +475,7 @@
         },
         {
           "absatz_id": "P20",
-          "text": "Fahrzeugsteuerung und Information umfasst daher die Navigation, die Funkanlage und die Maschinenüberwachung. Die Maschinenüberwachung erfasst Drehzahlen, Temperaturen, Drücke und Füllstände von Antriebsmaschinen und Energieversorgung und meldet sie an die Anzeigeelemente; bei mehreren Maschinen führt sie die Daten zusammen und unterstützt die Diagnose. Die Navigation muss auch über Watt, Eis und Sandbänken verlässliche Positionen liefern.",
+          "text": "Fahrzeugsteuerung und Information umfasst Navigation, Funkanlage, Maschinenüberwachung und je nach Fahrtgebiet Radar und AIS-Transponder zur Umfelderfassung mit Zielanzeige an den Anzeigeelementen. Die Maschinenüberwachung erfasst Drehzahlen, Temperaturen, Drücke und Füllstände; bei mehreren Maschinen führt sie die Daten zusammen und unterstützt die Diagnose. Die Navigation muss auch über Watt, Eis und Sandbänken verlässliche Positionen liefern.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -461,7 +485,7 @@
               "P9: mehrere Hauptmaschinen bei großen Fahrzeugen",
               "Jede Maschine braucht eine Zustandsüberwachung durch die führende Person"
             ],
-            "schluss": "Navigation, Funk und Maschinenüberwachung bilden die Informationsebene des Fahrzeugs."
+            "schluss": "Navigation, Funk, Umfelderfassung und Maschinenüberwachung bilden die Informationsebene des Fahrzeugs."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -489,7 +513,7 @@
         },
         {
           "absatz_id": "P22",
-          "text": "Fahrerassistenz und Sicherheit umfasst Notstoppschalter, Rettungsmittel und Feuerlöschanlage. Der Notstoppschalter stellt die Antriebsmaschinen ab, wenn die führende Person den Fahrstand verliert; das Kissen fällt zusammen, und das Fahrzeug setzt auf. Gegen das Eintauchen des Bugs wirken Betriebsgrenzen für Geschwindigkeit und Schiebewinkel, die die führende Person über Anzeigen und Unterweisung einhält.",
+          "text": "Fahrerassistenz und Sicherheit umfasst Notstoppschalter, Rettungsmittel, Feuerlöschanlage und Brandmeldeanlage. Der Notstoppschalter stellt die Antriebsmaschinen ab, wenn die führende Person den Fahrstand verliert; das Fahrzeug setzt auf. Die Brandmeldeanlage meldet Maschinenraumbrände hörbar an den Steuerstand. Gegen das Eintauchen des Bugs wirken Betriebsgrenzen für Geschwindigkeit und Schiebewinkel, die über Anzeigen und Unterweisung eingehalten werden.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -499,7 +523,7 @@
               "Q5 Abschnitt 11.2: Angaben zum sicheren Bereich von Geschwindigkeit und Schiebewinkel",
               "Ohne Antrieb liefert der Hubventilator keine Luft"
             ],
-            "schluss": "Abschalten, Retten, Löschen und Einhalten der Betriebsgrenzen bilden die Sicherheitsfunktionen."
+            "schluss": "Abschalten, Retten, Löschen, Brandmelden und Einhalten der Betriebsgrenzen bilden die Sicherheitsfunktionen."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -514,12 +538,12 @@
       "absaetze": [
         {
           "absatz_id": "P23",
-          "text": "Hovercraft müssen nach dem Hovercraft Code die britische Umsetzung der Internationalen Kollisionsverhütungsregeln erfüllen; bei Fahrt nur zwischen Sonnenaufgang und Sonnenuntergang, bei gutem Wetter und ohne verminderte Sicht entfallen Navigationslichter. Ein gelbes Rundum-Blitzlicht ist während der Fahrt stets zu führen. Unter zwölf Metern Länge genügt statt der vorgeschriebenen Schallsignalanlage ein anderes wirksames Schallsignal.",
+          "text": "Hovercraft müssen nach dem Hovercraft Code die britische Umsetzung der Internationalen Kollisionsverhütungsregeln erfüllen; bei Fahrt nur zwischen Sonnenaufgang und Sonnenuntergang, bei gutem Wetter und ohne verminderte Sicht entfallen Navigationslichter. Ein gelbes Rundum-Blitzlicht ist während der Fahrt stets zu führen. Unter zwölf Metern Länge genügt statt der vorgeschriebenen Schallsignalanlage ein anderes wirksames Schallsignal. Leichte und kleine Hovercraft sollen einen festen oder tragbaren Suchscheinwerfer für die Suche nach über Bord Gegangenen haben.",
           "begruendung": "belegt",
           "belege": [
             {
               "quellen_id": "Q5",
-              "fundstelle": "Abschnitte 17.1–17.3"
+              "fundstelle": "Abschnitte 17.1–17.3 und 19.4.1"
             }
           ],
           "herangezogene_artikel_ids": [],
@@ -527,7 +551,7 @@
         },
         {
           "absatz_id": "P24",
-          "text": "Beleuchtung und Sicht umfasst Signalleuchten mit Positions-, Anker- und gelbem Blitzlicht, die Schallsignalanlage und bei geschlossenem Fahrerhaus Scheibenwischer. Das Blitzlicht macht das Fahrzeug als Luftkissenfahrzeug kenntlich, das anders als ein Verdrängerboot manövriert. Gischt aus dem Kissen beeinträchtigt die Sicht.",
+          "text": "Beleuchtung und Sicht umfasst Signalleuchten mit Positions-, Anker- und gelbem Blitzlicht, die Schallsignalanlage, den Suchscheinwerfer für die Personensuche und bei geschlossenem Fahrerhaus Scheibenwischer. Das Blitzlicht macht das Fahrzeug als Luftkissenfahrzeug kenntlich, das anders als ein Verdrängerboot manövriert. Gischt aus dem Kissen beeinträchtigt die Sicht.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -536,7 +560,7 @@
               "P12: Drift in Kurven",
               "Q2 Abschnitt „Basic calculations“: Gischt als zusätzlicher Widerstand"
             ],
-            "schluss": "Signalleuchten, Schallsignal und Scheibenwischer decken Kenntlichmachung und Sicht ab."
+            "schluss": "Signalleuchten, Schallsignal, Suchscheinwerfer und Scheibenwischer decken Kenntlichmachung, Ausleuchtung und Sicht ab."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -562,7 +586,7 @@
             ],
             "schluss": "Kühlkreislauf, Kühler und Innenraumheizung führen Wärme ab oder nutzen sie."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "loesung"
         }
@@ -669,7 +693,7 @@
       "absaetze": [
         {
           "absatz_id": "P30",
-          "text": "Die Kraftstoffanlage liefert Kraftstoff an die Antriebsmaschine, die Starterbatterie Startstrom. Die Kraftübertragung gibt Drehmoment an Luftpropeller und Hubventilator; Abgas geht an die Abgasanlage, Abwärme an den Kühlkreislauf. Kissenluft strömt über Luftverteilung, Schürzenbeutel und Schürzenfinger ins Kissen, dessen Druck die Rumpfplattform trägt. Der Propellerstrahl strömt über die Luftruder. Generator und Bordnetz versorgen Leuchten, Funk und Pumpen; Motordaten gehen an die Maschinenüberwachung, Fahrhebel und Notstoppschalter an die Antriebsmaschine. Die Hydraulikversorgung speist Ruderanlage und Laderampe, Bilgewasser geht an die Lenzpumpenanlage.",
+          "text": "Kraftstoff fließt vom Tank über die Kraftstoffanlage zur Antriebsmaschine und zur Trimmeinrichtung, Drehmoment über die Kraftübertragung zu Luftpropeller und Hubventilator, Kissenluft über Luftverteilung, Schürzenbeutel und Schürzenfinger ins Kissen, der Propellerstrahl über die Luftruder. Hinzu kommen Abgas, Abwärme, Startstrom, Bordstrom für Leuchten, Suchscheinwerfer, Funk und Pumpen, Hydrauliköl für Ruderanlage und Laderampe sowie Bilgewasser. Motordaten, Radar und Brandmeldeanlage melden an Überwachung und Anzeige, Fahrhebel und Notstoppschalter an die Antriebsmaschine.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -682,7 +706,10 @@
               "P20",
               "P22",
               "P25",
-              "P27"
+              "P27",
+              "P22",
+              "P24",
+              "P32"
             ],
             "schluss": "Die Flüsse verbinden die in den Hauptsystem-Abschnitten beschriebenen Ursprünge und Ziele."
           },
@@ -698,7 +725,7 @@
       "absaetze": [
         {
           "absatz_id": "P31",
-          "text": "Rumpfplattform und Auftriebskörper tragen die Fahrzeuglasten; Hubventilator, Luftverteilung und Schürzensystem stellen Auftrieb bereit, Schürzensystem und Auftriebskörper stabilisieren das Fahrzeug. Die Antriebsmaschine erzeugt Antriebsleistung, die Kraftübertragung überträgt Drehmoment, die Vortriebseinheit bewegt das Fahrzeug fort, manövriert es mit den Luftrudern und verzögert es mit dem Auftriebssystem; Ruderanlage und Luftruder lenken. Kraftstofftank und Starterbatterie speichern Energie, die Kraftstoffanlage fördert Treibstoff, Generator und Hilfsaggregat erzeugen elektrische Energie, Bordnetz und Sicherungen verteilen sie. Lenkrad und Bedienelemente erfassen Fahrereingaben, Anzeigeelemente zeigen Fahrerinformationen an. Die Fahrgastkabine nimmt Fahrgäste auf, Ladedeck und Laderampe nehmen Ladung auf. Leitungssatz und Funkanlage übertragen Daten, die Navigation bestimmt die Position, die Maschinenüberwachung überwacht den Fahrzeugzustand. Notstoppschalter und Rettungsmittel schützen Insassen, die Feuerlöschanlage fördert Löschmittel. Signalleuchten geben Lichtsignale ab und machen das Fahrzeug kenntlich, die Schallsignalanlage gibt akustische Signale ab, Scheibenwischer sichern die Fahrersicht. Kühlkreislauf und Kühler regeln die Betriebstemperatur, die Innenraumheizung klimatisiert den Innenraum. Die Lenzpumpenanlage lenzt Bilgewasser, die Anker- und Schleppeinrichtung hält das Fahrzeug fest, die Hydraulikversorgung stellt hydraulische Leistung bereit.",
+          "text": "Rumpfplattform und Auftriebskörper tragen die Fahrzeuglasten, Aufsetzkufen sowie Hebe- und Anschlagpunkte stützen ab. Hubventilator, Luftverteilung und Schürzensystem stellen Auftrieb bereit; Schürzensystem, Auftriebskörper und Trimmeinrichtung stabilisieren. Die Antriebsmaschine erzeugt Antriebsleistung, die Kraftübertragung überträgt Drehmoment, die Vortriebseinheit bewegt fort, manövriert mit den Luftrudern und verzögert mit Propellerverstellung und Auftriebssystem; Ruderanlage und Luftruder lenken. Kraftstofftank und Starterbatterie speichern Energie, die Kraftstoffanlage fördert Treibstoff, Generator und Hilfsaggregat erzeugen, Bordnetz und Sicherungen verteilen elektrische Energie. Lenkrad und Bedienelemente erfassen Fahrereingaben, Anzeigeelemente zeigen Fahrerinformationen an. Fahrgastkabine nimmt Fahrgäste, Ladedeck und Laderampe nehmen Ladung auf. Leitungssatz und Funkanlage übertragen Daten, Navigation bestimmt die Position, Radar und AIS-Transponder erfassen das Fahrzeugumfeld, Maschinenüberwachung und Brandmeldeanlage überwachen den Fahrzeugzustand. Notstoppschalter und Rettungsmittel schützen Insassen, Feuerlöschanlage fördert Löschmittel. Signalleuchten geben Lichtsignale ab und machen kenntlich, der Suchscheinwerfer leuchtet die Fahrzeugumgebung aus, die Schallsignalanlage gibt akustische Signale ab, Scheibenwischer sichern die Fahrersicht. Kühlkreislauf und Kühler regeln die Betriebstemperatur, die Innenraumheizung klimatisiert. Die Lenzpumpenanlage lenzt Bilgewasser, die Anker- und Schleppeinrichtung hält fest, die Hydraulikversorgung stellt hydraulische Leistung bereit.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -715,7 +742,10 @@
               "P22",
               "P24",
               "P25",
-              "P27"
+              "P27",
+              "P19",
+              "P23",
+              "P32"
             ],
             "schluss": "Jede Funktion des Modellblocks ist einem ausführenden Element zugeordnet."
           },
@@ -780,6 +810,24 @@
         ]
       },
       {
+        "id": "E72",
+        "name": "Aufsetzkufen",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "E73",
+        "name": "Hebe- und Anschlagpunkte",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
         "id": "E6",
         "name": "Auftriebs- und Trimmsystem",
         "typ": "hauptsystem",
@@ -787,7 +835,8 @@
         "absatz_ids": [
           "P5",
           "P6",
-          "P7"
+          "P7",
+          "P32"
         ],
         "kategorie": "sonstig"
       },
@@ -819,7 +868,8 @@
         "absatz_ids": [
           "P5",
           "P6",
-          "P7"
+          "P7",
+          "P32"
         ]
       },
       {
@@ -849,6 +899,15 @@
         "absatz_ids": [
           "P6",
           "P7"
+        ]
+      },
+      {
+        "id": "E68",
+        "name": "Trimmeinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E6",
+        "absatz_ids": [
+          "P32"
         ]
       },
       {
@@ -951,6 +1010,15 @@
       {
         "id": "E23",
         "name": "Propellerschutz",
+        "typ": "komponente",
+        "eltern_id": "E21",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E69",
+        "name": "Propellerverstellung",
         "typ": "komponente",
         "eltern_id": "E21",
         "absatz_ids": [
@@ -1230,6 +1298,26 @@
         ]
       },
       {
+        "id": "E70",
+        "name": "Radar",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
+      },
+      {
+        "id": "E71",
+        "name": "AIS-Transponder",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
+      },
+      {
         "id": "E52",
         "name": "Fahrerassistenz und Sicherheit",
         "typ": "hauptsystem",
@@ -1263,6 +1351,16 @@
       {
         "id": "E55",
         "name": "Feuerlöschanlage",
+        "typ": "komponente",
+        "eltern_id": "E52",
+        "absatz_ids": [
+          "P21",
+          "P22"
+        ]
+      },
+      {
+        "id": "E74",
+        "name": "Brandmeldeanlage",
         "typ": "komponente",
         "eltern_id": "E52",
         "absatz_ids": [
@@ -1307,6 +1405,16 @@
         "typ": "komponente",
         "eltern_id": "E56",
         "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E75",
+        "name": "Suchscheinwerfer",
+        "typ": "komponente",
+        "eltern_id": "E56",
+        "absatz_ids": [
+          "P23",
           "P24"
         ]
       },
@@ -1420,11 +1528,13 @@
         "name": "Fahrzeug stabilisieren",
         "ausgefuehrt_von": [
           "E9",
-          "E4"
+          "E4",
+          "E68"
         ],
         "absatz_ids": [
           "P6",
           "P7",
+          "P32",
           "P31"
         ]
       },
@@ -1492,7 +1602,8 @@
         "name": "Fahrzeug verzögern",
         "ausgefuehrt_von": [
           "E21",
-          "E6"
+          "E6",
+          "E69"
         ],
         "absatz_ids": [
           "P10",
@@ -1623,10 +1734,12 @@
         "id": "F20",
         "name": "Fahrzeugzustand überwachen",
         "ausgefuehrt_von": [
-          "E51"
+          "E51",
+          "E74"
         ],
         "absatz_ids": [
           "P20",
+          "P22",
           "P31"
         ]
       },
@@ -1755,6 +1868,43 @@
         ],
         "absatz_ids": [
           "P27",
+          "P31"
+        ]
+      },
+      {
+        "id": "F32",
+        "name": "Fahrzeugumfeld erfassen",
+        "ausgefuehrt_von": [
+          "E70",
+          "E71"
+        ],
+        "absatz_ids": [
+          "P19",
+          "P20",
+          "P31"
+        ]
+      },
+      {
+        "id": "F33",
+        "name": "Fahrzeug abstützen",
+        "ausgefuehrt_von": [
+          "E72",
+          "E73"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P31"
+        ]
+      },
+      {
+        "id": "F34",
+        "name": "Fahrzeugumgebung ausleuchten",
+        "ausgefuehrt_von": [
+          "E75"
+        ],
+        "absatz_ids": [
+          "P23",
+          "P24",
           "P31"
         ]
       }
@@ -2160,6 +2310,54 @@
           "P22"
         ],
         "schnittstelle": "Löschmittelauslass im Maschinenraum"
+      },
+      {
+        "id": "S36",
+        "von": "E30",
+        "nach": "E68",
+        "art": "stoff",
+        "medium": "Kraftstoff zur Trimmumlagerung",
+        "absatz_ids": [
+          "P32",
+          "P30"
+        ],
+        "schnittstelle": "Trimmanschluss am Kraftstofftank"
+      },
+      {
+        "id": "S37",
+        "von": "E70",
+        "nach": "E39",
+        "art": "information",
+        "medium": "Radarbild und Zielinformationen",
+        "absatz_ids": [
+          "P20",
+          "P30"
+        ],
+        "schnittstelle": "Radaranzeige am Steuerstand"
+      },
+      {
+        "id": "S38",
+        "von": "E74",
+        "nach": "E39",
+        "art": "information",
+        "medium": "Brandalarm",
+        "absatz_ids": [
+          "P22",
+          "P30"
+        ],
+        "schnittstelle": "Brandalarm am Steuerstand"
+      },
+      {
+        "id": "S39",
+        "von": "E45",
+        "nach": "E75",
+        "art": "elektrisch",
+        "medium": "Bordstrom",
+        "absatz_ids": [
+          "P24",
+          "P30"
+        ],
+        "schnittstelle": "Scheinwerferanschluss"
       }
     ],
     "entfallene_kategorien": [
@@ -2182,7 +2380,8 @@
           "Masse und Bauraum",
           "unabhängige Einstellbarkeit von Hubluft und Schub",
           "Ausfallverhalten bei Maschinenausfall",
-          "Wartungsaufwand"
+          "Wartungsaufwand",
+          "Fahrzeuggröße"
         ],
         "auswirkungen": [
           {
@@ -2291,14 +2490,18 @@
         "element_id": "E9",
         "bezeichnung": "Schürzenbauart und Kissenunterteilung",
         "alternativen": [
-          "Umlaufende Beutel-und-Finger-Schürze mit unterteiltem Kissen",
-          "Schürze aus mehreren kleineren Kammern oder Zellen"
+          "Beutelschürze (Loop)",
+          "Segmentierte Schürze aus Einzelfingern",
+          "Beutel-und-Finger-Schürze",
+          "Unterteiltes Kissen mit Längs- oder Querkielen"
         ],
         "auswahlkriterien": [
           "Stabilität auf dem Kissen",
           "überwindbare Hindernishöhe und Seegang",
           "Luftbedarf",
-          "Verschleiß und Austauschbarkeit"
+          "Verschleiß und Austauschbarkeit",
+          "Reparierbarkeit im Einsatz",
+          "Gischtbildung"
         ],
         "auswirkungen": [
           {
@@ -2316,7 +2519,8 @@
         ],
         "absatz_ids": [
           "P5",
-          "P7"
+          "P7",
+          "P32"
         ]
       },
       {
@@ -2372,7 +2576,7 @@
           },
           {
             "element_id": "E50",
-            "beschreibung": "Fest eingebaute Funkanlage beim geschlossenen Fahrerhaus."
+            "beschreibung": "Fest eingebaute Funkanlage beim geschlossenen Fahrerhaus; bei kleinen Fahrzeugen nach dem Hovercraft Code unabhängig von der Fahrstandsausführung."
           },
           {
             "element_id": "E59",
@@ -2460,6 +2664,44 @@
           "P16",
           "P17"
         ]
+      },
+      {
+        "id": "V9",
+        "element_id": "E21",
+        "bezeichnung": "Bauart der Vortriebseinheit",
+        "alternativen": [
+          "Offener Luftpropeller mit fester Steigung",
+          "Ummantelter Propeller oder Impeller",
+          "Verstellpropeller mit Umkehrschub"
+        ],
+        "auswahlkriterien": [
+          "Verzögerungs- und Manövriervermögen",
+          "Lärm",
+          "Schutz gegen Berührung und Blattbruch",
+          "Masse und Aufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E23",
+            "beschreibung": "Mantel oder Schutzgitter als Propellerschutz und Einhausung."
+          },
+          {
+            "element_id": "E27",
+            "beschreibung": "Luftruder im Mantelstrahl oder im freien Propellerstrahl."
+          },
+          {
+            "element_id": "E38",
+            "beschreibung": "Zusätzlicher Steigungshebel beim Verstellpropeller."
+          },
+          {
+            "element_id": "E19",
+            "beschreibung": "Verstellmechanik oder Wendegetriebe in der Kraftübertragung."
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
       }
     ],
     "klaerungsfragen": [
@@ -2491,13 +2733,13 @@
       },
       {
         "id": "K3",
-        "frage": "Soll das Kissen durch eine umlaufende Beutel-und-Finger-Schürze oder durch mehrere Zellen gebildet werden?",
+        "frage": "Soll das Kissen durch eine Beutelschürze, eine segmentierte Fingerschürze, eine Beutel-und-Finger-Schürze oder ein durch Kiele unterteiltes Kissen gebildet werden?",
         "element_ids": [
           "E9",
           "E8"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängen Luftverteilung, Befestigungspunkte und Austauschbarkeit der Schürzenteile ab.",
+        "relevanz": "Davon hängen Luftverteilung, Befestigungspunkte, Reparierbarkeit im Einsatz und Gischtbildung ab.",
         "variante_ids": [
           "V4"
         ]
@@ -2599,7 +2841,7 @@
           "E50"
         ],
         "anlass": "betrieb",
-        "relevanz": "Davon hängen Navigations- und Funkausrüstung sowie die Rettungsmittel ab."
+        "relevanz": "Davon hängen Navigations- und Funkausrüstung, Radar und AIS-Transponder sowie die Rettungsmittel ab."
       },
       {
         "id": "K12",
@@ -2619,7 +2861,7 @@
           "E57"
         ],
         "anlass": "betrieb",
-        "relevanz": "Davon hängen Lichterführung, Schallsignalanlage und Sichtausrüstung ab."
+        "relevanz": "Davon hängen Lichterführung, Schallsignalanlage, Suchscheinwerfer und Sichtausrüstung ab."
       },
       {
         "id": "K14",
@@ -2656,7 +2898,37 @@
           "E21"
         ],
         "anlass": "betrieb",
-        "relevanz": "Davon hängen Bauart der Vortriebseinheit und Stoppweg ab."
+        "relevanz": "Davon hängen Bauart der Vortriebseinheit und Stoppweg ab.",
+        "variante_ids": [
+          "V9"
+        ]
+      },
+      {
+        "id": "K17",
+        "frage": "Muss die Trimmlage während der Fahrt verstellbar sein, etwa über Kraftstoffumlagerung oder Schürzenverstellung?",
+        "element_ids": [
+          "E6",
+          "E68"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob eine Trimmeinrichtung mit Umlagerleitungen zwischen den Tanks oder eine Schürzenverstellung vorgesehen wird.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K18",
+        "frage": "In welcher Größenklasse und für welche Nutzung, privat oder gewerblich mit Fahrgästen, soll das Fahrzeug zugelassen werden?",
+        "element_ids": [
+          "E1",
+          "E40"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen anzuwendendes Regelwerk, zulässige Antriebsmaschine, Redundanzforderungen und Sicherheitsausrüstung ab.",
+        "variante_ids": [
+          "V2",
+          "V8"
+        ]
       }
     ],
     "anforderungsthemen": [
@@ -2715,7 +2987,8 @@
           "installierte Leistung",
           "Leistungsgewicht",
           "Restfahrfähigkeit bei Maschinenausfall",
-          "Blattspitzengeschwindigkeit von Ventilator und Propeller"
+          "Blattspitzengeschwindigkeit von Ventilator und Propeller",
+          "Steigfähigkeit an Land"
         ],
         "regelwerke": [
           {
@@ -2939,6 +3212,21 @@
             "quellen_id": "Q5",
             "fundstelle": "Abschnitte 10 und 20"
           }
+        ]
+      },
+      {
+        "id": "R14",
+        "element_ids": [
+          "E13",
+          "E21",
+          "E7"
+        ],
+        "thema": "Geräusch- und Staubemission",
+        "kenngroessen": [
+          "Außengeräuschpegel im Vorbeifahren",
+          "Innengeräuschpegel am Fahrstand",
+          "Blattspitzengeschwindigkeit",
+          "Staub- und Gischtaufwirbelung"
         ]
       }
     ]

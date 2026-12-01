@@ -227,19 +227,19 @@
         },
         {
           "absatz_id": "P9",
-          "text": "Das Antriebssystem besteht aus Horizontalthrustern, Vertikalthrustern und je nach Leistungsart dem elektrischen oder dem hydraulischen Thrusterantrieb. Beim elektrischen Thrusterantrieb speist je Thruster ein Motorregler eine Traktionsmaschine, die den Propeller dreht. Beim hydraulischen Thrusterantrieb steuert ein Servoventil den Ölstrom zum Hydraulikmotor. Die Schubsollwerte errechnet der Steuerrechner. Anzahl und Anordnung der Thruster bestimmen regelbare Freiheitsgrade und Leistungsbedarf.",
+          "text": "Das Antriebssystem besteht aus Horizontalthrustern, Vertikalthrustern und je nach Leistungsart dem elektrischen oder dem hydraulischen Thrusterantrieb. Beim elektrischen Thrusterantrieb speist je Thruster ein Motorregler eine Traktionsmaschine, die den Propeller dreht. Beim hydraulischen dosiert meist ein Servoventil oder Proportionalventil je Thruster den Ölstrom zum Hydraulikmotor. Die Schubsollwerte errechnet der Steuerrechner. Anzahl und Anordnung der Thruster bestimmen regelbare Freiheitsgrade und Leistungsbedarf.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P2",
               "P8",
-              "P22",
+              "P22 (Q1: die Hydraulikpumpe versorgt auch den Antrieb)",
               "Ein Thruster braucht einen Wandler, der Propellerdrehmoment erzeugt, und ein Stellglied, das ihn dosiert"
             ],
-            "schluss": "Zwei Thrusterantriebe mit Motorregler und Traktionsmaschine oder Servoventil und Hydraulikmotor, gemeinsam vom Steuerrechner geführt."
+            "schluss": "Zwei Thrusterantriebe mit Motorregler und Traktionsmaschine oder einem dosierenden Ventil, in der Regel Servo- oder Proportionalventil, und Hydraulikmotor, gemeinsam vom Steuerrechner geführt."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "aussagetyp": "variante",
           "herangezogene_artikel_ids": []
         }
@@ -264,7 +264,7 @@
         },
         {
           "absatz_id": "P11",
-          "text": "Das Energieversorgungssystem gliedert sich in Oberflächenstromversorgung und fahrzeugseitige Energiewandlung. Die Oberflächenstromversorgung bezieht Energie aus dem Bordnetz des Trägerschiffs; ein Aufwärtstransformator hebt die Spannung an, bei Gleichstromübertragung erzeugt ein Gleichrichter die Übertragungsspannung. Am Fahrzeug setzen Abwärtstransformator und Gleichspannungswandler die Energie für Pumpenmotor, Motorregler, Rechner und Leuchten um. Die Übertragungsart bestimmt Leiterquerschnitt, Kabelgewicht und Störabstand der Datenleitungen.",
+          "text": "Das Energieversorgungssystem gliedert sich in Oberflächenstromversorgung und fahrzeugseitige Energiewandlung. An der Oberfläche hebt ein Aufwärtstransformator die Bordnetzspannung des Trägerschiffs an, bei Gleichstromübertragung erzeugt ein Gleichrichter die Übertragungsspannung. Am Fahrzeug speisen bei Wechselstrom Abwärtstransformator und fahrzeugseitiger Gleichrichter die Gleichspannungswandler, bei Gleichstrom wandeln diese die Übertragungsspannung direkt; den Pumpenmotor speist der Abwärtstransformator oder ein Umrichter am Gleichstromzwischenkreis. Die Übertragungsart bestimmt Leiterquerschnitt, Kabelgewicht und Störabstand der Datenleitungen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -272,9 +272,10 @@
               "P3",
               "P10",
               "P17",
-              "Ohne Speicher an Bord gibt es keine Energiereserve nach Unterbrechung der Zuleitung"
+              "Ohne Speicher an Bord gibt es keine Energiereserve nach Unterbrechung der Zuleitung",
+              "Ein Gleichspannungswandler nimmt nur Gleichstrom auf; Wechselstrom muss vorher gleichgerichtet werden"
             ],
-            "schluss": "Zweiteilige Energieversorgung mit Wandlern an beiden Kabelenden; die Übertragungsart wirkt auf Kabel und Datenübertragung."
+            "schluss": "Zweiteilige Energieversorgung mit Wandlern an beiden Kabelenden; am Fahrzeug Abwärtstransformator und Gleichrichter vor den Gleichspannungswandlern bei Wechselstromübertragung, Gleichspannungswandler direkt am Tether bei Gleichstromübertragung; die Übertragungsart wirkt auf Kabel und Datenübertragung."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -353,17 +354,23 @@
         },
         {
           "absatz_id": "P15",
-          "text": "Das Nutzlastsystem gliedert sich in die Interventionsausrüstung mit Manipulator und Werkzeugschlitten, die Probenahmeausrüstung mit Probenbehältern, Wasserschöpfer und Saugprobennehmer sowie die CTD-Sonde. Bei Arbeits-ROVs versorgt der Ventilblock Manipulator und Werkzeuge hydraulisch, bei Inspektions-ROVs der Stromverteiler elektrisch. Wissenschaftliche ROVs betonen Probenahme und Messung, industrielle die Werkzeuge. Jeder Ausrüstungswechsel ändert Masse und Auftrieb und damit die Trimmung.",
-          "begruendung": "hergeleitet",
-          "belege": [],
+          "text": "Das Nutzlastsystem gliedert sich in Interventionsausrüstung mit Manipulator und Werkzeugschlitten, Probenahmeausrüstung mit Probenbehältern, Wasserschöpfer und Saugprobennehmer, Inspektionssensorik mit Vermessungssonar, Magnetometer, Korrosionsschutzsonde und Wanddickenmessgerät sowie die CTD-Sonde. Bei Arbeits-ROVs versorgt der Ventilblock Manipulator und Werkzeuge hydraulisch, bei Inspektions-ROVs der Stromverteiler elektrisch. Wissenschaftliche ROVs betonen Probenahme und Messung, industrielle Werkzeuge und Inspektion. Jeder Ausrüstungswechsel ändert Masse, Auftrieb und Trimmung.",
+          "begruendung": "gemischt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Classification, Inspection Class (imaging sonar, cathodic protection (CP) probe, ultra-sonic thickness (UT) gauge, other data collection sensors)"
+            }
+          ],
           "herleitung": {
             "praemissen": [
               "P1",
               "P14",
               "P22",
-              "P7"
+              "P7",
+              "Q1 Abschnitt Classification, Inspection Class: Inspektions-ROVs tragen bildgebendes Sonar, Sonde für kathodischen Korrosionsschutz und Ultraschall-Wanddickenmessgerät"
             ],
-            "schluss": "Dreiteiliges Nutzlastsystem; Versorgung hydraulisch oder elektrisch je nach Leistungsart."
+            "schluss": "Vierteiliges Nutzlastsystem mit Interventionsausrüstung, Probenahmeausrüstung, Inspektionssensorik und CTD-Sonde; Versorgung hydraulisch oder elektrisch je nach Leistungsart."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -415,7 +422,7 @@
         },
         {
           "absatz_id": "P18",
-          "text": "Die Fahrzeugsteuerung und Information gliedert sich in das Fahrzeugmanagement mit Steuerrechner und Telemetrieeinheit, die Navigationssensorik mit Kompass, Drucksensor, Höhenmesser, Trägheitsnavigationsanlage und Doppler-Geschwindigkeitslog sowie die Unterwasserpositionierung. Die Telemetrieeinheit bündelt Befehle, Video und Sensordaten auf die Leiter des Tethers. Der Steuerrechner verteilt Sollwerte an Thruster, Ventile, Leuchten und Kameras und verknüpft die Navigationsdaten zur Kurs-, Tiefen- und Positionshaltung. Der Transponder der Unterwasserpositionierung antwortet einem Wandler am Schiff.",
+          "text": "Die Fahrzeugsteuerung und Information gliedert sich in das Fahrzeugmanagement mit Steuerrechner und Telemetrieeinheit, die Navigationssensorik mit Kompass, Drucksensor, Höhenmesser, Trägheitsnavigationsanlage und Doppler-Geschwindigkeitslog sowie die Unterwasserpositionierung. Die Telemetrieeinheit bündelt Befehle, Video und Sensordaten auf die Tetherleiter. Der Steuerrechner verteilt Sollwerte an Thruster, Ventile, Leuchten und Kameras und nutzt die Navigationsdaten zur Kurs-, Tiefen- und Positionshaltung. Bei Ultrakurzbasis-Ortung antwortet ihr Transponder einem Wandler am Schiff, andere Verfahren nutzen Transponder am Meeresboden.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -427,7 +434,7 @@
             ],
             "schluss": "Fahrzeugmanagement, Navigationssensorik und Unterwasserpositionierung bilden die Fahrzeugsteuerung und Information."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
         }
@@ -655,7 +662,7 @@
       "absaetze": [
         {
           "absatz_id": "P29",
-          "text": "Architekturell ist das ROV ein Gesamtsystem aus Fahrzeugstruktur, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Beleuchtung und Sicht, Neben- und Versorgungssystemen, Kabel- und Tether-Management-System sowie Bergungs- und Landesystem. Lenksystem, Bremssystem und Thermomanagement entfallen als eigene Systeme. Fahrzeug und Oberfläche sind über das Versorgungskabel gekoppelt, das Energie, Daten und Hebelasten führt.",
+          "text": "Das ROV besteht aus Fahrzeugstruktur, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Beleuchtung und Sicht, Neben- und Versorgungssystemen, Kabel- und Tether-Management-System sowie Bergungs- und Landesystem; Lenksystem, Bremssystem und Thermomanagement entfallen. Das Versorgungskabel koppelt Fahrzeug und Oberfläche und führt Energie, Daten und Hebelasten.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -688,7 +695,7 @@
       "absaetze": [
         {
           "absatz_id": "P30",
-          "text": "In SysML bildet der Block `Ferngesteuertes Unterwasserfahrzeug` das Gesamtsystem mit den Hauptsystemen als Bestandteilen. Dekompositionspfade sind etwa `Antriebssystem → Hydraulischer Thrusterantrieb → Servoventil`, `Energieversorgungssystem → Fahrzeugseitige Energiewandlung → Abwärtstransformator`, `Kabel- und Tether-Management-System → Tether-Management-Einheit → Tethertrommel` und `Fahrzeugsteuerung und Information → Navigationssensorik → Doppler-Geschwindigkeitslog`. Ports bilden elektrische, hydraulische, optische, mechanische und informationstechnische Schnittstellen ab. Geeignet sind Block Definition Diagrams, Internal Block Diagrams, Aktivitätsdiagramme für den Tauchgang und Zustandsdiagramme für die Fehlerüberwachung.",
+          "text": "Der SysML-Block `Ferngesteuertes Unterwasserfahrzeug` enthält die Hauptsysteme als Bestandteile. Dekompositionspfade sind etwa `Antriebssystem → Hydraulischer Thrusterantrieb → Servoventil`, `Energieversorgungssystem → Fahrzeugseitige Energiewandlung → Abwärtstransformator` und `Kabel- und Tether-Management-System → Tether-Management-Einheit → Tethertrommel`. Ports bilden elektrische, hydraulische, optische, mechanische und informationstechnische Schnittstellen ab. Geeignet sind Blockdefinitions- und interne Blockdiagramme sowie Aktivitäts- und Zustandsdiagramme für Tauchgang und Fehlerüberwachung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -715,7 +722,7 @@
       "absaetze": [
         {
           "absatz_id": "P31",
-          "text": "Die Oberflächenstromversorgung speist über Schleifring, Versorgungskabel und Tether den Abwärtstransformator; Gleichspannungswandler, Stromverteiler und Leitungssatz versorgen Motorregler, Rechner, Leuchten und Nutzlast, der Transformator auch den Pumpenmotor. Die Hydraulikpumpe liefert Drucköl an Servoventile und Ventilblock. Thruster und Auftriebskörper leiten Kräfte in den Rahmen, Verriegelung und Kabel die Hebelast zur Winde. Befehle laufen von den Bedienelementen über Oberflächenrechner, Kabel und Telemetrieeinheit zum Steuerrechner; Video und Zustandsdaten laufen zurück zu Anzeigeelementen und Telepräsenzanbindung.",
+          "text": "Energie fließt über Schleifring, Versorgungskabel und Tether, bei Wechselstrom über Abwärtstransformator und fahrzeugseitigen Gleichrichter, zu Gleichspannungswandlern, Stromverteiler und Verbrauchern, zum Pumpenmotor direkt oder über einen Umrichter; Drucköl von der Hydraulikpumpe zu Servoventilen und Ventilblock; Kräfte von Thrustern und Auftriebskörpern in den Rahmen, die Hebelast über Verriegelung und Kabel zur Winde. Befehle laufen über Oberflächenrechner, Kabel und Telemetrieeinheit zum Steuerrechner, Video und Zustandsdaten zurück zum Leitstand.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -743,7 +750,7 @@
       "absaetze": [
         {
           "absatz_id": "P32",
-          "text": "Rahmen und Druckgehäuse tragen die Fahrzeuglasten; Auftriebskörper und Ballastgewichte stellen Auftrieb bereit und stabilisieren das Fahrzeug mit dem Steuerrechner. Traktionsmaschine und Hydraulikmotor erzeugen Antriebsleistung, Thruster bewegen das Fahrzeug fort und manövrieren es. Transformatoren, Gleichrichter, Gleichspannungswandler, Versorgungskabel, Stromverteiler und Leitungssatz verteilen elektrische Energie; das Hydraulikaggregat stellt hydraulische Leistung bereit, der Ventilblock versorgt Arbeitsgeräte. Bedienelemente erfassen Fahrereingaben, Anzeigeelemente zeigen Fahrerinformationen, der Oberflächenrechner zeichnet Betriebsdaten auf. Telemetrieeinheit, Bussystem, Kabel, Tether, Schleifring und Telepräsenzanbindung übertragen Daten. Navigationssensorik und Unterwasserpositionierung bestimmen die Fahrzeugposition, die Umfeldsensorik erfasst das Fahrzeugumfeld, Leckagesensor, Isolationsüberwachung und Steuerrechner überwachen den Fahrzeugzustand, die Ortungsbake gibt akustische Signale ab. Leuchten leuchten die Fahrzeugumgebung aus, das Kamerasystem stellt die Fahrersicht sicher, Signalleuchten geben Lichtsignale ab. Manipulator, Werkzeugschlitten und Saugprobennehmer handhaben Objekte, Probenbehälter nehmen Ladung auf, der Wasserschöpfer entnimmt Wasserproben, die CTD-Sonde misst Umweltparameter. Tethertrommel und Windentrommel geben Tether und Kabel aus und holen sie ein; mit Aussetz- und Bergevorrichtung und Verriegelung wird das Fahrzeug ausgesetzt und geborgen.",
+          "text": "Rahmen und Druckgehäuse tragen die Fahrzeuglasten; Auftriebskörper und Ballastgewichte stellen Auftrieb bereit und stabilisieren mit dem Steuerrechner das Fahrzeug. Traktionsmaschine und Hydraulikmotor erzeugen Antriebsleistung, Thruster bewegen das Fahrzeug fort und manövrieren es. Transformatoren, Gleichrichter, Gleichspannungswandler, Versorgungskabel, Stromverteiler und Leitungssatz verteilen elektrische Energie, das Hydraulikaggregat stellt hydraulische Leistung bereit, der Ventilblock versorgt Arbeitsgeräte. Bedienelemente erfassen Fahrereingaben, Anzeigeelemente zeigen Fahrerinformationen, der Oberflächenrechner zeichnet Betriebsdaten auf. Telemetrieeinheit, Bussystem, Kabel, Tether, Schleifring und Telepräsenzanbindung übertragen Daten. Navigationssensorik und Unterwasserpositionierung bestimmen die Fahrzeugposition, Umfeldsensorik und Inspektionssensorik erfassen das Fahrzeugumfeld, Leckagesensor, Isolationsüberwachung und Steuerrechner überwachen den Fahrzeugzustand, die Ortungsbake gibt akustische Signale ab. Leuchten leuchten die Fahrzeugumgebung aus, das Kamerasystem stellt die Fahrersicht sicher, Signalleuchten geben Lichtsignale ab. Manipulator, Werkzeugschlitten und Saugprobennehmer handhaben Objekte, Probenbehälter nehmen Ladung auf, der Wasserschöpfer entnimmt Wasserproben, die CTD-Sonde kann Umweltparameter messen. Tether- und Windentrommel geben Tether und Kabel aus und holen sie ein; mit Aussetz- und Bergevorrichtung und Verriegelung lässt sich das Fahrzeug aussetzen und bergen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -1037,6 +1044,15 @@
         ]
       },
       {
+        "id": "E89",
+        "name": "Fahrzeugseitiger Gleichrichter",
+        "typ": "komponente",
+        "eltern_id": "E25",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
         "id": "E28",
         "name": "Leitstand",
         "typ": "hauptsystem",
@@ -1176,6 +1192,53 @@
         "name": "CTD-Sonde",
         "typ": "komponente",
         "eltern_id": "E34",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E90",
+        "name": "Inspektionssensorik",
+        "typ": "subsystem",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E91",
+        "name": "Vermessungssonar",
+        "typ": "komponente",
+        "eltern_id": "E90",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E92",
+        "name": "Magnetometer",
+        "typ": "komponente",
+        "eltern_id": "E90",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E93",
+        "name": "Korrosionsschutzsonde",
+        "typ": "komponente",
+        "eltern_id": "E90",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E94",
+        "name": "Wanddickenmessgerät",
+        "typ": "komponente",
+        "eltern_id": "E90",
         "absatz_ids": [
           "P15"
         ]
@@ -1713,6 +1776,7 @@
           "E24",
           "E26",
           "E27",
+          "E89",
           "E78",
           "E44",
           "E45"
@@ -1816,9 +1880,11 @@
         "id": "F15",
         "name": "Fahrzeugumfeld erfassen",
         "ausgefuehrt_von": [
-          "E59"
+          "E59",
+          "E90"
         ],
         "absatz_ids": [
+          "P15",
           "P19",
           "P32"
         ]
@@ -2008,7 +2074,7 @@
         "von": "E79",
         "nach": "E26",
         "art": "elektrisch",
-        "medium": "Übertragungsspannung",
+        "medium": "Wechselstrom hoher Spannung (Wechselstromübertragung)",
         "absatz_ids": [
           "P11",
           "P31"
@@ -2018,12 +2084,36 @@
       {
         "id": "S6",
         "von": "E26",
+        "nach": "E89",
+        "art": "elektrisch",
+        "medium": "Wechselstrom herabgesetzter Spannung",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ]
+      },
+      {
+        "id": "S53",
+        "von": "E89",
         "nach": "E27",
         "art": "elektrisch",
-        "medium": "Bordspannung",
+        "medium": "Gleichstrom (Wechselstromübertragung)",
         "absatz_ids": [
-          "P11"
+          "P11",
+          "P31"
         ]
+      },
+      {
+        "id": "S54",
+        "von": "E79",
+        "nach": "E27",
+        "art": "elektrisch",
+        "medium": "Gleichstrom mittlerer Spannung (Gleichstromübertragung)",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ],
+        "schnittstelle": "Tetheranschluss Fahrzeug"
       },
       {
         "id": "S7",
@@ -2064,7 +2154,19 @@
         "von": "E26",
         "nach": "E73",
         "art": "elektrisch",
-        "medium": "Wechselstrom",
+        "medium": "Wechselstrom (Wechselstromübertragung)",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ],
+        "schnittstelle": "Leistungsabgang Hydraulikaggregat"
+      },
+      {
+        "id": "S55",
+        "von": "E79",
+        "nach": "E73",
+        "art": "elektrisch",
+        "medium": "Gleichstrom mittlerer Spannung über Umrichter am Gleichstromzwischenkreis (Gleichstromübertragung)",
         "absatz_ids": [
           "P11",
           "P31"
@@ -2544,6 +2646,30 @@
           "P5"
         ],
         "schnittstelle": "Gehäusewand ölgefülltes Gehäuse"
+      },
+      {
+        "id": "S56",
+        "von": "E45",
+        "nach": "E90",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P15",
+          "P16"
+        ],
+        "schnittstelle": "Nutzlastabgang"
+      },
+      {
+        "id": "S57",
+        "von": "E90",
+        "nach": "E50",
+        "art": "information",
+        "medium": "Inspektionsmessdaten",
+        "absatz_ids": [
+          "P15",
+          "P18"
+        ],
+        "schnittstelle": "Nutzlastanschluss Telemetrie"
       }
     ],
     "entfallene_kategorien": [
@@ -2582,7 +2708,7 @@
           },
           {
             "element_id": "E21",
-            "beschreibung": "Beim elektrohydraulischen ROV ist der Pumpenmotor der Hauptverbraucher am Abwärtstransformator."
+            "beschreibung": "Beim elektrohydraulischen ROV ist der Pumpenmotor der Hauptverbraucher der fahrzeugseitigen Energiewandlung."
           },
           {
             "element_id": "E34",
@@ -2606,8 +2732,8 @@
         "element_id": "E21",
         "bezeichnung": "Energieübertragung im Versorgungskabel",
         "alternativen": [
-          "Wechselstrom hoher Spannung und erhöhter Frequenz mit Aufwärts- und Abwärtstransformator",
-          "Gleichstrom mittlerer Spannung mit Gleichrichter und Gleichspannungswandlern"
+          "Wechselstrom hoher Spannung und erhöhter Frequenz mit Aufwärtstransformator, Abwärtstransformator und fahrzeugseitigem Gleichrichter",
+          "Gleichstrom mittlerer Spannung mit Gleichrichter an der Oberfläche und Gleichspannungswandlern direkt am Tether"
         ],
         "auswahlkriterien": [
           "Kabellänge und Leitungsverluste",
@@ -2626,7 +2752,7 @@
           },
           {
             "element_id": "E2",
-            "beschreibung": "Abwärtstransformator oder Gleichspannungswandler bestimmen Größe des ölgefüllten Gehäuses."
+            "beschreibung": "Bei Wechselstromübertragung bestimmen Abwärtstransformator und fahrzeugseitiger Gleichrichter, bei Gleichstromübertragung allein die Gleichspannungswandler Größe und Wärmeabgabe des ölgefüllten Gehäuses."
           },
           {
             "element_id": "E83",
@@ -2782,6 +2908,43 @@
           "P17",
           "P18"
         ]
+      },
+      {
+        "id": "V7",
+        "element_id": "E5",
+        "bezeichnung": "Unterbringung der Elektronik",
+        "alternativen": [
+          "Druckgehäuse bei Atmosphärendruck",
+          "Ölgefülltes, druckkompensiertes Gehäuse"
+        ],
+        "auswahlkriterien": [
+          "Einsatztiefe",
+          "Druckempfindlichkeit der Bauteile",
+          "Wärmeabgabe",
+          "Wartungszugang"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E9",
+            "beschreibung": "Gehäusemasse und Verdrängung ändern den Auftriebsbedarf."
+          },
+          {
+            "element_id": "E43",
+            "beschreibung": "Anzahl und Bauart druckfester Steckverbinder und Durchführungen ändern sich."
+          },
+          {
+            "element_id": "E21",
+            "beschreibung": "Die Wärmeabgabe der Wandler erfolgt über Gehäusewand oder Isolieröl."
+          },
+          {
+            "element_id": "E47",
+            "beschreibung": "Rechner und Telemetrie brauchen ein Druckgehäuse oder druckfeste Bauteile im Öl."
+          }
+        ],
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
       }
     ],
     "klaerungsfragen": [
@@ -2807,7 +2970,10 @@
           "E7"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängen Gehäusemassen, Wartungszugang und Wärmeabgabe ab."
+        "relevanz": "Davon hängen Gehäusemassen, Wartungszugang und Wärmeabgabe ab.",
+        "variante_ids": [
+          "V7"
+        ]
       },
       {
         "id": "K3",
@@ -2917,7 +3083,7 @@
       },
       {
         "id": "K12",
-        "frage": "Welche Positioniergenauigkeit wird für Vermessung und Positionshaltung verlangt?",
+        "frage": "Welche Positioniergenauigkeit wird für Vermessung und Positionshaltung verlangt, und welches akustische Positionierverfahren steht zur Verfügung?",
         "element_ids": [
           "E51",
           "E57"
@@ -2948,17 +3114,15 @@
       },
       {
         "id": "K15",
-        "frage": "Soll zusätzliche Beleuchtung und Übersicht von einem Begleitfahrzeug oder einer Garage kommen oder allein vom ROV?",
+        "frage": "Unter welchen Sichtbedingungen und in welchem Arbeitsabstand muss das ROV filmen, und welche Bildqualität und wie viele gleichzeitig übertragene Kameras verlangt die Dokumentation?",
         "element_ids": [
           "E64",
           "E65",
+          "E68",
           "E69"
         ],
-        "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängen Anzahl und Lage von Leuchten und Übersichtskameras ab.",
-        "variante_ids": [
-          "V3"
-        ]
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Leuchtenleistung, Kamerasystem und Bandbreite der Telemetrie ab."
       },
       {
         "id": "K16",
@@ -3066,14 +3230,16 @@
       {
         "id": "R6",
         "element_ids": [
-          "E34"
+          "E34",
+          "E90"
         ],
-        "thema": "Interventions- und Probenahmefähigkeit",
+        "thema": "Interventions-, Probenahme- und Inspektionsfähigkeit",
         "kenngroessen": [
           "Manipulatorreichweite",
           "Hubkraft des Manipulators",
           "Werkzeugschnittstellen",
-          "Probenvolumen"
+          "Probenvolumen",
+          "Messgenauigkeit der Inspektionssensorik"
         ]
       },
       {

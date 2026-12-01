@@ -142,18 +142,36 @@
         },
         {
           "absatz_id": "P4",
-          "text": "Die Fahrzeugstruktur trägt alle Bauteile und schützt die nicht druckfeste Elektronik vor dem Wasserdruck. Kern ist das Druckgehäuse mit je einer Endkappe, durch die jede Leitung über eine Kabeldurchführung nach außen führt. Eine freiflutende Außenhülle gibt dem Marschfahrt-AUV seine Form, ein Tragrahmen trägt Antrieb, Auftriebskörper, Sensoren und Hebepunkt und leitet Schub-, Ruder- und Hubkräfte ab. Ob geschlossener Torpedorumpf oder offener Rahmen mit mehreren Gehäusen, bestimmt die Anordnung von Antrieb, Lenksystem und Nutzlast.",
+          "text": "Die Fahrzeugstruktur trägt alle Bauteile und schützt die nicht druckfesten Bauteile vor dem Wasserdruck; diese brauchen ein Druckgehäuse oder eine Druckkompensation. Das Druckgehäuse hat je eine Endkappe, durch die jede Leitung über eine Kabeldurchführung nach außen führt. Marschfahrt-AUV kommen in zwei Bauweisen vor: Entweder bildet das Druckgehäuse selbst den tragenden Außenrumpf, oder eine freiflutende Außenhülle gibt die Form und umschließt innenliegende Druckbehälter. Außenhülle und Tragrahmen sind damit bauweisenabhängig; wo ein Tragrahmen vorhanden ist, trägt er Antrieb, Auftriebskörper, Sensoren und Hebepunkt und leitet Schub-, Ruder- und Hubkräfte ab. Ob geschlossener Torpedorumpf oder offener Rahmen mit mehreren Gehäusen, bestimmt die Anordnung von Antrieb, Lenksystem und Nutzlast.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P3",
-              "Elektronik und Batterien sind nicht druckfest und brauchen ein wasserdichtes Gehäuse",
-              "Jede Kraft muss in eine tragende Struktur eingeleitet werden"
+              "Nicht druckfeste Bauteile brauchen ein Druckgehäuse oder eine Druckkompensation",
+              "Jede Kraft muss in eine tragende Struktur eingeleitet werden",
+              "Ein Druckgehäuse kann selbst tragend sein oder in einer freiflutenden Hülle liegen"
             ],
-            "schluss": "Die Fahrzeugstruktur gliedert sich in Druckgehäuse mit Endkappen und Kabeldurchführungen, Außenhülle und Tragrahmen; die Rumpfbauweise ist eine strukturändernde Variante."
+            "schluss": "Die Fahrzeugstruktur gliedert sich in Druckgehäuse mit Endkappen und Kabeldurchführungen sowie, je nach Bauweise, Außenhülle und Tragrahmen; Rumpfbauweise und Druckaufnahme sind strukturändernde Varianten."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P31",
+          "text": "Bei der druckkompensierten Bauweise liegen Elektronik und Traktionsbatterie nicht in einem großen Druckgehäuse, sondern ölgefüllt und druckausgeglichen im Wasser; Auftriebsmaterial ersetzt dann den Auftrieb, den sonst das Druckgehäuse liefert. Das spart Gehäusewand und Endkappen, verlangt aber druckfeste Bauteile, druckausgleichende Behälter und mehr Auftriebskörper, und an die Stelle einzelner Kabeldurchführungen treten druckausgeglichene Leitungsübergänge. Welche Druckaufnahme passt, hängt von Einsatztiefe, Masse und Auftriebsbedarf sowie der Zugänglichkeit für die Wartung ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "Ein mit inkompressibler Flüssigkeit gefülltes, druckausgeglichenes Bauteil erfährt keine Druckdifferenz",
+              "Ohne großes Druckgehäuse fehlt dessen Verdrängung als Auftrieb"
+            ],
+            "schluss": "Druckgehäuse oder druckkompensierte, ölgefüllte Komponenten mit Auftriebsmaterial sind eine strukturändernde Variante mit Folgen für Druckgehäuse, Auftriebskörper, Batteriesystem und Kabeldurchführungen."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante",
           "herangezogene_artikel_ids": []
         }
       ]
@@ -181,18 +199,19 @@
         },
         {
           "absatz_id": "P6",
-          "text": "Das Auftriebs- und Trimmsystem stellt die Schwimmlage ein. Auftriebskörper gleichen das Gewicht von Gehäusen, Antrieb und Nutzlast aus, Trimmballast legt vor dem Einsatz den Schwerpunkt fest und gleicht die Wasserdichte aus, ein Abwurfgewicht lässt das Fahrzeug im Notfall ohne Antrieb aufsteigen. Fest eingestellter, leicht positiver Auftrieb bringt das Fahrzeug bei Antriebsausfall nach oben, kostet aber dauernd Abtriebsschub; eine variable Auftriebseinheit braucht Energie und Stellbefehle des Fahrzeugmanagements.",
+          "text": "Das Auftriebs- und Trimmsystem stellt die Schwimmlage ein. Auftriebskörper gleichen das Gewicht von Gehäusen, Antrieb und Nutzlast aus, Trimmballast legt vor dem Einsatz den Schwerpunkt fest und gleicht die Wasserdichte aus, ein Abwurfgewicht lässt das Fahrzeug im Notfall ohne Antrieb aufsteigen. Fest eingestellter, leicht positiver Auftrieb bringt das Fahrzeug bei Antriebsausfall nach oben, kostet aber dauernd Abtriebsschub; eine variable Auftriebseinheit nach dem Prinzip der Unterwassergleiter braucht Energie und Stellbefehle des Fahrzeugmanagements.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P5",
               "P22",
-              "Ein Körper mit positivem Auftrieb steigt ohne Vortrieb auf"
+              "Ein Körper mit positivem Auftrieb steigt ohne Vortrieb auf",
+              "Die variable Auftriebseinheit ist von Unterwassergleitern übertragen (P5)"
             ],
             "schluss": "Auftriebskörper, Trimmballast und Abwurfgewicht bilden das Grundsystem; feste oder variable Auftriebseinstellung ist eine Variante mit Folgen für Antrieb, Energie und Steuerung."
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "herangezogene_artikel_ids": []
         }
       ]
@@ -220,14 +239,15 @@
         },
         {
           "absatz_id": "P8",
-          "text": "Das Antriebssystem wandelt elektrische Energie in Schub. In der Marschfahrtbauweise führt der Hauptantrieb von der Traktionsmaschine über ein Getriebe, falls vorhanden, und die Welle durch eine Wellendichtung zum Propeller am Heck; ein Motorregler setzt die Sollwerte des Fahrzeugmanagements in Drehzahl um. In der Schwebebauweise ersetzen mehrere Thruster den Hauptantrieb und erlauben Fahrt in mehreren Achsen und Positionshalten. Damit ändern sich Lenksystem, Schubverteilung und Befestigung am Tragrahmen.",
+          "text": "Das Antriebssystem wandelt elektrische Energie in Schub. In der Marschfahrtbauweise führt der Hauptantrieb von der Traktionsmaschine über ein Getriebe, falls vorhanden, und die Welle durch eine Wellendichtung zum Propeller am Heck; ein Motorregler setzt die Sollwerte des Fahrzeugmanagements in Drehzahl um. In der Schwebebauweise ersetzen mehrere Thruster den Hauptantrieb und erlauben Fahrt in mehreren Achsen und Positionshalten. In der Mischbauweise behält das Marschfahrt-AUV Heckpropeller und Ruderflossen und erhält zusätzliche Quer- oder Tunnelthruster für Schweben und Positionshalten. Damit ändern sich Lenksystem, Schubverteilung und Befestigung am Tragrahmen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P7",
               "Q3: AUV können anhalten und schweben",
-              "Eine Welle aus einem trockenen Gehäuse ins Wasser braucht eine Dichtung"
+              "Eine Welle aus einem trockenen Gehäuse ins Wasser braucht eine Dichtung",
+              "Ruderflossen wirken nur bei Anströmung, Schweben braucht Schub quer zur Fahrtrichtung"
             ],
             "schluss": "Hauptantrieb mit Heckpropeller und modulare Thruster sind die beiden Antriebsanordnungen; beide brauchen Motorregler und Sollwerte aus der Fahrzeugsteuerung."
           },
@@ -243,7 +263,7 @@
       "absaetze": [
         {
           "absatz_id": "P9",
-          "text": "Das Lenksystem ändert Kurs und Tiefe des Marschfahrt-AUV: Ruderflossen am Heck wirken als Seiten- und Höhenruder, eine Rudermaschine verstellt sie nach Sollwerten des Fahrzeugmanagements, der Tragrahmen nimmt die Kräfte auf. Da eine Ruderflosse nur bei Anströmung wirkt, ist das Fahrzeug bei geringer Fahrt kaum steuerbar. Alternativen sind ein schwenkbarer Propeller oder die Schubdifferenz mehrerer Thruster, bei der das Lenksystem in Antriebssystem und Fahrzeugmanagement aufgeht.",
+          "text": "Das Lenksystem ändert Kurs und Tiefe des Marschfahrt-AUV: Ruderflossen am Heck wirken als Seiten- und Höhenruder, eine Rudermaschine verstellt sie nach Sollwerten des Fahrzeugmanagements, der Tragrahmen nimmt die Kräfte auf. Da eine Ruderflosse nur bei Anströmung wirkt, ist das Fahrzeug bei geringer Fahrt kaum steuerbar. Als Varianten ohne Quellenbeleg kommen ein schwenkbarer Propeller oder die Schubdifferenz mehrerer Thruster in Frage; bei Schubdifferenz geht das Lenksystem in Antriebssystem und Fahrzeugmanagement auf.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -254,7 +274,7 @@
             ],
             "schluss": "Ruderflossen mit Rudermaschine bilden das Lenksystem der Marschfahrtbauweise; die Kursführung ist eine Variante, bei Schubdifferenz entfällt ein eigenes Lenksystem."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "herangezogene_artikel_ids": []
         }
       ]
@@ -451,19 +471,19 @@
         },
         {
           "absatz_id": "P20",
-          "text": "Das Centre for Maritime Research and Experimentation der NATO hat den digitalen Standard JANUS für akustische Unterwasserkommunikation entwickelt, der seit dem 24. März 2017 von allen NATO-Bündnispartnern als NATO-Standard anerkannt ist. Er soll Geräte verschiedener Hersteller interoperabel machen und kann militärische und zivile Geräte aus NATO- und Nicht-NATO-Staaten verbinden.",
+          "text": "Das Centre for Maritime Research and Experimentation der NATO hat den digitalen Standard JANUS für akustische Unterwasserkommunikation entwickelt, der seit dem 24. März 2017 von allen NATO-Bündnispartnern als NATO-Standard anerkannt ist. Er soll Geräte verschiedener Hersteller interoperabel machen; falls er weltweit eingeführt wird, kann er darüber hinaus militärische und zivile Geräte aus NATO- und Nicht-NATO-Staaten verbinden.",
           "begruendung": "belegt",
           "belege": [
             {
               "quellen_id": "Q7",
-              "fundstelle": "Absatz vier und Abschnitt JANUS, the standard underwater language"
+              "fundstelle": "Absatz vier (Anerkennung als NATO-Standard durch alle Bündnispartner seit 24. März 2017) und Abschnitt JANUS, the standard underwater language (Interoperabilität der Hersteller; militärische und zivile, NATO- und Nicht-NATO-Geräte nur bei globaler Einführung)"
             }
           ],
           "herangezogene_artikel_ids": []
         },
         {
           "absatz_id": "P21",
-          "text": "Die Fahrzeugsteuerung und Information ist die logische Ebene. Das Fahrzeugmanagement führt den Missionsplan aus, regelt Kurs, Tiefe und Fahrt und zeichnet Betriebsdaten auf. Die Navigation verbindet Inertialnavigationssystem, Doppler-Geschwindigkeitslog, Drucksensor und Satellitennavigationsempfänger, die Kommunikationseinheit umfasst Akustikmodem sowie Satelliten- und Funkmodem. Die Navigationsstützung hat Folgen für den Einsatz: Auftauchen braucht keine Infrastruktur, Bodentransponder müssen ausgelegt werden, Stützung vom Begleitschiff bindet das Schiff an das Fahrzeug.",
+          "text": "Die Fahrzeugsteuerung und Information ist die logische Ebene. Das Fahrzeugmanagement führt den Missionsplan aus, regelt Kurs, Tiefe und Fahrt und zeichnet Betriebsdaten auf. Die Navigation verbindet Inertialnavigationssystem, Doppler-Geschwindigkeitslog, Drucksensor und Satellitennavigationsempfänger, die Kommunikationseinheit umfasst Akustikmodem sowie Satelliten- und Funkmodem. Für die akustische Stützung trägt das Fahrzeug einen Positionierungstransponder, der mit Bodentranspondern oder dem Oberflächen-Transceiver Laufzeiten misst. Die Navigationsstützung hat Folgen für den Einsatz: Auftauchen braucht keine Infrastruktur, Bodentransponder müssen ausgelegt werden, Stützung vom Begleitschiff bindet das Schiff an das Fahrzeug.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -644,7 +664,7 @@
       "absaetze": [
         {
           "absatz_id": "P29",
-          "text": "Elektrische Energie fließt von der Traktionsbatterie über den Stromverteiler zu Motorregler, Rudermaschine, Nutzlast und Leuchten, Ladestrom von der Ladeeinrichtung zur Batterie. Mechanisch gehen Drehmoment von der Traktionsmaschine zum Propeller und Schub-, Ruder-, Auftriebs- und Hubkräfte in den Tragrahmen. Informationen fließen von Missionsplanungsrechner, Navigation, Umfeldsensorik und Batteriemanagementsystem zum Fahrzeugmanagement und als Sollwerte zu Motorregler und Rudermaschine, vom Leckagesensor über die Notfallüberwachung zu Abwurfgewicht und Ortungsbake, vom Akustikmodem zum Oberflächen-Transceiver und nach der Bergung vom Nutzlastdatenspeicher zum Leitstand. Abwärme geht über das Druckgehäuse ins Wasser.",
+          "text": "Elektrische Energie fließt von der Traktionsbatterie über den Stromverteiler zu Motorregler, Rudermaschine, Nutzlast und Leuchten, Ladestrom von der Ladeeinrichtung zur Batterie. Mechanisch gehen Drehmoment von der Traktionsmaschine zum Propeller und Schub-, Ruder-, Auftriebs- und Hubkräfte in den Tragrahmen. Informationen fließen von Missionsplanungsrechner, Navigation, Umfeldsensorik und Batteriemanagementsystem zum Fahrzeugmanagement und als Sollwerte zu Motorregler und Rudermaschine, vom Leckagesensor über die Notfallüberwachung zu Abwurfgewicht und Ortungsbake, vom Akustikmodem und vom Positionierungstransponder zum Oberflächen-Transceiver und nach der Bergung vom Nutzlastdatenspeicher zum Leitstand. Abwärme geht über das Druckgehäuse ins Wasser.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -720,7 +740,8 @@
         "absatz_ids": [
           "P3",
           "P4",
-          "P27"
+          "P27",
+          "P31"
         ],
         "kategorie": "struktur_fahrwerk"
       },
@@ -732,7 +753,8 @@
         "absatz_ids": [
           "P4",
           "P28",
-          "P29"
+          "P29",
+          "P31"
         ]
       },
       {
@@ -752,7 +774,8 @@
         "absatz_ids": [
           "P4",
           "P17",
-          "P28"
+          "P28",
+          "P31"
         ]
       },
       {
@@ -794,7 +817,8 @@
         "eltern_id": "E8",
         "absatz_ids": [
           "P6",
-          "P30"
+          "P30",
+          "P31"
         ]
       },
       {
@@ -963,7 +987,8 @@
         "eltern_id": "E24",
         "absatz_ids": [
           "P11",
-          "P29"
+          "P29",
+          "P31"
         ]
       },
       {
@@ -1246,6 +1271,16 @@
         "eltern_id": "E48",
         "absatz_ids": [
           "P21"
+        ]
+      },
+      {
+        "id": "E67",
+        "name": "Positionierungstransponder",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P21",
+          "P29"
         ]
       },
       {
@@ -2032,6 +2067,18 @@
           "P24"
         ],
         "schnittstelle": "Leuchtensteuerung"
+      },
+      {
+        "id": "S31",
+        "von": "E67",
+        "nach": "E32",
+        "art": "information",
+        "medium": "Akustisches Antwortsignal zur Laufzeitmessung",
+        "absatz_ids": [
+          "P21",
+          "P29"
+        ],
+        "schnittstelle": "Akustische Positionierungsverbindung"
       }
     ],
     "entfallene_kategorien": [
@@ -2129,7 +2176,8 @@
         "bezeichnung": "Antriebsanordnung",
         "alternativen": [
           "Integrierter Hauptantrieb mit Heckpropeller",
-          "Mehrere modulare Thruster"
+          "Mehrere modulare Thruster",
+          "Heckpropeller mit Ruderflossen und zusätzlichen Quer- oder Tunnelthrustern (Mischbauweise)"
         ],
         "auswahlkriterien": [
           "Wirkungsgrad bei Marschfahrt",
@@ -2140,7 +2188,7 @@
         "auswirkungen": [
           {
             "element_id": "E20",
-            "beschreibung": "Lenksystem bleibt beim Hauptantrieb, entfällt bei Thrustern"
+            "beschreibung": "Lenksystem bleibt beim Hauptantrieb und bei der Mischbauweise, entfällt bei reinem Thrusterantrieb"
           },
           {
             "element_id": "E47",
@@ -2297,6 +2345,10 @@
           {
             "element_id": "E12",
             "beschreibung": "Energie für Auftauchen und erneutes Abtauchen"
+          },
+          {
+            "element_id": "E67",
+            "beschreibung": "Positionierungstransponder an Bord bei akustischer Stützung über Bodentransponder oder vom Begleitschiff, entfällt bei reiner Stützung durch Auftauchen"
           }
         ],
         "absatz_ids": [
@@ -2340,12 +2392,48 @@
           "P25",
           "P26"
         ]
+      },
+      {
+        "id": "V9",
+        "element_id": "E2",
+        "bezeichnung": "Druckaufnahme",
+        "alternativen": [
+          "Druckgehäuse für Elektronik und Batterie",
+          "Druckkompensierte, ölgefüllte Komponenten mit Auftriebsmaterial"
+        ],
+        "auswahlkriterien": [
+          "Einsatztiefe",
+          "Masse und Auftriebsbedarf",
+          "Zugänglichkeit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Großes Druckgehäuse oder nur druckausgleichende Behälter"
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Mehr Auftriebsmaterial bei druckkompensierter Bauweise"
+          },
+          {
+            "element_id": "E24",
+            "beschreibung": "Batterie im Druckgehäuse oder druckfeste, ölgefüllte Batterie"
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Kabeldurchführungen durch die Gehäusewand oder druckausgeglichene Leitungsübergänge"
+          }
+        ],
+        "absatz_ids": [
+          "P4",
+          "P31"
+        ]
       }
     ],
     "klaerungsfragen": [
       {
         "id": "K1",
-        "frage": "Soll das AUV vorwiegend lange Vermessungsfahrten mit gleichbleibender Fahrt oder Inspektionen mit Schweben und Positionshalten ausführen?",
+        "frage": "Soll das AUV vorwiegend lange Vermessungsfahrten mit gleichbleibender Fahrt, Vermessungen mit gelegentlichem Schweben oder Inspektionen mit Schweben und Positionshalten ausführen?",
         "element_ids": [
           "E2",
           "E12"
@@ -2364,7 +2452,10 @@
           "E2"
         ],
         "anlass": "anforderung",
-        "relevanz": "Die Tiefe bestimmt Werkstoff, Wanddicke und Durchführungen und damit Masse und Auftriebsbedarf."
+        "relevanz": "Die Tiefe bestimmt Werkstoff, Wanddicke und Durchführungen und damit Masse und Auftriebsbedarf.",
+        "variante_ids": [
+          "V9"
+        ]
       },
       {
         "id": "K3",
@@ -2496,6 +2587,19 @@
         "variante_ids": [
           "V8"
         ]
+      },
+      {
+        "id": "K15",
+        "frage": "Welche Einsatzdauer oder Strecke je Tauchgang und welche Marschfahrt muss das Fahrzeug einschließlich Reserve für Auftauchen und Bergung erreichen?",
+        "element_ids": [
+          "E23",
+          "E12"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort bestimmt Energieinhalt der Traktionsbatterie, Rumpflänge und Auftriebsbedarf.",
+        "variante_ids": [
+          "V5"
+        ]
       }
     ],
     "anforderungsthemen": [
@@ -2612,9 +2716,9 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "JANUS, digitaler Standard für akustische Unterwasserkommunikation; als NATO-Standard von allen NATO-Bündnispartnern anerkannt, nutzbar für militärische und zivile Geräte aus NATO- und Nicht-NATO-Staaten",
+            "bezeichnung": "JANUS, digitaler Standard für akustische Unterwasserkommunikation; seit 24. März 2017 von allen NATO-Bündnispartnern als NATO-Standard anerkannt; für zivile Geräte und Nicht-NATO-Staaten freiwillig nutzbar, keine Zulassungsvorschrift",
             "quellen_id": "Q7",
-            "fundstelle": "Absatz vier und Abschnitt JANUS, the standard underwater language"
+            "fundstelle": "Absatz vier (Anerkennung als NATO-Standard durch alle Bündnispartner seit 24. März 2017) und Abschnitt JANUS, the standard underwater language (Interoperabilität der Hersteller; militärische und zivile, NATO- und Nicht-NATO-Geräte nur bei globaler Einführung)"
           }
         ]
       },
@@ -2652,6 +2756,20 @@
           "Hubmasse",
           "Ortungsreichweite der Ortungsbake"
         ]
+      },
+      {
+        "id": "R13",
+        "element_ids": [
+          "E24",
+          "E3"
+        ],
+        "thema": "Batteriesicherheit",
+        "kenngroessen": [
+          "Zellchemie",
+          "Schutz gegen thermisches Durchgehen",
+          "Gasentlastung des Druckgehäuses",
+          "Transportklassifizierung"
+        ]
       }
     ]
   },
@@ -2661,10 +2779,11 @@
     "Glossarvorschlag: Messdaten erfassen (Messung und Bildaufnahme der Nutzlast, abgegrenzt von Fahrzeugumfeld erfassen; in der Gruppe bereits in A-0077 und A-0083 verwendet, noch nicht in den Glossarvorgaben).",
     "Glossarvorschlag: Geltungsbereich des Hauptsystemnamens Leitstand ausdrücklich auf autonome, vom Bediener nur überwachte Fahrzeuge ausdehnen; verwendet ist Leitstand, die Vorgabe nennt ferngesteuerte und bodengeführte Fahrzeuge.",
     "Recherche: Klassifikationsregeln für unbemannte Unterwasserfahrzeuge (Suchbegriffe „DNV rules unmanned underwater vehicles“, „Lloyd's Register Unmanned Marine Systems Code“) für Regelwerke zu Druckgehäuse, Notfallsystemen und Aussetzen und Bergen (R1, R10, R12).",
-    "Recherche: Gefahrgutvorschriften für Transport und Versand von Lithiumbatterien (Suchbegriff „UN Model Regulations lithium batteries sea transport“) als Regelwerk für R5 und Auswahlkriterium in V5.",
+    "Recherche: Gefahrgutvorschriften für Transport und Versand von Lithiumbatterien (Suchbegriff „UN Model Regulations lithium batteries sea transport“) als Regelwerk für R5 und R13 und Auswahlkriterium in V5.",
     "Recherche: Quelle für Ruderflossen, Rudermaschine und Schwenkpropeller bei Marschfahrt-AUV (Suchbegriffe „AUV control fins actuator“, „AUV vectored thruster“) zur Absicherung von P9.",
     "Recherche: Quelle für Abwurfgewicht, Ortungsbake und Notfallüberwachung (Suchbegriffe „AUV drop weight emergency ascent“, „AUV acoustic pinger recovery“) zur Absicherung von P6, P23 und P26.",
     "Recherche: Quelle zu Unterwasser-Andockstationen für AUV (Suchbegriff „AUV docking station charging“) für die Variante V8.",
+    "Recherche: Quelle zur druckkompensierten Bauweise mit ölgefüllten Komponenten und Auftriebsmaterial (Suchbegriff „AUV pressure tolerant battery oil compensated“) zur Absicherung von P31 und V9.",
     "Nicht abrufbar in diesem Lauf: GEOMAR-Seite zum AUV Abyss (https://www.geomar.de/tlz/auv-autonome-unterwasserfahrzeuge/autonome-unterwasserfahrzeuge/auv-abyss, Seite nicht vorhanden) und MBARI-Seite zum Dorado-Kartierungs-AUV (https://www.mbari.org/technology/dorado-class-mapping-auv/, Seite nicht vorhanden)."
   ]
 }

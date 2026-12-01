@@ -134,8 +134,29 @@
           "aussagetyp": "loesung"
         },
         {
+          "absatz_id": "P40",
+          "text": "Militärische U-Boote werden so leise wie möglich gebaut, unter anderem durch akustische Entkopplung der Kolbenmaschinen, Dämmung der Außenhülle mit Elastomer und Maschinen auf einer gummigelagerten Plattform; die Außenhülle moderner militärischer U-Boote ist mit schallabsorbierendem Gummi belegt. Einige Klassen haben eine Hülle aus nicht magnetisierbarem Stahl, die Klasse 212A eine äußerst geringe Magnet- und Schallsignatur.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Militärische U-Boote, Einleitungsabsätze; Abschnitt Ortungsschutz, Passiver Ortungsschutz"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Technology, Hull: Overview"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Leise Jäger in der Tiefe, erster Absatz"
+            }
+          ],
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        },
+        {
           "absatz_id": "P5",
-          "text": "Die Fahrzeugstruktur gliedert sich damit in den Druckkörper mit Druckkörperschale, Schotten, Ein- und Ausstiegsluken und Druckkörperdurchführungen sowie die Außenstruktur aus Verkleidung und Turmaufbau. Jede Luke und Durchführung unterbricht die tragende Schale und ist eine Schwachstelle der Druckgrenze; der Propellerschub wird über das Drucklager in den Druckkörper geleitet. Die Hüllenbauweise bestimmt, wo die Tauchzellen liegen und wie viel Bauraum außerhalb des Druckkörpers bleibt.",
+          "text": "Die Fahrzeugstruktur gliedert sich damit in den Druckkörper mit Druckkörperschale, Schotten, Ein- und Ausstiegsluken und Druckkörperdurchführungen sowie die Außenstruktur aus Verkleidung und Turmaufbau. Hinzu kommt die Signaturminderung aus schalldämmender Außenbeschichtung und elastischer Lagerung der Maschinen, die Körperschall von Antrieb und Energieversorgung vom Rumpf fernhält. Jede Luke und Durchführung unterbricht die tragende Schale und ist eine Schwachstelle der Druckgrenze; der Propellerschub wird über das Drucklager in den Druckkörper geleitet. Die Hüllenbauweise bestimmt, wo die Tauchzellen liegen und wie viel Bauraum außerhalb des Druckkörpers bleibt.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herangezogene_artikel_ids": [],
@@ -143,10 +164,11 @@
             "praemissen": [
               "P3",
               "P4",
+              "P40",
               "Physik: Der hydrostatische Druck wirkt allseitig und wächst mit der Tauchtiefe.",
               "Q4: Section 11, B.1.6 und B.1.7 (Drucklager, Wellendurchführung)"
             ],
-            "schluss": "Druckgrenze und Außenstruktur sind getrennte Subsysteme; die Hüllenbauweise verschiebt Tauchzellen und Bauraum."
+            "schluss": "Druckgrenze, Außenstruktur und Signaturminderung sind getrennte Subsysteme; die Hüllenbauweise verschiebt Tauchzellen und Bauraum."
           },
           "sicherheit": "mittel",
           "aussagetyp": "variante"
@@ -232,7 +254,7 @@
         },
         {
           "absatz_id": "P11",
-          "text": "Das Antriebssystem gliedert sich in den Fahrantrieb aus Traktionsmaschine, Antriebswelle und Propeller und die Verbrennungskraftanlage aus Verbrennungsmotor, Abgasanlage und Schnorchelmast. Fahrstrom speist die Traktionsmaschine, die über die Antriebswelle den Propeller dreht. Der Verbrennungsmotor treibt dieselelektrisch nur den Generator; bei mechanischer Kopplung liegen Motor, Elektromaschine und Welle über Kupplungen in einer Linie, was Anordnung und Schallentkopplung im Druckkörper ändert.",
+          "text": "Das Antriebssystem gliedert sich in den Fahrantrieb aus Fahrmotorsteuerung, Traktionsmaschine, Antriebswelle und Propeller und die Verbrennungskraftanlage aus Verbrennungsmotor, Abgasanlage und Schnorchelmast. Fahrstrom speist über die Fahrmotorsteuerung, die Drehzahl und Drehrichtung stellt und auch Handsteuerung erlauben muss, die Traktionsmaschine, die über die Antriebswelle den Propeller dreht. Der Verbrennungsmotor treibt dieselelektrisch nur den Generator. Die mechanische Kopplung von Motor, Elektromaschine und Welle über Kupplungen in einer Linie nutzten frühe U-Boote bis zum Zweiten Weltkrieg; heute ist sie nicht mehr üblich.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herangezogene_artikel_ids": [],
@@ -240,11 +262,12 @@
             "praemissen": [
               "P9",
               "Q4: Section 11, B.1.4 und B.1.7 (Schnorchelmast, Abgasabsperrung, Wellendurchführung)",
-              "Q2: Abschnitt Technology, Propulsion (Anordnung mit zwei Kupplungen auf einer Welle)"
+              "Q4: Section 11, B.1.8 (Einrichtungen zur Steuerung von Drehzahl und Drehrichtung, Handsteuerung)",
+              "Q2: Abschnitt Technology, Propulsion (anfängliche Anordnung mit zwei Kupplungen auf einer Welle) und Diesel–electric transmission (nach dem Zweiten Weltkrieg vorherrschend)"
             ],
-            "schluss": "Fahrantrieb und Verbrennungskraftanlage sind über die Stromerzeugung entkoppelt oder über Kupplungen mechanisch verbunden."
+            "schluss": "Fahrantrieb mit Fahrmotorsteuerung und Verbrennungskraftanlage sind über die Stromerzeugung entkoppelt; die mechanische Kopplung ist eine historische Bauweise."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "aussagetyp": "variante"
         }
       ]
@@ -256,7 +279,7 @@
       "absaetze": [
         {
           "absatz_id": "P12",
-          "text": "Die U-Boote der Klasse 212A der Deutschen Marine kombinieren Dieselgenerator, Brennstoffzelle, Fahrbatterie und Elektromotor zu einem weitgehend außenluftunabhängigen Antrieb; reiner Sauerstoff und Wasserstoff werden in großen Behältern mitgeführt, einziges Abfallprodukt ist Wasser, die Tauchzeiten sind viel länger als bei rein dieselelektrischen Booten. Außenluftunabhängige Anlagen ergänzen meist den Dieselantrieb und erzeugen Strom für Fahrmotor oder Batterieladung.",
+          "text": "Die U-Boote der Klasse 212A der Deutschen Marine kombinieren Dieselgenerator, Brennstoffzelle, Fahrbatterie und Elektromotor zu einem weitgehend außenluftunabhängigen Antrieb; reiner Sauerstoff und Wasserstoff werden in großen Behältern mitgeführt, einziges Abfallprodukt ist Wasser, die Tauchzeiten sind viel länger als bei rein dieselelektrischen Booten. Außenluftunabhängige Anlagen ergänzen meist den Dieselantrieb und erzeugen Strom für Fahrmotor oder Batterieladung. Die spanische S-80-Klasse nutzt ebenfalls Brennstoffzellen, führt den Brennstoff aber als Ethanol mit und wandelt ihn vor der Nutzung in Wasserstoff um.",
           "begruendung": "belegt",
           "belege": [
             {
@@ -266,6 +289,10 @@
             {
               "quellen_id": "Q5",
               "fundstelle": "Einleitung, dritter Absatz"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Technology, Propulsion, Air-independent propulsion"
             }
           ],
           "herangezogene_artikel_ids": [],
@@ -286,7 +313,7 @@
         },
         {
           "absatz_id": "P14",
-          "text": "Das Energieversorgungssystem umfasst damit die dieselelektrische Stromerzeugung aus Generator und Kraftstoffanlage, die außenluftunabhängige Energieanlage aus Brennstoffzellensystem, Wasserstoffspeicher und Sauerstoffspeicher sowie die Batterieanlage aus Traktionsbatterie und Ladeeinrichtung. Die Traktionsbatterie puffert die Energie für Tauchfahrt und Bordverbraucher. Die Antriebsart entscheidet über Gasspeicher, Bauraum im Druckkörper, Abwärme und Tauchdauer.",
+          "text": "Das Energieversorgungssystem umfasst damit die dieselelektrische Stromerzeugung aus Generator und Kraftstoffanlage, die außenluftunabhängige Energieanlage aus Brennstoffzellensystem, Wasserstoffspeicher und Sauerstoffspeicher sowie die Batterieanlage aus Traktionsbatterie und Ladeeinrichtung. Die Traktionsbatterie puffert die Energie für Tauchfahrt und Bordverbraucher. Wird der Wasserstoff an Bord aus Ethanol reformiert statt in Speicherbehältern mitgeführt, ersetzen Reformer und Ethanoltank den Wasserstoffspeicher, und Reformerabwärme sowie ein außenbords abzugebendes Reaktionsprodukt kommen hinzu. Die Antriebsart entscheidet über Gasspeicher, Bauraum im Druckkörper, Abwärme und Tauchdauer.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herangezogene_artikel_ids": [],
@@ -294,13 +321,50 @@
             "praemissen": [
               "P9",
               "P12",
+              "Q2: Abschnitt Technology, Propulsion, Air-independent propulsion (Brennstoff als Ethanol, vor der Nutzung in Wasserstoff umgewandelt)",
               "P13",
               "Funktionsprinzip: Ein elektrischer Antrieb braucht Energiespeicher, Wandler und Wärmeabfuhr."
             ],
-            "schluss": "Drei Subsysteme speisen die Traktionsbatterie oder die Stromverteilung; die Brennstoffzellenanlage ist eine strukturändernde Variante."
+            "schluss": "Drei Subsysteme speisen die Traktionsbatterie oder die Stromverteilung; die Brennstoffzellenanlage und ihre Wasserstoffbereitstellung sind strukturändernde Varianten."
           },
           "sicherheit": "mittel",
           "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P41",
+          "text": "Die Klassifikationsregeln lassen Blei-Säure-Batterien mit verdünnter Schwefelsäure und Stahlakkumulatoren mit Nickel-Cadmium-Zellen zu, andere Batterietypen bei nachgewiesener Eignung für U-Boote; Batterieräume sind so zu lüften, dass sich keine zündfähigen Gasgemische ansammeln. Das elfte Boot der japanischen Sōryū-Klasse ist das erste mit Lithium-Ionen-Batterien ohne Stirlingmotor.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Section 12, C.4.1.3 und C.4.2.2"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt Types, Stirling cycle engines, dritter Absatz"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P42",
+          "text": "Die Zellchemie der Traktionsbatterie ist damit eine eigene Architekturentscheidung: Sie bestimmt Tauchdauer und Ladezeit beim Schnorcheln. Bei Blei-Säure-Batterien gehören Batterieraumlüftung, Wasserstoffüberwachung sowie Säureumwälzung und Kühlung zur Batterieanlage, Lithium-Ionen-Batterien verlangen stattdessen Zelltemperierung, Zellüberwachung und ein eigenes Löschkonzept. Masse und Masseverteilung ändern sich mit, das Auftriebs- und Trimmsystem gleicht sie aus.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P41",
+              "P22",
+              "P13",
+              "Q4: Section 4, B.1.3 (Lüftung, Säuremessung und Kühlung der Batterieräume)",
+              "Funktionsprinzip: Die Traktionsbatterie ist die einzige Energiequelle der Tauchfahrt ohne außenluftunabhängige Anlage."
+            ],
+            "schluss": "Die Zellchemie ändert Batterieanlage, Thermomanagement, Brandschutz, Atmosphärenüberwachung und Trimm und ist eine strukturändernde Variante."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
         }
       ]
     },
@@ -455,7 +519,7 @@
             ],
             "schluss": "Stromverteiler, Leitungssatz und Bussystem verbinden Erzeuger und Verbraucher redundant."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "aussagetyp": "funktion"
         }
       ]
@@ -625,7 +689,7 @@
       "absaetze": [
         {
           "absatz_id": "P33",
-          "text": "Im geschlossenen Boot verbraucht die Besatzung Sauerstoff und atmet Kohlendioxid aus; Sauerstoff muss ergänzt, Kohlendioxid entfernt werden. Moderne Anlagen reinigen die Luft fortlaufend mit einem Wäscher auf Basis von Monoethanolamin. Sauerstoff wird in Gasflaschen mitgeführt oder auf vielen modernen militärischen U-Booten durch Elektrolyse erzeugt; Frischwasser liefert ein Verdampfer oder eine Umkehrosmoseanlage.",
+          "text": "Im geschlossenen Boot verbraucht die Besatzung Sauerstoff und atmet Kohlendioxid aus; Sauerstoff muss ergänzt, Kohlendioxid entfernt werden. Moderne Anlagen reinigen die Luft fortlaufend mit einem Wäscher auf Basis von Monoethanolamin. Heute ist ein Sauerstoffvorrat in Gasflaschen üblich; durch Elektrolyse an Bord erzeugen ihn Atom-U-Boote mit Energie aus dem Antrieb; Frischwasser liefert ein Verdampfer oder eine Umkehrosmoseanlage.",
           "begruendung": "belegt",
           "belege": [
             {
@@ -638,11 +702,11 @@
             }
           ],
           "herangezogene_artikel_ids": [],
-          "aussagetyp": "variante"
+          "aussagetyp": "loesung"
         },
         {
           "absatz_id": "P35",
-          "text": "Die Neben- und Versorgungssysteme gliedern sich damit in die Druckluftanlage aus Kompressor für Druckluft und Druckluftflaschen, das Lebenserhaltungssystem aus Sauerstoffanlage, Kohlendioxidabsorber und Atmosphärenüberwachung, die Hydraulikanlage für Ruder und Masten und den Frischwassererzeuger. Die Druckluftanlage speist das Anblasen der Tauch- und Regelzellen. Elektrolyse statt Flaschen tauscht Speicherbedarf gegen Strom- und Frischwasserbedarf.",
+          "text": "Die Neben- und Versorgungssysteme gliedern sich damit in die Druckluftanlage aus Kompressor für Druckluft und Druckluftflaschen, das Lebenserhaltungssystem aus Sauerstoffanlage, Kohlendioxidabsorber und Atmosphärenüberwachung, die Pumpen- und Seewasseranlage mit Trimm- und Regelpumpe und Lenzpumpe, die Hydraulikanlage für Ruder und Masten, den Frischwassererzeuger und die Anker- und Festmacheinrichtung. Die Druckluftanlage speist das Anblasen der Tauch- und Regelzellen. Die Trimm- und Regelpumpe fördert Seewasser in und aus den Regelzellen und verlagert Wasser zwischen den Trimmzellen, die Lenzpumpe hält den Druckkörper frei von Leck- und Kondenswasser; jede Seewasserleitung durch den Druckkörper braucht Absperrungen. An der Oberfläche halten Anker und Festmacher das Boot.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herangezogene_artikel_ids": [],
@@ -651,12 +715,15 @@
               "P33",
               "P6",
               "P7",
-              "Q4: Section 14, C.1.1 (Belüftung über Luft- oder Schnorchelmast)"
+              "Q4: Section 14, C.1.1 (Belüftung über Luft- oder Schnorchelmast)",
+              "Q4: Section 7, B.3 und B.4.2 (Lenzen der Regelzellen, Umlagern des Trimmwassers durch Pumpen oder Druckluft)",
+              "Q4: Section 9, B.1.2 und B.2 (Absperrungen an Druckkörperdurchführungen, Lenzanlage)",
+              "Q4: Section 3, E.1 und E.2 (Anker mit Hiev- und Fiereinrichtung, Poller und Festmacheinrichtungen)"
             ],
-            "schluss": "Druckluft, Lebenserhaltung, Hydraulik und Frischwasser sind die Versorgungspfade; die Sauerstoffquelle ist eine Variante."
+            "schluss": "Druckluft, Lebenserhaltung, Pumpen und Seewasser, Hydraulik, Frischwasser und Festmachen sind die Versorgungspfade."
           },
           "sicherheit": "mittel",
-          "aussagetyp": "variante"
+          "aussagetyp": "funktion"
         }
       ]
     },
@@ -714,7 +781,7 @@
       "absaetze": [
         {
           "absatz_id": "P38",
-          "text": "Kraftstoffanlage und Schnorchelmast versorgen den Verbrennungsmotor, der Abgas an die Abgasanlage und Wellenleistung an den Generator gibt. Generator, Brennstoffzellensystem und Ladeeinrichtung speisen Traktionsbatterie und Stromverteiler, Wasserstoffspeicher und Sauerstoffspeicher das Brennstoffzellensystem. Fahrstrom geht an die Traktionsmaschine, Drehmoment über die Antriebswelle zum Propeller, dessen Schub sich am Druckkörper abstützt. Druckluftflaschen und Rettungssystem blasen Tauchzellen und Regelzellen an, die Hydraulikanlage stellt die Rudermaschine. Bedienelemente, Navigation, Umfeldsensorik, Kommunikationsanlage und Bussystem speisen das Fahrzeugmanagement, das Rudermaschine und Anzeigen ansteuert. Lebenserhaltung, Frischwassererzeuger, Klimaanlage und Brandschutz versorgen den Besatzungsraum; Traktionsmaschine und Traktionsbatterie geben Wärme an Kühlkreislauf und Batterietemperierung.",
+          "text": "Kraftstoffanlage und Schnorchelmast versorgen den Verbrennungsmotor, der Abgas an die Abgasanlage und Wellenleistung an den Generator gibt. Generator, Brennstoffzellensystem und Ladeeinrichtung speisen Traktionsbatterie und Stromverteiler, Wasserstoffspeicher und Sauerstoffspeicher das Brennstoffzellensystem. Fahrstrom geht über die Fahrmotorsteuerung, die ihre Fahrstufe vom Fahrzeugmanagement erhält, an die Traktionsmaschine, Drehmoment über die Antriebswelle zum Propeller, dessen Schub sich am Druckkörper abstützt. Druckluftflaschen und Rettungssystem blasen Tauchzellen und Regelzellen an, die Trimm- und Regelpumpe fördert Seewasser zu Regel- und Trimmzellen, die Hydraulikanlage stellt die Rudermaschine. Bedienelemente, Navigation, Umfeldsensorik, Kommunikationsanlage und Bussystem speisen das Fahrzeugmanagement, das Rudermaschine und Anzeigen ansteuert. Lebenserhaltung, Frischwassererzeuger, Klimaanlage und Brandschutz versorgen den Besatzungsraum; Traktionsmaschine und Traktionsbatterie geben Wärme an Kühlkreislauf und Batterietemperierung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herangezogene_artikel_ids": [],
@@ -741,7 +808,7 @@
       "absaetze": [
         {
           "absatz_id": "P39",
-          "text": "Funktional ordnen sich zu: Fahrzeuglasten tragen der Fahrzeugstruktur; Auftrieb bereitstellen Tauchzellen, Regelzellen und Druckkörper; Fahrzeug stabilisieren Trimmzellen und Tiefenruder; Energie speichern Traktionsbatterie, Kraftstoffanlage, Wasserstoffspeicher und Sauerstoffspeicher; Elektrische Energie erzeugen Generator und Brennstoffzellensystem; Traktionsbatterie laden Generator und Ladeeinrichtung; Landstrom einspeisen der Ladeeinrichtung; Treibstoff fördern der Kraftstoffanlage; Antriebsleistung erzeugen Traktionsmaschine und Verbrennungsmotor; Drehmoment übertragen der Antriebswelle; Fahrzeug fortbewegen dem Propeller; Fahrzeug lenken Seitenruder, Tiefenruder und Rudermaschine; Elektrische Energie verteilen Stromverteiler und Leitungssatz; Daten übertragen Bussystem und Kommunikationsanlage; Fahrereingaben erfassen den Bedienelementen; Fahrerinformationen anzeigen den Anzeigeelementen; Fahrersicht sicherstellen dem Sehrohr; Lichtsignale abgeben den Leuchten; Fahrzeugzustand überwachen Fahrzeugmanagement und Atmosphärenüberwachung; Fahrzeugposition bestimmen der Navigation; Fahrzeugumfeld erfassen der Umfeldsensorik; Insassen schützen Druckkörper, Rettungssystem und Brandschutzanlage; Ziele bekämpfen der Waffenanlage und Missionsausrüstung; Druckluft bereitstellen der Druckluftanlage; Hydraulische Leistung bereitstellen der Hydraulikanlage; Atemluft aufbereiten dem Lebenserhaltungssystem; Frischwasser bereitstellen dem Frischwassererzeuger; Betriebstemperatur regeln Kühlkreislauf und Batterietemperierung; Innenraum klimatisieren der Heiz- und Klimaanlage.",
+          "text": "Funktional ordnen sich zu: Fahrzeuglasten tragen der Fahrzeugstruktur; Auftrieb bereitstellen Tauchzellen, Regelzellen und Druckkörper; Fahrzeug stabilisieren Trimmzellen, Trimm- und Regelpumpe und Tiefenruder; Energie speichern Traktionsbatterie, Kraftstoffanlage, Wasserstoffspeicher und Sauerstoffspeicher; Elektrische Energie erzeugen Generator und Brennstoffzellensystem; Traktionsbatterie laden Generator und Ladeeinrichtung; Landstrom einspeisen der Ladeeinrichtung; Treibstoff fördern der Kraftstoffanlage; Antriebsleistung erzeugen Traktionsmaschine und Verbrennungsmotor; Drehmoment übertragen der Antriebswelle; Fahrzeug fortbewegen dem Propeller; Fahrzeug lenken Seitenruder, Tiefenruder und Rudermaschine; Elektrische Energie verteilen Stromverteiler und Leitungssatz; Daten übertragen Bussystem und Kommunikationsanlage; Fahrereingaben erfassen den Bedienelementen; Fahrerinformationen anzeigen den Anzeigeelementen; Fahrersicht sicherstellen dem Sehrohr; Lichtsignale abgeben den Leuchten; Fahrzeugzustand überwachen Fahrzeugmanagement und Atmosphärenüberwachung; Fahrzeugposition bestimmen der Navigation; Fahrzeugumfeld erfassen der Umfeldsensorik; Insassen schützen Druckkörper, Rettungssystem und Brandschutzanlage; Ziele bekämpfen der Waffenanlage und Missionsausrüstung; Druckluft bereitstellen der Druckluftanlage; Hydraulische Leistung bereitstellen der Hydraulikanlage; Atemluft aufbereiten dem Lebenserhaltungssystem; Frischwasser bereitstellen dem Frischwassererzeuger; Betriebstemperatur regeln Kühlkreislauf und Batterietemperierung; Innenraum klimatisieren der Heiz- und Klimaanlage; Fahrzeug festhalten der Anker- und Festmacheinrichtung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herangezogene_artikel_ids": [],
@@ -789,7 +856,8 @@
         "absatz_ids": [
           "P3",
           "P5",
-          "P36"
+          "P36",
+          "P40"
         ],
         "kategorie": "struktur_fahrwerk"
       },
@@ -873,6 +941,36 @@
         ]
       },
       {
+        "id": "E76",
+        "name": "Signaturminderung",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P5",
+          "P40"
+        ]
+      },
+      {
+        "id": "E77",
+        "name": "schalldämmende Außenbeschichtung",
+        "typ": "komponente",
+        "eltern_id": "E76",
+        "absatz_ids": [
+          "P5",
+          "P40"
+        ]
+      },
+      {
+        "id": "E78",
+        "name": "elastische Lagerung der Maschinen",
+        "typ": "komponente",
+        "eltern_id": "E76",
+        "absatz_ids": [
+          "P5",
+          "P40"
+        ]
+      },
+      {
         "id": "E11",
         "name": "Auftriebs- und Trimmsystem",
         "typ": "hauptsystem",
@@ -932,6 +1030,16 @@
         "absatz_ids": [
           "P11",
           "P37"
+        ]
+      },
+      {
+        "id": "E79",
+        "name": "Fahrmotorsteuerung",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P11",
+          "P38"
         ]
       },
       {
@@ -1083,7 +1191,9 @@
         "typ": "subsystem",
         "eltern_id": "E24",
         "absatz_ids": [
-          "P14"
+          "P14",
+          "P41",
+          "P42"
         ]
       },
       {
@@ -1092,7 +1202,9 @@
         "typ": "komponente",
         "eltern_id": "E32",
         "absatz_ids": [
-          "P14"
+          "P14",
+          "P41",
+          "P42"
         ]
       },
       {
@@ -1102,6 +1214,15 @@
         "eltern_id": "E32",
         "absatz_ids": [
           "P14"
+        ]
+      },
+      {
+        "id": "E80",
+        "name": "Batterieraumlüftung",
+        "typ": "komponente",
+        "eltern_id": "E32",
+        "absatz_ids": [
+          "P42"
         ]
       },
       {
@@ -1499,6 +1620,44 @@
         "absatz_ids": [
           "P35"
         ]
+      },
+      {
+        "id": "E81",
+        "name": "Pumpen- und Seewasseranlage",
+        "typ": "subsystem",
+        "eltern_id": "E66",
+        "absatz_ids": [
+          "P35"
+        ]
+      },
+      {
+        "id": "E82",
+        "name": "Trimm- und Regelpumpe",
+        "typ": "komponente",
+        "eltern_id": "E81",
+        "absatz_ids": [
+          "P35",
+          "P38"
+        ]
+      },
+      {
+        "id": "E83",
+        "name": "Lenzpumpe",
+        "typ": "komponente",
+        "eltern_id": "E81",
+        "absatz_ids": [
+          "P35"
+        ]
+      },
+      {
+        "id": "E84",
+        "name": "Anker- und Festmacheinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E66",
+        "absatz_ids": [
+          "P35",
+          "P39"
+        ]
       }
     ],
     "funktionen": [
@@ -1533,12 +1692,14 @@
         "name": "Fahrzeug stabilisieren",
         "ausgefuehrt_von": [
           "E14",
-          "E37"
+          "E37",
+          "E82"
         ],
         "absatz_ids": [
           "P6",
           "P15",
-          "P39"
+          "P39",
+          "P35"
         ]
       },
       {
@@ -1856,6 +2017,17 @@
           "P32",
           "P39"
         ]
+      },
+      {
+        "id": "F30",
+        "name": "Fahrzeug festhalten",
+        "ausgefuehrt_von": [
+          "E84"
+        ],
+        "absatz_ids": [
+          "P35",
+          "P39"
+        ]
       }
     ],
     "fluesse": [
@@ -1975,7 +2147,7 @@
       {
         "id": "S11",
         "von": "E48",
-        "nach": "E17",
+        "nach": "E79",
         "art": "elektrisch",
         "medium": "Fahrstrom",
         "absatz_ids": [
@@ -1983,7 +2155,7 @@
           "P23",
           "P38"
         ],
-        "schnittstelle": "Fahrstromanschluss Traktionsmaschine"
+        "schnittstelle": "Fahrstromanschluss Fahrmotorsteuerung"
       },
       {
         "id": "S12",
@@ -2311,6 +2483,54 @@
           "P35"
         ],
         "schnittstelle": "Atmosphärenalarm"
+      },
+      {
+        "id": "S40",
+        "von": "E79",
+        "nach": "E17",
+        "art": "elektrisch",
+        "medium": "geregelter Fahrstrom",
+        "absatz_ids": [
+          "P11",
+          "P38"
+        ],
+        "schnittstelle": "Fahrstromanschluss Traktionsmaschine"
+      },
+      {
+        "id": "S41",
+        "von": "E52",
+        "nach": "E79",
+        "art": "information",
+        "medium": "Fahrstufe",
+        "absatz_ids": [
+          "P11",
+          "P38"
+        ],
+        "schnittstelle": "Fahrstufenvorgabe"
+      },
+      {
+        "id": "S42",
+        "von": "E82",
+        "nach": "E13",
+        "art": "stoff",
+        "medium": "Seewasser",
+        "absatz_ids": [
+          "P35",
+          "P38"
+        ],
+        "schnittstelle": "Regelzellenanschluss"
+      },
+      {
+        "id": "S43",
+        "von": "E82",
+        "nach": "E14",
+        "art": "stoff",
+        "medium": "Seewasser",
+        "absatz_ids": [
+          "P35",
+          "P38"
+        ],
+        "schnittstelle": "Trimmleitung"
       }
     ],
     "entfallene_kategorien": [
@@ -2368,15 +2588,16 @@
         "element_id": "E20",
         "bezeichnung": "Kopplung von Verbrennungsmotor und Propellerwelle",
         "alternativen": [
-          "dieselelektrische Übertragung über eigenen Generator",
-          "mechanische Kopplung von Verbrennungsmotor, Elektromaschine und Welle über Kupplungen"
+          "dieselelektrische Übertragung über eigenen Generator (heute vorherrschend)",
+          "mechanische Kopplung von Verbrennungsmotor, Elektromaschine und Welle über Kupplungen (frühe U-Boote bis zum Zweiten Weltkrieg, heute nicht mehr üblich)"
         ],
         "auswahlkriterien": [
           "Schallabstrahlung",
           "Wirkungsgrad",
           "Tauchbereitschaft",
           "Bauraum und Anordnung im Druckkörper",
-          "Wartungsaufwand"
+          "Wartungsaufwand",
+          "Zahl und Anordnung der Dieselgeneratoren unabhängig vom Fahrantrieb"
         ],
         "auswirkungen": [
           {
@@ -2505,41 +2726,107 @@
         ]
       },
       {
-        "id": "V6",
-        "element_id": "E70",
-        "bezeichnung": "Sauerstoffquelle",
+        "id": "V7",
+        "element_id": "E32",
+        "bezeichnung": "Zellchemie der Traktionsbatterie",
         "alternativen": [
-          "Sauerstoff aus Gasflaschen",
-          "Sauerstoff aus Elektrolyse"
+          "Blei-Säure-Batterie",
+          "Nickel-Cadmium-Batterie",
+          "Lithium-Ionen-Batterie oder andere Zellchemie mit nachgewiesener Eignung"
         ],
         "auswahlkriterien": [
-          "Tauchdauer",
-          "elektrischer Energiebedarf",
-          "Frischwasserbedarf",
-          "Bauraum",
-          "Brand- und Explosionsschutz"
+          "Energiedichte und Tauchdauer",
+          "Ladezeit und Schnorchelanteil",
+          "Brand- und Gasgefahr",
+          "Lebensdauer und Zyklenzahl",
+          "Masse und Trimm",
+          "Kosten"
         ],
         "auswirkungen": [
           {
-            "element_id": "E75",
-            "beschreibung": "Elektrolyse erhöht den Frischwasserbedarf."
+            "element_id": "E64",
+            "beschreibung": "Säureumwälzung und Kühlung bei Blei-Säure, Zelltemperierung bei Lithium-Ionen."
+          },
+          {
+            "element_id": "E58",
+            "beschreibung": "Das Löschkonzept der Batterieräume ändert sich."
+          },
+          {
+            "element_id": "E73",
+            "beschreibung": "Wasserstoffüberwachung ist bei Blei-Säure-Batterien nötig."
+          },
+          {
+            "element_id": "E80",
+            "beschreibung": "Die Batterieraumlüftung muss Ladegase abführen oder entfällt weitgehend."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Masse und Masseverteilung der Batterie ändern die auszugleichende Auftriebsbilanz."
           },
           {
             "element_id": "E48",
-            "beschreibung": "Elektrolyse belastet die Stromverteilung dauerhaft."
-          },
-          {
-            "element_id": "E3",
-            "beschreibung": "Flaschengruppen brauchen Bauraum, möglichst außerhalb des Druckkörpers."
+            "beschreibung": "Batterieüberwachung und Aufteilung in Teilbatterien ändern die Verteilung."
           }
         ],
         "absatz_ids": [
-          "P33",
-          "P35"
+          "P41",
+          "P42"
+        ]
+      },
+      {
+        "id": "V8",
+        "element_id": "E28",
+        "bezeichnung": "Wasserstoffbereitstellung der Brennstoffzellenanlage",
+        "alternativen": [
+          "Wasserstoff in Speicherbehältern mitgeführt",
+          "Wasserstoff an Bord aus Ethanol reformiert"
+        ],
+        "auswahlkriterien": [
+          "Bauraum und Speicherdichte",
+          "Logistik und Sicherheit des Brennstoffs",
+          "zusätzliche Abwärme",
+          "Entsorgung des Reaktionsprodukts",
+          "Komplexität der Anlage"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E30",
+            "beschreibung": "Der Wasserstoffspeicher entfällt und wird durch Reformer und Ethanoltank ersetzt."
+          },
+          {
+            "element_id": "E63",
+            "beschreibung": "Der Kühlkreislauf muss zusätzlich die Reformerabwärme abführen."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Bauraum und Anordnung im Druckkörper ändern sich."
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Für das Reaktionsprodukt ist eine Abgabe außenbords nötig."
+          }
+        ],
+        "absatz_ids": [
+          "P12",
+          "P14"
         ]
       }
     ],
     "klaerungsfragen": [
+      {
+        "id": "K17",
+        "frage": "In welchen Seegebieten, mit welchen Transitstrecken und mit welcher Seeausdauer ohne Versorgung soll das U-Boot eingesetzt werden?",
+        "element_ids": [
+          "E1",
+          "E24",
+          "E66"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Verdrängung, Antriebsart, Batteriekapazität, Vorräte und Lebenserhaltung ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
       {
         "id": "K1",
         "frage": "Soll das U-Boot rein dieselelektrisch oder mit zusätzlicher außenluftunabhängiger Brennstoffzellenanlage ausgeführt werden?",
@@ -2555,13 +2842,13 @@
       },
       {
         "id": "K2",
-        "frage": "Soll der Verbrennungsmotor nur einen Generator antreiben oder auch mechanisch mit der Propellerwelle gekoppelt werden?",
+        "frage": "Wie viele Dieselgeneratoren sollen vorgesehen werden, und sollen sie unabhängig vom Fahrantrieb angeordnet werden?",
         "element_ids": [
           "E20",
           "E26"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängen Generator, Kupplungen, Anordnung und Schallentkopplung ab.",
+        "relevanz": "Davon hängen Redundanz der Stromerzeugung, Wartung im Betrieb, Anordnung und Schallentkopplung ab.",
         "variante_ids": [
           "V2"
         ]
@@ -2695,19 +2982,6 @@
         "relevanz": "Davon hängen Größe von Kühlkreislauf, Wärmetauschern und Klimaanlage ab."
       },
       {
-        "id": "K15",
-        "frage": "Soll der Sauerstoff aus Gasflaschen bereitgestellt oder an Bord durch Elektrolyse erzeugt werden?",
-        "element_ids": [
-          "E66",
-          "E70"
-        ],
-        "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängen Speicherbauraum, Energie- und Frischwasserbedarf ab.",
-        "variante_ids": [
-          "V6"
-        ]
-      },
-      {
         "id": "K16",
         "frage": "Wie lange muss das Lebenserhaltungssystem die Besatzung ohne Belüftung über den Schnorchelmast versorgen?",
         "element_ids": [
@@ -2716,6 +2990,42 @@
         ],
         "anlass": "anforderung",
         "relevanz": "Davon hängen Sauerstoffvorrat, Absorberkapazität und Überwachung ab."
+      },
+      {
+        "id": "K18",
+        "frage": "Soll die Traktionsbatterie als Blei-Säure-Batterie oder mit einer anderen Zellchemie wie Lithium-Ionen ausgeführt werden?",
+        "element_ids": [
+          "E32",
+          "E33"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Tauchdauer, Ladezeit, Batterieraumlüftung, Kühlung, Brandschutz und Trimm ab.",
+        "variante_ids": [
+          "V7"
+        ]
+      },
+      {
+        "id": "K19",
+        "frage": "Soll die Brennstoffzellenanlage Wasserstoff in Speicherbehältern mitführen oder an Bord aus Ethanol erzeugen?",
+        "element_ids": [
+          "E28",
+          "E30"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Speicher, Reformer, Abwärme und Brennstofflogistik ab.",
+        "variante_ids": [
+          "V8"
+        ]
+      },
+      {
+        "id": "K20",
+        "frage": "Soll der Druckkörper aus magnetisierbarem hochfestem Stahl oder aus nicht magnetisierbarem Stahl gefertigt werden?",
+        "element_ids": [
+          "E3",
+          "E76"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen magnetische Signatur, Festigkeit, Masse und Fertigung des Druckkörpers ab."
       }
     ],
     "anforderungsthemen": [
@@ -2783,6 +3093,21 @@
             "quellen_id": "Q4",
             "fundstelle": "Section 3, C; Section 11, B.1"
           }
+        ]
+      },
+      {
+        "id": "R14",
+        "element_ids": [
+          "E2",
+          "E76",
+          "E15"
+        ],
+        "thema": "Signatur",
+        "kenngroessen": [
+          "abgestrahlter Schall",
+          "Zielstärke für Aktivsonar",
+          "magnetische Signatur",
+          "thermische Signatur"
         ]
       },
       {
@@ -2984,6 +3309,7 @@
     "Recherche Norm: Klassifikationsregeln weiterer Gesellschaften für Marine-U-Boote (Suchbegriffe: DNV naval submarines rules, Lloyd's Register rules naval submarines), um die Reichweite der Regelwerksangaben zu erweitern.",
     "Recherche Fachliteratur: Burcher und Rydill, Concepts in Submarine Design (Cambridge University Press), für Thermomanagement, Hydraulikanlage und Druckluftanlage, um P32 und P35 zu belegen.",
     "Recherche Behörde: Handbuch DTIC ADA059747 zum U-Boot-Entwurf (Ballast-, Regel- und Trimmzellen, Druckkörperfestigkeit) und die Fact Files der US Navy zu U-Booten; beide Abrufe scheiterten mit 403.",
-    "Recherche: Der Virginia-Tech-Entwurfsbericht zum Littoral Warfare Submarine wurde gelesen, aber nicht verwendet, weil er einen studentischen Einzelentwurf beschreibt."
+    "Recherche: Der Virginia-Tech-Entwurfsbericht zum Littoral Warfare Submarine wurde gelesen, aber nicht verwendet, weil er einen studentischen Einzelentwurf beschreibt.",
+    "Recherche: Atemsauerstoff aus dem Flüssigsauerstoffvorrat von Brennstoffzellen-U-Booten (Suchbegriffe: submarine fuel cell liquid oxygen breathing, Type 212A oxygen supply crew), um eine Variante Sauerstoffquelle für konventionelle U-Boote zu belegen; die Elektrolyse ist nach Q1 (Luftversorgung) Atom-U-Booten vorbehalten, daher wurden Variante und Klärungsfrage dazu gestrichen."
   ]
 }
