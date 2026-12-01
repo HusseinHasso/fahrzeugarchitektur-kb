@@ -4,7 +4,7 @@
   "artikeltyp": "blatt",
   "titel": "Fähre",
   "betrachtungsumfang": "Freifahrende Fähre mit eigenem Antrieb (Fährschiff) für Fahrgäste und Straßenfahrzeuge, als Personenfähre, Autofähre in Doppelend- oder Einendbauweise und RoPax-Fähre, im Binnen-, Küsten- und Seeeinsatz, als Verdrängerschiff in Einrumpfbauweise. Antriebsarten: dieselmechanisch (Energiespeicher Kraftstofftank, Wandler Verbrennungsmotor), dieselelektrisch (Kraftstofftank, Verbrennungsmotor mit Generator, Traktionsmaschine), batterieelektrisch mit Ladung am Anleger (Traktionsbatterie, Traktionsmaschine) und hybrid aus beiden. Ausgeschlossen sind Gierseil-, Roll-, Seil-, Ketten-, Oberleitungs- und Kabelfähren, Schwebefähren, Kahnfähren mit Muskelkraft, Segelfähren, Hochgeschwindigkeitsfahrzeuge wie Tragflächenboote, Luftkissenfahrzeuge und Schnellkatamarane, Eisenbahnfähren mit Gleisdeck sowie Antriebe mit Flüssigerdgas, Methanol oder Wasserstoff. Anleger, Fährbrücke und Ladeinfrastruktur an Land erscheinen nur als Schnittstelle.",
-  "status": "zu_pruefen",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -164,13 +164,14 @@
       "absaetze": [
         {
           "absatz_id": "P3",
-          "text": "Die Fahrzeugstruktur trägt alle Lasten und bildet den wasserdichten Auftriebskörper. Der Rumpf besteht aus Außenhaut, Doppelboden und Wasserdichten Schotten, die ihn in Abteilungen gliedern; Schottentüren bleiben auf See geschlossen. Darüber liegen die Aufbauten mit Fahrgastdecks und Steuerhaus. Lasten aus Ladung und Aufbauten laufen über Decks und Spanten in die Außenhaut und werden vom Wasserdruck aufgenommen. Die Rumpföffnungen hängen von der Fährbauform ab: Die Doppelendfähre hat an beiden Enden gleichartige Öffnungen, die Einendfähre ein Bugvisier oder eine Bugtür und eine Heckklappe.",
+          "text": "Die Fahrzeugstruktur trägt alle Lasten und bildet den wasserdichten Auftriebskörper. Der Rumpf besteht aus Außenhaut, Doppelboden und Wasserdichten Schotten, die ihn in Abteilungen gliedern; Schottentüren bleiben auf See geschlossen; eine Fernbedienung der Schottentüren schließt sie vom Steuerhaus aus. Darüber liegen die Aufbauten mit Fahrgastdecks und Steuerhaus. Lasten aus Ladung und Aufbauten laufen über Decks und Spanten in die Außenhaut und werden vom Wasserdruck aufgenommen. Die Rumpföffnungen hängen von der Fährbauform ab: Die Doppelendfähre hat an beiden Enden gleichartige Öffnungen, die Einendfähre ein Bugvisier oder eine Bugtür und eine Heckklappe.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "Auftrieb entsteht durch die verdrängte Wassermenge eines wasserdichten Rumpfs (Funktionsprinzip)",
               "Q4, Abschnitt Herald of Free Enterprise: wasserdichte Türen in Schotten von Fahrgastschiffen bleiben grundsätzlich geschlossen; Bugtür als Ladetür",
+              "P18 (kraftbetätigte Schiebetüren in wasserdichten Schotten mit Fernbedienung von der Brücke)",
               "Q3, Abschnitt Seaworthiness: große Außentüren nahe der Wasserlinie bei Ro-Ro-Autofähren",
               "P13 (Doppelendfähre legt mit beiden Enden an)",
               "Annahme ohne Quelle: Doppelboden als Regelbauteil des Rumpfs"
@@ -1961,8 +1962,9 @@
         "id": "E128",
         "name": "Fernbedienung der Schottentüren",
         "typ": "komponente",
-        "eltern_id": "E84",
+        "eltern_id": "E3",
         "absatz_ids": [
+          "P3",
           "P18"
         ]
       }
@@ -2854,6 +2856,18 @@
           "P28"
         ],
         "schnittstelle": "Fahrstromabgang Hauptschalttafel–Fahrumrichter"
+      },
+      {
+        "id": "S40",
+        "von": "E128",
+        "nach": "E7",
+        "art": "information",
+        "medium": "Schließbefehl",
+        "absatz_ids": [
+          "P3",
+          "P18"
+        ],
+        "schnittstelle": "Türsteuerung der Schottentüren"
       }
     ],
     "entfallene_kategorien": [
