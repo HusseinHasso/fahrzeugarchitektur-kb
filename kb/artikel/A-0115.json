@@ -4,7 +4,7 @@
   "artikeltyp": "blatt",
   "titel": "Weltraumteleskop",
   "betrachtungsumfang": "Generische Referenzarchitektur unbemannter, frei fliegender Weltraumteleskope mit abbildender Spiegeloptik für den Röntgen-, Ultraviolett-, sichtbaren und Infrarotbereich, in Erdumlaufbahnen, Umlaufbahnen um Lagrange-Punkte und Sonnenumlaufbahnen, in wartbarer und nicht wartbarer Ausführung, einschließlich des Leitstands am Boden. Antriebsart: chemisch mit Einstofftreibstoff Hydrazin und Zweistofftreibstoff Hydrazin und Distickstofftetroxid (Energiespeicher Treibstofftanks, Energiewandler Bahnkorrekturtriebwerke und Steuertriebwerke) sowie die Bauweise ohne Antriebssystem; elektrische Energie aus Solargenerator mit Pufferbatterie. Ausgeschlossen sind elektrische und nukleare Antriebe, Gammastrahlungsobservatorien ohne abbildende Spiegeloptik, Radioteleskope mit entfaltbaren Antennen, Weltrauminterferometer und Gravitationswellendetektoren im Formationsflug, an Raumstationen angebaute Instrumente, Raumsonden und Erdbeobachtungssatelliten, bemannte Raumfahrzeuge, das Wartungsfahrzeug sowie die Trägerrakete.",
-  "status": "in_arbeit",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -169,7 +169,7 @@
         },
         {
           "absatz_id": "P2",
-          "text": "Das Weltraumteleskop ist ein unbemanntes, um seine Nutzlast gebautes Raumfahrzeug: Die Teleskopoptik sammelt Strahlung, die Instrumente werten sie aus. Die übrigen Systeme versorgen, richten aus, temperieren und verbinden sie mit dem Leitstand am Boden. Die Schnittstellen sind mechanisch, elektrisch, thermisch, optisch und informationstechnisch, mit Antrieb kommen Stoffflüsse hinzu. Die Dekomposition, etwa in SysML, führt über Hauptsysteme und Subsysteme zu Komponenten.",
+          "text": "Das Weltraumteleskop ist ein unbemanntes, um seine Nutzlast gebautes Raumfahrzeug: Die Teleskopoptik sammelt Strahlung, die Instrumente werten sie aus. Die übrigen Systeme versorgen, richten aus, temperieren und verbinden sie mit dem Leitstand am Boden. Die Schnittstellen sind mechanisch, elektrisch, thermisch, optisch und informationstechnisch, mit Antrieb kommen Stoffflüsse hinzu. Die Dekomposition führt über Hauptsysteme und Subsysteme zu Komponenten.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -223,7 +223,7 @@
         },
         {
           "absatz_id": "P4",
-          "text": "Im Modell gliedert sich die Fahrzeugstruktur in die Primärstruktur mit den Bauteilen Satellitenbus und Optische Bank sowie in die Mechanismen mit den Bauteilen Entfaltungsmechanismen und Aperturtür. Der Satellitenbus trägt die Versorgungssysteme, die Optische Bank Teleskopoptik und Instrumentenmodul. Bei getrenntem Satellitenbus führt der Lastpfad von der Trennstelle über den Satellitenbus in die Optische Bank; bildet diese das tragende Rückgrat, nimmt sie die Startlasten direkt auf. Weil Spiegelabstände die Bildschärfe bestimmen, hängt die Formstabilität eng am Thermomanagement. Wartbare Bauweisen brauchen Wartungsschnittstellen für den Gerätetausch, nicht wartbare mehr Redundanz.",
+          "text": "Im Modell gliedert sich die Fahrzeugstruktur in die Primärstruktur mit den Bauteilen Satellitenbus und Optische Bank sowie in die Mechanismen mit den Bauteilen Entfaltungsmechanismen und Aperturtür. Der Satellitenbus trägt die Versorgungssysteme, die Optische Bank Teleskopoptik und Instrumentenmodul. Der Lastpfad führt von der Trennstelle über den Satellitenbus in die Optische Bank, sofern diese nicht selbst als Rückgrat die Startlasten aufnimmt. Weil Spiegelabstände die Bildschärfe bestimmen, hängt die Formstabilität eng am Thermomanagement. Wartbare Bauweisen brauchen Wartungsschnittstellen für den Gerätetausch, nicht wartbare mehr Redundanz.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -270,7 +270,7 @@
         },
         {
           "absatz_id": "P6",
-          "text": "Im Modell umfasst das Antriebssystem die Bauteile Bahnkorrekturtriebwerke, Steuertriebwerke sowie Ventile und Leitungen; die Treibstofftanks zählen als Energiespeicher zum Energieversorgungssystem. Bahnen um einen Lagrange-Punkt sind metastabil, daher begrenzt der Treibstoffvorrat dort die Missionsdauer. In niedriger Erdumlaufbahn ist auch eine Bauweise ohne Antriebssystem möglich; die Bahn sinkt dann durch die Restatmosphäre, und Bahnanhebung oder Entsorgung hängen von einer Wartungsmission ab. Abgase der Steuertriebwerke dürfen Optik und Sonnenschild nicht treffen.",
+          "text": "Im Modell umfasst das Antriebssystem die Bauteile Bahnkorrekturtriebwerke, Steuertriebwerke sowie Ventile und Leitungen; die Treibstofftanks zählen als Energiespeicher zum Energieversorgungssystem. Bahnen um einen Lagrange-Punkt sind metastabil, daher begrenzt der Treibstoffvorrat dort die Missionsdauer. In niedriger Erdumlaufbahn ist eine Bauweise ohne Antriebssystem möglich; die Bahn sinkt dann durch die Restatmosphäre, und Bahnanhebung oder Entsorgung erfordern eine Wartungsmission. Abgase der Steuertriebwerke dürfen Optik und Sonnenschild nicht treffen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -355,7 +355,7 @@
         },
         {
           "absatz_id": "P10",
-          "text": "Im Modell gliedert sich das Lenksystem in die Lagesensorik mit den Bauteilen Sonnensensoren, in Erdumlaufbahnen Magnetometer, Kreisel, Sternsensoren und Feinleitsensoren, die Lagestellglieder mit den Bauteilen Reaktionsräder und Magnettorquer sowie den Lageregelungsrechner. Die Lagebestimmung arbeitet gestuft von grob nach fein. Die Feinleitsensoren nutzen das Licht der Teleskopoptik, eine optische Schnittstelle zum Nutzlastsystem. Fern vom Erdmagnetfeld, etwa am Lagrange-Punkt, übernehmen Steuertriebwerke den Drehimpulsabbau. Zusätzlich kann ein beweglicher Feinlenkspiegel die Bildlage nachführen, geregelt aus den Messwerten der Feinleitsensoren. Schwingungsisolatoren entkoppeln die Reaktionsräder von der Struktur, damit ihre Mikrovibrationen die Bildschärfe nicht begrenzen.",
+          "text": "Im Modell gliedert sich das Lenksystem in die Lagesensorik mit den Bauteilen Sonnensensoren, in Erdumlaufbahnen Magnetometer, Kreisel, Sternsensoren und Feinleitsensoren, die Lagestellglieder mit den Bauteilen Reaktionsräder und Magnettorquer sowie den Lageregelungsrechner. Die Lagebestimmung arbeitet gestuft von grob nach fein. Die Feinleitsensoren nutzen das Licht der Teleskopoptik, eine optische Schnittstelle zum Nutzlastsystem. Fern vom Erdmagnetfeld, etwa am Lagrange-Punkt, übernehmen Steuertriebwerke den Drehimpulsabbau. Ein Feinlenkspiegel kann, geregelt über die Feinleitsensoren, die Bildlage nachführen. Schwingungsisolatoren halten Mikrovibrationen der Reaktionsräder von Struktur und Optik fern.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -471,7 +471,7 @@
         },
         {
           "absatz_id": "P15",
-          "text": "Im Modell besteht das Nutzlastsystem aus der Teleskopoptik mit den Bauteilen Hauptspiegel, Sekundärspiegel, Spiegelaktuatoren und Streulichtblende sowie aus dem Subsystem Wissenschaftliche Instrumente mit den Bauteilen Kameras, Spektrografen und Instrumentenmodul. Die Strahlung läuft vom Hauptspiegel über den Sekundärspiegel zu den Detektoren und den Feinleitsensoren. Die Streulichtblende hält Fremdlicht fern. Drei-Spiegel-Anastigmaten ergänzen Tertiärspiegel und Feinlenkspiegel, der vor den Instrumenten liegt und die Feinausrichtung übernehmen kann. Der Spektralbereich ist die führende Entscheidung: Er bestimmt Spiegelbauart und Beschichtung, Detektortemperatur und Kühlkonzept. Auch bei starrem, am Boden justiertem Hauptspiegel bleibt ein Stellmechanismus am Sekundärspiegel zum Nachfokussieren nötig.",
+          "text": "Im Modell besteht das Nutzlastsystem aus der Teleskopoptik mit den Bauteilen Hauptspiegel, Sekundärspiegel, Spiegelaktuatoren und Streulichtblende sowie aus dem Subsystem Wissenschaftliche Instrumente mit den Bauteilen Kameras, Spektrografen und Instrumentenmodul. Die Strahlung läuft vom Hauptspiegel über den Sekundärspiegel zu den Detektoren und den Feinleitsensoren. Die Streulichtblende hält Fremdlicht fern. Drei-Spiegel-Anastigmaten ergänzen Tertiärspiegel und einen Feinlenkspiegel vor den Instrumenten. Der Spektralbereich ist die führende Entscheidung: Er bestimmt Spiegelbauart und Beschichtung, Detektortemperatur und Kühlkonzept. Auch ein starrer Hauptspiegel braucht einen nachfokussierbaren Sekundärspiegel.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -512,7 +512,7 @@
         },
         {
           "absatz_id": "P17",
-          "text": "Im Modell umfasst Elektrik und Elektronik die Bauteile Stromverteiler, Leitungssatz und Bussystem. Über das Bussystem tauschen Kommandorechner, Instrumente und Lageregelungsrechner Daten aus. Die Stromverteiler schalten Verbraucher nach Betriebsmodus, im Sicherheitsmodus nur überlebenswichtige. Bei Bauweisen mit Sonnenschild verbindet der Leitungssatz warme und kalte Seite und soll dabei möglichst wenig Wärme in die kalte Seite leiten; an Entfaltungsgelenken braucht er bewegliche Führungen.",
+          "text": "Im Modell umfasst Elektrik und Elektronik die Bauteile Stromverteiler, Leitungssatz und Bussystem. Über das Bussystem tauschen Kommandorechner, Instrumente und Lageregelungsrechner Daten aus. Die Stromverteiler schalten Verbraucher nach Betriebsmodus, im Sicherheitsmodus nur überlebenswichtige. Bei Bauweisen mit Sonnenschild verbindet der Leitungssatz warme und kalte Seite bei möglichst geringem Wärmeeintrag in die kalte Seite; an Entfaltungsgelenken braucht er bewegliche Führungen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -670,7 +670,7 @@
         },
         {
           "absatz_id": "P24",
-          "text": "Im Modell gliedert sich das Thermomanagement in die passive Thermalkontrolle mit den Bauteilen Mehrlagenisolation, Sonnenschild und Radiatoren sowie die aktive Thermalkontrolle mit den Bauteilen Heizelemente, Temperatursensoren und Kryokühler. Wärme fließt von Elektronik und Detektoren zu den abstrahlenden Radiatoren. Eine Optik für sichtbares und ultraviolettes Licht wird beheizt und temperaturstabil gehalten, eine Infrarotoptik braucht Abschirmung gegen Sonne und Erde sowie passive oder aktive Kühlung. Ein Sonnenschild muss stets zwischen Sonne und Teleskop liegen, was die erlaubten Lagen einschränkt.",
+          "text": "Im Modell gliedert sich das Thermomanagement in die passive Thermalkontrolle mit den Bauteilen Mehrlagenisolation, Sonnenschild und Radiatoren sowie die aktive Thermalkontrolle mit den Bauteilen Heizelemente, Temperatursensoren und Kryokühler. Wärme fließt von Elektronik und Detektoren zu den abstrahlenden Radiatoren. Optiken für sichtbares und ultraviolettes Licht werden beheizt und temperaturstabil gehalten, Infrarotoptiken gegen Sonne und Erde abgeschirmt und passiv oder aktiv gekühlt. Ein Sonnenschild muss stets zwischen Sonne und Teleskop liegen und schränkt so die Lagen ein.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -688,7 +688,7 @@
         },
         {
           "absatz_id": "P29",
-          "text": "Langwellige Detektoren kühlt zusätzlich ein Kryokühler oder ein Kryostat mit verbrauchbarem Kühlmittel. Der Kryostat umschließt als Behälter Instrumente oder Optik, braucht weniger Leistung, muss verdampfendes Kühlmittel entlüften und begrenzt mit seinem Vorrat die Missionsdauer.",
+          "text": "Langwellige Detektoren kühlt zusätzlich ein Kryokühler oder ein Kryostat mit verbrauchbarem Kühlmittel. Der Kryostat umschließt Instrumente oder Optik, braucht weniger Leistung, entlüftet verdampfendes Kühlmittel und begrenzt mit seinem Vorrat die Missionsdauer.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -744,7 +744,7 @@
       "absaetze": [
         {
           "absatz_id": "P26",
-          "text": "In SysML enthält der Block Weltraumteleskop die Hauptsysteme. Dekompositionspfade sind etwa `Nutzlastsystem → Teleskopoptik → Hauptspiegel`, `Lenksystem → Lagesensorik → Feinleitsensoren`, `Energieversorgungssystem → Elektrische Energieversorgung → Pufferbatterie` und `Thermomanagement → Aktive Thermalkontrolle → Kryokühler`. Ports bilden die optische Schnittstelle zwischen Teleskopoptik, Instrumentenmodul und Feinleitsensoren, elektrische Ports an Stromverteilern, thermische an Radiatoren und Kryokühler, mechanische an der Optischen Bank, Datenports am Bussystem und die Funkstrecke zum Bodenstationsnetz. Geeignet sind Blockdefinitions- und interne Blockdiagramme, Aktivitätsdiagramme für den Beobachtungsablauf und Zustandsdiagramme für Betriebs- und Sicherheitsmodi.",
+          "text": "Der SysML-Block Weltraumteleskop enthält die Hauptsysteme; Dekompositionspfade sind etwa `Nutzlastsystem → Teleskopoptik → Hauptspiegel`, `Lenksystem → Lagesensorik → Feinleitsensoren`, `Energieversorgungssystem → Elektrische Energieversorgung → Pufferbatterie` und `Thermomanagement → Aktive Thermalkontrolle → Kryokühler`. Ports bilden die optische Schnittstelle zwischen Teleskopoptik, Instrumentenmodul und Feinleitsensoren, elektrische Ports an Stromverteilern, thermische an Radiatoren und Kryokühler, mechanische an der Optischen Bank, Datenports am Bussystem und die Funkstrecke zum Bodenstationsnetz. Geeignet sind Blockdefinitions- und interne Blockdiagramme, Aktivitätsdiagramme für den Beobachtungsablauf und Zustandsdiagramme für Betriebs- und Sicherheitsmodi.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -798,7 +798,7 @@
       "absaetze": [
         {
           "absatz_id": "P28",
-          "text": "Physisch gliedert sich das Weltraumteleskop wie im Modell; die Flussperspektive zeigt der vorige Abschnitt. Funktional: Fahrzeuglasten tragen (Primärstruktur, Optische Bank); Bauteile entfalten (Entfaltungsmechanismen); Fahrzeug umrüsten (Wartungsschnittstellen); Antriebsleistung erzeugen (Bahnkorrekturtriebwerke, Steuertriebwerke); Fahrzeug manövrieren (Bahnkorrekturtriebwerke, Reaktionsräder, Lageregelungsrechner); Treibstoff fördern (Treibstofftanks, Ventile und Leitungen); Energie speichern (Pufferbatterie, Treibstofftanks); Elektrische Energie erzeugen (Solargenerator); Elektrische Energie verteilen (Leistungsregeleinheit, Stromverteiler, Leitungssatz); Fahrzeug stabilisieren (Lagesensorik, Lagestellglieder, Lageregelungsrechner, Steuertriebwerke); Messdaten erfassen (Teleskopoptik, Instrumente); Optik justieren (Spiegelaktuatoren, Feinlenkspiegel); Kommandosequenzen ausführen (Kommandorechner); Betriebsdaten aufzeichnen (Datenspeicher); Daten übertragen (Bussystem, Telekommunikation, Bodenstationsnetz); Flugbetrieb leiten (Missionskontrollzentrum, Wissenschaftszentrum); Fahrzeugposition bestimmen (Bodenstationsnetz, Transponder); Fahrzeugzustand überwachen (Fehlerschutzsoftware, Sonnenschutzüberwachung, Temperatursensoren, Kommandorechner); Betriebstemperatur regeln (passive und aktive Thermalkontrolle).",
+          "text": "Physisch wie im Modell, Flüsse siehe oben. Funktional: Fahrzeuglasten tragen (Primärstruktur, Optische Bank); Bauteile entfalten (Entfaltungsmechanismen); Fahrzeug umrüsten (Wartungsschnittstellen); Antriebsleistung erzeugen (Bahnkorrekturtriebwerke, Steuertriebwerke); Fahrzeug manövrieren (Bahnkorrekturtriebwerke, Reaktionsräder, Lageregelungsrechner); Treibstoff fördern (Treibstofftanks, Ventile und Leitungen); Energie speichern (Pufferbatterie, Treibstofftanks); Elektrische Energie erzeugen (Solargenerator); Elektrische Energie verteilen (Leistungsregeleinheit, Stromverteiler, Leitungssatz); Fahrzeug stabilisieren (Lagesensorik, Lagestellglieder, Lageregelungsrechner, Steuertriebwerke); Messdaten erfassen (Teleskopoptik, Instrumente); Optik justieren (Spiegelaktuatoren, Feinlenkspiegel); Kommandosequenzen ausführen (Kommandorechner); Betriebsdaten aufzeichnen (Datenspeicher); Daten übertragen (Bussystem, Telekommunikation, Bodenstationsnetz); Flugbetrieb leiten (Missionskontrollzentrum, Wissenschaftszentrum); Fahrzeugposition bestimmen (Bodenstationsnetz, Transponder); Fahrzeugzustand überwachen (Fehlerschutzsoftware, Sonnenschutzüberwachung, Temperatursensoren, Kommandorechner); Betriebstemperatur regeln (passive und aktive Thermalkontrolle).",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
