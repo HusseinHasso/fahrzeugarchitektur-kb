@@ -1,0 +1,1112 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0156",
+  "artikeltyp": "uebersicht",
+  "titel": "Unterwasserfahrzeuge",
+  "betrachtungsumfang": "Übersicht über frei schwimmende Unterwasserfahrzeuge mit eigenem Antrieb (Gruppe Wasserfahrzeuge, Recherchepfad Wasserfahrzeuge – Unterwasserfahrzeuge) mit den Kindartikeln Bemannt (A-0157: U-Boot und Forschungs-Tauchboot) und Unbemannt (A-0158: Unterwasserdrohne, ROV und AUV): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell. Antriebsarten wie in den Kindartikeln, mit Energiespeicher und Energiewandler dort modelliert: dieselelektrisch, auch mit außenluftunabhängiger Brennstoffzellenanlage (U-Boot), batterieelektrisch (Forschungs-Tauchboot, Unterwasserdrohne, AUV), elektrisch mit Speisung von der Oberfläche (Unterwasserdrohne, ROV) und elektrohydraulisch (schweres ROV). Ausgeschlossen sind Nuklearantrieb und Wärmekraftmaschinen für Tauchfahrt, Passagier-, Rettungs- und Umgebungsdruck-Tauchboote, nasse Tauchboote, Bathyscaphen, Unterwassergleiter, geschleppte Systeme, hybride ROV-AUV, Torpedos sowie Taucherglocken, Tauchscooter und Bodenlander.",
+  "status": "in_arbeit",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0157",
+    "A-0158"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Rules for Building and Classing Underwater Vehicles, Systems and Hyperbaric Facilities",
+      "urheber": "American Bureau of Shipping (Klassifikationsgesellschaft)",
+      "stand": "Ausgabe 2018",
+      "url": "https://ww2.eagle.org/content/dam/eagle/rules-and-guides/archives/special_service/7_underwater_vehicles_systems_hyperbaric_facilities_2018/uwvs-rules-jan18.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Submersibles",
+      "urheber": "NOAA Ocean Exploration, National Oceanic and Atmospheric Administration",
+      "stand": "Published October 29, 2012, last updated August 16, 2021",
+      "url": "https://oceanexplorer.noaa.gov/technology/subs/subs.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Underwater vehicle",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://en.wikipedia.org/wiki/Underwater_vehicle",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Die Klassifikationsregeln des American Bureau of Shipping, die für bei dieser Gesellschaft klassifizierte Einheiten gelten, definieren ein Unterwasserfahrzeug als selbstfahrendes Fahrzeug für Unterwassereinsätze, das von Unterstützung an der Oberfläche unabhängig sein kann oder nicht; dazu zählen Tauchboote und ferngesteuerte Fahrzeuge. Nach der englischsprachigen Enzyklopädie kann ein Unterwasserfahrzeug bemannt oder unbemannt sein, unbemannt ferngesteuert oder vollständig autonom, und hat in der Regel, aber nicht zwingend, einen eigenen Antrieb. Die US-Behörde NOAA unterscheidet für die Tiefsee mit erdrückendem Druck, großer Kälte und Dunkelheit bemannte Fahrzeuge, ferngesteuerte Fahrzeuge am Kabel des Schiffs und autonome Fahrzeuge, die einer vorgeplanten Route folgen; alle tragen Werkzeuge wie Leuchten, Kameras, Sensoren und Greifarme.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Section 2, Nr. 93 Underwater Vehicle"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Einleitung (Begriffsbestimmung und Satz zu bemannt, unbemannt und Antrieb)"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitte zu den drei Haupttypen HOV, ROV und AUV sowie Einleitungsabsatz"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Diese Übersicht behandelt das Elterntaxon Unterwasserfahrzeuge: frei schwimmende Fahrzeuge mit eigenem Antrieb, die unter Wasser tauchen, schweben und manövrieren. Kindartikel sind die Übersichten Bemannt mit U-Boot und Forschungs-Tauchboot sowie Unbemannt mit Unterwasserdrohne, ROV und AUV; fünf Fahrzeugarten stehen so unter einem Grundmodell. Nicht abgedeckt sind wie in den Kindartikeln Atom-U-Boote, Passagier-, Rettungs- und Umgebungsdruck-Tauchboote, nasse Tauchboote, Bathyscaphen, Unterwassergleiter, geschleppte Systeme, hybride Fahrzeuge zwischen ROV und AUV und Torpedos, ferner Taucherglocken, Tauchscooter und Bodenlander. Ein Unterwasserfahrzeug wird zuerst über seine Hauptsysteme zerlegt, die Fahrzeugarten spezialisieren dieses Grundmodell.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0157/P3",
+              "A-0158/P3",
+              "Q3 (Typenliste der Unterwasserfahrzeuge)",
+              "P1"
+            ],
+            "schluss": "Das Elterntaxon umfasst die frei schwimmenden, selbst angetriebenen Fahrzeugarten beider Kindartikel; deren Ausschlüsse und die übrigen Typen der Enzyklopädie liegen außerhalb."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0157",
+            "A-0158"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Hauptsysteme und Wirkzusammenhang",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P3",
+          "text": "Der Vergleich der Kindartikel ergibt sieben Hauptsysteme, die alle fünf Fahrzeugarten in Name und Kategorie teilen: Fahrzeugstruktur, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information sowie Beleuchtung und Sicht. Neben- und Versorgungssysteme besitzen die bemannten Fahrzeuge, die Unterwasserdrohne und das ROV, nicht aber das AUV. Drei Kategorien sind überall besetzt, tragen je nach Besatzung aber verschiedene Glossarnamen: Besatzungsraum oder Leitstand, Fahrerassistenz und Sicherheit oder Assistenz und Sicherheit, Nutzlastsystem oder beim U-Boot Waffenanlage und Missionsausrüstung. Ein Bremssystem fehlt überall, ein eigenes Thermomanagement haben nur die bemannten Fahrzeuge. Lenksystem, Kabel- und Tether-Management-System sowie Bergungs- und Landesystem hängen von den Unterscheidungsmerkmalen ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0157/P4",
+              "A-0158/P4"
+            ],
+            "schluss": "Die Schnittmenge der Hauptsysteme beider Kindartikel ergibt sieben gemeinsame Hauptsysteme; Bedienraum, Assistenz und Nutzlast sind als Kategorie gemeinsam, im Namen aber verschieden."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": [
+            "A-0157",
+            "A-0158"
+          ]
+        },
+        {
+          "absatz_id": "P4",
+          "text": "Die Klassifikationsregeln des American Bureau of Shipping stützen diesen gemeinsamen Kern für bei der Gesellschaft klassifizierte Einheiten: Ihre allgemeinen Abschnitte gelten für alle Kategorien von Unterwasserfahrzeugen, eigene Abschnitte ergänzen bemannte Tauchboote, ferngesteuerte und autonome Fahrzeuge, Handhabungssysteme zum Aussetzen und Bergen sowie Tauchleitstände. Bei Tauchbooten, ROV und AUV müssen frei geflutete Außenstrukturen vollständig flutbar und entlüftbar sein, um schädliche Auftriebseffekte zu vermeiden, und alle drei brauchen eine Ortungseinrichtung für die Oberfläche, etwa ein Blitzlicht, und eine für die Ortung unter Wasser, etwa einen akustischen Pinger, Sonarreflektor oder eine Boje. Als Navigationsausrüstung verlangen die Regeln beim Tauchboot unter anderem Kompass oder Kreisel, ein Sonar zur Hindernisvermeidung und zwei unabhängige Tiefenmessungen, beim ROV Navigationskameras, Außenleuchten und eine Tiefenmessung, beim AUV Mittel zur Bestimmung von Kurs, Position sowie Roll- und Nickwinkel.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Foreword (Gliederung: Sections 1 bis 10 allgemein, Sections 11, 16, 17, 18, 19)"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Section 11, 11 External Structures; Section 16, 11.1; Section 17, 9.1"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Section 11, 29 Emergency Locating Devices; Section 16, 25; Section 17, 25"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Section 11, 25 Navigational Equipment; Section 16, 23; Section 17, 23"
+            }
+          ],
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Gemeinsam ist der Wirkzusammenhang um Druckgrenze und Auftriebsbilanz. Die Fahrzeugstruktur trennt druckfeste Räume bei Atmosphärendruck, beim bemannten Fahrzeug den Druckkörper mit der Besatzung, beim unbemannten Druckgehäuse für Elektronik und Batterie, von frei gefluteter Außenstruktur oder offenem Rahmen; jede Leitung nach außen ist eine Durchführung durch die Druckgrenze. Das Auftriebs- und Trimmsystem stellt Schwebezustand und Trimm ein. Im Antriebssystem setzen Motorsteuerung oder Motorregler elektrische Energie in Schub von Propellern oder Thrustern um, beim schweren ROV über Drucköl; die Fahrzeugstruktur nimmt den Schub auf. Elektrik und Elektronik verteilen die Energie des Energieversorgungssystems über Stromverteiler und Leitungssatz. Abwärme geht an das umgebende Wasser.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0157/P6",
+              "A-0157/P7",
+              "A-0157/P8",
+              "A-0158/P5",
+              "A-0158/P7",
+              "A-0158/P11",
+              "P4"
+            ],
+            "schluss": "Beide Kindartikel beschreiben denselben Energie- und Kraftfluss von der Druckgrenze über Auftriebsbilanz und Schubantrieb bis zur Wärmeabgabe ans Wasser; er gilt für das ganze Taxon."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": [
+            "A-0157",
+            "A-0158"
+          ]
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Weil Funk und Satellitenortung unter Wasser nicht wirken, teilen alle Fahrzeugarten die Informationsarchitektur der Fahrzeugsteuerung und Information: Die Position wird aus Navigationssensorik und Tiefenmessung bestimmt, bei den unbemannten Fahrzeugen akustisch gestützt; Sprache und Daten laufen getaucht bei U-Boot und Forschungs-Tauchboot über Unterwassertelefon, beim AUV über eine schmale akustische Verbindung, bei Unterwasserdrohne und ROV über den Tether. Das Fahrzeugmanagement setzt Kommandos aus dem Besatzungsraum oder vom Leitstand in Sollwerte für das Antriebssystem um. Beleuchtung und Sicht stellen Leuchten bereit, weil in der Tiefe kein Tageslicht ankommt. Sonar und Notortungsmittel gehören zur Ausstattung, die Kindartikel ordnen sie aber verschiedenen Hauptsystemen zu.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0157/P8",
+              "A-0158/P6",
+              "A-0158/P7",
+              "A-0158/P8",
+              "P4",
+              "Q2 (Dunkelheit der Tiefsee)"
+            ],
+            "schluss": "Navigation, Kommunikation, Beleuchtung und Ortung folgen in beiden Kindartikeln aus denselben physikalischen Bedingungen unter Wasser und bilden eine gemeinsame Informationsarchitektur; die akustische Stützung der Positionsbestimmung ist nur für die unbemannten Fahrzeuge (A-0158/P7) angegeben."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": [
+            "A-0157",
+            "A-0158"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Besatzung und Ort der Bedienung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Das grundlegende Merkmal trennt die beiden Kindartikel: Sitzt die Besatzung im Druckkörper, oder führt ein Leitstand an der Oberfläche das Fahrzeug? Die Besatzung bringt den Besatzungsraum mit Bedienelementen und Anzeigeelementen, die Lebenserhaltung in den Neben- und Versorgungssystemen, ein eigenes Thermomanagement und einen Druckkörper, der Menschen aufnimmt; der Notaufstieg muss ohne Hauptstromversorgung gelingen. Ohne Besatzung genügen kleine Druckgehäuse oder druckkompensierte Unterbringung, der Leitstand wird zur einzigen Mensch-Maschine-Schnittstelle, und das Auftriebs- und Trimmsystem kann auf positiven Restauftrieb ausgelegt werden, sodass das Fahrzeug bei Antriebsausfall aufsteigt. Die bemannte Lösung bietet unmittelbare Beobachtung durch Menschen an Bord, um den Preis von Größe und Lebenserhaltung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0157/P2",
+              "A-0157/P6",
+              "A-0157/P8",
+              "A-0158/P4",
+              "A-0158/P5",
+              "A-0158/P7",
+              "Q2 (HOV bringen die Wissenschaftler selbst an den Meeresboden)"
+            ],
+            "schluss": "Die Besatzung an Bord fügt Besatzungsraum, Lebenserhaltung und Thermomanagement hinzu und vergrößert den Druckkörper; ohne Besatzung tritt der Leitstand an ihre Stelle."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0157",
+            "A-0158"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Verbindung zur Oberfläche und Energiequelle",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Das zweite Merkmal ist die Bindung an die Oberfläche; mit ihr verknüpft, aber nicht durch sie festgelegt, ist die Energiequelle. Nur das U-Boot ist autark und erzeugt Energie an Bord: Eine Verbrennungskraftanlage lädt über einen Generator die Traktionsbatterie, optional ergänzt durch eine außenluftunabhängige Brennstoffzellenanlage. Forschungs-Tauchboot und AUV sind kabellos, tragen ihre Energie als Traktionsbatterie und werden zwischen den Tauchgängen geladen, ausgesetzt und geborgen. Unterwasserdrohne und ROV bleiben über Tether oder Versorgungskabel verbunden; das ROV speist die Oberflächenstromversorgung, die Unterwasserdrohne fährt mit Bordbatterie und reinem Datentether oder ebenfalls kabelgespeist. Schwere Arbeits-ROV sind zudem elektrohydraulisch. Die Wahl ändert das Energieversorgungssystem, den Trimm im Auftriebs- und Trimmsystem und die Führungsart der Fahrzeugsteuerung und Information und entscheidet, ob ein Kabel- und Tether-Management-System oder ein Bergungs- und Landesystem hinzukommt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0157/P10",
+              "A-0157/P12",
+              "A-0158/P8",
+              "A-0158/P10",
+              "A-0158/P11",
+              "A-0158/P12"
+            ],
+            "schluss": "Die Verbindung zur Oberfläche ordnet die fünf Fahrzeugarten nach Autarkie, kabellosem Betrieb und Kabelführung; die Energiequelle ist damit verknüpft, aber ein eigener Variationspunkt, weil die Unterwasserdrohne am Kabel auch batteriegespeist fährt. Beide bestimmen Energieversorgung und die zusätzlichen Hauptsysteme."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0157",
+            "A-0158"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Bewegungssteuerung und Bauform",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Das dritte Merkmal verläuft quer zu beiden Kindartikeln. U-Boot und AUV in Marschfahrtbauweise haben einen strömungsgünstigen Rumpf, einen Propeller und Ruder, die mit der Rudermaschine ein eigenes Lenksystem bilden, aber nur bei Anströmung wirken; ohne Fahrt wirken die Ruder nicht; das U-Boot hält die Tiefe dann allein mit dem Auftriebs- und Trimmsystem, das auf positiven Restauftrieb ausgetrimmte AUV steigt auf. Forschungs-Tauchboot, Unterwasserdrohne, ROV und AUV in Schwebebauweise nutzen dagegen mehrere Thruster, die Kurs, Tiefe und Lage durch Schubdifferenz einstellen; ein Lenksystem entfällt, und das Fahrzeugmanagement erzeugt Thrustersollwerte statt Ruderkommandos. Die Wahl folgt dem Einsatzprofil, Streckenfahrt oder Schweben am Objekt, nicht der Besatzung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0157/P13",
+              "A-0157/P14",
+              "A-0157/P15",
+              "A-0158/P12",
+              "A-0158/P5"
+            ],
+            "schluss": "In beiden Kindartikeln treten Ruder mit Lenksystem und Thrusteranordnung ohne Lenksystem auf; das Merkmal ist daher unabhängig von der Besatzung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0157",
+            "A-0158"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Auftriebsregelung und Notaufstieg",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Für bei der Gesellschaft klassifizierte Einheiten verlangen die Klassifikationsregeln des American Bureau of Shipping bei bemannten Tauchbooten ein Ballastsystem für normales Ab- und Auftauchen und Trimmen mit zwei unabhängigen Mitteln zum Entballasten, eines davon ohne elektrische Energie. Veränderliche Ballastsysteme von ROV regeln sie nur für den Fall, dass solche vorgesehen sind; dann müssen sie alle Beladungszustände ausgleichen. AUV brauchen ein Notauftauchsystem, das vom normalen Auftauchen unabhängig ist und bei Ausfall der Hauptenergiequelle wirkt, oder müssen von sich aus positiv auftreibend sein; ihre Steuerung muss die Mission auf Kommando des Bedieners abbrechen und an die Oberfläche oder zu einer festgelegten Position zurückkehren können.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Section 11, 31.1 Normal Ballast System"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Section 16, 17 Variable Ballast Systems"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Section 17, 17 Emergency Surfacing System und 21.3 Emergency Operations"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Die Kindartikel ordnen diese Anforderungen so zu: Die bemannten Fahrzeuge regeln den Auftrieb aktiv: Tauch- oder Ballasttanks werden mit Druckluft aus den Neben- und Versorgungssystemen ausgeblasen, Regelzellen gleichen Masseänderungen aus. Im Notfall bläst das U-Boot die Tauchzellen an, das Forschungs-Tauchboot wirft Abwurfgewichte ab oder trennt den Druckkörper als Kapsel ab. Die unbemannten Fahrzeuge werden in der Grundform der Kindartikel mit Auftriebskörpern und Ballastgewichten statisch auf geringen positiven Restauftrieb ausgetrimmt, jede Nutzlaständerung verlangt neues Austrimmen; veränderliche Ballastsysteme sind nach den Klassifikationsregeln möglich, aber nicht vorausgesetzt; das AUV ergänzt Notfallüberwachung und Abwurfgewicht. Die Wahl bestimmt Druckluftanlage, Abwurfvorrichtung und Auslöseelemente sowie den Anteil der Fahrzeugstruktur, der aus Auftriebsmaterial besteht.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0157/P6",
+              "A-0157/P16",
+              "A-0158/P5",
+              "A-0158/P8",
+              "A-0158/P15",
+              "P10"
+            ],
+            "schluss": "Bemannte Fahrzeuge brauchen aktiv geregelten Ballast mit einem Notaufstieg unabhängig von der Hauptstromversorgung, unbemannte kommen in der Grundform der Kindartikel mit statischem Trimm auf positiven Restauftrieb aus, veränderliche Ballastsysteme bleiben möglich; das ändert Neben- und Versorgungssysteme und Fahrzeugstruktur."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0157",
+            "A-0158"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Unterwasserfahrzeuge teilen ein Grundmodell aus sieben Hauptsystemen um Druckgrenze, Auftriebsbilanz, Schubantrieb, akustisch gestützte Navigation und eigene Beleuchtung, ergänzt um Neben- und Versorgungssysteme in vier der fünf Fahrzeugarten. Die Besatzung entscheidet über Besatzungsraum, Lebenserhaltung, Thermomanagement und Notaufstieg, die Verbindung zur Oberfläche über Energiequelle, Kabel- und Tether-Management-System und Bergungs- und Landesystem, das Einsatzprofil über Lenksystem oder Thrusteranordnung. Daraus folgt die Wahl der Fahrzeugart: lange autarke, verdeckte Einsätze führen zum U-Boot, menschliche Beobachtung in großer Tiefe zum Forschungs-Tauchboot, Echtzeitführung am Kabel mit kleiner Logistik in geringer Tiefe zur Unterwasserdrohne, in großer Tiefe, bei Strömung oder mit Eingriffsaufgaben zum ROV, großflächige Vermessung ohne Kabel zum AUV.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P7",
+              "P8",
+              "P9",
+              "P11",
+              "A-0157/P17",
+              "A-0158/P14"
+            ],
+            "schluss": "Gemeinsames Grundmodell und vier Merkmale ergeben zusammen mit den Auswahlregeln der Kindartikel eine Zuordnung von Einsatzanforderungen zu Fahrzeugarten."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0157",
+            "A-0158"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "In SysML bildet ein abstrakter Block Unterwasserfahrzeug den Grundblock mit den sieben gemeinsamen Hauptsystemen als Teilen und den Neben- und Versorgungssystemen als optionalem Teil. Ihn spezialisieren die abstrakten Blöcke Bemanntes Unterwasserfahrzeug mit Besatzungsraum, Fahrerassistenz und Sicherheit und Thermomanagement sowie Unbemanntes Unterwasserfahrzeug mit Leitstand, Assistenz und Sicherheit und Nutzlastsystem; darunter folgen die Fahrzeugarten der Kindartikel. Pfade sind etwa Unterwasserfahrzeug → Bemanntes Unterwasserfahrzeug → U-Boot → Lenksystem → Rudermaschine, Unterwasserfahrzeug → Unbemanntes Unterwasserfahrzeug → Kabelgeführtes Unterwasserfahrzeug → Ferngesteuertes Unterwasserfahrzeug → Kabel- und Tether-Management-System und Unterwasserfahrzeug → Fahrzeugstruktur → Druckgrenze → Durchführung. Besatzung, Verbindung zur Oberfläche, Bewegungssteuerung und Auftriebsregelung werden als Variationspunkte geführt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0157/P18",
+              "A-0158/P15",
+              "P3",
+              "P7"
+            ],
+            "schluss": "Die Grundblöcke beider Kindartikel haben die sieben gemeinsamen Hauptsysteme als Schnittmenge; sie lassen sich als Spezialisierungen eines gemeinsamen Grundblocks führen."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0157",
+            "A-0158"
+          ]
+        },
+        {
+          "absatz_id": "P14",
+          "text": "Wiederverwendbare Teilmodelle für alle Fahrzeugarten sind die Druckgrenze mit Durchführungen als Ports mit Druckanforderung, die Auftriebsbilanz aus Auftriebskörpern, Ballast und Trimmeinrichtung, der Schubantrieb mit Motorsteuerung, die Batterieanlage, die Navigationssensorik mit akustischer Kommunikation und die Notortung. Ports bilden mechanische, elektrische, hydraulische, pneumatische, informationstechnische und akustische Schnittstellen ab; Block Definition Diagrams zeigen die Spezialisierung, Internal Block Diagrams die Energie-, Druckluft- und Datenflüsse, Zustandsdiagramme den Tauchablauf mit Notaufstieg. Zuvor sind die in beiden Kindartikeln uneinheitlichen Zuordnungen der Notortungsmittel, also Markierungsboje, Notboje und Ortungsbake, zu vereinheitlichen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0157/P9",
+              "A-0157/P19",
+              "A-0158/P16",
+              "P4"
+            ],
+            "schluss": "Die in beiden Kindartikeln genannten Teilmodelle überschneiden sich bei Druckgrenze, Auftrieb, Antrieb, Batterie, Navigation und Ortung; diese sind taxonweit wiederverwendbar."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0157",
+            "A-0158"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Unterwasserfahrzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P2",
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P5"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P5",
+          "P11"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E4",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P5",
+          "P9"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E5",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P5",
+          "P8"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E6",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P5"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E7",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P6",
+          "P8"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E8",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P6"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E9",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P7",
+          "P11"
+        ],
+        "kategorie": "nebensysteme"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P11"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P11"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P9"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E4",
+          "E7"
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E7",
+          "E6"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrzeugumgebung ausleuchten",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Druckluft bereitstellen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Atemluft aufbereiten",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E5",
+        "nach": "E6",
+        "art": "elektrisch",
+        "medium": "Strom aus Traktionsbatterie, Generator oder Oberflächenstromversorgung",
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ],
+        "schnittstelle": "Einspeisung in den Stromverteiler"
+      },
+      {
+        "id": "S2",
+        "von": "E6",
+        "nach": "E4",
+        "art": "elektrisch",
+        "medium": "Fahrstrom",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Abgang zu Motorsteuerung oder Motorregler"
+      },
+      {
+        "id": "S3",
+        "von": "E7",
+        "nach": "E4",
+        "art": "information",
+        "medium": "Schub- beziehungsweise Ruder- und Thrustersollwerte",
+        "absatz_ids": [
+          "P6",
+          "P9"
+        ],
+        "schnittstelle": "Sollwertschnittstelle der Motorsteuerung"
+      },
+      {
+        "id": "S4",
+        "von": "E4",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Propeller- oder Thrusterbefestigung an Rumpf oder Rahmen"
+      },
+      {
+        "id": "S5",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Auftriebs- und Gewichtskraft",
+        "absatz_ids": [
+          "P5",
+          "P11"
+        ],
+        "schnittstelle": "Befestigung von Tanks, Auftriebskörpern und Ballastgewichten"
+      },
+      {
+        "id": "S6",
+        "von": "E6",
+        "nach": "E8",
+        "art": "elektrisch",
+        "medium": "Strom für Leuchten",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ],
+        "schnittstelle": "Verbraucherabgang des Stromverteilers"
+      },
+      {
+        "id": "S7",
+        "von": "E9",
+        "nach": "E3",
+        "art": "pneumatisch",
+        "medium": "Druckluft zum Ausblasen der Tauch- oder Ballasttanks (bemannte Fahrzeuge)",
+        "absatz_ids": [
+          "P11"
+        ],
+        "schnittstelle": "Anblasventile der Tauch- und Ballasttanks"
+      },
+      {
+        "id": "S8",
+        "von": "E9",
+        "nach": "E4",
+        "art": "hydraulisch",
+        "medium": "Drucköl (schweres ROV)",
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ],
+        "schnittstelle": "Servoventile der Thruster"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "In keinem Kindartikel vorhanden: Verzögert wird durch Umsteuern oder Schubumkehr und den Wasserwiderstand."
+      },
+      {
+        "kategorie": "lenkung",
+        "grund": "Kein gemeinsames Hauptsystem: Ein Lenksystem haben nur U-Boot und AUV in Marschfahrtbauweise (Variante V3)."
+      },
+      {
+        "kategorie": "bedienraum",
+        "grund": "In allen Fahrzeugarten besetzt, aber unter verschiedenen Glossarnamen (Besatzungsraum bemannt, Leitstand unbemannt); gehört zur Spezialisierung nach Variante V1."
+      },
+      {
+        "kategorie": "aufbau_nutzlast",
+        "grund": "In allen Fahrzeugarten besetzt, aber unter verschiedenen Glossarnamen (Waffenanlage und Missionsausrüstung beim U-Boot, sonst Nutzlastsystem); gehört zur Spezialisierung."
+      },
+      {
+        "kategorie": "assistenz_sicherheit",
+        "grund": "In allen Fahrzeugarten besetzt, aber unter verschiedenen Glossarnamen (Fahrerassistenz und Sicherheit bemannt, Assistenz und Sicherheit unbemannt); gehört zur Spezialisierung nach Variante V1."
+      },
+      {
+        "kategorie": "thermomanagement",
+        "grund": "Eigenes Hauptsystem nur bei den bemannten Fahrzeugen; unbemannte geben Abwärme passiv an das Wasser ab."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E1",
+        "bezeichnung": "Besatzung und Ort der Bedienung",
+        "alternativen": [
+          "Besatzung im Druckkörper bei Atmosphärendruck mit Bedienung an Bord",
+          "Unbemannt mit Führung oder Missionsplanung am Leitstand an der Oberfläche"
+        ],
+        "auswahlkriterien": [
+          "Notwendigkeit unmittelbarer Beobachtung und Entscheidung durch Menschen vor Ort",
+          "Gefährdung von Personen im Einsatz",
+          "Fahrzeuggröße und Einsatzlogistik",
+          "Bemannt: U-Boot und Forschungs-Tauchboot; unbemannt: Unterwasserdrohne, ROV und AUV"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Druckkörper für die Besatzung gegenüber kleinen Druckgehäusen oder druckkompensierter Unterbringung"
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Lebenserhaltung mit Atemluftaufbereitung nur bei Besatzung"
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Notaufstieg unabhängig von der Hauptstromversorgung bei Besatzung (Forschungs-Tauchboot ohne elektrische Energie, U-Boot über Notstromquelle), positiver Restauftrieb ohne Besatzung"
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Kommandos aus dem Besatzungsraum gegenüber Kommandos vom Leitstand über Tether oder akustische Verbindung"
+          }
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E7",
+        "bezeichnung": "Verbindung zur Oberfläche und Führungsart",
+        "alternativen": [
+          "Autark ohne Kabel mit Führung durch die Besatzung",
+          "Kabellos mit Ausführung eines Missionsplans oder Führung durch die Besatzung",
+          "Tether oder Versorgungskabel mit Echtzeitführung vom Leitstand"
+        ],
+        "auswahlkriterien": [
+          "Bedarf an Echtzeitführung gegenüber Flächenleistung ohne Kabel",
+          "Zulässigkeit einer dauerhaften Kabelverbindung",
+          "Einsatzdauer ohne Versorgung",
+          "Autark: U-Boot; kabellos: Forschungs-Tauchboot mit Besatzung, AUV mit Missionsplan; Tether oder Versorgungskabel: Unterwasserdrohne und ROV"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E1",
+            "beschreibung": "Kabel- und Tether-Management-System bei kabelgebundenen, Bergungs- und Landesystem bei vom Schiff ausgesetzten Fahrzeugen"
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Kabelzug verändert Trimm und Auftriebsbilanz"
+          }
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E4",
+        "bezeichnung": "Bewegungssteuerung und Bauform",
+        "alternativen": [
+          "Strömungsgünstiger Rumpf mit Propeller und Rudern eines eigenen Lenksystems",
+          "Thrusteranordnung mit Kursführung durch Schubdifferenz ohne Lenksystem"
+        ],
+        "auswahlkriterien": [
+          "Anteil von Streckenfahrt gegenüber Schweben und Positionshalten am Objekt",
+          "Manövrierbarkeit bei langsamer Fahrt",
+          "Ruder: U-Boot und AUV in Marschfahrtbauweise; Thruster: Forschungs-Tauchboot, Unterwasserdrohne, ROV und AUV in Schwebebauweise"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E7",
+            "beschreibung": "Ruderkommandos gegenüber Thrustersollwerten aus dem Fahrzeugmanagement"
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Geschlossener Rumpf gegenüber offenem Rahmen mit Thrusterbefestigungen"
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Lenksystem mit Rudermaschine vorhanden oder entfallen"
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Hydraulikanlage für die Rudermaschine beim U-Boot"
+          }
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E3",
+        "bezeichnung": "Auftriebsregelung und Notaufstieg",
+        "alternativen": [
+          "Aktiver Ballast mit Tauch- oder Ballasttanks und Notanblasen mit Druckluft",
+          "Aktiver Ballast mit Abwurf von Massen oder Abtrennen des Druckkörpers",
+          "Statischer Trimm mit Auftriebskörpern und Ballastgewichten auf positiven Restauftrieb"
+        ],
+        "auswahlkriterien": [
+          "Besatzung an Bord und Forderung nach einem Notaufstieg unabhängig von der Hauptstromversorgung",
+          "Häufigkeit von Nutzlaständerungen",
+          "Anblasen: U-Boot; Abwurf oder Abtrennen: Forschungs-Tauchboot; statischer Trimm: unbemannte Fahrzeuge, beim AUV mit Abwurfgewicht; veränderliches Ballastsystem beim unbemannten Fahrzeug als Sonderfall nach den Klassifikationsregeln möglich"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E9",
+            "beschreibung": "Druckluftanlage mit ausreichendem Vorrat nur bei aktivem Ballast"
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Trennstelle am Druckkörper oder Anteil an Auftriebsmaterial"
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Auslöseelemente und Notfallüberwachung mit Missionsabbruch"
+          }
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E5",
+        "bezeichnung": "Energiequelle",
+        "alternativen": [
+          "Energieerzeugung an Bord mit Traktionsbatterie, optional außenluftunabhängige Brennstoffzellenanlage",
+          "Traktionsbatterie mit Laden zwischen den Tauchgängen",
+          "Oberflächenstromversorgung über Tether oder Versorgungskabel"
+        ],
+        "auswahlkriterien": [
+          "Einsatzdauer ohne Versorgung",
+          "Leistungsbedarf von Antrieb und Werkzeugen",
+          "Energieerzeugung an Bord: U-Boot; Traktionsbatterie mit Laden zwischen den Tauchgängen: Forschungs-Tauchboot und AUV; Oberflächenstromversorgung: ROV; Unterwasserdrohne: Traktionsbatterie mit Datentether oder Oberflächenstromversorgung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Verbrennungskraftanlage mit Schnorchelmast nur beim autarken U-Boot, elektrohydraulischer Antrieb nur beim schweren ROV"
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Batteriemasse muss ausgetrimmt werden oder entfällt"
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Leistungsleiter im Kabel- und Tether-Management-System nur bei Oberflächenstromversorgung"
+          }
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Welche Einsatzaufgabe steht im Vordergrund: lange autarke Einsätze, Beobachtung durch Menschen vor Ort, Echtzeitführung am Kabel oder großflächige Vermessung ohne Kabel, und sind bei Kabelführung große Tiefe, Strömung oder Eingriffe mit Manipulatoren gefordert?",
+        "element_ids": [
+          "E1"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort ordnet den Bedarf einer der fünf Fahrzeugarten zu und trennt Unterwasserdrohne und ROV.",
+        "variante_ids": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Müssen Menschen den Einsatzort selbst sehen und vor Ort entscheiden, oder genügt die Führung von einem Leitstand an der Oberfläche?",
+        "element_ids": [
+          "E1",
+          "E2",
+          "E9"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet über Besatzungsraum, Lebenserhaltung, Thermomanagement und Größe des Druckkörpers.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Wie lange soll ein Einsatz ohne Versorgung dauern, und ist eine dauerhafte Kabelverbindung zur Oberfläche zulässig?",
+        "element_ids": [
+          "E5",
+          "E7"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Energiequelle, Kabel- und Tether-Management-System und Bergungs- und Landesystem ab.",
+        "variante_ids": [
+          "V2",
+          "V5"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Überwiegen Streckenfahrten in Vorausfahrt oder Schweben, Drehen und Positionshalten an einem Objekt?",
+        "element_ids": [
+          "E4",
+          "E7"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Die Antwort bestimmt, ob Ruder mit Lenksystem oder eine Thrusteranordnung vorgesehen wird.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Soll der Notaufstieg durch Anblasen, durch Abwurf von Massen oder durch einen dauerhaft positiven Restauftrieb gesichert werden?",
+        "element_ids": [
+          "E3",
+          "E9"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Druckluftanlage, Abwurfvorrichtung, Auslöseelemente und der Auftriebsanteil der Struktur ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Für welche größte Einsatztiefe müssen Druckkörper oder Druckgehäuse ausgelegt werden?",
+        "element_ids": [
+          "E2"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Tiefe bestimmt Werkstoff und Form der Druckgrenze, die Durchführungen und den Bedarf an Auftriebsmaterial."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2"
+        ],
+        "thema": "Druckfestigkeit und Tauchtiefe",
+        "kenngroessen": [
+          "Auslegungstiefe",
+          "Zugelassene Tauchtiefe",
+          "Druckfestigkeit von Druckkörper und Druckgehäusen"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "ABS Rules for Building and Classing Underwater Vehicles, Systems and Hyperbaric Facilities (für bei ABS klassifizierte Einheiten)",
+            "quellen_id": "Q1",
+            "fundstelle": "Section 2, Nr. 71 Rated Depth"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E3",
+          "E7"
+        ],
+        "thema": "Notaufstieg und Notortung",
+        "kenngroessen": [
+          "Zahl unabhängiger Mittel zum Entballasten",
+          "Restauftrieb",
+          "Ortbarkeit an der Oberfläche und unter Wasser"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "ABS Rules for Building and Classing Underwater Vehicles, Systems and Hyperbaric Facilities (für bei ABS klassifizierte Einheiten)",
+            "quellen_id": "Q1",
+            "fundstelle": "Section 11, 29 und 31.1; Section 16, 25; Section 17, 17 und 25"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E5"
+        ],
+        "thema": "Einsatzdauer und Energie",
+        "kenngroessen": [
+          "Einsatzdauer je Tauchgang",
+          "Energieinhalt der Traktionsbatterie",
+          "Übertragbare Leistung über das Kabel"
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E7",
+          "E8"
+        ],
+        "thema": "Navigation, Kommunikation und Sicht unter Wasser",
+        "kenngroessen": [
+          "Genauigkeit der Positionsbestimmung",
+          "Zahl unabhängiger Tiefenmessungen",
+          "Reichweite und Datenrate der Unterwasserkommunikation",
+          "Ausleuchtung des Arbeitsfelds"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "ABS Rules for Building and Classing Underwater Vehicles, Systems and Hyperbaric Facilities (für bei ABS klassifizierte Einheiten)",
+            "quellen_id": "Q1",
+            "fundstelle": "Section 11, 25 und 27; Section 16, 23 und 27; Section 17, 23"
+          }
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Widerspruch zwischen den Kindartikeln (Zuordnung): Notortungsmittel stehen in beiden Kindartikeln uneinheitlich, Markierungsboje unter Fahrerassistenz und Sicherheit gegenüber Notboje unter Bergungs- und Landesystem (A-0157) und Ortungsbake unter Assistenz und Sicherheit gegenüber Bergungs- und Landesystem (A-0158); Glossarklärung erforderlich, damit das Grundmodell die Notortung einheitlich führt.",
+    "Glossar: Bedienraum, Assistenz und Sicherheit sowie Nutzlast haben für bemannte und unbemannte Unterwasserfahrzeuge verschiedene Hauptsystemnamen; klären, ob das Grundmodell diese Kategorien abstrakt führen oder sie ausschließlich in den Spezialisierungen belassen soll.",
+    "Taxonomie: Taucherglocken, Tauchscooter, Taucherschlitten, Bodenlander, Unterwassergleiter und geschleppte Unterwasserfahrzeuge (Q3, Typenliste) sind durch keinen Kindartikel abgedeckt; Klärung im Inventar, ob eigene Artikel vorgesehen sind.",
+    "Recherche Fachliteratur: architektonischer Vergleich bemannter und unbemannter Unterwasserfahrzeuge (Suchbegriffe: Christ Wernli The ROV Manual; Busby Manned Submersibles; underwater vehicle design comparison HOV ROV AUV), um P5, P7 und P11 mit Quellen zu stützen.",
+    "Recherche Norm: Klassifikationsregeln weiterer Gesellschaften für Unterwasserfahrzeuge mit Geltungsbereich (Suchbegriffe: DNV rules underwater technology manned submersibles ROV; Lloyd's Register rules submersibles), damit die Anforderungsthemen nicht nur auf einer Klassifikationsgesellschaft beruhen."
+  ]
+}
