@@ -4,7 +4,7 @@
   "artikeltyp": "uebersicht",
   "titel": "Oberflächenfahrzeuge",
   "betrachtungsumfang": "Übersicht über die Oberflächenfahrzeuge, das heißt Wasserfahrzeuge an der Wasseroberfläche, deren Gewicht im Betrieb der Rumpf oder Bootskörper trägt (statisch durch Verdrängung, bei Gleitern zusätzlich dynamisch, beim Schlauchboot über den Schlauchkörper), mit den Kindartikeln Kleine Wasserfahrzeuge (A-0150), Sport- und Freizeitfahrzeuge (A-0151), Fahrgastschiffe (A-0152), Frachtschiffe (A-0153), Arbeitsschiffe (A-0154) sowie Behörden- und Militärschiffe (A-0155): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Antriebsarten (Muskelkraft, Wind, Verbrennungsmotor, dieselelektrisch, hybrid, batterieelektrisch, Flüssigerdgas, Gasturbine, nuklearer Dampfturbinenantrieb) werden nur als Unterscheidungsmerkmal verglichen; ihre Energiespeicher und Energiewandler sind in den Kindartikeln und deren Blattartikeln modelliert. Regelwerksangaben: Kollisionsverhütungsregeln der USA für Binnengewässer (33 CFR Part 83) und ES-TRIN für Binnenschiffe auf den Wasserstraßen der EU und dem Rhein; weitere Regelwerke in den Kindartikeln. Unterwasserfahrzeuge, schwimmende Sonderfahrzeuge (Luftkissenfahrzeuge, Tragflügelboote), schwimmende Anlagen sowie Amphibienfahrzeuge und Wasserflugzeuge nur zur Abgrenzung.",
-  "status": "in_arbeit",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [
     "A-0150",
@@ -273,7 +273,7 @@
         },
         {
           "absatz_id": "P8",
-          "text": "Uneinheitlich sind Namen und Zuordnungen. Der Bedienraum heißt nach den Glossarvorgaben Fahrerplatz, Cockpit, Fahrgastraum oder Brücke, die Brücke führen Fähre, Fracht-, Arbeits-, Behörden- und Militärschiffe; die Nutzlast heißt Aufbau und Ladung, Arbeitsausrüstung oder Waffenanlage und Missionsausrüstung. Lenzeinrichtung, Ballastanlage, Radar, Hauptschalttafel, Querstrahlsteueranlage und Kessel stehen je nach Kindartikel unter verschiedenen Hauptsystemen.",
+          "text": "Uneinheitlich sind Namen und Zuordnungen. Der Bedienraum heißt nach den Glossarvorgaben Fahrerplatz, Cockpit, Fahrgastraum oder Brücke, die Brücke führen Fähre, Fracht-, Arbeits-, Behörden- und Militärschiffe; die Nutzlast heißt Aufbau und Ladung, Arbeitsausrüstung oder Waffenanlage und Missionsausrüstung. Lenzeinrichtung, Ballastanlage, Radar, Hauptschalttafel, Querstrahlsteueranlage und Kessel stehen je nach Kindartikel unter verschiedenen Hauptsystemen; der Grundblock übernimmt Ballastanlage im Auftriebs- und Trimmsystem, Lenzeinrichtung in Neben- und Versorgungssystemen, Radar in Fahrerassistenz und Sicherheit, Hauptschalttafel in Elektrik und Elektronik, Kessel im Thermomanagement.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herangezogene_artikel_ids": [
@@ -292,9 +292,10 @@
               "A-0152/P6",
               "A-0153/P19",
               "A-0154/P4",
+              "A-0154/P13",
               "A-0155/P9"
             ],
-            "schluss": "Vor dem Zusammenführen eines gemeinsamen Grundblocks sind Namen und Zuordnungen über die Gruppen zu vereinheitlichen."
+            "schluss": "Vor dem Zusammenführen eines gemeinsamen Grundblocks sind Namen und Zuordnungen über die Gruppen zu vereinheitlichen; für die abweichend zugeordneten Komponenten übernimmt der Grundblock die Vorschläge der Kindartikel und die Glossarzuordnung."
           },
           "sicherheit": "hoch",
           "aussagetyp": "modellannahme"
@@ -307,7 +308,7 @@
       "absaetze": [
         {
           "absatz_id": "P9",
-          "text": "Das stärkste Unterscheidungsmerkmal ist die Energiequelle des Vortriebs. Bei Kanu, Kajak, Ruderboot und gepaddeltem Schlauchboot liegt sie in der Besatzung außerhalb der Systemgrenze, bei Segelboot und Segelyacht im Wind; beide kommen ohne bordseitigen Energiespeicher aus. Alle übrigen Fahrzeugarten tragen eine Energiekette an Bord: den Außenbordmotor mit Kraftstofftank oder Traktionsbatterie beim Schlauchboot, Verbrennungs- oder batterieelektrischen Antrieb bei Motorboot und Jetski, dieselmechanische, dieselelektrische und hybride Anlagen bei Fahrgast-, Fracht- und Arbeitsschiffen, batterieelektrische Fähren, Ausflugsschiffe und Schlepper, Flüssigerdgas oder Boil-off-Gas bei Kreuzfahrtschiff, Containerschiff und Gastanker, Diesel-Gasturbinen-Kombinationen bei Korvette und Fregatte und den nuklearen Dampfturbinenantrieb beim Flugzeugträger. Erst die Energiekette bringt Energieversorgungssystem, Elektrik und Elektronik und Thermomanagement mit sich, beim Batteriebetrieb auch Ladeeinrichtung und Batterietemperierung.",
+          "text": "Das stärkste Unterscheidungsmerkmal ist die Energiequelle des Vortriebs. Bei Kanu, Kajak, Ruderboot und gepaddeltem Schlauchboot liegt sie in der Besatzung, ohne bordseitigen Speicher. Segelboot und Segelyacht segeln ohne Speicher, führen aber meist einen Hilfsmotor mit Kraftstofftank und ein Bordnetz mit Batterie. Sie und alle übrigen tragen eine Energiekette: den Außenbordmotor mit Kraftstofftank oder Traktionsbatterie beim Schlauchboot, Verbrennungs- oder batterieelektrischen Antrieb bei Motorboot und Jetski, dieselmechanische und dieselelektrische Anlagen bei Fahrgast-, Fracht- und Arbeitsschiffen, hybride bei Fahrgast- und Arbeitsschiffen, batterieelektrische Fähren, Ausflugsschiffe und Schlepper, Flüssigerdgas oder Boil-off-Gas bei Kreuzfahrtschiff, Containerschiff und Gastanker, Diesel-Gasturbinen-Kombinationen bei Patrouillenboot, Korvette und Fregatte, beim Patrouillenboot auch dieselmechanisch, und den nuklearen Dampfturbinenantrieb beim Flugzeugträger. Diese Kette bringt Energieversorgungssystem, Elektrik und Elektronik und Thermomanagement mit sich, beim Batteriebetrieb auch Ladeeinrichtung und Batterietemperierung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herangezogene_artikel_ids": [
@@ -323,6 +324,7 @@
               "A-0150/P7",
               "A-0150/P10",
               "A-0150/P11",
+              "A-0151/P4",
               "A-0151/P9",
               "A-0151/P13",
               "A-0152/P9",
@@ -330,7 +332,7 @@
               "A-0154/P9",
               "A-0155/P12"
             ],
-            "schluss": "Muskelkraft und Wind brauchen keinen Energiespeicher an Bord; jede Maschinenantriebsart erzeugt eine Energiekette, die Energieversorgung, Bordnetz und Thermomanagement nach sich zieht."
+            "schluss": "Muskelkraftboote brauchen keinen Energiespeicher an Bord, der Vortrieb unter Segeln ebenfalls nicht; Segelfahrzeuge mit Hilfsantrieb und Bordnetz sowie jede Maschinenantriebsart erzeugen eine Energiekette, die Energieversorgung, Bordnetz und Thermomanagement nach sich zieht."
           },
           "sicherheit": "hoch",
           "aussagetyp": "variante"
@@ -455,7 +457,7 @@
       "absaetze": [
         {
           "absatz_id": "P13",
-          "text": "Das fünfte Merkmal ist das Fahrtgebiet mit seinem Regelwerk. Kleine Wasserfahrzeuge sowie Sport- und Freizeitfahrzeuge folgen in der EU, soweit nicht ausgenommen, der Sportbootrichtlinie, kleine Boote in Deutschland zudem den Regeln für Kleinfahrzeuge auf Binnenschifffahrtsstraßen; Binnenfahrgastschiffe in der EU und auf dem Rhein folgen dem europäischen Standard für Binnenschiffe, seegehende Fahrgast- und Frachtschiffe in Auslandsfahrt den Übereinkommen der Internationalen Seeschifffahrts-Organisation. Kriegs- und Staatsschiffe unterstehen auf Hoher See allein dem Flaggenstaat und sind von den Umweltschutzbestimmungen des Seerechtsübereinkommens ausgenommen. Auf See kommen Rettungsboote mit Aussetzvorrichtung, Seenotfunk und Antriebsredundanz für die Rückkehr in den Hafen hinzu; auf Binnengewässern genügen Rettungsringe und Beiboot, größere Ausflugsschiffe brauchen aber ein zweites unabhängiges Antriebssystem.",
+          "text": "Das fünfte Merkmal ist das Fahrtgebiet mit seinem Regelwerk. Kleine Wasserfahrzeuge sowie Sport- und Freizeitfahrzeuge folgen in der EU, soweit nicht ausgenommen, der Sportbootrichtlinie, kleine Boote in Deutschland zudem den Regeln für Kleinfahrzeuge auf Binnenschifffahrtsstraßen; Binnenfahrgastschiffe in der EU und auf dem Rhein folgen dem europäischen Standard für Binnenschiffe, seegehende Fahrgast- und Frachtschiffe in Auslandsfahrt den Übereinkommen der Internationalen Seeschifffahrts-Organisation. Diese Seeschiffe führen Rettungsboote oder -inseln mit Aussetzvorrichtung und Seenotfunk, Kreuzfahrtschiff und große seegehende Fähre sollen als Neubau nach einem Unfall mit redundantem Antrieb einen Hafen erreichen. Auf Binnengewässern genügen Rettungsringe und Beiboot, größere Ausflugsschiffe brauchen ein zweites unabhängiges Antriebssystem. Kriegs- und Staatsschiffe unterstehen auf Hoher See allein dem Flaggenstaat und sind von den Umweltschutzbestimmungen des Seerechtsübereinkommens ausgenommen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herangezogene_artikel_ids": [
@@ -477,7 +479,7 @@
               "A-0155/P1",
               "A-0154/P7"
             ],
-            "schluss": "Binnen- und Seefahrt sowie der Rechtsstatus als Staatsschiff setzen unterschiedliche Anforderungen an Rettungsmittel, Funk und Redundanz."
+            "schluss": "Binnen- und Seefahrt sowie der Rechtsstatus als Staatsschiff setzen unterschiedliche Anforderungen an Rettungsmittel und Funk; Antriebsredundanz verlangen nur große seegehende Fahrgastschiffe als Neubau und größere Binnenfahrgastschiffe."
           },
           "sicherheit": "mittel",
           "aussagetyp": "variante"
@@ -1090,7 +1092,7 @@
         "bezeichnung": "Energiequelle und Antriebsart",
         "alternativen": [
           "Muskelkraft der Besatzung ohne bordseitigen Energiespeicher",
-          "Wind über Besegelung und Rigg ohne bordseitigen Energiespeicher",
+          "Wind über Besegelung und Rigg, Hilfsantrieb mit Kraftstofftank optional",
           "Verbrennungsmotor mit Kraftstofftank, dieselmechanisch",
           "Dieselelektrisch oder hybrid mit Stromerzeugung für Fahrt und Verbraucher",
           "Batterieelektrisch mit Traktionsbatterie und Laden am Liegeplatz",
@@ -1101,12 +1103,12 @@
           "Fahrtdauer, Reichweite und Betriebsprofil",
           "Lademöglichkeit und Liegezeit am Liegeplatz",
           "Emissionsvorgaben des Fahrtgebiets",
-          "Kindartikel: Muskelkraft bei den kleinen Wasserfahrzeugen; Wind bei Segelboot und Yacht; batterieelektrisch bei Schlauchboot, Motorboot, Jetski, Fähre, Ausflugsschiff und Schlepper; Flüssigerdgas bei Kreuzfahrtschiff, Containerschiff und Gastanker; Gasturbine und nuklearer Antrieb bei den Behörden- und Militärschiffen"
+          "Kindartikel: Muskelkraft bei den kleinen Wasserfahrzeugen; Wind bei Segelboot und Yacht, meist mit verbrennungsmotorischem Hilfsantrieb; dieselmechanisch und dieselelektrisch bei Fahrgast-, Fracht- und Arbeitsschiffen, hybrid bei Fahrgast- und Arbeitsschiffen; batterieelektrisch bei Schlauchboot, Motorboot, Jetski, Fähre, Ausflugsschiff und Schlepper; Flüssigerdgas bei Kreuzfahrtschiff, Containerschiff und Gastanker; Diesel-Gasturbinen-Kombination bei Patrouillenboot, Korvette und Fregatte, nuklearer Antrieb beim Flugzeugträger"
         ],
         "auswirkungen": [
           {
             "element_id": "E5",
-            "beschreibung": "Entfällt bei Muskelkraft und Wind; sonst Kraftstoffanlage, Gastank, Traktionsbatterie mit Ladeeinrichtung, Reaktoranlage oder Stromerzeugung bis zur gesamten Antriebsleistung."
+            "beschreibung": "Entfällt nur bei Muskelkraft und bei Segelfahrzeugen ohne Hilfsantrieb und Bordnetz; sonst Kraftstoffanlage, Gastank, Traktionsbatterie mit Ladeeinrichtung, Reaktoranlage oder Stromerzeugung bis zur gesamten Antriebsleistung."
           },
           {
             "element_id": "E9",
@@ -1254,7 +1256,7 @@
         "auswirkungen": [
           {
             "element_id": "E11",
-            "beschreibung": "Rettungsboote mit Aussetzvorrichtung auf See, Rettungsringe und Beiboot auf Binnengewässern."
+            "beschreibung": "Rettungsboote oder -inseln mit Aussetzvorrichtung bei seegehenden Fahrgast- und Frachtschiffen, Rettungsringe und Beiboot auf Binnengewässern."
           },
           {
             "element_id": "E10",
@@ -1262,7 +1264,7 @@
           },
           {
             "element_id": "E4",
-            "beschreibung": "Antriebsredundanz für die Rückkehr in den Hafen oder zweites unabhängiges Antriebssystem nach Binnenregelwerk."
+            "beschreibung": "Antriebsredundanz bei großen seegehenden Fahrgastschiffen, zweites unabhängiges Antriebssystem bei größeren Binnenfahrgastschiffen."
           },
           {
             "element_id": "E12",
@@ -1277,13 +1279,13 @@
     "klaerungsfragen": [
       {
         "id": "K1",
-        "frage": "Soll das Fahrzeug als kleines, unmittelbar bedientes Boot, zu Sport und Freizeit, zur Beförderung von Fahrgästen, zur Güterbeförderung, für Arbeiten auf dem Wasser oder für hoheitliche oder militärische Aufgaben eingesetzt werden?",
+        "frage": "Dient das Fahrzeug der Beförderung von mehr als zwölf Fahrgästen, der Güterbeförderung, Arbeiten auf dem Wasser oder hoheitlichen beziehungsweise militärischen Aufgaben, oder ist es ein Boot für Sport, Freizeit oder Eigenbedarf, und wenn Letzteres: Wird es mit Muskelkraft angetrieben oder ist es ein Schlauchboot, auch mit Außenbordmotor, oder hat es Segel, einen eingebauten Motor oder einen Strahlantrieb mit Fahrer auf dem Rumpf?",
         "element_ids": [
           "E1",
           "E8"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängt ab, welcher Kindartikel den Grundblock spezialisiert und welche Nutzlast, Sicherheitsausrüstung und Versorgungssysteme hinzukommen.",
+        "relevanz": "Davon hängt ab, welcher Kindartikel den Grundblock spezialisiert, wobei bei Booten nicht der Zweck, sondern Antrieb und Bauart zwischen Kleinen Wasserfahrzeugen und Sport- und Freizeitfahrzeugen entscheiden, bei staatlich betriebenen Forschungs- oder Vermessungsschiffen die Arbeitsaufgabe zu den Arbeitsschiffen und bei bewaffneten oder hoheitlich eingesetzten Schiffen der Auftrag zu den Behörden- und Militärschiffen führt.",
         "variante_ids": [
           "V2"
         ]
@@ -1296,7 +1298,7 @@
           "E5"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängt ab, ob Energieversorgungssystem, Elektrik und Elektronik und Thermomanagement überhaupt vorhanden sind und wie groß die Stromerzeugung wird.",
+        "relevanz": "Davon hängt ab, ob Energieversorgungssystem, Elektrik und Elektronik und Thermomanagement vorhanden sind, was nur bei Muskelkraftbooten und Segelfahrzeugen ohne Hilfsantrieb und Bordnetz entfällt, und wie groß die Stromerzeugung wird.",
         "variante_ids": [
           "V1"
         ]
@@ -1339,18 +1341,6 @@
         "variante_ids": [
           "V5"
         ]
-      },
-      {
-        "id": "K6",
-        "frage": "Welchem Hauptsystem sollen im gemeinsamen Grundblock Lenzeinrichtung, Ballastanlage, Radar und Hauptschalttafel zugeordnet werden?",
-        "element_ids": [
-          "E14",
-          "E3",
-          "E10",
-          "E9"
-        ],
-        "anlass": "schnittstelle",
-        "relevanz": "Davon hängt ab, ob Teilmodelle der Kindartikel ohne Umbau in den Grundblock übernommen werden können."
       }
     ],
     "anforderungsthemen": [
