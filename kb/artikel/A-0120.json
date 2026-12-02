@@ -4,7 +4,7 @@
   "artikeltyp": "blatt",
   "titel": "Tankmodul",
   "betrachtungsumfang": "Generische Referenzarchitektur unbemannter Tankmodule der Raumfahrtlogistik: Versorgungsraumfahrzeuge oder Raumfahrzeugmodule, deren Nutzlast Treibstoff und Druckgas ist und die diese Ladung in einer Umlaufbahn an ein Zielraumfahrzeug (Raumstation, Satellit, Transferstufe) abgeben, als frei fliegender Tanker mit einmaliger Lieferung oder als Treibstoffdepot, das von Tankern befüllt wird. Betrachtet werden lagerfähige und kryogene Treibstoffe, die Übergabe beim Andocken über integrierte Fluidkupplungen und die robotische Betankung über Manipulator und Betankungswerkzeug, einschließlich des Leitstands am Boden. Antriebsart des Tankmoduls selbst: chemisch mit lagerfähigem Zweistofftreibstoff (Energiespeicher Eigenbedarfstanks oder gemeinsames Tanksystem, Energiewandler Bahnkorrekturtriebwerke und Lageregelungstriebwerke) sowie die Bauweise ohne eigenes Antriebssystem, die ein Schlepper befördert oder die an Depot oder Station angebaut bleibt; elektrische Energie aus Solargenerator mit Pufferbatterie. Ausgeschlossen sind elektrische, solarthermische und nukleare Antriebe des Tankmoduls, der Schlepper selbst, Raumfrachter für trockene Fracht (eigener Artikel), die Betankung am Boden, Treibstoffumfüllung innerhalb einer Raketenstufe, Außentanks von Trägerraketen, Betankung durch Außenbordeinsatz einer Besatzung und die Herstellung von Treibstoff im Weltraum.",
-  "status": "in_arbeit",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -159,9 +159,9 @@
           "herleitung": {
             "praemissen": [
               "P3",
-              "Q1: Treibstoff macht bei Raketen und Raumfahrzeugen meist zwei Drittel oder mehr der Gesamtmasse aus.",
+              "Beim Tankmodul ist Treibstoff die Nutzlast und damit ein großer Teil der Startmasse.",
               "Q1: Wasserstoff versprödet manche Metalle; die entstehenden Lecks erschweren die Lagerung kryogener Treibstoffe.",
-              "Q1: Kryogene Treibstoffe verdampfen durch Wärmeeintrag; jede wärmeleitende Verbindung zum Tank ist ein Wärmepfad.",
+              "Kryogene Treibstoffe verdampfen durch Wärmeeintrag (Q1); jede wärmeleitende Verbindung zum Tank ist ein Wärmepfad (Physik).",
               "Q2: Die Tanksektion des Progress ist drucklos.",
               "Trägheitskräfte jeder Masse müssen über tragende Elemente zur Startschnittstelle geleitet werden."
             ],
@@ -200,7 +200,7 @@
         },
         {
           "absatz_id": "P6",
-          "text": "Im Modell umfasst das Antriebssystem Bahnkorrekturtriebwerke, Lageregelungstriebwerke sowie Ventile und Leitungen; den Eigentreibstoff liefern die Eigenbedarfstanks. Bahnkorrekturtriebwerke leisten Bahnänderung, Rendezvous und Entsorgung, Lageregelungstriebwerke Feinannäherung und Lageregelung; angekoppelt kann der Antrieb den Verbund anheben. Ein Tankmodul ohne Antriebssystem befördert ein Schlepper, oder es bleibt an Depot oder Station angebaut; Rendezvous, Bahnhaltung und Entsorgung übernimmt dann das andere Fahrzeug. Triebwerksstrahlen dürfen Zielraumfahrzeug und Kupplungen nicht treffen.",
+          "text": "Im Modell umfasst das Antriebssystem Bahnkorrekturtriebwerke, Lageregelungstriebwerke sowie Ventile und Leitungen; den Eigentreibstoff liefern die Eigenbedarfstanks. Druckgas fördert den Eigentreibstoff aus den Eigenbedarfstanks zu den Triebwerken; dazu bedrückt der Druckgasbehälter der Förder- und Messanlage auch die Eigenbedarfstanks. Bahnkorrekturtriebwerke leisten Bahnänderung, Rendezvous und Entsorgung, Lageregelungstriebwerke Feinannäherung und Lageregelung; angekoppelt kann der Antrieb den Verbund anheben. Ein Tankmodul ohne Antriebssystem befördert ein Schlepper, oder es bleibt an Depot oder Station angebaut; Rendezvous, Bahnhaltung und Entsorgung übernimmt dann das andere Fahrzeug. Triebwerksstrahlen dürfen Zielraumfahrzeug und Kupplungen nicht treffen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -209,9 +209,11 @@
               "Q7: Beim modularen Hybrid-Treibstoffmodul werden die einzelnen Depotmodule von einem solarelektrischen Transferfahrzeug befördert.",
               "Q1: Depoteigene chemische Schlepper können das Andocken von Tankern vereinfachen.",
               "Q2: Der Progress verlässt am Missionsende mit einer Bremszündung die Umlaufbahn und verglüht.",
+              "Ein druckgasgeförderter Zweistoffantrieb mit lagerfähigem Treibstoff braucht Druckgas, das den Eigentreibstoff aus den Tanks zu den Triebwerken drückt.",
+              "P16: Die Förder- und Messanlage enthält einen Druckgasbehälter.",
               "Ein Triebwerksstrahl überträgt Impuls, Wärme und Abgasbestandteile auf getroffene Flächen."
             ],
-            "schluss": "Das Antriebssystem besteht aus Bahnkorrektur- und Lageregelungstriebwerken mit Ventilen und Leitungen; ohne eigenen Antrieb übernimmt ein anderes Fahrzeug Transport und Entsorgung."
+            "schluss": "Das Antriebssystem besteht aus Bahnkorrektur- und Lageregelungstriebwerken mit Ventilen und Leitungen, deren Eigentreibstoff der gemeinsame Druckgasbehälter fördert; ohne eigenen Antrieb übernimmt ein anderes Fahrzeug Transport und Entsorgung."
           },
           "sicherheit": "mittel",
           "aussagetyp": "variante",
@@ -396,19 +398,22 @@
         },
         {
           "absatz_id": "P16",
-          "text": "Im Modell gliedert sich das Nutzlastsystem in die Tankanlage mit Transfertanks, Flüssigkeitserfassungseinrichtung und Füllstandsmessung, die Förder- und Messanlage mit Druckgasbehälter, Transferventilen und Durchflussmesser sowie die Übergabeschnittstelle mit Andockmechanismus, Fluidkupplungen und Manipulator. Druckgas drückt den Treibstoff durch die Flüssigkeitserfassungseinrichtung über Transferventile und Durchflussmesser zu den Fluidkupplungen; ein Depot nimmt auf demselben Weg Ladung auf. Danach werden die Transferleitungen entlüftet. Erfasst wird die Flüssigkeit über Membran, Oberflächenspannungseinbauten oder Sammeln durch Beschleunigung. Gekuppelt wird beim Andocken über integrierte Fluidkupplungen oder robotisch mit Manipulator, Schlauch und Betankungswerkzeug.",
+          "text": "Im Modell gliedert sich das Nutzlastsystem in die Tankanlage mit Transfertanks, Flüssigkeitserfassungseinrichtung und Füllstandsmessung, die Förder- und Messanlage mit Druckgasbehälter, Transferventilen und Durchflussmesser sowie die Übergabeschnittstelle mit Andockmechanismus, Fluidkupplungen, Manipulator, Schlauchbaugruppe, Betankungswerkzeug und Kamera- und Beleuchtungseinheit. Druckgas drückt den Treibstoff durch die Flüssigkeitserfassungseinrichtung über Transferventile und Durchflussmesser zu den Fluidkupplungen. Statt durch Druckgas kann eine elektrisch angetriebene Förderpumpe fördern, oder ein Verdichter verdichtet das Gaspolster zwischen den Tanks zurück; die Wahl hängt von der Zahl der Abgaben und Wiederbefüllungen und vom Druckgasvorrat ab. Ein Depot nimmt Ladung über die Fluidkupplungen und Transferventile auf; dabei muss das Gaspolster im Transfertank abgelassen oder zurückverdichtet und bei kryogener Ladung die Leitung vorgekühlt werden. Danach werden die Transferleitungen entlüftet. Erfasst wird die Flüssigkeit über Membran, Oberflächenspannungseinbauten oder Sammeln durch Beschleunigung. Gekuppelt wird beim Andocken über integrierte Fluidkupplungen oder robotisch: Der Manipulator setzt das Betankungswerkzeug an, die Schlauchbaugruppe fährt den beheizten Schlauch aus, und die Kamera- und Beleuchtungseinheit zeigt die Schlauchstellung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
+              "P11: Die Schlauchstellung wird mit Kameras bestätigt.",
               "P13",
               "P14",
               "P15",
               "P9: Das Sammeln durch Zentrifugalkraft ist eine Alternative zu Tankeinbauten.",
               "Q6: Helium und Hydrazin werden vom Raumfahrzeugbus an die Übertragungsbaugruppe geliefert; nach der Übergabe werden Leitungen und Kupplung entleert.",
-              "Ein Depot muss von Tankern befüllt werden (Q1), also auch Ladung über eine Kupplung aufnehmen."
+              "Ein Depot muss von Tankern befüllt werden (Q1), also auch Ladung über eine Kupplung aufnehmen; die einströmende Flüssigkeit verdrängt das Gaspolster im Empfängertank, das abgelassen oder zurückverdichtet werden muss, und kryogene Leitungen müssen vor dem Durchströmen vorgekühlt werden (Physik).",
+              "Q1: Orbital Express übertrug Treibstoff zwischen Satelliten mit eigens gebauten Pumpen und Anschlüssen.",
+              "Bei reiner Druckgasverdrängung begrenzt der Druckgasvorrat die Zahl der Abgaben, und der Tankdruck sinkt mit jeder Abgabe."
             ],
-            "schluss": "Das Nutzlastsystem besteht aus Tankanlage, Förder- und Messanlage und Übergabeschnittstelle; Erfassungsart und Übergabeart sind strukturändernde Varianten."
+            "schluss": "Das Nutzlastsystem besteht aus Tankanlage, Förder- und Messanlage und Übergabeschnittstelle; Förderart, Erfassungsart und Übergabeart sind strukturändernde Varianten, und die Depotbefüllung läuft über Fluidkupplungen und Transferventile mit Beherrschung des Gaspolsters."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -596,7 +601,7 @@
             ],
             "schluss": "Die oberste Ebene umfasst zehn Hauptsysteme, angeordnet um die stoffliche Übergabekette."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
         }
@@ -633,7 +638,7 @@
       "absaetze": [
         {
           "absatz_id": "P27",
-          "text": "Stoff: Druckgas in die Transfertanks; Treibstoff von der Flüssigkeitserfassungseinrichtung über Transferventile und Durchflussmesser zu den Fluidkupplungen, beim Depot von den Fluidkupplungen in die Transfertanks; Eigentreibstoff von den Eigenbedarfstanks über Ventile und Leitungen zu den Bahnkorrekturtriebwerken. Elektrisch: vom Solargenerator über Leistungsregeleinheit und Stromverteiler zu Heizelementen und Kryokühler. Information: Rendezvoussensorik, Navigationsempfänger, Füllstandsmessung und Durchflussmesser an das Fahrzeugmanagement, Sensorwerte und Lagevorgaben an den Lageregelungsrechner, Stellbefehle an die Lageregelungstriebwerke, Schließbefehle der Leckageüberwachung an die Transferventile, Telemetrie und Kommandos über die Funkstrecke. Mechanisch: Tanklasten in die Tankaufhängungen, Kopplungskräfte in die Primärstruktur. Thermisch: Abwärme zu den Radiatoren, Kälte vom Kryokühler an die Transfertanks.",
+          "text": "Stoff: Druckgas in die Transfertanks und die Eigenbedarfstanks; Treibstoff von der Flüssigkeitserfassungseinrichtung über Transferventile und Durchflussmesser zu den Fluidkupplungen oder über Schlauchbaugruppe und Betankungswerkzeug, beim Depot von den Fluidkupplungen über die Transferventile in die Transfertanks; Eigentreibstoff von den Eigenbedarfstanks über Ventile und Leitungen zu den Bahnkorrekturtriebwerken. Elektrisch: vom Solargenerator über Leistungsregeleinheit und Stromverteiler zu Heizelementen, Schlauchheizung und Kryokühler. Information: Rendezvoussensorik, Navigationsempfänger, Füllstandsmessung und Durchflussmesser an das Fahrzeugmanagement, Sensorwerte und Lagevorgaben an den Lageregelungsrechner, Stellbefehle an die Lageregelungstriebwerke, Schließbefehle der Leckageüberwachung an die Transferventile, Telemetrie und Kommandos über die Funkstrecke. Mechanisch: Tanklasten in die Tankaufhängungen, Kopplungskräfte in die Primärstruktur. Thermisch: Abwärme zu den Radiatoren, Kälte vom Kryokühler an die Transfertanks.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -650,7 +655,7 @@
             ],
             "schluss": "Die Flüsse verbinden die Hauptsysteme entlang Übergabekette, Energieversorgung, Regelung und Wärmeabfuhr."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
         }
@@ -662,7 +667,7 @@
       "absaetze": [
         {
           "absatz_id": "P28",
-          "text": "Die physische Perspektive folgt der Dekomposition, die Fluss- und Schnittstellenperspektive dem Abschnitt Flüsse. Funktional gilt: Fahrzeuglasten tragen leisten Primärstruktur und Tankaufhängungen; Energie speichern Eigenbedarfstanks, Pufferbatterie und Transfertanks; Elektrische Energie erzeugen der Solargenerator; Elektrische Energie verteilen Leistungsregeleinheit, Stromverteiler und Leitungssatz; Antriebsleistung erzeugen Bahnkorrekturtriebwerke und Lageregelungstriebwerke; Treibstoff fördern Ventile und Leitungen, Druckgasbehälter und Transferventile; Fahrzeug manövrieren Antriebssystem und Lenksystem; Fahrzeug stabilisieren Lagesensoren, Lageregelungsrechner, Reaktionsräder und Lageregelungstriebwerke; Fahrzeugposition bestimmen der Navigationsempfänger; Fahrzeugumfeld erfassen die Rendezvoussensorik; Fahrzeuge kuppeln der Andockmechanismus; Objekte handhaben der Manipulator; Ladung aufnehmen Transfertanks und Fluidkupplungen; Ladung entladen Förder- und Messanlage und Fluidkupplungen; Transferleitungen entlüften die Transferventile; Ladung temperieren Sonnenschild, Kryokühler und Heizelemente; Betriebstemperatur regeln passive und aktive Thermalkontrolle; Daten übertragen Bussystem und Telekommunikationseinheit; Fahrzeugzustand überwachen Fahrzeugmanagement, Leckageüberwachung, Füllstandsmessung und Durchflussmesser; Flugbetrieb leiten Missionskontrollzentrum und Bodenstationsnetz; Fahrzeug entsorgen Antriebssystem und Fahrzeugmanagement.",
+          "text": "Die physische Perspektive folgt der Dekomposition, die Fluss- und Schnittstellenperspektive dem Abschnitt Flüsse. Funktional gilt: Fahrzeuglasten tragen leisten Primärstruktur und Tankaufhängungen; Energie speichern Eigenbedarfstanks, Pufferbatterie und Transfertanks; Elektrische Energie erzeugen der Solargenerator; Elektrische Energie verteilen Leistungsregeleinheit, Stromverteiler und Leitungssatz; Antriebsleistung erzeugen Bahnkorrekturtriebwerke und Lageregelungstriebwerke; Treibstoff fördern Ventile und Leitungen, Druckgasbehälter und Transferventile; Fahrzeug manövrieren Antriebssystem und Lenksystem; Fahrzeug stabilisieren Lagesensoren, Lageregelungsrechner, Reaktionsräder und Lageregelungstriebwerke; Fahrzeugposition bestimmen der Navigationsempfänger; Fahrzeugumfeld erfassen die Rendezvoussensorik; Fahrzeuge kuppeln der Andockmechanismus; Objekte handhaben Manipulator und Betankungswerkzeug; Ladung aufnehmen Transfertanks und Fluidkupplungen; Ladung entladen Förder- und Messanlage, Fluidkupplungen, Schlauchbaugruppe und Betankungswerkzeug; Transferleitungen entlüften die Transferventile; Ladung temperieren Sonnenschild, Kryokühler und Heizelemente; Betriebstemperatur regeln passive und aktive Thermalkontrolle; Daten übertragen Bussystem und Telekommunikationseinheit; Fahrzeugzustand überwachen Fahrzeugmanagement, Leckageüberwachung, Füllstandsmessung und Durchflussmesser; Flugbetrieb leiten Missionskontrollzentrum und Bodenstationsnetz; Fahrzeug entsorgen Antriebssystem und Fahrzeugmanagement.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -681,7 +686,7 @@
             ],
             "schluss": "Jede Funktion des Modellblocks ist ausführenden Systemen und Komponenten zugeordnet."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
         }
@@ -972,7 +977,8 @@
         "typ": "komponente",
         "eltern_id": "E28",
         "absatz_ids": [
-          "P16"
+          "P16",
+          "P6"
         ]
       },
       {
@@ -1031,6 +1037,36 @@
         "typ": "komponente",
         "eltern_id": "E32",
         "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E57",
+        "name": "Schlauchbaugruppe",
+        "typ": "komponente",
+        "eltern_id": "E32",
+        "absatz_ids": [
+          "P14",
+          "P16"
+        ]
+      },
+      {
+        "id": "E58",
+        "name": "Betankungswerkzeug",
+        "typ": "komponente",
+        "eltern_id": "E32",
+        "absatz_ids": [
+          "P14",
+          "P16"
+        ]
+      },
+      {
+        "id": "E59",
+        "name": "Kamera- und Beleuchtungseinheit",
+        "typ": "komponente",
+        "eltern_id": "E32",
+        "absatz_ids": [
+          "P11",
           "P16"
         ]
       },
@@ -1382,7 +1418,8 @@
         "id": "F12",
         "name": "Objekte handhaben",
         "ausgefuehrt_von": [
-          "E35"
+          "E35",
+          "E58"
         ],
         "absatz_ids": [
           "P16",
@@ -1406,7 +1443,9 @@
         "name": "Ladung entladen",
         "ausgefuehrt_von": [
           "E28",
-          "E34"
+          "E34",
+          "E57",
+          "E58"
         ],
         "absatz_ids": [
           "P16",
@@ -1625,7 +1664,7 @@
       {
         "id": "S11",
         "von": "E34",
-        "nach": "E25",
+        "nach": "E30",
         "art": "stoff",
         "medium": "Treibstoff von einem Tanker (Depotbefüllung)",
         "absatz_ids": [
@@ -1812,6 +1851,64 @@
           "P24",
           "P27"
         ]
+      },
+      {
+        "id": "S27",
+        "von": "E29",
+        "nach": "E15",
+        "art": "stoff",
+        "medium": "Druckgas zur Förderung des Eigentreibstoffs",
+        "absatz_ids": [
+          "P6",
+          "P27"
+        ],
+        "schnittstelle": "Bedrückungsschnittstelle Eigenbedarfstanks"
+      },
+      {
+        "id": "S28",
+        "von": "E30",
+        "nach": "E25",
+        "art": "stoff",
+        "medium": "Treibstoff von einem Tanker in die Transfertanks (Depotbefüllung)",
+        "absatz_ids": [
+          "P16",
+          "P27"
+        ]
+      },
+      {
+        "id": "S29",
+        "von": "E31",
+        "nach": "E57",
+        "art": "stoff",
+        "medium": "Treibstoff auf dem robotischen Übergabepfad",
+        "absatz_ids": [
+          "P16",
+          "P27"
+        ]
+      },
+      {
+        "id": "S30",
+        "von": "E57",
+        "nach": "E58",
+        "art": "stoff",
+        "medium": "Treibstoff durch den beheizten Schlauch zum Betankungswerkzeug",
+        "absatz_ids": [
+          "P14",
+          "P16",
+          "P27"
+        ]
+      },
+      {
+        "id": "S31",
+        "von": "E37",
+        "nach": "E57",
+        "art": "elektrisch",
+        "medium": "Heizleistung der Schlauchheizung",
+        "absatz_ids": [
+          "P17",
+          "P27"
+        ],
+        "schnittstelle": "Heizkreisversorgung"
       }
     ],
     "entfallene_kategorien": [
@@ -1821,7 +1918,7 @@
       },
       {
         "kategorie": "beleuchtung_sicht",
-        "grund": "Unbemanntes Fahrzeug ohne Sichtaufgabe einer führenden Person; die optische Erfassung des Zielraumfahrzeugs gehört zur Rendezvoussensorik unter Assistenz und Sicherheit, die Schlauchbeobachtung zur Übergabeschnittstelle."
+        "grund": "Unbemanntes Fahrzeug ohne Sichtaufgabe einer führenden Person; die optische Erfassung des Zielraumfahrzeugs gehört zur Rendezvoussensorik unter Assistenz und Sicherheit, die Beobachtung von Schlauch und Betankungswerkzeug zur Kamera- und Beleuchtungseinheit der Übergabeschnittstelle."
       },
       {
         "kategorie": "nebensysteme",
@@ -1925,7 +2022,19 @@
         "auswirkungen": [
           {
             "element_id": "E35",
-            "beschreibung": "Robotische Betankung braucht Manipulator, Schlauchführung und Werkzeuge; bei kooperativer Übergabe entfallen sie."
+            "beschreibung": "Robotische Betankung braucht den Manipulator; bei kooperativer Übergabe entfällt er."
+          },
+          {
+            "element_id": "E57",
+            "beschreibung": "Robotische Betankung braucht eine Schlauchbaugruppe mit beheiztem, aus- und einfahrbarem Schlauch; bei kooperativer Übergabe entfällt sie."
+          },
+          {
+            "element_id": "E58",
+            "beschreibung": "Robotische Betankung braucht ein Betankungswerkzeug mit Schnellkupplung für Füll- und Ablassventile oder Serviceventile; kooperativ ersetzen es die integrierten Fluidkupplungen."
+          },
+          {
+            "element_id": "E59",
+            "beschreibung": "Robotische Betankung braucht eine Kamera- und Beleuchtungseinheit zur Kontrolle von Werkzeug und Schlauchstellung."
           },
           {
             "element_id": "E45",
@@ -1971,6 +2080,10 @@
           {
             "element_id": "E31",
             "beschreibung": "Die Mengenbilanz muss Eigenverbrauch und Abgabe aus demselben Tank unterscheiden."
+          },
+          {
+            "element_id": "E29",
+            "beschreibung": "Bei getrennten Tanks bedrückt der Druckgasbehälter Transfertanks und Eigenbedarfstanks gemeinsam; im gemeinsamen Tanksystem entfällt die eigene Bedrückung der Eigenbedarfstanks."
           }
         ],
         "absatz_ids": [
@@ -2016,18 +2129,102 @@
           "P16",
           "P10"
         ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E28",
+        "bezeichnung": "Förderart der Ladung",
+        "alternativen": [
+          "Verdrängung durch Druckgas aus dem Druckgasbehälter",
+          "Förderpumpe mit elektrischem Antrieb",
+          "Druckausgleich zwischen den Tanks mit Verdichter für das Gaspolster"
+        ],
+        "auswahlkriterien": [
+          "Anzahl der Abgaben und Wiederbefüllungen",
+          "Druckgasvorrat und Masse",
+          "Geforderter Übergabedruck und Durchfluss",
+          "Druckniveau der Empfängertanks"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E29",
+            "beschreibung": "Mit Pumpe oder Verdichter wird der Druckgasbehälter kleiner, weil er nur Vordruck und die Bedrückung der Eigenbedarfstanks liefert; bei reiner Verdrängung bestimmt sein Vorrat die Zahl der Abgaben."
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Förderpumpe oder Verdichter erhöhen den Leistungsbedarf an Solargenerator und Leistungsregeleinheit."
+          },
+          {
+            "element_id": "E37",
+            "beschreibung": "Die Stromverteiler brauchen Motortreiber und Absicherung für Pumpe oder Verdichter."
+          },
+          {
+            "element_id": "E52",
+            "beschreibung": "Die Abwärme von Pumpe oder Verdichter muss zu den Radiatoren abgeführt werden."
+          }
+        ],
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "V7",
+        "element_id": "E23",
+        "bezeichnung": "Nutzung der Ladung",
+        "alternativen": [
+          "Stoffübergabe an das Zielraumfahrzeug über die Übergabeschnittstelle",
+          "Antriebsunterstützung im Verbund: Das Tankmodul verbraucht die Ladung mit eigenen Triebwerken für Bahnanhebung und Lageregelung des Ziels",
+          "Mischform aus Stoffübergabe und Antriebsunterstützung"
+        ],
+        "auswahlkriterien": [
+          "Treibstoffverträglichkeit des Zielraumfahrzeugs",
+          "Verfügbarkeit kooperativer Fluidanschlüsse am Ziel",
+          "Dauer der Ankopplung",
+          "Geforderte Lagegenauigkeit im Verbund"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E34",
+            "beschreibung": "Bei reiner Antriebsunterstützung entfallen die Fluidkupplungen; der Andockmechanismus überträgt nur Kräfte."
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Die Bahnkorrekturtriebwerke werden für Bahnanhebungen auf die Masse des Verbunds ausgelegt."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Die Lageregelungstriebwerke werden auf die Trägheit des Verbunds ausgelegt."
+          },
+          {
+            "element_id": "E18",
+            "beschreibung": "Der Lageregelungsrechner braucht ein Regelgesetz für den Verbund."
+          },
+          {
+            "element_id": "E25",
+            "beschreibung": "Bei Antriebsunterstützung speisen die Transfertanks die eigenen Triebwerke."
+          },
+          {
+            "element_id": "E15",
+            "beschreibung": "Die Eigenbedarfstanks gehen bei Antriebsunterstützung in einem Tankverbund mit den Transfertanks auf oder werden entsprechend größer."
+          }
+        ],
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P10"
+        ]
       }
     ],
     "klaerungsfragen": [
       {
         "id": "K1",
-        "frage": "Soll das Tankmodul als Tanker eine einzelne Ladung liefern oder als Depot Treibstoff lange bevorraten und von Tankern befüllt werden?",
+        "frage": "Soll das Tankmodul als Tanker eine einzelne Ladung liefern oder als Depot Treibstoff lange bevorraten und von Tankern befüllt werden, und wie soll das Gaspolster im Transfertank beim Befüllen abgelassen oder zurückverdichtet werden?",
         "element_ids": [
           "E1",
           "E23"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängen Eigenantrieb, Befüllanschluss, Lagerdauer und Thermalkonzept ab.",
+        "relevanz": "Davon hängen Eigenantrieb, Befüllanschluss, Entlüftung oder Verdichter, Lagerdauer und Thermalkonzept ab.",
         "variante_ids": [
           "V1",
           "V2"
@@ -2112,7 +2309,10 @@
           "E16"
         ],
         "anlass": "schnittstelle",
-        "relevanz": "Davon hängen Stellgliedauslegung, Regelgesetz für den Verbund und die Abstimmung mit dem Zielraumfahrzeug ab."
+        "relevanz": "Davon hängen Stellgliedauslegung, Regelgesetz für den Verbund und die Abstimmung mit dem Zielraumfahrzeug ab.",
+        "variante_ids": [
+          "V7"
+        ]
       },
       {
         "id": "K9",
@@ -2177,6 +2377,29 @@
         ],
         "anlass": "betrieb",
         "relevanz": "Davon hängen Entlüftungsleitungen, Ventilanordnung und das Entsorgungskonzept ab."
+      },
+      {
+        "id": "K15",
+        "frage": "Soll die Ladung durch Druckgas verdrängt oder gepumpt werden, und wie viele Abgaben muss der Druckgasvorrat abdecken?",
+        "element_ids": [
+          "E28"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Größe des Druckgasbehälters, Leistungsbedarf, Motortreiber und Wärmeabfuhr der Förderung ab.",
+        "variante_ids": [
+          "V6"
+        ]
+      },
+      {
+        "id": "K16",
+        "frage": "Ist das Zielraumfahrzeug bemannt oder unbemannt, und welche Sicherheitsvorgaben des Zielbetreibers gelten für Annäherung, Kopplung und Übergabe?",
+        "element_ids": [
+          "E44",
+          "E45",
+          "E46"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Fehlertoleranz der Ventilsperren, Unabhängigkeit der Kollisionsvermeidung, Annäherungskorridore und Freigabepunkte ab."
       }
     ],
     "anforderungsthemen": [
@@ -2322,18 +2545,35 @@
           "Kühlleistung",
           "Radiatorfläche"
         ]
+      },
+      {
+        "id": "R11",
+        "element_ids": [
+          "E23",
+          "E25",
+          "E29",
+          "E34"
+        ],
+        "thema": "Druckbehälter- und Fluidsicherheit",
+        "kenngroessen": [
+          "Maximaler Betriebsdruck",
+          "Sicherheitsfaktor gegen Bersten",
+          "Leck-vor-Bruch-Verhalten",
+          "Werkstoffverträglichkeit mit dem Treibstoff",
+          "Zulässige Leckrate je Verbindung"
+        ]
       }
     ]
   },
   "offene_punkte": [
     "Glossarvorschlag: Funktion „Transferleitungen entlüften“ (Übertragungsleitungen und Fluidkupplung nach einer Treibstoffübergabe druckentlasten und entleeren, bevor entkuppelt wird; kein Synonym zu „Ladung entladen“ oder „Treibstoff fördern“).",
     "Glossarvorschlag: Funktion „Fahrzeug entsorgen“ (Raumfahrzeug am Missionsende passivieren und aus der genutzten Bahnregion entfernen; bereits in A-0113 vorgeschlagen, im Glossar noch nicht geführt; kein Synonym zu „Fahrzeug bergen“ oder „Fahrzeug verzögern“).",
-    "Zuordnungshinweis: Die Transfertanks tragen Treibstoff als Ladung und sind daher abweichend von der Zuordnung „Kraftstofftank → energieversorgung“ unter der Tankanlage im Nutzlastsystem geführt; nur die Eigenbedarfstanks für den eigenen Antrieb stehen nach der Zuordnungsliste im Energieversorgungssystem. Triebwerke stehen unter dem Antriebssystem, der Manipulator unter dem Nutzlastsystem, der Navigationsempfänger unter Fahrzeugsteuerung und Information und die Rendezvoussensorik als Umfeldsensorik unter Assistenz und Sicherheit. Bordnetzbatterie ist als Pufferbatterie, Generator und Gleichspannungswandler sind in der Leistungsregeleinheit zusammengefasst; Karosserie, Rahmen, Räder, Lenkrad, Betriebsbremse, Sitze, Scheinwerfer und Leuchten entfallen.",
+    "Zuordnungshinweis: Die Transfertanks tragen Treibstoff als Ladung und sind daher abweichend von der Zuordnung „Kraftstofftank → energieversorgung“ unter der Tankanlage im Nutzlastsystem geführt; nur die Eigenbedarfstanks für den eigenen Antrieb stehen nach der Zuordnungsliste im Energieversorgungssystem. Triebwerke stehen unter dem Antriebssystem, der Manipulator unter dem Nutzlastsystem, der Navigationsempfänger unter Fahrzeugsteuerung und Information und die Rendezvoussensorik als Umfeldsensorik unter Assistenz und Sicherheit. Bordnetzbatterie ist als Pufferbatterie, Generator und Gleichspannungswandler sind in der Leistungsregeleinheit zusammengefasst; Karosserie, Rahmen, Räder, Lenkrad, Betriebsbremse, Sitze, Scheinwerfer und Leuchten entfallen. Die Kamera- und Beleuchtungseinheit dient nur der Beobachtung von Schlauch und Betankungswerkzeug und steht deshalb unter der Übergabeschnittstelle im Nutzlastsystem; ein Kamera-Monitor-System für eine führende Person gibt es nicht.",
     "Recherche Fachliteratur: Lehrbuch oder Handbuch zu Raumfahrtantrieben und Fluidübertragung im Orbit (etwa Ley, Wittmann, Hallmann: Handbuch der Raumfahrttechnik; Suchbegriffe: on-orbit propellant transfer system design, propellant management device design), um die hergeleiteten Absätze P4, P6, P8, P10, P16, P17, P19, P22 und P24 zu belegen.",
     "Recherche Primärquelle: technische Beschreibung des Betankungssystems des Progress und des russischen Segments der ISS sowie des ATV-Betankungssystems (Suchbegriffe: Progress refueling system ODU, ATV refuelling subsystem Zvezda), um Übergabeablauf, Druckgasförderung und Sperren an einem kooperativen System zu belegen.",
     "Recherche Primärquelle: NASA-Berichte zu Orbital Express und zum Orbital Refueling System Experiment (Suchbegriffe: Orbital Express fluid transfer demonstration system, STS-41G orbital refueling system) für die Bauweise mit Andocken und integrierter Fluidkupplung; in diesem Lauf nur über Q1 und Q5 erwähnt.",
     "Recherche Kryogen: NASA-Unterlagen zu Flüssigkeitserfassung mit Siebkanälen und zur Massenmessung bei geringer Schwerkraft (NTRS, Suchbegriffe: screen channel liquid acquisition device, low-gravity mass gauging) sowie aktuelle Erprobungen der Treibstoffübertragung zwischen Fahrzeugen, um V2 und V5 zu belegen.",
-    "Recherche Regelwerk: Normen zur Vermeidung von Weltraummüll und zu Druckbehältern und gefährlichen Fluiden in Raumfahrzeugen (Suchbegriffe: ISO 24113, ECSS-E-ST-35 propulsion, ECSS-E-ST-32-02 pressurized hardware) als weitere Regelwerke zu R6 und R9; in diesem Lauf nicht abgerufen.",
+    "Recherche Regelwerk: Normen zur Vermeidung von Weltraummüll und zu Druckbehältern und gefährlichen Fluiden in Raumfahrzeugen (Suchbegriffe: ISO 24113, ECSS-E-ST-35 propulsion, ECSS-E-ST-32-02 pressurized hardware) als weitere Regelwerke zu R6, R9 und R11; in diesem Lauf nicht abgerufen.",
     "Nicht abrufbare Quellen: Die NASA-Seite www.nasa.gov/mission/robotic-refueling-mission/ lieferte eine Fehlerseite (nicht gefunden), ersetzt durch Q5; die ESA-Seite zur russischen Ausrüstung des ATV (esa.int …/ATV/Russian_equipment) lieferte eine Fehlerseite; ein deutschsprachiger Wikipedia-Artikel „Treibstoffdepot“ existiert nicht. Die Versionskennungen der Wikipedia-Artikel Q1 bis Q3 ließen sich wegen Abfragebegrenzung nicht ermitteln."
   ]
 }
