@@ -1,0 +1,805 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0103",
+  "artikeltyp": "blatt",
+  "titel": "Flächendrohne",
+  "betrachtungsumfang": "Generische Referenzarchitektur der zivilen Flächendrohne (unbemanntes Luftfahrzeugsystem mit starrem Tragflügel, Auftrieb nur im Vorwärtsflug) für Beobachtungs-, Vermessungs-, Kartierungs- und Inspektionsflüge, von der handgestarteten Kleindrohne bis zur katapult- oder pistengestarteten Drohne mit Verbrennungsmotor, einschließlich Leitstand, Datenverbindung sowie Start- und Bergungseinrichtungen. Betrachtete Antriebsarten: batterieelektrisch (Energiespeicher Traktionsbatterie, Wandler Traktionsmaschine mit Motorregler) und verbrennungsmotorisch (Energiespeicher Kraftstofftank, Wandler Verbrennungsmotor); die Senkrechtstart-Erweiterung mit elektrischen Hubmotoren (QuadPlane) wird als Variante behandelt. Nicht betrachtet werden Strahltriebwerke, Brennstoffzellen- und Solarantriebe, hybrid-serielle Antriebe, große MALE- und HALE-Drohnen mit Pistenbetrieb und Satellitenführung als eigene Bauklasse, bewaffnete Drohnen und Loitering Munitions, Multicopter und Hubschrauberdrohnen (eigene Artikel) sowie Flugmodelle für Freizeit und Luftsport.",
+  "status": "in_arbeit",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Delegierte Verordnung (EU) 2019/945 der Kommission vom 12. März 2019 über unbemannte Luftfahrzeugsysteme und Drittlandbetreiber unbemannter Luftfahrzeugsysteme (konsolidierte Fassung)",
+      "urheber": "Europäische Kommission, EUR-Lex",
+      "stand": "Konsolidierter Text 02019R0945 vom 09.08.2020",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02019R0945-20200809",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Unbemanntes Luftfahrzeug",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "Revision 272460092 vom 25.11.2026",
+      "url": "https://de.wikipedia.org/wiki/Unbemanntes_Luftfahrzeug",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Unmanned aerial vehicle",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Revision 1389099615 vom 01.12.2026",
+      "url": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Pilot's Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction",
+      "urheber": "Federal Aviation Administration (FAA), USA",
+      "stand": "PDF-Fassung, erstellt 2016, zuletzt geändert 2023",
+      "url": "https://www.faa.gov/sites/faa.gov/files/05_phak_ch3.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Pilot's Handbook of Aeronautical Knowledge, Chapter 6: Flight Controls",
+      "urheber": "Federal Aviation Administration (FAA), USA",
+      "stand": "PDF-Fassung",
+      "url": "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "Runway-Free Recovery Methods for Fixed-Wing UAVs: A Comprehensive Review",
+      "urheber": "Yunxiao Liu, Yiming Wang, Han Li, Jianliang Ai; Drones 8 (9), 463, MDPI, doi:10.3390/drones8090463",
+      "stand": "2024",
+      "url": "https://www.mdpi.com/2504-446X/8/9/463/htm",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "fachliteratur"
+    },
+    {
+      "quellen_id": "Q7",
+      "titel": "ArduPilot Plane Documentation: Plane Failsafe Function",
+      "urheber": "ArduPilot Dev Team",
+      "stand": null,
+      "url": "https://ardupilot.org/plane/docs/apms-failsafe-function.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "hersteller"
+    },
+    {
+      "quellen_id": "Q8",
+      "titel": "ArduPilot Plane Documentation: QuadPlane Overview",
+      "urheber": "ArduPilot Dev Team",
+      "stand": null,
+      "url": "https://ardupilot.org/plane/docs/quadplane-overview.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "hersteller"
+    },
+    {
+      "quellen_id": "Q9",
+      "titel": "ArduPilot Plane Documentation: Using an Airspeed Sensor",
+      "urheber": "ArduPilot Dev Team",
+      "stand": null,
+      "url": "https://ardupilot.org/plane/docs/airspeed.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "hersteller"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Ein unbemanntes Luftfahrzeug wird nach Unionsrecht ohne Piloten an Bord autonom oder ferngesteuert betrieben. Zusammen mit der nicht an Bord mitgeführten Ausrüstung zu seiner Fernsteuerung bildet es ein unbemanntes Luftfahrzeugsystem (UAS). Der Begriff UAS betont, dass auch Bodenkontrollstationen, Datenverbindungen und weitere Unterstützungsausrüstung zum System gehören.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q1", "fundstelle": "Artikel 3 Nr. 1 bis 3 (Begriffsbestimmungen)"},
+            {"quellen_id": "Q3", "fundstelle": "Abschnitt Terminology"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Flugzeugähnliche Drohnen, die Auftrieb nur im Vorwärtsflug erzeugen, führt die ICAO unter dem Kennzeichen FFLO. Starrflügeldrohnen bieten lange Flugdauer, hohe Reisegeschwindigkeit und große Nutzlast, etwa für Vermessung, Kartierung und Überwachung, stellen aber höhere Anforderungen an das Gelände oder an Start- und Bergungseinrichtungen.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q3", "fundstelle": "Abschnitt Classification types, Lift type, FFLO"},
+            {"quellen_id": "Q6", "fundstelle": "Abstract und Abschnitt 1 Introduction"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Dieser Artikel beschreibt die Flächendrohne als zivile Starrflügeldrohne für Beobachtungs-, Vermessungs- und Inspektionsflüge, einschließlich Leitstand und Start- und Bergungseinrichtungen. Ihre Systeme sind über mechanische, elektrische, stoffliche und informationstechnische Schnittstellen gekoppelt, Leitstand und Fluggerät dagegen nur über Funk. Für die Dekomposition, etwa in SysML, wird die Flächendrohne zuerst in Hauptsysteme und diese weiter in Subsysteme und Komponenten zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P1", "P2", "Betrachtungsumfang dieses Artikels", "Ohne Piloten an Bord erreichen Steuerbefehle das Fluggerät nur über eine Funkverbindung (P1, Q3 Communications)."],
+            "schluss": "Die Flächendrohne ist als UAS mit Leitstand und Start- und Bergungseinrichtungen abzugrenzen; die Funkverbindung ist die einzige Kopplung zwischen Boden und Fluggerät."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E2",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Die meisten Flugzeuge bestehen aus Rumpf, Tragflügeln, Leitwerk, Fahrwerk und Triebwerk. Der Rumpf verbindet Tragflügel und Leitwerk; die Tragflügel sind die Hauptauftriebsflächen und bestehen aus Holmen, Rippen, Stringern und Beplankung. Das Leitwerk umfasst Seiten- und Höhenflosse mit beweglichen Rudern. Die Schwerpunktlage bestimmt die Stabilität im Flug.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q4", "fundstelle": "S. 3-3 bis 3-6, Abschnitte Major Components, Fuselage, Wings, Empennage und Absatz zum Schwerpunkt (CG)"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Drohnen werden meist um Nutzlast und Bodenausrüstung herum ausgelegt. Nurflügel und Blended-Wing-Body sind wegen geringer Masse und geringen Widerstands verbreitet; größere Typen mit wechselnder Nutzlast haben eher einen Rumpf mit Leitwerk. Kleine zivile Drohnen ohne lebenswichtige Systeme können aus leichteren, weniger robusten Werkstoffen gebaut werden.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q3", "fundstelle": "Abschnitt Design und Unterabschnitt Aircraft configuration"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Die Fahrzeugstruktur der Flächendrohne besteht aus Rumpf, Tragflügel und Leitwerk; ein Cockpit entfällt. Der Tragflügel leitet den Auftrieb über den Flügelanschluss in den Rumpf, der Nutzlast, Energiespeicher, Avionik und Triebwerk trägt. Deren Anordnung legt die Schwerpunktlage und damit das Flugverhalten fest. Beim Nurflügel entfällt das Leitwerk. Ein Fahrwerk gibt es nur bei Pistenbetrieb; es wird beim Bergungs- und Landesystem beschrieben.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P4", "P5", "Ohne Besatzung an Bord entfällt das Cockpit (Q3 Design).", "Der Auftrieb entsteht am Tragflügel, die Massen sitzen überwiegend im Rumpf; die Last muss über die Verbindung beider übertragen werden."],
+            "schluss": "Die Fahrzeugstruktur gliedert sich in Rumpf, Tragflügel und Leitwerk mit dem Flügelanschluss als zentralem Lastpfad; die Einbaulage der Massen im Rumpf bestimmt den Schwerpunkt."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Antriebssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E6",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Für große Reichweiten bleiben Verbrennungsmotoren, darunter Wankelmotoren, und Strahltriebwerke im Einsatz; bei kürzeren Missionen hat sich der elektrische Antrieb fast vollständig durchgesetzt. Batterieelektrische Drohnen sind leise und wartungsarm, aber in der Flugdauer begrenzt, kraftstoffbetriebene fliegen länger, sind aber lauter. Elektronische Drehzahlsteller regeln die Drehzahl der mit Propellern verbundenen Motoren.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q3", "fundstelle": "Abschnitte Power sources, Propulsion und Actuators"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Das Antriebssystem der Flächendrohne erzeugt den Vortrieb, der die Anströmung des Tragflügels aufrechterhält. Kern ist das Triebwerk: batterieelektrisch aus Traktionsmaschine und Motorregler, verbrennungsmotorisch aus dem Verbrennungsmotor. Es treibt den Propeller an. Der Motorregler erhält den Schubsollwert vom Flugregler und speist die Traktionsmaschine aus der Traktionsbatterie. Als Zugpropeller im Bug oder Druckpropeller im Heck beeinflusst der Propeller Schwerpunkt und Kamerasicht.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P7", "Q4 S. 3-3: Schub kommt vom Triebwerk mit Propeller und überwindet den Widerstand.", "P2: Auftrieb nur im Vorwärtsflug erfordert dauernden Vortrieb."],
+            "schluss": "Das Antriebssystem besteht aus dem Triebwerk (Traktionsmaschine mit Motorregler oder Verbrennungsmotor) und dem Propeller und wird vom Flugregler angesteuert."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P9",
+          "text": "In ArduPilot Plane kombiniert eine QuadPlane Starrflügler und Multicopter: zusätzliche, feste oder schwenkbare Motoren ermöglichen Senkrechtstart, Landung, Schwebeflug und den Übergang zwischen Flugzeug- und Senkrechtflugmodus; Tailsitter stehen dafür auf dem Heck. Das zusätzliche Antriebssystem für Senkrechtstart und -landung erhöht die Masse und mindert die Nutzlast.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q8", "fundstelle": "Einleitung und Abschnitt Types and Configurations"},
+            {"quellen_id": "Q6", "fundstelle": "Abschnitt 1 Introduction"}
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Energieversorgungssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E12",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Bei Flugzeugen liegen Kraftstofftanks meist im Flügel; ein Tank vor dem Schwerpunkt erfordert, den Schwerpunkt mit leerem Tank festzulegen. Kleine Drohnen nutzen überwiegend Lithium-Polymer-Akkus. Eine Batterie-Eliminierungsschaltung kann die Energieverteilung bündeln und die Erwärmung mindern.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q4", "fundstelle": "S. 3-3 (Schwerpunkt und Kraftstofftank) und S. 3-5 (Wings, Kraftstofftanks im Flügel)"},
+            {"quellen_id": "Q3", "fundstelle": "Abschnitt Propulsion"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Das Energieversorgungssystem gliedert sich in Antriebsenergiespeicher und Bordenergieversorgung. Antriebsenergiespeicher ist die Traktionsbatterie oder der Kraftstofftank. Die Bordenergieversorgung speist Flugregler, Funkgeräte, Rudermaschinen und Nutzlast: Ein Gleichspannungswandler setzt die Batteriespannung herab, beim Verbrennungsmotor liefert ein vom Motor angetriebener Generator die Bordenergie. Die Ladeeinrichtung bleibt am Boden und lädt die Traktionsbatterie zwischen den Flügen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P7", "P10", "Jeder Antrieb braucht einen Energiespeicher; die Bordelektronik braucht eine eigene, niedrigere Versorgungsspannung.", "Q4 S. 3-6: Das Triebwerk erzeugt auch elektrische Leistung."],
+            "schluss": "Das Energieversorgungssystem besteht aus Antriebsenergiespeicher (Traktionsbatterie oder Kraftstofftank), Bordenergieversorgung (Gleichspannungswandler, Generator) und bodenseitiger Ladeeinrichtung."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Lenksystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E20",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Querruder, Höhenruder und Seitenruder bilden die primäre Flugsteuerung und drehen das Flugzeug um Längs-, Quer- und Hochachse. Beim V-Leitwerk übernehmen zwei gemischt angesteuerte Ruder die Aufgaben von Höhen- und Seitenruder; Flaperons vereinen Querruder und Landeklappen. Bei Fly-by-Wire ersetzt eine elektrische Schnittstelle die mechanische Verbindung, und Elektromotoren betätigen die Ruder.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q5", "fundstelle": "S. 6-1 bis 6-3 (Flight Control Systems, Primary Flight Controls, Abbildung 6-4), Abschnitte Flaperons und V-Tail"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Das Lenksystem der Flächendrohne ist stets elektrisch betätigt: Der Flugregler berechnet die Ruderausschläge, Rudermaschinen stellen über Gestänge die Ruderflächen. Beim Normalleitwerk sind das Querruder am Tragflügel sowie Höhenruder und Seitenruder am Leitwerk. Beim V-Leitwerk mischt der Flugregler Höhen- und Seitenruderbefehl, beim Nurflügel wirken kombinierte Ruder an der Flügelhinterkante ohne Seitenruder.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P12", "P5", "Q3 Design und Actuators: Funkübertragene digitale Befehle ersetzen die Cockpitbedienelemente, Servomotoren sind typische Stellglieder von Flugzeugdrohnen."],
+            "schluss": "Das Lenksystem besteht aus Ruderflächen und Rudermaschinen, die der Flugregler elektrisch ansteuert; die Ruderanordnung folgt der Leitwerksbauform."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Leitstand",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E26",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Der Fernpilot ist für die sichere Durchführung des Fluges verantwortlich; er steuert manuell oder überwacht den automatischen Flug und kann jederzeit eingreifen. Bodenseitig sendet er mit Fernsteuersender, Smartphone, Tablet, Computer oder Bodenkontrollstation; Kamera und Videoverbindung ersetzen die Cockpitfenster.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q1", "fundstelle": "Artikel 3 Nr. 27 (Fernpilot)"},
+            {"quellen_id": "Q3", "fundstelle": "Abschnitte Design und Communications"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Der Leitstand ist der Arbeitsplatz des Fernpiloten am Boden. Bedienelemente des Fernsteuersenders erfassen Steuerbefehle und Flugmodus. Der Bodenrechner plant die Mission mit Wegpunkten und zeigt über die Anzeigeelemente Position, Fluglage, Energie- und Verbindungszustand sowie das Videobild. Das Bodenfunkgerät sendet die Befehle und empfängt Telemetrie und Video. Kleine Systeme vereinen alles in Handsender und Tablet, größere nutzen eine mobile Bodenkontrollstation.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P14", "P20", "Q7: Die Ausfallsicherung unterscheidet Fernsteuersignale und Telemetrie zur Bodenstation, also zwei bodenseitige Funktionen."],
+            "schluss": "Der Leitstand besteht aus Bedienelementen, Anzeigeelementen, Bodenrechner und Bodenfunkgerät."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Nutzlastsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E31",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "Nutzlast sind alle eingebauten oder angebrachten Instrumente und Ausrüstungen, die nicht dem Betrieb oder der Steuerung des Luftfahrzeugs im Flug dienen und nicht Teil von Flugwerk, Motor oder Propeller sind. Drohnen tragen dafür etwa RGB-, Multispektral- und Hyperspektralkameras oder LiDAR.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q1", "fundstelle": "Artikel 3 Nr. 29 (Nutzlast)"},
+            {"quellen_id": "Q3", "fundstelle": "Abschnitt Computer control systems, Sensors"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P17",
+          "text": "Das Nutzlastsystem umfasst Sensornutzlast und Nutzlastrechner. Luftbildkamera und Multispektralkamera blicken starr nach unten oder sitzen lagestabilisiert in einer Kamerakardanaufhängung. Der Nutzlastrechner löst Aufnahmen entlang der Flugbahn aus, verknüpft sie mit Positionsdaten und gibt ein Vorschaubild an den Videosender. Die Nutzlastbucht im Rumpf bietet mechanische Aufnahme, Energie aus dem Stromverteiler und Daten vom Flugregler.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P16", "P2 (Vermessung und Kartierung als Einsatz)", "P6 (Nutzlast im Rumpf)", "Kartierung erfordert die Zuordnung jeder Aufnahme zu einer Position."],
+            "schluss": "Das Nutzlastsystem besteht aus Sensornutzlast und Nutzlastrechner mit mechanischer, elektrischer und Datenschnittstelle zum Fluggerät."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Elektrik und Elektronik",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E37",
+      "absaetze": [
+        {
+          "absatz_id": "P18",
+          "text": "Die Elektrik und Elektronik verbindet Energiespeicher, Verbraucher und Rechner. Der Stromverteiler verteilt die Batteriespannung auf Motorregler, Gleichspannungswandler, Nutzlast und Leuchten; getrennte Zweige halten Störungen der Antriebsströme von Flugregler und Funk fern. Der Leitungssatz führt Energie und Signale durch Rumpf und Flügel, mit Steckverbindungen am Flügelanschluss für das Zerlegen. Sensoren hängen über ein Bussystem am Flugregler, bei ArduPilot Plane etwa über einen seriellen Sensorbus oder DroneCAN.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P10", "P11", "Q9: Digitale Fahrtmesser werden an den Sensorbus des Autopiloten oder über DroneCAN angeschlossen.", "Verbraucher in Rumpf, Flügel und Leitwerk müssen von einem zentralen Speicher aus versorgt werden."],
+            "schluss": "Die Elektrik und Elektronik besteht aus Stromverteiler, Leitungssatz und Bussystem."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E41",
+      "absaetze": [
+        {
+          "absatz_id": "P19",
+          "text": "Der Flugregler oder Autopilot vereint meist Hauptprozessor, Ausfallsicherungsprozessor, Beschleunigungsmesser, Drehratensensoren, Magnetometer und Barometer in einem Modul; mit GPS-Empfänger spricht man von 11 DOF. Autonomiefunktionen wie Bahnplanung laufen oft auf einem Einplatinenrechner. Ein Fahrtmesser verbessert bei ArduPilot Plane die Regelung bei Wind, im Langsamflug und bei automatischen Landungen; ohne ihn wird die Fluggeschwindigkeit geschätzt.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q3", "fundstelle": "Abschnitt Computer control systems mit Unterabschnitten Sensors und Software"},
+            {"quellen_id": "Q9", "fundstelle": "Einleitung und Abschnitt Airspeed Sensor Type"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P20",
+          "text": "Drohnen nutzen Funk für Steuerung, Telemetrie und Video. Statt getrennter Verbindungen für Steuerbefehle, Telemetrie und Video trägt in den meisten heutigen Anwendungen eine Breitbandverbindung alle Datenarten. Die Gegenstelle kann eine Bodenstation sein, ein Netz wie Satelliten-Datenverbindungen oder Mobilfunk oder ein anderes Luftfahrzeug als Relais.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q3", "fundstelle": "Abschnitt Computer control systems, Communications"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P21",
+          "text": "Die Fahrzeugsteuerung und Information gliedert sich in Flugsteuerung und Datenverbindung. Zur Flugsteuerung gehören Flugregler, Inertialmesseinheit, GNSS-Empfänger, Magnetometer und Luftdatensensorik mit Staurohr und Barometer. Der Flugregler schätzt daraus Lage, Position, Höhe und Fluggeschwindigkeit, vergleicht sie mit Sollwerten aus Fernsteuerung oder Flugplan und stellt Schub und Ruder. Die Datenverbindung besteht aus Fernsteuerempfänger, Bordfunkgerät für Telemetrie und Missionsbefehle sowie Videosender.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P19", "P20", "Q3 Loop principles: Regelung mit Rückführung der Sensordaten.", "P7, P13: Stellgrößen sind Schub und Ruderausschläge."],
+            "schluss": "Die Fahrzeugsteuerung und Information besteht aus der Flugsteuerung mit Flugregler und Navigations- und Luftdatensensoren und der Datenverbindung mit Empfänger, Bordfunkgerät und Videosender."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Assistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E52",
+      "absaetze": [
+        {
+          "absatz_id": "P22",
+          "text": "Die Ausfallsicherung von ArduPilot Plane erkennt den Verlust der Fernsteuersignale und optional der Telemetrie zur Bodenstation und leitet eine festgelegte Reaktion ein, etwa die Rückkehr zum Startpunkt, zunächst als kurze, bei anhaltendem Verlust als langfristige Reaktion. Bei GPS-Ausfall wechselt sie in Koppelnavigation, bei niedrigem Batteriestand kann sie ebenfalls reagieren. Motorausfälle erkennt sie nicht.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q7", "fundstelle": "Einleitung des Artikels Plane Failsafe Function (Aufzählung der Funktionen und der nicht erkannten Fehler)"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P23",
+          "text": "In der EU teilt die Durchführungsverordnung (EU) 2019/947 den Drohnenbetrieb in die Kategorien offen, speziell und zulassungspflichtig; offen gilt unter anderem für Startmassen unter 25 kg und Flüge in Sichtweite bis 120 m Höhe. Die Delegierte Verordnung (EU) 2019/945 verlangt für UAS der Klasse C2 (unter 4 kg, ausschließlich elektrisch) eine Funktion, die bei Verlust des Steuerungs- und Kontrolllinks diesen wiederherstellt oder den Flug beendet, einen gegen unbefugten Zugang gesicherten Link, eine direkte Fernidentifizierung, eine Geo-Sensibilisierung und eine Warnung bei niedrigem Batteriestand. Starrflügler sind dort vom Langsamflugmodus und von den Lärmgrenzwerten ausgenommen.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q2", "fundstelle": "Abschnitt Rechtliche Situation, Europäische Union"},
+            {"quellen_id": "Q1", "fundstelle": "Anhang Teil 3 (Klasse C2) Nr. 1, 7, 8, 9 bis 12, 14, 15 und 17"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P24",
+          "text": "Assistenz und Sicherheit umfasst bei der Flächendrohne Ausfallsicherung, Fernidentifizierung und Geo-Sensibilisierung. Die Ausfallsicherung überwacht Verbindung, Navigation und Energie und befiehlt dem Flugregler Rückkehr, Kreisen oder Flugabbruch, notfalls mit dem Bergungsfallschirm. Die Fernidentifizierung sendet Kennung und Position aus dem GNSS-Empfänger, die Geo-Sensibilisierung gleicht die Position mit Luftraumgrenzen ab und warnt den Fernpiloten. Da ein Starrflügler nicht schweben kann, ist Anhalten keine Ausfallreaktion.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P22", "P23", "P27 (Fallschirmbergung)", "P2: Auftrieb nur im Vorwärtsflug."],
+            "schluss": "Assistenz und Sicherheit besteht aus Ausfallsicherung, Fernidentifizierung und Geo-Sensibilisierung, die über den Flugregler und die Bergungsmittel wirken."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Beleuchtung und Sicht",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E56",
+      "absaetze": [
+        {
+          "absatz_id": "P25",
+          "text": "Für UAS der Klasse C2 verlangt die Delegierte Verordnung (EU) 2019/945 Lichter für die Steuerbarkeit und mindestens ein grünes Blinklicht, mit dem eine Person am Boden das UA nachts von einem bemannten Luftfahrzeug unterscheiden kann. Luftbilddrohnen für Freizeitzwecke haben ein First-Person-Video, autonome Funktionen oder beides.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q1", "fundstelle": "Anhang Teil 3 (Klasse C2) Nr. 18"},
+            {"quellen_id": "Q3", "fundstelle": "Abschnitt Terminology, letzter Absatz"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P26",
+          "text": "Beleuchtung und Sicht umfasst Signalleuchten und Pilotenkamera. Die Signalleuchten machen Fluglage und Flugrichtung erkennbar und kennzeichnen das Fluggerät bei Nacht; der Stromverteiler versorgt sie, der Flugregler schaltet sie. Die Pilotenkamera blickt in Flugrichtung und liefert über den Videosender das Bild für Start, Landung und Hindernisvermeidung. Scheinwerfer und Scheibenwischer entfallen, weil niemand an Bord sieht.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P25", "P14 (Kamera und Videoverbindung ersetzen die Cockpitfenster)", "P18"],
+            "schluss": "Beleuchtung und Sicht besteht aus Signalleuchten und Pilotenkamera mit elektrischer und Videoschnittstelle."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Bergungs- und Landesystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E59",
+      "absaetze": [
+        {
+          "absatz_id": "P27",
+          "text": "Übliche Startverfahren für Starrflügeldrohnen sind Pistenstart und Katapultstart, übliche Bergung ist die Pistenlandung. Pistenlos bergen Fallschirm, Netz, Seilfang, SideArm, Deep Stall, Andocken an einen geschleppten Trichter und Roboterarm. Der Fallschirm zählt zu den meistgenutzten zivilen Verfahren und verlangt eine ausreichend feste, bei Bedarf verstärkte Struktur. Die Netzbergung nutzt V-förmiges Gestell, Fangnetz und energieabsorbierenden Schwenkarm an Land und auf Schiffen.",
+          "begruendung": "belegt",
+          "belege": [
+            {"quellen_id": "Q6", "fundstelle": "Abschnitt 1 Introduction, Abschnitt 3 sowie Abschnitte 3.1 Parachute Recovery und 3.2 Net Recovery"}
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P28",
+          "text": "Das Bergungs- und Landesystem umfasst Startkatapult, Fahrwerk und die Bergungsmittel Bergungsfallschirm und Fangnetz; welche davon vorhanden sind, bestimmt das Start- und Landeverfahren. Beim Handstart mit Bauchlandung entfallen sie. Das Startkatapult beschleunigt die Drohne auf einem Schlitten bis zur Fluggeschwindigkeit. Der Bergungsfallschirm liegt in einem Fach im Rumpf und wird vom Flugregler ausgelöst, das Fangnetz steht am Boden oder an Deck. Das Fahrwerk verlangt eine Piste.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P27", "P4 (Fahrwerk als Hauptbaugruppe von Flugzeugen)", "Ein Starrflügler muss vor dem Abheben die Fluggeschwindigkeit erreichen (P2)."],
+            "schluss": "Das Bergungs- und Landesystem besteht je nach Verfahren aus Startkatapult, Fahrwerk und Bergungsmitteln."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P29",
+          "text": "Architekturell ist die Flächendrohne ein Gesamtsystem aus Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Lenksystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Beleuchtung und Sicht sowie Bergungs- und Landesystem. Bremsen, Thermomanagement und Neben- und Versorgungssysteme entfallen als eigene Systeme. Weil der Bedienraum am Boden liegt, ist die Funkverbindung zwischen Leitstand und Fluggerät eine tragende Schnittstelle.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P6", "P8", "P11", "P13", "P15", "P17", "P18", "P21", "P24", "P26", "P28"],
+            "schluss": "Die Flächendrohne besteht auf oberster Ebene aus elf Hauptsystemen, die über Funk zwischen Boden und Luft gekoppelt sind."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P30",
+          "text": "In SysML bildet der Block `Flächendrohne` das Gesamtsystem mit den Hauptsystemen als Bestandteilen. Dekompositionspfade sind etwa `Flächendrohne → Antriebssystem → Triebwerk → Traktionsmaschine`, `Flächendrohne → Fahrzeugsteuerung und Information → Flugsteuerung → Luftdatensensorik`, `Flächendrohne → Lenksystem → Ruderflächen → Querruder` und `Flächendrohne → Bergungs- und Landesystem → Bergungsmittel → Bergungsfallschirm`. Ports stehen für Batterieanschluss, Propellerwelle, Servoausgänge, Nutzlastschnittstelle und die Funkstrecke zwischen Bodenfunkgerät und Bordfunkgerät. Blockdefinitionsdiagramme zeigen die Struktur, interne Blockdiagramme die Flüsse, Zustandsdiagramme Flugmodi und Ausfallreaktionen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P29", "Modellblock dieses Artikels (Elemente und Flüsse)", "P22 (Flugmodi und Ausfallreaktionen als Zustände)"],
+            "schluss": "Die Dekomposition lässt sich als Blockhierarchie mit Ports an den benannten Schnittstellen und Zustandsmodellen für die Flugmodi abbilden."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P31",
+          "text": "Die Traktionsbatterie speist über den Stromverteiler Motorregler, Gleichspannungswandler, Nutzlast und Signalleuchten; der Kraftstofftank liefert Kraftstoff an den Verbrennungsmotor, der den Generator antreibt, und dieser speist das Bordnetz. Der Motorregler erhält den Schubsollwert vom Flugregler und speist die Traktionsmaschine, die den Propeller dreht. Der Gleichspannungswandler versorgt den Flugregler, der über die Rudermaschinen die Ruderflächen stellt. Sensoren melden direkt oder über das Bussystem an den Flugregler. Befehle laufen von den Bedienelementen über Bodenfunkgerät und Fernsteuerempfänger zum Flugregler, Telemetrie über Bordfunkgerät und Bodenfunkgerät zum Bodenrechner, Bilder über den Videosender. Ladeeinrichtung und Startkatapult wirken vom Boden auf Traktionsbatterie und Rumpf.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["P8", "P11", "P13", "P15", "P17", "P18", "P21", "P26", "P28"],
+            "schluss": "Die Energie-, Stoff-, mechanischen und Informationsflüsse verbinden die Hauptsysteme wie im Modellblock angegeben."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P32",
+          "text": "Rumpf, Tragflügel und Leitwerk tragen die Fahrzeuglasten; der Tragflügel stellt Auftrieb bereit, Leitwerk und Flugregler stabilisieren das Fahrzeug. Traktionsmaschine mit Motorregler oder Verbrennungsmotor erzeugen die Antriebsleistung, der Propeller bewegt das Fahrzeug fort. Traktionsbatterie und Kraftstofftank speichern Energie, der Generator erzeugt elektrische Energie, Gleichspannungswandler, Stromverteiler und Leitungssatz verteilen sie, die Ladeeinrichtung lädt die Traktionsbatterie. Ruderflächen und Rudermaschinen lenken das Fahrzeug. Bedienelemente erfassen die Fahrereingaben, Anzeigeelemente zeigen Fahrerinformationen an, der Bodenrechner plant die Flugmission. Luftbildkamera, Multispektralkamera, Kamerakardanaufhängung und Nutzlastrechner erfassen Messdaten. Bodenfunkgerät, Bordfunkgerät, Fernsteuerempfänger, Videosender und Bussystem übertragen Daten; Fernsteuerempfänger und Bordfunkgerät verhindern mit gesicherter Verbindung die unbefugte Benutzung. Inertialmesseinheit, GNSS-Empfänger und Magnetometer bestimmen die Fahrzeugposition; Flugregler, Luftdatensensorik und Ausfallsicherung überwachen den Fahrzeugzustand. Ausfallsicherung und Bergungsfallschirm brechen den Flug ab, die Geo-Sensibilisierung überwacht Luftraumgrenzen, die Fernidentifizierung macht das Fahrzeug kenntlich. Signalleuchten geben Lichtsignale ab, die Pilotenkamera stellt die Fahrersicht sicher. Startkatapult, Fahrwerk, Bergungsfallschirm und Fangnetz setzen das Fahrzeug aus und bergen es.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": ["Funktionsliste und Zuordnung im Modellblock", "P6", "P8", "P11", "P13", "P15", "P17", "P18", "P21", "P24", "P26", "P28"],
+            "schluss": "Jede Funktion des Modellblocks ist mindestens einem ausführenden Element zugeordnet."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {"id": "E1", "name": "Flächendrohne", "typ": "gesamtsystem", "eltern_id": null, "absatz_ids": ["P1", "P3", "P29"]},
+      {"id": "E2", "name": "Fahrzeugstruktur", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P4", "P5", "P6"], "kategorie": "struktur_fahrwerk"},
+      {"id": "E3", "name": "Rumpf", "typ": "komponente", "eltern_id": "E2", "absatz_ids": ["P4", "P6"]},
+      {"id": "E4", "name": "Tragflügel", "typ": "komponente", "eltern_id": "E2", "absatz_ids": ["P4", "P6"]},
+      {"id": "E5", "name": "Leitwerk", "typ": "komponente", "eltern_id": "E2", "absatz_ids": ["P4", "P6"]},
+      {"id": "E6", "name": "Antriebssystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P7", "P8", "P9"], "kategorie": "antrieb"},
+      {"id": "E7", "name": "Triebwerk", "typ": "subsystem", "eltern_id": "E6", "absatz_ids": ["P8"]},
+      {"id": "E8", "name": "Traktionsmaschine", "typ": "komponente", "eltern_id": "E7", "absatz_ids": ["P8"]},
+      {"id": "E9", "name": "Motorregler", "typ": "komponente", "eltern_id": "E7", "absatz_ids": ["P7", "P8"]},
+      {"id": "E10", "name": "Verbrennungsmotor", "typ": "komponente", "eltern_id": "E7", "absatz_ids": ["P7", "P8"]},
+      {"id": "E11", "name": "Propeller", "typ": "komponente", "eltern_id": "E6", "absatz_ids": ["P7", "P8"]},
+      {"id": "E12", "name": "Energieversorgungssystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P10", "P11"], "kategorie": "energieversorgung"},
+      {"id": "E13", "name": "Antriebsenergiespeicher", "typ": "subsystem", "eltern_id": "E12", "absatz_ids": ["P11"]},
+      {"id": "E14", "name": "Traktionsbatterie", "typ": "komponente", "eltern_id": "E13", "absatz_ids": ["P10", "P11"]},
+      {"id": "E15", "name": "Kraftstofftank", "typ": "komponente", "eltern_id": "E13", "absatz_ids": ["P10", "P11"]},
+      {"id": "E16", "name": "Bordenergieversorgung", "typ": "subsystem", "eltern_id": "E12", "absatz_ids": ["P11"]},
+      {"id": "E17", "name": "Gleichspannungswandler", "typ": "komponente", "eltern_id": "E16", "absatz_ids": ["P11"]},
+      {"id": "E18", "name": "Generator", "typ": "komponente", "eltern_id": "E16", "absatz_ids": ["P11"]},
+      {"id": "E19", "name": "Ladeeinrichtung", "typ": "komponente", "eltern_id": "E12", "absatz_ids": ["P11"]},
+      {"id": "E20", "name": "Lenksystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P12", "P13"], "kategorie": "lenkung"},
+      {"id": "E21", "name": "Ruderflächen", "typ": "subsystem", "eltern_id": "E20", "absatz_ids": ["P13"]},
+      {"id": "E22", "name": "Querruder", "typ": "komponente", "eltern_id": "E21", "absatz_ids": ["P12", "P13"]},
+      {"id": "E23", "name": "Höhenruder", "typ": "komponente", "eltern_id": "E21", "absatz_ids": ["P12", "P13"]},
+      {"id": "E24", "name": "Seitenruder", "typ": "komponente", "eltern_id": "E21", "absatz_ids": ["P12", "P13"]},
+      {"id": "E25", "name": "Rudermaschinen", "typ": "komponente", "eltern_id": "E20", "absatz_ids": ["P13"]},
+      {"id": "E26", "name": "Leitstand", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P14", "P15"], "kategorie": "bedienraum"},
+      {"id": "E27", "name": "Bedienelemente", "typ": "komponente", "eltern_id": "E26", "absatz_ids": ["P15"]},
+      {"id": "E28", "name": "Anzeigeelemente", "typ": "komponente", "eltern_id": "E26", "absatz_ids": ["P15"]},
+      {"id": "E29", "name": "Bodenrechner", "typ": "komponente", "eltern_id": "E26", "absatz_ids": ["P15"]},
+      {"id": "E30", "name": "Bodenfunkgerät", "typ": "komponente", "eltern_id": "E26", "absatz_ids": ["P15"]},
+      {"id": "E31", "name": "Nutzlastsystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P16", "P17"], "kategorie": "aufbau_nutzlast"},
+      {"id": "E32", "name": "Sensornutzlast", "typ": "subsystem", "eltern_id": "E31", "absatz_ids": ["P17"]},
+      {"id": "E33", "name": "Luftbildkamera", "typ": "komponente", "eltern_id": "E32", "absatz_ids": ["P16", "P17"]},
+      {"id": "E34", "name": "Multispektralkamera", "typ": "komponente", "eltern_id": "E32", "absatz_ids": ["P16", "P17"]},
+      {"id": "E35", "name": "Kamerakardanaufhängung", "typ": "komponente", "eltern_id": "E32", "absatz_ids": ["P17"]},
+      {"id": "E36", "name": "Nutzlastrechner", "typ": "komponente", "eltern_id": "E31", "absatz_ids": ["P17"]},
+      {"id": "E37", "name": "Elektrik und Elektronik", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P18"], "kategorie": "elektrik_elektronik"},
+      {"id": "E38", "name": "Stromverteiler", "typ": "komponente", "eltern_id": "E37", "absatz_ids": ["P18"]},
+      {"id": "E39", "name": "Leitungssatz", "typ": "komponente", "eltern_id": "E37", "absatz_ids": ["P18"]},
+      {"id": "E40", "name": "Bussystem", "typ": "komponente", "eltern_id": "E37", "absatz_ids": ["P18"]},
+      {"id": "E41", "name": "Fahrzeugsteuerung und Information", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P19", "P20", "P21"], "kategorie": "steuerung_information"},
+      {"id": "E42", "name": "Flugsteuerung", "typ": "subsystem", "eltern_id": "E41", "absatz_ids": ["P21"]},
+      {"id": "E43", "name": "Flugregler", "typ": "komponente", "eltern_id": "E42", "absatz_ids": ["P19", "P21"]},
+      {"id": "E44", "name": "Inertialmesseinheit", "typ": "komponente", "eltern_id": "E42", "absatz_ids": ["P19", "P21"]},
+      {"id": "E45", "name": "GNSS-Empfänger", "typ": "komponente", "eltern_id": "E42", "absatz_ids": ["P19", "P21"]},
+      {"id": "E46", "name": "Luftdatensensorik", "typ": "komponente", "eltern_id": "E42", "absatz_ids": ["P19", "P21"]},
+      {"id": "E47", "name": "Magnetometer", "typ": "komponente", "eltern_id": "E42", "absatz_ids": ["P19", "P21"]},
+      {"id": "E48", "name": "Datenverbindung", "typ": "subsystem", "eltern_id": "E41", "absatz_ids": ["P20", "P21"]},
+      {"id": "E49", "name": "Bordfunkgerät", "typ": "komponente", "eltern_id": "E48", "absatz_ids": ["P21"]},
+      {"id": "E50", "name": "Fernsteuerempfänger", "typ": "komponente", "eltern_id": "E48", "absatz_ids": ["P21"]},
+      {"id": "E51", "name": "Videosender", "typ": "komponente", "eltern_id": "E48", "absatz_ids": ["P21"]},
+      {"id": "E52", "name": "Assistenz und Sicherheit", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P22", "P23", "P24"], "kategorie": "assistenz_sicherheit"},
+      {"id": "E53", "name": "Ausfallsicherung", "typ": "komponente", "eltern_id": "E52", "absatz_ids": ["P22", "P24"]},
+      {"id": "E54", "name": "Fernidentifizierung", "typ": "komponente", "eltern_id": "E52", "absatz_ids": ["P23", "P24"]},
+      {"id": "E55", "name": "Geo-Sensibilisierung", "typ": "komponente", "eltern_id": "E52", "absatz_ids": ["P23", "P24"]},
+      {"id": "E56", "name": "Beleuchtung und Sicht", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P25", "P26"], "kategorie": "beleuchtung_sicht"},
+      {"id": "E57", "name": "Signalleuchten", "typ": "komponente", "eltern_id": "E56", "absatz_ids": ["P25", "P26"]},
+      {"id": "E58", "name": "Pilotenkamera", "typ": "komponente", "eltern_id": "E56", "absatz_ids": ["P26"]},
+      {"id": "E59", "name": "Bergungs- und Landesystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P27", "P28"], "kategorie": "sonstig"},
+      {"id": "E60", "name": "Startkatapult", "typ": "komponente", "eltern_id": "E59", "absatz_ids": ["P27", "P28"]},
+      {"id": "E61", "name": "Fahrwerk", "typ": "komponente", "eltern_id": "E59", "absatz_ids": ["P4", "P28"]},
+      {"id": "E62", "name": "Bergungsmittel", "typ": "subsystem", "eltern_id": "E59", "absatz_ids": ["P27", "P28"]},
+      {"id": "E63", "name": "Bergungsfallschirm", "typ": "komponente", "eltern_id": "E62", "absatz_ids": ["P27", "P28"]},
+      {"id": "E64", "name": "Fangnetz", "typ": "komponente", "eltern_id": "E62", "absatz_ids": ["P27", "P28"]}
+    ],
+    "funktionen": [
+      {"id": "F1", "name": "Fahrzeuglasten tragen", "ausgefuehrt_von": ["E3", "E4", "E5"], "absatz_ids": ["P6", "P32"]},
+      {"id": "F2", "name": "Auftrieb bereitstellen", "ausgefuehrt_von": ["E4"], "absatz_ids": ["P6", "P32"]},
+      {"id": "F3", "name": "Fahrzeug stabilisieren", "ausgefuehrt_von": ["E5", "E43"], "absatz_ids": ["P5", "P21", "P32"]},
+      {"id": "F4", "name": "Antriebsleistung erzeugen", "ausgefuehrt_von": ["E8", "E9", "E10"], "absatz_ids": ["P8", "P32"]},
+      {"id": "F5", "name": "Fahrzeug fortbewegen", "ausgefuehrt_von": ["E11"], "absatz_ids": ["P8", "P32"]},
+      {"id": "F6", "name": "Energie speichern", "ausgefuehrt_von": ["E14", "E15"], "absatz_ids": ["P11", "P32"]},
+      {"id": "F7", "name": "Elektrische Energie erzeugen", "ausgefuehrt_von": ["E18"], "absatz_ids": ["P11", "P32"]},
+      {"id": "F8", "name": "Elektrische Energie verteilen", "ausgefuehrt_von": ["E17", "E38", "E39"], "absatz_ids": ["P11", "P18", "P32"]},
+      {"id": "F9", "name": "Traktionsbatterie laden", "ausgefuehrt_von": ["E19"], "absatz_ids": ["P11", "P32"]},
+      {"id": "F10", "name": "Fahrzeug lenken", "ausgefuehrt_von": ["E21", "E25"], "absatz_ids": ["P13", "P32"]},
+      {"id": "F11", "name": "Fahrereingaben erfassen", "ausgefuehrt_von": ["E27"], "absatz_ids": ["P15", "P32"]},
+      {"id": "F12", "name": "Fahrerinformationen anzeigen", "ausgefuehrt_von": ["E28"], "absatz_ids": ["P15", "P32"]},
+      {"id": "F13", "name": "Flugmission planen", "ausgefuehrt_von": ["E29"], "absatz_ids": ["P15", "P32"]},
+      {"id": "F14", "name": "Messdaten erfassen", "ausgefuehrt_von": ["E33", "E34", "E35", "E36"], "absatz_ids": ["P17", "P32"]},
+      {"id": "F15", "name": "Daten übertragen", "ausgefuehrt_von": ["E30", "E40", "E49", "E50", "E51"], "absatz_ids": ["P15", "P18", "P21", "P32"]},
+      {"id": "F16", "name": "Unbefugte Benutzung verhindern", "ausgefuehrt_von": ["E49", "E50"], "absatz_ids": ["P23", "P32"]},
+      {"id": "F17", "name": "Fahrzeugposition bestimmen", "ausgefuehrt_von": ["E44", "E45", "E47"], "absatz_ids": ["P21", "P32"]},
+      {"id": "F18", "name": "Fahrzeugzustand überwachen", "ausgefuehrt_von": ["E43", "E46", "E53"], "absatz_ids": ["P21", "P24", "P32"]},
+      {"id": "F19", "name": "Flug abbrechen", "ausgefuehrt_von": ["E53", "E63"], "absatz_ids": ["P24", "P32"]},
+      {"id": "F20", "name": "Luftraumgrenzen überwachen", "ausgefuehrt_von": ["E55"], "absatz_ids": ["P24", "P32"]},
+      {"id": "F21", "name": "Fahrzeug kenntlich machen", "ausgefuehrt_von": ["E54"], "absatz_ids": ["P24", "P32"]},
+      {"id": "F22", "name": "Lichtsignale abgeben", "ausgefuehrt_von": ["E57"], "absatz_ids": ["P26", "P32"]},
+      {"id": "F23", "name": "Fahrersicht sicherstellen", "ausgefuehrt_von": ["E58"], "absatz_ids": ["P26", "P32"]},
+      {"id": "F24", "name": "Fahrzeug aussetzen und bergen", "ausgefuehrt_von": ["E60", "E61", "E63", "E64"], "absatz_ids": ["P28", "P32"]}
+    ],
+    "fluesse": [
+      {"id": "S1", "von": "E14", "nach": "E38", "art": "elektrisch", "medium": "Gleichstrom (Batteriespannung)", "absatz_ids": ["P18", "P31"], "schnittstelle": "Batterieanschluss"},
+      {"id": "S2", "von": "E38", "nach": "E9", "art": "elektrisch", "medium": "Gleichstrom (Antriebsstrom)", "absatz_ids": ["P18", "P31"], "schnittstelle": "Antriebsstromanschluss"},
+      {"id": "S3", "von": "E9", "nach": "E8", "art": "elektrisch", "medium": "Mehrphasiger Motorstrom", "absatz_ids": ["P8", "P31"], "schnittstelle": "Motoranschluss"},
+      {"id": "S4", "von": "E8", "nach": "E11", "art": "mechanisch", "medium": "Drehmoment", "absatz_ids": ["P8", "P31"], "schnittstelle": "Propellerwelle"},
+      {"id": "S5", "von": "E15", "nach": "E10", "art": "stoff", "medium": "Kraftstoff", "absatz_ids": ["P11", "P31"], "schnittstelle": "Kraftstoffleitung"},
+      {"id": "S6", "von": "E10", "nach": "E18", "art": "mechanisch", "medium": "Drehmoment", "absatz_ids": ["P11", "P31"], "schnittstelle": "Generatorantrieb"},
+      {"id": "S7", "von": "E18", "nach": "E38", "art": "elektrisch", "medium": "Gleichstrom (Bordspannung)", "absatz_ids": ["P11", "P31"], "schnittstelle": "Generatoranschluss"},
+      {"id": "S8", "von": "E38", "nach": "E17", "art": "elektrisch", "medium": "Gleichstrom (Batteriespannung)", "absatz_ids": ["P18", "P31"], "schnittstelle": "Wandleranschluss"},
+      {"id": "S9", "von": "E17", "nach": "E43", "art": "elektrisch", "medium": "Gleichstrom (Bordspannung)", "absatz_ids": ["P11", "P31"], "schnittstelle": "Avionikversorgung"},
+      {"id": "S10", "von": "E43", "nach": "E25", "art": "information", "medium": "Stellbefehle", "absatz_ids": ["P13", "P31"], "schnittstelle": "Servoausgang"},
+      {"id": "S11", "von": "E25", "nach": "E21", "art": "mechanisch", "medium": "Stellkraft über Gestänge", "absatz_ids": ["P13", "P31"], "schnittstelle": "Ruderanlenkung"},
+      {"id": "S12", "von": "E44", "nach": "E43", "art": "information", "medium": "Drehraten und Beschleunigungen", "absatz_ids": ["P21", "P31"]},
+      {"id": "S13", "von": "E45", "nach": "E43", "art": "information", "medium": "Position und Geschwindigkeit über Grund", "absatz_ids": ["P21", "P31"]},
+      {"id": "S14", "von": "E46", "nach": "E40", "art": "information", "medium": "Staudruck und statischer Druck", "absatz_ids": ["P18", "P31"], "schnittstelle": "Sensoranschluss"},
+      {"id": "S15", "von": "E40", "nach": "E43", "art": "information", "medium": "Sensordaten", "absatz_ids": ["P18", "P31"], "schnittstelle": "Busanschluss des Flugreglers"},
+      {"id": "S16", "von": "E27", "nach": "E30", "art": "information", "medium": "Steuerbefehle", "absatz_ids": ["P15", "P31"]},
+      {"id": "S17", "von": "E30", "nach": "E50", "art": "information", "medium": "Steuerbefehle (Funk)", "absatz_ids": ["P15", "P21", "P31"], "schnittstelle": "Steuerungs- und Kontrollverbindung (Uplink)"},
+      {"id": "S18", "von": "E50", "nach": "E43", "art": "information", "medium": "Steuerbefehle", "absatz_ids": ["P21", "P31"]},
+      {"id": "S19", "von": "E43", "nach": "E49", "art": "information", "medium": "Telemetrie", "absatz_ids": ["P21", "P31"]},
+      {"id": "S20", "von": "E49", "nach": "E30", "art": "information", "medium": "Telemetrie (Funk)", "absatz_ids": ["P21", "P31"], "schnittstelle": "Steuerungs- und Kontrollverbindung (Downlink)"},
+      {"id": "S21", "von": "E30", "nach": "E29", "art": "information", "medium": "Telemetrie", "absatz_ids": ["P15", "P31"]},
+      {"id": "S22", "von": "E29", "nach": "E28", "art": "information", "medium": "Lage-, Positions- und Zustandsanzeige", "absatz_ids": ["P15"]},
+      {"id": "S23", "von": "E33", "nach": "E36", "art": "information", "medium": "Bilddaten", "absatz_ids": ["P17"]},
+      {"id": "S24", "von": "E36", "nach": "E51", "art": "information", "medium": "Vorschaubild", "absatz_ids": ["P17", "P31"], "schnittstelle": "Nutzlast-Videoschnittstelle"},
+      {"id": "S25", "von": "E58", "nach": "E51", "art": "information", "medium": "Videobild", "absatz_ids": ["P26", "P31"], "schnittstelle": "Kameraanschluss"},
+      {"id": "S26", "von": "E51", "nach": "E30", "art": "information", "medium": "Video (Funk)", "absatz_ids": ["P21", "P31"], "schnittstelle": "Videoverbindung"},
+      {"id": "S27", "von": "E38", "nach": "E33", "art": "elektrisch", "medium": "Gleichstrom (Bordspannung)", "absatz_ids": ["P17", "P31"], "schnittstelle": "Nutzlastschnittstelle"},
+      {"id": "S28", "von": "E38", "nach": "E57", "art": "elektrisch", "medium": "Gleichstrom (Bordspannung)", "absatz_ids": ["P26", "P31"], "schnittstelle": "Leuchtenanschluss"},
+      {"id": "S29", "von": "E45", "nach": "E54", "art": "information", "medium": "Position und Höhe", "absatz_ids": ["P24"], "schnittstelle": "Positionsdatenschnittstelle"},
+      {"id": "S30", "von": "E53", "nach": "E43", "art": "information", "medium": "Ausfallreaktion (Rückkehr, Kreisen, Flugabbruch)", "absatz_ids": ["P24"], "schnittstelle": "Ausfallsicherungsschnittstelle"},
+      {"id": "S31", "von": "E43", "nach": "E63", "art": "information", "medium": "Auslösesignal", "absatz_ids": ["P24", "P28"], "schnittstelle": "Fallschirmauslösung"},
+      {"id": "S32", "von": "E60", "nach": "E3", "art": "mechanisch", "medium": "Startimpuls", "absatz_ids": ["P28", "P31"], "schnittstelle": "Katapultschlitten-Aufnahme"},
+      {"id": "S33", "von": "E19", "nach": "E14", "art": "elektrisch", "medium": "Ladestrom", "absatz_ids": ["P11", "P31"], "schnittstelle": "Ladeanschluss"},
+      {"id": "S34", "von": "E4", "nach": "E3", "art": "mechanisch", "medium": "Auftrieb und Fluglasten", "absatz_ids": ["P6"], "schnittstelle": "Flügelanschluss"},
+      {"id": "S35", "von": "E55", "nach": "E43", "art": "information", "medium": "Luftraumwarnung", "absatz_ids": ["P24"], "schnittstelle": "Geo-Sensibilisierungsschnittstelle"},
+      {"id": "S36", "von": "E43", "nach": "E9", "art": "information", "medium": "Schubsollwert", "absatz_ids": ["P8", "P31"], "schnittstelle": "Motorreglereingang"}
+    ],
+    "entfallene_kategorien": [
+      {"kategorie": "bremse", "grund": "Keine Bremsanlage; die Verzögerung erfolgt durch Drosseln des Triebwerks und den Luftwiderstand, die Bergung über Fallschirm oder Fangnetz im Bergungs- und Landesystem. Radbremsen der Fahrwerksvariante sind nicht betrachtet (Recherchepunkt)."},
+      {"kategorie": "thermomanagement", "grund": "Keine eigenständige Baugruppe; Triebwerk, Motorregler und Traktionsbatterie werden durch Fahrtwind und Propellerstrahl gekühlt, die Luftführung ist Teil der Fahrzeugstruktur."},
+      {"kategorie": "nebensysteme", "grund": "Keine Druckluft-, Hydraulik- oder Nebenabtriebe an Bord; eine pneumatische Startvorrichtung gehört zum Startkatapult im Bergungs- und Landesystem."}
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E6",
+        "bezeichnung": "Antriebsart",
+        "alternativen": ["Batterieelektrisch mit Traktionsmaschine, Motorregler und Traktionsbatterie", "Verbrennungsmotor mit Kraftstofftank und Generator"],
+        "auswahlkriterien": ["Geforderte Flugdauer und Reichweite", "Lärm im Einsatzgebiet", "Wartungsaufwand und Logistik am Einsatzort", "Angestrebte Betriebskategorie und Klasse"],
+        "auswirkungen": [
+          {"element_id": "E12", "beschreibung": "Elektrisch: Traktionsbatterie, Gleichspannungswandler und Ladeeinrichtung; verbrennungsmotorisch: Kraftstofftank und Generator, Betankung statt Laden."},
+          {"element_id": "E2", "beschreibung": "Beim Verbrennungsmotor wandert der Schwerpunkt mit dem Kraftstoffverbrauch; Tanklage im Flügel oder am Schwerpunkt."},
+          {"element_id": "E52", "beschreibung": "Die Klasse mit den vorgeschriebenen Sicherheitsfunktionen setzt elektrischen Antrieb voraus; mit Verbrennungsmotor sind Sicherheitsfunktionen im Rahmen der Betriebsgenehmigung festzulegen."}
+        ],
+        "absatz_ids": ["P7", "P8", "P11", "P23"]
+      },
+      {
+        "id": "V2",
+        "element_id": "E6",
+        "bezeichnung": "Senkrechtstartfähigkeit",
+        "alternativen": ["Reiner Starrflügler ohne Hubantrieb", "QuadPlane mit festen zusätzlichen Hubmotoren", "QuadPlane mit schwenkbaren Motoren", "Tailsitter"],
+        "auswahlkriterien": ["Platzangebot am Start- und Landeort", "Nutzlastmasse und Flugdauer", "Anteil von Schwebeflug in der Mission"],
+        "auswirkungen": [
+          {"element_id": "E59", "beschreibung": "Mit Senkrechtstart entfallen Startkatapult, Fahrwerk und Bergungsmittel weitgehend."},
+          {"element_id": "E12", "beschreibung": "Die Traktionsbatterie muss die Hubphasen zusätzlich versorgen."},
+          {"element_id": "E2", "beschreibung": "Ausleger oder Schwenklager für die Hubmotoren; Tailsitter brauchen Standflächen am Heck."},
+          {"element_id": "E41", "beschreibung": "Der Flugregler braucht Schwebe- und Übergangsregelung zwischen Flugzeug- und Senkrechtflugmodus."}
+        ],
+        "absatz_ids": ["P9"]
+      },
+      {
+        "id": "V3",
+        "element_id": "E20",
+        "bezeichnung": "Leitwerks- und Ruderanordnung",
+        "alternativen": ["Normalleitwerk mit Querruder, Höhenruder und Seitenruder", "V-Leitwerk mit gemischt angesteuerten Rudern", "Nurflügel mit kombinierten Rudern an der Flügelhinterkante"],
+        "auswahlkriterien": ["Luftwiderstand und Masse", "Bauraum für Nutzlast und Energiespeicher", "Steuerbarkeit im Langsamflug", "Transportmaß und Robustheit bei der Landung"],
+        "auswirkungen": [
+          {"element_id": "E2", "beschreibung": "Beim Nurflügel entfällt das Leitwerk, beim V-Leitwerk ändern sich Leitwerksgestalt und Anschluss am Rumpf."},
+          {"element_id": "E41", "beschreibung": "Der Flugregler mischt die Ruderbefehle für V-Leitwerk oder Nurflügel."},
+          {"element_id": "E31", "beschreibung": "Im Nurflügel ist der Bauraum für die Nutzlast flacher und anders verteilt als im Rumpf."}
+        ],
+        "absatz_ids": ["P5", "P12", "P13"]
+      },
+      {
+        "id": "V4",
+        "element_id": "E59",
+        "bezeichnung": "Start- und Landeverfahren",
+        "alternativen": ["Handstart mit Bauchlandung", "Katapultstart mit Fallschirmbergung", "Katapultstart mit Netzbergung", "Pistenstart und Pistenlandung mit Fahrwerk"],
+        "auswahlkriterien": ["Masse der Drohne", "Verfügbare Fläche am Einsatzort, an Land oder auf Schiffen", "Geforderte Landegenauigkeit", "Hinnehmbares Schadensrisiko und Aufwand für Bodenausrüstung"],
+        "auswirkungen": [
+          {"element_id": "E2", "beschreibung": "Fallschirm- und Netzbergung verlangen Verstärkungen der Struktur, die Bauchlandung eine widerstandsfähige Rumpfunterseite."},
+          {"element_id": "E41", "beschreibung": "Automatische Pisten- und Netzlandungen verlangen genaue Führung, etwa mit Fahrtmesser."},
+          {"element_id": "E31", "beschreibung": "Bei Bauch- und Fallschirmlandung muss die Kamera geschützt oder eingezogen sein."}
+        ],
+        "absatz_ids": ["P27", "P28"]
+      },
+      {
+        "id": "V5",
+        "element_id": "E41",
+        "bezeichnung": "Art der Datenverbindung",
+        "alternativen": ["Direkter Funk zwischen Bodenfunkgerät und Fluggerät", "Mobilfunknetz", "Satelliten-Datenverbindung"],
+        "auswahlkriterien": ["Flüge innerhalb oder außerhalb der Sichtweite", "Netzabdeckung im Einsatzgebiet", "Zulässige Verzögerung der Steuerbefehle", "Masse und Energiebedarf des Bordfunkgeräts"],
+        "auswirkungen": [
+          {"element_id": "E26", "beschreibung": "Bei Netzverbindungen tritt eine Netzanbindung an die Stelle des Bodenfunkgeräts oder ergänzt es."},
+          {"element_id": "E52", "beschreibung": "Die Ausfallsicherung muss Verzögerungen und Netzausfälle als eigene Fehlerfälle behandeln."},
+          {"element_id": "E12", "beschreibung": "Satelliten- und Mobilfunkgeräte erhöhen den Energiebedarf der Bordenergieversorgung."}
+        ],
+        "absatz_ids": ["P20", "P21"]
+      }
+    ],
+    "klaerungsfragen": [
+      {"id": "K1", "frage": "Welche Flugdauer je Einsatz und welche Lärmgrenzen im Einsatzgebiet muss die Drohne einhalten?", "element_ids": ["E6", "E12"], "anlass": "anforderung", "relevanz": "Davon hängt die Wahl zwischen batterieelektrischem und verbrennungsmotorischem Antrieb ab.", "variante_ids": ["V1"]},
+      {"id": "K2", "frage": "In welcher Betriebskategorie und mit welcher Klassenkennzeichnung soll die Drohne betrieben werden?", "element_ids": ["E52", "E6"], "anlass": "anforderung", "relevanz": "Davon hängen Pflichtfunktionen wie Fernidentifizierung und Geo-Sensibilisierung sowie die zulässige Antriebsart ab.", "variante_ids": ["V1"]},
+      {"id": "K3", "frage": "Steht am Einsatzort eine freie Fläche für Katapultstart und Fallschirm- oder Netzbergung zur Verfügung, oder muss die Drohne senkrecht starten und landen?", "element_ids": ["E6", "E59"], "anlass": "architekturentscheidung", "relevanz": "Davon hängen Hubantrieb, Startkatapult und Bergungsmittel ab.", "variante_ids": ["V2", "V4"]},
+      {"id": "K4", "frage": "Hat geringer Luftwiderstand Vorrang oder ein großer Nutzlastbauraum mit gutmütigem Langsamflug?", "element_ids": ["E20", "E2"], "anlass": "architekturentscheidung", "relevanz": "Davon hängt ab, ob Normalleitwerk, V-Leitwerk oder Nurflügel gewählt wird.", "variante_ids": ["V3"]},
+      {"id": "K5", "frage": "In welchem Packmaß muss die zerlegte Drohne transportiert werden, und soll der Tragflügel dafür teilbar sein?", "element_ids": ["E2", "E4"], "anlass": "anforderung", "relevanz": "Davon hängen Flügelanschluss, Teilungsstellen und Steckverbindungen ab."},
+      {"id": "K6", "frage": "Sollen Traktionsbatterien im Feld gewechselt und dort geladen werden, und welche Energiequelle steht dafür am Einsatzort bereit?", "element_ids": ["E12", "E19"], "anlass": "betrieb", "relevanz": "Davon hängen Batteriezugang im Rumpf und Auslegung der Ladeeinrichtung ab."},
+      {"id": "K7", "frage": "Bedient eine Person Flug und Nutzlast gemeinsam, oder sind getrennte Arbeitsplätze für Fernpilot und Nutzlastbediener vorzusehen?", "element_ids": ["E26"], "anlass": "architekturentscheidung", "relevanz": "Davon hängen Zahl der Bedien- und Anzeigeelemente und Aufbau des Leitstands ab."},
+      {"id": "K8", "frage": "Welche Sensoren muss die Nutzlast tragen, und ist eine lagestabilisierte Kamerakardanaufhängung erforderlich?", "element_ids": ["E31", "E32"], "anlass": "anforderung", "relevanz": "Davon hängen Nutzlastbucht, Masse, Energiebedarf und Datenrate ab."},
+      {"id": "K9", "frage": "Welche Verbraucher brauchen getrennte, abgesicherte Versorgungszweige, und sollen Flügel und Leitwerk über Steckverbindungen abnehmbar sein?", "element_ids": ["E37", "E38", "E39"], "anlass": "schnittstelle", "relevanz": "Davon hängen Aufbau von Stromverteiler und Leitungssatz ab."},
+      {"id": "K10", "frage": "Wird ausschließlich in Sichtweite geflogen, oder ist eine Datenverbindung über Mobilfunk oder Satellit für Flüge außerhalb der Sichtweite nötig?", "element_ids": ["E41", "E48", "E26"], "anlass": "architekturentscheidung", "relevanz": "Davon hängen Bordfunkgerät, Bodenausrüstung und Ausfallverhalten ab.", "variante_ids": ["V5"]},
+      {"id": "K11", "frage": "Wie soll die Drohne bei Verlust der Steuerungs- und Kontrollverbindung reagieren: kreisen, zum Startpunkt zurückkehren oder den Flug mit Fallschirm beenden?", "element_ids": ["E52", "E53", "E59"], "anlass": "betrieb", "relevanz": "Davon hängen Ausfallsicherungslogik und Bedarf an einem Bergungsfallschirm ab."},
+      {"id": "K12", "frage": "Sind Nachtflüge vorgesehen, und muss die Drohne für andere Luftraumnutzer sichtbar beleuchtet sein?", "element_ids": ["E56", "E57"], "anlass": "anforderung", "relevanz": "Davon hängen Art und Anordnung der Signalleuchten ab."},
+      {"id": "K13", "frage": "Welche Beschädigung von Rumpf und Nutzlast bei der Landung ist hinnehmbar, und wie genau muss die Drohne landen?", "element_ids": ["E59", "E2", "E31"], "anlass": "anforderung", "relevanz": "Davon hängt ab, ob Bauchlandung, Fallschirm, Fangnetz oder Fahrwerk gewählt wird.", "variante_ids": ["V4"]}
+    ],
+    "anforderungsthemen": [
+      {"id": "R1", "element_ids": ["E2"], "thema": "Strukturfestigkeit und Transport", "kenngroessen": ["Lastvielfache", "Sicherheitsfaktor", "Packmaß", "Montagezeit"], "regelwerke": [{"bezeichnung": "Delegierte Verordnung (EU) 2019/945, Anhang Teil 3 (Geltung: EU, UAS der Klasse C2 für die offene Kategorie), mechanische Festigkeit und Verletzungsschutz durch Propeller", "quellen_id": "Q1", "fundstelle": "Anhang Teil 3 Nr. 4 und 6"}]},
+      {"id": "R2", "element_ids": ["E6"], "thema": "Flugleistung und Antrieb", "kenngroessen": ["Reisegeschwindigkeit", "Mindestfluggeschwindigkeit", "Steigrate", "Schallleistungspegel"]},
+      {"id": "R3", "element_ids": ["E12"], "thema": "Flugdauer und Energiereserve", "kenngroessen": ["Flugdauer", "Energiereserve für die Rückkehr", "Ladezeit", "Warnschwelle des Batteriestands"], "regelwerke": [{"bezeichnung": "Delegierte Verordnung (EU) 2019/945, Anhang Teil 3 (Geltung: EU, UAS der Klasse C2 für die offene Kategorie), Warnung bei niedrigem Batteriestand und ausschließlich elektrischer Betrieb", "quellen_id": "Q1", "fundstelle": "Anhang Teil 3 Nr. 12 und 17"}]},
+      {"id": "R4", "element_ids": ["E20"], "thema": "Steuerbarkeit", "kenngroessen": ["Rollrate", "Ruderausschläge", "Stellzeit der Rudermaschinen", "Steuerbarkeit bei Ausfall eines Systems"], "regelwerke": [{"bezeichnung": "Delegierte Verordnung (EU) 2019/945, Anhang Teil 3 (Geltung: EU, UAS der Klasse C2 für die offene Kategorie), sichere Steuerbarkeit", "quellen_id": "Q1", "fundstelle": "Anhang Teil 3 Nr. 3"}]},
+      {"id": "R5", "element_ids": ["E26"], "thema": "Bedienung und Anzeigen am Leitstand", "kenngroessen": ["Anzeigeumfang", "Bedienpersonal", "Reaktionszeit auf Befehle", "Höhenanzeige über Startpunkt"]},
+      {"id": "R6", "element_ids": ["E31"], "thema": "Nutzlastleistung", "kenngroessen": ["Bodenauflösung", "Nutzlastmasse", "Bildüberlappung", "Speicherbedarf"]},
+      {"id": "R7", "element_ids": ["E37"], "thema": "Elektrische Verteilung und Verträglichkeit", "kenngroessen": ["Strombelastbarkeit", "Elektromagnetische Verträglichkeit", "Steckzyklen", "Spannungsabfall"]},
+      {"id": "R8", "element_ids": ["E41", "E48"], "thema": "Datenverbindung und Navigation", "kenngroessen": ["Funkreichweite", "Latenz", "Positionsgenauigkeit", "Schutz gegen unbefugten Zugriff"], "regelwerke": [{"bezeichnung": "Delegierte Verordnung (EU) 2019/945, Anhang Teil 3 (Geltung: EU, UAS der Klasse C2 für die offene Kategorie), gesicherter Steuerungs- und Kontrolllink", "quellen_id": "Q1", "fundstelle": "Anhang Teil 3 Nr. 8"}]},
+      {"id": "R9", "element_ids": ["E52"], "thema": "Ausfallverhalten, Identifizierung und Luftraumbeschränkungen", "kenngroessen": ["Reaktionszeit bei Linkverlust", "Umfang der Fernidentifizierungsdaten", "Aktualität der Luftraumdaten", "Verhalten bei Navigationsausfall"], "regelwerke": [{"bezeichnung": "Delegierte Verordnung (EU) 2019/945, Anhang Teil 3 (Geltung: EU, UAS der Klasse C2 für die offene Kategorie), Linkverlust, direkte Fernidentifizierung, Geo-Sensibilisierung", "quellen_id": "Q1", "fundstelle": "Anhang Teil 3 Nr. 7, 14 und 15"}, {"bezeichnung": "Durchführungsverordnung (EU) 2019/947 (Geltung: EU, Betrieb unbemannter Luftfahrzeuge), Betriebskategorien offen, speziell und zulassungspflichtig", "quellen_id": "Q2", "fundstelle": "Abschnitt Rechtliche Situation, Europäische Union"}]},
+      {"id": "R10", "element_ids": ["E56"], "thema": "Sichtbarkeit und Fernpilotensicht", "kenngroessen": ["Sichtweite der Leuchten", "Blinkfolge", "Sichtfeld der Pilotenkamera"], "regelwerke": [{"bezeichnung": "Delegierte Verordnung (EU) 2019/945, Anhang Teil 3 (Geltung: EU, UAS der Klasse C2 für die offene Kategorie), Lichter und grünes Blinklicht", "quellen_id": "Q1", "fundstelle": "Anhang Teil 3 Nr. 18"}]},
+      {"id": "R11", "element_ids": ["E59"], "thema": "Start und Bergung", "kenngroessen": ["Platzbedarf für Start und Landung", "Sinkgeschwindigkeit am Fallschirm", "Landegenauigkeit", "Zulässiger Seitenwind"]}
+    ]
+  },
+  "offene_punkte": [
+    "Glossarvorschlag: Funktion „Luftraumgrenzen überwachen“ (Position und Höhe mit geladenen geografischen Zonen abgleichen und den Fernpiloten vor einer Verletzung warnen, Geo-Sensibilisierung; kein Synonym zu „Fahrzeugposition bestimmen“ oder „Fahrzeugzustand überwachen“).",
+    "Glossarvorschlag: Funktion „Flugmission planen“ (Wegpunkte, Aufnahmebereiche und Ausfallreaktionen vor dem Flug am Bodenrechner festlegen; kein Synonym zu „Fahrereingaben erfassen“, das laufende Steuereingaben meint).",
+    "Abweichung von der Zuordnungsliste: Räder und Reifen erscheinen nur im Fahrwerk, das unter dem Bergungs- und Landesystem (sonstig) statt unter struktur_fahrwerk modelliert ist, weil es nur bei Pistenbetrieb vorkommt; der Hauptsystemname lautet daher „Fahrzeugstruktur“. Getriebe, Differenzial, Gelenkwelle und Antriebswelle entfallen; die Abgasanlage ist im Verbrennungsmotor enthalten und nicht separat modelliert. Karosserie, Rahmen, Achse, Radaufhängung, Federung und Türen entfallen. Lenkrad, Lenksäule und Lenkgetriebe entfallen (Rudermaschinen statt mechanischer Lenkung). Betriebs- und Feststellbremse, Sitze, Rückhaltesystem, Kühlkreislauf und Kühler entfallen. Umfeldsensorik zur Kollisionsvermeidung ist nicht modelliert.",
+    "Recherche: Durchführungsverordnung (EU) 2019/947 direkt bei EUR-Lex abrufen (in diesem Lauf blockiert, HTTP 202 ohne Inhalt) und Artikel 3 bis 6 sowie Anhang als Primärquelle statt Q2 belegen.",
+    "Recherche: Lehrbuchquelle zu Aufbau und Auslegung kleiner Starrflügeldrohnen (etwa R. W. Beard, T. W. McLain: Small Unmanned Aircraft – Theory and Practice; R. Austin: Unmanned Aircraft Systems – UAVS Design, Development and Deployment), um P6, P8, P11, P13 und P21 zu belegen.",
+    "Recherche: Katapultbauarten (pneumatisch, Gummiseil, elektrisch) und Bauchlandung kleiner Starrflügeldrohnen (Suchbegriffe: fixed-wing UAV catapult launcher pneumatic bungee, UAV belly landing skid), um P28 zu belegen.",
+    "Recherche: Radbremsen und Bugradlenkung bei Starrflügeldrohnen mit Fahrwerk (Suchbegriffe: fixed-wing UAV landing gear wheel brake nose wheel steering).",
+    "Recherche: Thermische Auslegung von Motor, Motorregler und Batterie in Starrflügeldrohnen (Q3 nennt Überhitzung als häufigste Ausfallursache; Suchbegriffe: UAV ESC motor cooling airflow), um die entfallene Kategorie Thermomanagement abzusichern.",
+    "Recherche: EASA-Vorgaben für die spezielle Kategorie (Easy Access Rules for Unmanned Aircraft Systems, Risikobewertung SORA) für Flächendrohnen mit Verbrennungsmotor oder Flügen außerhalb der Sichtweite, als Regelwerk zu Datenverbindung und Ausfallverhalten.",
+    "Recherche: ArduPilot-Seite zum Fallschirm (ardupilot.org/plane/docs/parachute.html) lieferte HTTP 404; Quelle zur Fallschirmauslösung durch den Flugregler suchen (Suchbegriffe: ArduPilot parachute release plane), um P24 und P28 zu belegen."
+  ]
+}
