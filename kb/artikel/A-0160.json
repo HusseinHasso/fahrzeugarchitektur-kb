@@ -1,0 +1,1304 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0160",
+  "artikeltyp": "uebersicht",
+  "titel": "Spezialplattformen",
+  "betrachtungsumfang": "Übersicht über die Spezialplattformen unter den schwimmenden Sonderfahrzeugen, das heißt Wasserfahrzeuge, deren Gewicht im normalen Betrieb von einem eigenen Tragsystem und nicht vom Wasserauftrieb getragen wird, mit den Kindartikeln Luftkissenfahrzeug (A-0087, amphibisches Vollhovercraft) und Tragflügelboot (A-0088, motorgetriebene Fahrgast-Tragflügelboote): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Antriebsarten im Umfang der Kindartikel (Verbrennungsmotor, Gasturbine, beim Tragflügelboot auch batterieelektrisch) werden nur vergleichend behandelt; ihre Energiespeicher und Energiewandler sind in den Kindartikeln modelliert. Regelwerksbezug über den HSC-Code der IMO (Hochgeschwindigkeitsfahrzeuge in internationaler Fahrt); weitere Regelwerke stehen in den Kindartikeln. Seitenwand-Luftkissenschiffe, Bodeneffektfahrzeuge, Foilboards, segel- und muskelgetriebene Bauarten sowie Bewaffnung nur zur Abgrenzung.",
+  "status": "in_arbeit",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0087",
+    "A-0088"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Resolution MSC.97(73): Adoption of the International Code of Safety for High-Speed Craft, 2000 (2000 HSC Code)",
+      "urheber": "International Maritime Organization (IMO), Maritime Safety Committee",
+      "stand": "angenommen am 5. Dezember 2000",
+      "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.97(73).pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "High-speed craft",
+      "urheber": "International Maritime Organization (IMO)",
+      "stand": null,
+      "url": "https://www.imo.org/en/OurWork/Safety/Pages/HSC.aspx",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "International Regulations for High-Speed Craft – An Overview (International Conference on Fast Sea Transportation FAST'2005, St. Petersburg)",
+      "urheber": "Heike Hoppe, International Maritime Organization",
+      "stand": "Juni 2005",
+      "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/International.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "fachliteratur"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Der Internationale Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen der IMO in der Fassung 2000 (HSC-Code 2000) definiert das Luftkissenfahrzeug als Fahrzeug, dessen Gewicht in Ruhe oder in Fahrt ganz oder zu einem erheblichen Teil von einem fortlaufend erzeugten Luftkissen getragen werden kann, dessen Wirkung von der Nähe der befahrenen Oberfläche abhängt. Ein Tragflügelboot wird in der Nichtverdrängerfahrt durch hydrodynamische Kräfte an Tragflügeln getragen; sein Rumpf liegt dann vollständig über dem Wasser. In der Verdrängerfahrt tragen hydrostatische Kräfte das Gewicht ganz oder überwiegend, in der Nichtverdrängerfahrt, dem normalen Betriebszustand, nicht hydrostatische Kräfte; dazwischen liegt der Übergangszustand. Ein Seitenwand-Luftkissenschiff ist ein Luftkissenfahrzeug, dessen Kissen ständig eingetauchte feste Strukturen ganz oder teilweise halten. Die IMO zählt Luftkissenfahrzeuge und Tragflügelboote zu den Hochgeschwindigkeitsfahrzeugen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Anlage (2000 HSC Code), Abschnitt 1.4, Begriffsbestimmungen 1.4.2, 1.4.22, 1.4.31, 1.4.38, 1.4.56 und 1.4.57"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Seite High-speed craft, Absatz 1, Satz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Für diese Fahrzeuge beschloss die IMO 1977 mit der Entschließung A.373(X) den empfehlenden Code für dynamisch getragene Fahrzeuge (DSC-Code), weil deren Auslegungskriterien oft stark von denen herkömmlicher Schiffe abweichen; er löste frühere Empfehlungen zu Tragflügelbooten und Luftkissenfahrzeugen ab (Q3). Aus seiner Überarbeitung entstand der HSC-Code 1994, den das Kapitel X des SOLAS-Übereinkommens für ab 1996 gebaute Hochgeschwindigkeitsfahrzeuge verbindlich machte; für ab Juli 2002 gebaute gilt der HSC-Code 2000 (Q2). Er erfasst Hochgeschwindigkeitsfahrzeuge in internationaler Fahrt: Fahrgastfahrzeuge, die sich höchstens vier Stunden bei Einsatzgeschwindigkeit von einem Schutzort entfernen, und Frachtfahrzeuge ab 500 BRZ mit höchstens acht Stunden, nicht aber Kriegsschiffe und Truppentransporter, Fahrzeuge ohne Maschinenantrieb, nicht gewerblich genutzte Sportfahrzeuge und Fischereifahrzeuge (Q1).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt 1.2 (DSC Code) und Abschnitt 1.5 (Status of the Codes), Absatz 1"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Seite High-speed craft, Absätze 1 und 2 sowie Absatz 4"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Anlage (2000 HSC Code), Abschnitte 1.3.1, 1.3.4 und 1.3.5"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "In dieser Wissensbasis fasst das Taxon Spezialplattformen unter den schwimmenden Sonderfahrzeugen Wasserfahrzeuge zusammen, die im normalen Betrieb nicht vom Wasserauftrieb, sondern von einem eigenen Tragsystem getragen werden und bei abgeschaltetem Tragsystem wie ein Verdränger schwimmen. Kindartikel sind das amphibische Luftkissenfahrzeug in Vollschürzenbauweise und das motorgetriebene Tragflügelboot der Fahrgastschifffahrt. Seitenwand-Luftkissenschiffe, Bodeneffektfahrzeuge, Foilboards sowie segel- und muskelgetriebene Bauarten schließen die Kindartikel aus; sie dienen hier nur der Abgrenzung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "Inventar A-0160: Recherchepfad Wasserfahrzeuge, Schwimmende Sonderfahrzeuge, Spezialplattformen; Kindartikel A-0087, A-0088",
+              "A-0087/P1",
+              "A-0087/P4",
+              "A-0088/P1",
+              "A-0088/P4",
+              "Betrachtungsumfang A-0087: Vollhovercraft; Seitenwand-Luftkissenschiffe, Bodeneffektfahrzeuge und muskelkraftbetriebene Fahrzeuge ausgeschlossen",
+              "Betrachtungsumfang A-0088: motorgetriebene Fahrgast-Tragflügelboote; Segel- und muskelgetriebene Boote, Foilboards, Luftkissen- und Bodeneffektfahrzeuge ausgeschlossen"
+            ],
+            "schluss": "Das Taxon umfasst Wasserfahrzeuge mit eigenem Tragsystem und Verdrängerbetrieb bei abgeschaltetem Tragsystem; die beiden Kindartikel decken Vollhovercraft und motorgetriebene Tragflügelboote ab, weitere Bauarten nur zur Abgrenzung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0087",
+            "A-0088"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Hauptsysteme und Betriebszustände",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Beide Kindartikel gliedern ihr Fahrzeug in dreizehn Hauptsysteme, von denen zwölf gleich heißen: Fahrzeugstruktur, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Lenksystem, Aufbau und Ladung, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Der Bedienraum heißt beim Luftkissenfahrzeug Brücke, beim Tragflügelboot Fahrgastraum; dieser enthält auch die Fahrgastkabine, die beim Luftkissenfahrzeug zu Aufbau und Ladung gehört. Die Fahrzeugstruktur hat kein Fahrwerk, ein Bremssystem fehlt: Verzögert wird durch Leistungsrücknahme, beim Luftkissenfahrzeug auch durch Umkehrschub, und durch Absetzen oder Absinken des Rumpfes, festgehalten mit dem Anker.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0087/P28",
+              "A-0088/P25",
+              "A-0087/P10",
+              "A-0088/P9",
+              "A-0087/P27",
+              "A-0088/P24",
+              "A-0087/P15",
+              "A-0087/P17",
+              "A-0088/P15",
+              "A-0087 modell.entfallene_kategorien: bremse",
+              "A-0088 modell.entfallene_kategorien: bremse"
+            ],
+            "schluss": "Zwölf Hauptsysteme sind in beiden Kindartikeln gleich benannt, der Bedienraum unterscheidet sich im Namen und im Umfang, Fahrwerk und Bremssystem fehlen beiden."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [
+            "A-0087",
+            "A-0088"
+          ]
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Der HSC-Code 2000 behandelt beide Bauarten mit gemeinsamen Anforderungen. Die Stabilität ist für Verdrängerfahrt, Nichtverdrängerfahrt und Übergangszustand nachzuweisen; die Übergangszeit ist bis zu den ungünstigsten vorgesehenen Wetterbedingungen kurz zu halten, sofern die Stabilität dabei nicht nachweislich erhalten bleibt. Das Kapitel über die Struktur umfasst neben Rumpf und Aufbauten auch Tragflügel und Schürzen. Hub- und Vortriebseinrichtungen können getrennt oder in einer Einrichtung vereint sein; Hubeinrichtungen sind Maschinen, die Luft für das Kissen eines Luftkissenfahrzeugs verdichten und fördern. Ein Stabilisierungssystem kann Ruder, Tragflügel, Klappen, Schürzen, Ventilatoren, Wasserstrahlantriebe und Pumpen nutzen; fällt eine Einrichtung aus, muss es die Bewegungsgrößen in sicheren Grenzen halten oder das Fahrzeug in die Verdrängerfahrt oder einen anderen sicheren Zustand bringen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Anlage (2000 HSC Code), Abschnitte 2.3 bis 2.5 mit 2.5.1, Abschnitt 3.1, Abschnitt 9.6.1, Abschnitte 16.1.1 und 16.2.1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Daraus und aus beiden Kindartikeln folgt ein gemeinsames Betriebsmodell. Bei abgeschaltetem Tragsystem schwimmt das Fahrzeug auf den Auftriebskörpern oder dem durch Schotte geteilten Rumpf der Fahrzeugstruktur; im getragenen Zustand nimmt die Fahrzeugstruktur die Kräfte des Auftriebs- und Trimmsystems über Schürzenbefestigung oder Tragflügelstreben auf. Weil das Tragsystem jede Masse mittragen muss, wirken Zuladung, Kraftstoff oder Batterie und ihre Lage unmittelbar auf Hubleistung oder Flügelauslegung und auf die Trimmung; Leichtbau und begrenzte Beladung sind beiden gemeinsam. Antriebssystem, Energieversorgungssystem sowie Aufbau und Ladung sind dadurch eng mit dem Auftriebs- und Trimmsystem gekoppelt. Das Luftkissenfahrzeug kann zusätzlich an Land abgesetzt sein.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P5",
+              "A-0087/P4",
+              "A-0087/P7",
+              "A-0087/P14",
+              "A-0087/P17",
+              "A-0087/P29",
+              "A-0088/P4",
+              "A-0088/P7",
+              "A-0088/P11",
+              "A-0088/P16",
+              "A-0088/P26",
+              "Funktionsprinzip: Ein getragenes Fahrzeug muss die Gewichtskraft aller Massen über das Tragsystem abstützen"
+            ],
+            "schluss": "Beide Fahrzeugarten wechseln zwischen schwimmendem und getragenem Zustand; Fahrzeugstruktur, Massen und Schwerpunkt koppeln Antrieb, Energieversorgung und Nutzlast an das Auftriebs- und Trimmsystem."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0087",
+            "A-0088"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Versorgungs- und Bordsysteme",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Die übrigen Hauptsysteme gleichen sich weitgehend. Das Energieversorgungssystem speichert Kraftstoff und erzeugt Bordstrom mit Generator und Batterie, Elektrik und Elektronik verteilt ihn über das Niedervolt-Bordnetz. Fahrzeugsteuerung und Information umfasst Navigation, Radar, Funk und Maschinenüberwachung, Fahrerassistenz und Sicherheit Rettungsmittel, beim Tragflügelboot auch Umfeldsensorik zur Hinderniserkennung, Beleuchtung und Sicht Signalleuchten, Schallsignal, Suchscheinwerfer und Scheibenwischer gegen Gischt oder Sprühwasser. Das Thermomanagement kühlt die Antriebsmaschinen und heizt den Bedienraum. Neben- und Versorgungssysteme lenzen, ankern und liefern bei größeren oder geregelten Fahrzeugen hydraulische Leistung für Ruder, Stellzylinder oder Rampen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0087/P14",
+              "A-0087/P18",
+              "A-0087/P20",
+              "A-0087/P22",
+              "A-0087/P24",
+              "A-0087/P25",
+              "A-0087/P27",
+              "A-0088/P11",
+              "A-0088/P17",
+              "A-0088/P19",
+              "A-0088/P20",
+              "A-0088/P21",
+              "A-0088/P22",
+              "A-0088/P24"
+            ],
+            "schluss": "Energieversorgung, Bordnetz, Navigation, Sicherheit, Signalanlage, Kühlung und Hilfssysteme sind in beiden Kindartikeln gleich aufgebaut."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0087",
+            "A-0088"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Tragprinzip und Einsatzumgebung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Das erste Merkmal ist die Herkunft der Tragkraft. Das Luftkissenfahrzeug trägt sich aerostatisch: Ein Hubventilator fördert Luft über die Luftverteilung in Schürzenbeutel und Kissenraum, die flexible Schürze hält das Kissen, auch im Stand und über Land, Watt, Eis oder Schlamm. Das Tragflügelboot trägt sich hydrodynamisch: Tragflügel an Streben erzeugen erst mit steigender Geschwindigkeit genug Auftrieb, um den Rumpf auszuheben; es bleibt auf Wasser ausreichender Tiefe beschränkt, einziehbare Flügel verringern den Tiefgang am Anleger. Das Merkmal ändert die innere Struktur des Auftriebs- und Trimmsystems vollständig und wirkt auf die Fahrzeugstruktur mit Schürzenbefestigung und Aufsetzkufen oder Strebenanschlüssen, auf das Antriebssystem, das dauernd Hubleistung abgibt oder nur Vortrieb liefert, und auf Aufbau und Ladung mit Rampen für Strand und Land oder Gangway zum Anleger.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "A-0087/P1",
+              "A-0087/P4",
+              "A-0087/P5",
+              "A-0087/P7",
+              "A-0087/P10",
+              "A-0087/P16",
+              "A-0087/P17",
+              "A-0088/P1",
+              "A-0088/P4",
+              "A-0088/P7",
+              "A-0088/P9",
+              "A-0088/P16"
+            ],
+            "schluss": "Aerostatisches Kissen und hydrodynamischer Tragflügel sind die beiden Lösungen des Tragprinzips; sie legen Einsatzumgebung und den Aufbau von Auftriebs- und Trimmsystem, Fahrzeugstruktur, Antrieb sowie Aufbau und Ladung fest."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0087",
+            "A-0088"
+          ],
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Stabilisierung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Das zweite Merkmal ist die Stabilisierung im getragenen Zustand; das internationale Regelwerk für Hochgeschwindigkeitsfahrzeuge unterscheidet Selbststabilisierung, erzwungene Stabilisierung durch eine Regelung und ihre Kombination. Das Luftkissenfahrzeug stabilisiert sich über Kissenunterteilung und Schürzengeometrie selbst; dem Eintauchen des Bugs wirken Betriebsgrenzen entgegen. Teileingetauchte Tragflügel sind ebenfalls eigenstabil, voll getauchte brauchen eine Höhen- und Lageregelung aus Sensoren, Regelrechner und Stellzylindern an Klappen oder schwenkbaren Flügeln; kombinierte Anordnungen verbinden beides. Mit erzwungener Stabilisierung werden Stellenergie und Strom flugkritisch: Elektrik und Elektronik sowie die Hydraulikversorgung werden redundant, Fahrzeugsteuerung und Information koordiniert Abheben und Aufsetzen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "Q1 (Anlage, Abschnitte 16.1.2 bis 16.1.4)",
+              "A-0087/P6",
+              "A-0087/P7",
+              "A-0087/P22",
+              "A-0088/P5",
+              "A-0088/P6",
+              "A-0088/P7",
+              "A-0088/P17",
+              "A-0088/P19",
+              "A-0088/P24",
+              "A-0088/P25"
+            ],
+            "schluss": "Selbststabilisierung durch Kissen oder teileingetauchte Flügel und erzwungene Stabilisierung voll getauchter Flügel sind die Lösungen; nur die erzwungene macht Bordnetz, Hydraulikversorgung und Fahrzeugsteuerung flugkritisch."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0087",
+            "A-0088"
+          ],
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Vortriebsmedium und Lenkprinzip",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Das dritte Merkmal ist das Medium für Vortrieb und Lenkkräfte. Das Luftkissenfahrzeug arbeitet in der Luft: Luftpropeller, ummantelter Propeller oder Impeller erzeugen Schub, Luftruder im Propellerstrahl, schwenkbare Luftdüsen oder Gewichtsverlagerung lenken; weil das Kissen kaum Seitenkräfte überträgt, driftet es in Kurven. Hub und Vortrieb teilen sich eine Antriebsmaschine oder haben getrennte. Das Tragflügelboot arbeitet im Wasser: Wasserstrahlantrieb, Propeller über Winkelgetriebe oder geneigte Welle oder ein elektrischer Gondelantrieb treiben es, Ruder, schwenkbare Bugstrebe oder Lenkdüse lenken, mit geregelten Flügeln auch das Steuern durch Rollen. Das Medium bestimmt auch die Wärmesenke des Thermomanagements, Luftstrom oder Seewasser.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "Q1 (Anlage, Abschnitte 5.1.2 und 9.6.1)",
+              "A-0087/P8",
+              "A-0087/P10",
+              "A-0087/P11",
+              "A-0087/P12",
+              "A-0087/P25",
+              "A-0088/P8",
+              "A-0088/P9",
+              "A-0088/P12",
+              "A-0088/P13",
+              "A-0088/P22"
+            ],
+            "schluss": "Luft- oder Wasservortrieb mit den zugehörigen Lenkorganen unterscheidet die Kindartikel und ändert Antriebssystem, Lenksystem und Thermomanagement."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0087",
+            "A-0088"
+          ],
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Antriebsart und Nutzung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Das vierte Merkmal sind Antriebsart und Nutzung. Das Luftkissenfahrzeug betrachtet nur Verbrennungsmotoren und Gasturbinen mit Kraftstofftank. Das Tragflügelboot umfasst daneben den batterieelektrischen Antrieb mit Traktionsbatterie, Ladeeinrichtung am Anleger und Batterietemperierung; die Batteriemasse bestimmt Flügelgröße und Reichweite mit. Das Luftkissenfahrzeug dient als Fahrgast-, Fracht-, Fahrzeug- oder Landungsfahrzeug mit Ladedeck und Rampen und wird von einer Brücke geführt; das Tragflügelboot ist eine Fahrgastfähre mit Sitzen und Sicherheitsgurten im Fahrgastraum und einem Gepäckraum. Die Wahl betrifft Energieversorgungssystem, Thermomanagement, Aufbau und Ladung und die Ausprägung des Bedienraums.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "Betrachtungsumfang A-0087: nur Verbrennungskraftmaschinen, elektrische und hybride Luftkissenfahrzeuge ausgeschlossen",
+              "Betrachtungsumfang A-0088: dieselmechanisch, Gasturbine, batterieelektrisch",
+              "A-0087/P13",
+              "A-0087/P14",
+              "A-0087/P15",
+              "A-0087/P16",
+              "A-0087/P17",
+              "A-0088/P10",
+              "A-0088/P11",
+              "A-0088/P15",
+              "A-0088/P16",
+              "A-0088/P22"
+            ],
+            "schluss": "Antriebsart und Nutzung unterscheiden sich zwischen den Kindartikeln und ändern Energieversorgung, Thermomanagement, Aufbau und Ladung und den Bedienraum."
+          },
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": [
+            "A-0087",
+            "A-0088"
+          ],
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Spezialplattformen teilen damit ein Grundmodell aus zwölf gleich benannten Hauptsystemen und einem Bedienraum, ohne Fahrwerk und Bremssystem, mit schwimmendem, übergehendem und getragenem Betriebszustand. Sie unterscheiden sich vor allem im Auftriebs- und Trimmsystem und in den davon abhängigen Systemen. Für die Wahl der Fahrzeugart entscheidet zuerst die Einsatzumgebung: Fahrt und Absetzen über Land, Watt oder Eis verlangen das Luftkissenfahrzeug, reine Wasserfahrt zwischen Anlegern erlaubt das Tragflügelboot. Danach folgen Stabilisierung, Vortriebsmedium, Antriebsart und Nutzung. Fahrzeuge mit festen Seitenwänden, mit Bodeneffekt oder ohne Maschinenantrieb deckt kein Kindartikel ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P4",
+              "P6",
+              "P8",
+              "P9",
+              "P10",
+              "P11",
+              "A-0087/P28",
+              "A-0088/P25"
+            ],
+            "schluss": "Gemeinsames Grundmodell und Wahlregel nach Einsatzumgebung, dann Stabilisierung, Vortrieb, Antriebsart und Nutzung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0087",
+            "A-0088"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "In SysML bildet ein abstrakter Block Spezialplattform den Grundblock mit den zwölf gemeinsamen Hauptsystemen als Teilen und einem abstrakten Teil für den Bedienraum, den die Spezialisierung als Brücke oder Fahrgastraum festlegt. Die Blöcke Luftkissenfahrzeug und Tragflügelboot spezialisieren ihn und redefinieren vor allem das Auftriebs- und Trimmsystem, mit Hubventilator, Luftverteilung und Schürzensystem oder mit Tragflügelanlage und Höhen- und Lageregelung, sowie Vortriebseinheit oder Vortriebsorgan im Antriebssystem. Die Unterscheidungsmerkmale werden Variationspunkte. Ein gemeinsamer Zustandsautomat mit schwimmendem, übergehendem und getragenem Zustand wird um das Absetzen an Land oder um eingezogene Flügel verfeinert.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P6",
+              "P8",
+              "P9",
+              "P10",
+              "A-0087/P29",
+              "A-0088/P26"
+            ],
+            "schluss": "Ein abstrakter Grundblock mit Spezialisierung je Kindartikel und gemeinsamem Zustandsautomaten bildet das Taxon ab."
+          },
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": [
+            "A-0087",
+            "A-0088"
+          ],
+          "aussagetyp": "modellannahme"
+        },
+        {
+          "absatz_id": "P14",
+          "text": "Wiederverwendbare Teilmodelle sind die Kraftstoffversorgung mit Kraftstofftank und Kraftstoffanlage, die Bordstromerzeugung mit Generator und Batterie, das Niedervolt-Bordnetz, Navigation mit Radar und Funkanlage, die Signalanlage, Lenzanlage, Ankereinrichtung und Hydraulikversorgung. Gemeinsame Ports sind der Kraftstoffanschluss der Antriebsmaschine, die Krafteinleitung des Tragsystems in die Fahrzeugstruktur, der Hydraulikanschluss der Ruder- und Stellantriebe und die Sollwertschnittstelle zum Auftriebs- und Trimmsystem. Blockdefinitionsdiagramme zeigen Grundblock und Spezialisierung, interne Blockdiagramme Luft-, Wasser- und Leistungsflüsse.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P7",
+              "A-0087/P29",
+              "A-0087/P30",
+              "A-0088/P26",
+              "A-0088/P27"
+            ],
+            "schluss": "Die in beiden Kindartikeln gleich aufgebauten Teilsysteme und Anschlüsse lassen sich einmal auf Ebene der Spezialplattformen modellieren."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0087",
+            "A-0088"
+          ],
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Spezialplattform",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P3",
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P8"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P6",
+          "P8",
+          "P9",
+          "P13"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E4",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P8",
+          "P10"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E5",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P11"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E6",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P10"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E7",
+        "name": "Aufbau und Ladung",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P8",
+          "P11"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E8",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P9"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E9",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P9"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E10",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E11",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E12",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P10",
+          "P11"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E13",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P9"
+        ],
+        "kategorie": "nebensysteme"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E2"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P9"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P10"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E4",
+          "E3"
+        ],
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P11"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P11"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrgäste aufnehmen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P11"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrzeugumfeld erfassen",
+        "ausgefuehrt_von": [
+          "E10",
+          "E9"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P10"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Bilgewasser lenzen",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P9"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Fahrzeug festhalten",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P7"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E5",
+        "nach": "E4",
+        "art": "stoff",
+        "medium": "Kraftstoff",
+        "absatz_ids": [
+          "P7",
+          "P14"
+        ],
+        "schnittstelle": "Kraftstoffanschluss der Antriebsmaschine"
+      },
+      {
+        "id": "S2",
+        "von": "E5",
+        "nach": "E4",
+        "art": "elektrisch",
+        "medium": "Traktionsstrom (batterieelektrisches Tragflügelboot)",
+        "absatz_ids": [
+          "P11"
+        ],
+        "schnittstelle": "Hochvolt-Anschluss der Traktionsmaschine"
+      },
+      {
+        "id": "S3",
+        "von": "E4",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Antriebsleistung zum Hubventilator (Luftkissenfahrzeug)",
+        "absatz_ids": [
+          "P8",
+          "P10"
+        ],
+        "schnittstelle": "Abtrieb zum Hubventilator"
+      },
+      {
+        "id": "S4",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Trag- und Stabilisierungskräfte",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ],
+        "schnittstelle": "Schürzenbefestigung oder Tragflügelstrebenanschluss"
+      },
+      {
+        "id": "S5",
+        "von": "E7",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Nutzlast",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Ladedeck- und Kabinenbefestigung"
+      },
+      {
+        "id": "S6",
+        "von": "E9",
+        "nach": "E3",
+        "art": "information",
+        "medium": "Sollwerte für Höhe und Lage (geregelte Tragflügel)",
+        "absatz_ids": [
+          "P9",
+          "P14"
+        ],
+        "schnittstelle": "Sollwertschnittstelle zur Höhen- und Lageregelung"
+      },
+      {
+        "id": "S7",
+        "von": "E13",
+        "nach": "E6",
+        "art": "hydraulisch",
+        "medium": "Hydrauliköl",
+        "absatz_ids": [
+          "P7",
+          "P14"
+        ],
+        "schnittstelle": "Hydraulikanschluss der Ruder- und Stellantriebe"
+      },
+      {
+        "id": "S8",
+        "von": "E13",
+        "nach": "E3",
+        "art": "hydraulisch",
+        "medium": "Hydrauliköl für Stellzylinder (geregelte Tragflügel)",
+        "absatz_ids": [
+          "P9"
+        ],
+        "schnittstelle": "Hydraulikanschluss der Stellzylinder"
+      },
+      {
+        "id": "S9",
+        "von": "E5",
+        "nach": "E8",
+        "art": "elektrisch",
+        "medium": "Bordstrom",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Bordnetzeinspeisung"
+      },
+      {
+        "id": "S10",
+        "von": "E4",
+        "nach": "E12",
+        "art": "thermisch",
+        "medium": "Abwärme der Antriebsmaschinen",
+        "absatz_ids": [
+          "P7",
+          "P10"
+        ],
+        "schnittstelle": "Kühlmittel- oder Kühlluftanschluss"
+      },
+      {
+        "id": "S11",
+        "von": "E2",
+        "nach": "E13",
+        "art": "stoff",
+        "medium": "Bilgewasser",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Lenzanschluss der Abteilungen"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "Beide Kindartikel haben kein Bremssystem; verzögert wird durch Leistungsrücknahme, beim Luftkissenfahrzeug auch Umkehrschub, und Absetzen oder Absinken des Rumpfes (Funktion Fahrzeug verzögern bei Antriebssystem und Auftriebs- und Trimmsystem), festgehalten mit dem Anker der Neben- und Versorgungssysteme."
+      },
+      {
+        "kategorie": "bedienraum",
+        "grund": "Nicht als eigenes Element im Grundmodell: Der Bedienraum heißt beim Luftkissenfahrzeug Brücke, beim Tragflügelboot Fahrgastraum und umfasst dort auch die Fahrgastkabine; er erscheint als abstrakter Teil, den die Spezialisierung festlegt (siehe gemeinsame Architektur und Modellierungsbezug)."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E3",
+        "bezeichnung": "Tragprinzip",
+        "alternativen": [
+          "Aerostatisches Luftkissen aus Hubventilator, Luftverteilung und flexibler Schürze",
+          "Hydrodynamischer Auftrieb an Tragflügeln mit Streben"
+        ],
+        "auswahlkriterien": [
+          "Einsatzumgebung: Fahrt und Absetzen auch über Land, Watt, Eis oder Schlamm führen zum Luftkissenfahrzeug, reine Wasserfahrt mit ausreichender Wassertiefe erlaubt das Tragflügelboot",
+          "Tragfähigkeit im Stand und bei geringer Geschwindigkeit",
+          "Zugang über Strand und Rampe oder über Anleger und Gangway"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Schürzenbefestigung, Auftriebskörper und Aufsetzkufen beim Luftkissenfahrzeug, Strebenanschlüsse und Verdrängerrumpf beim Tragflügelboot."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Das Luftkissenfahrzeug braucht dauernd Hubleistung für den Hubventilator, das Tragflügelboot nur Vortriebsleistung."
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Ladedeck mit Bug- und Heckrampe beim Luftkissenfahrzeug, Gangway zum Anleger beim Tragflügelboot."
+          }
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E3",
+        "bezeichnung": "Stabilisierung im getragenen Zustand",
+        "alternativen": [
+          "Selbststabilisierung durch Kissenunterteilung und Schürzengeometrie",
+          "Selbststabilisierung durch teileingetauchte Tragflügel",
+          "Erzwungene Stabilisierung durch Höhen- und Lageregelung voll getauchter Tragflügel",
+          "Kombination aus teileingetauchtem und geregeltem voll getauchtem Tragflügel"
+        ],
+        "auswahlkriterien": [
+          "Fahrzeugart: Luftkissenfahrzeug stets selbststabilisierend, Tragflügelboot je nach Tragflügelbauweise",
+          "Seegangsverhalten und Fahrgastkomfort gegenüber Aufwand für Sensorik, Rechner und Stellantriebe",
+          "Zulässiges Ausfallverhalten und Redundanzaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E8",
+            "beschreibung": "Erzwungene Stabilisierung verlangt redundante Strom- und Datenversorgung des Regelrechners mit Notstromquelle."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Bei hydraulischer Verstellung wird die Hydraulikversorgung flugkritisch und redundant."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Das Fahrzeugmanagement gibt Sollwerte an die Höhen- und Lageregelung und koordiniert Abheben und Aufsetzen."
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Mit geregelten Flügeln wird Steuern durch Rollen möglich; Lenksystem und Regelung werden gemeinsam ausgelegt."
+          }
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E4",
+        "bezeichnung": "Vortriebsmedium und Lenkprinzip",
+        "alternativen": [
+          "Luftvortrieb mit Luftpropeller, ummanteltem Propeller oder Impeller, gelenkt über Luftruder, Luftdüsen oder Gewichtsverlagerung",
+          "Wasservortrieb mit Wasserstrahlantrieb, Propeller oder Gondelantrieb, gelenkt über Ruder, schwenkbare Bugstrebe oder Lenkdüse",
+          "Wasservortrieb mit Steuern durch Rollen über die Höhen- und Lageregelung"
+        ],
+        "auswahlkriterien": [
+          "Wasserkontakt im getragenen Zustand: keiner beim Luftkissenfahrzeug, Streben und Flügel im Wasser beim Tragflügelboot",
+          "Zulässige Drift in Kurven und geforderte Manövrierfähigkeit bei langsamer Fahrt",
+          "Wirkungsgrad, Lärm und Gefährdung durch Fremdkörper und Treibgut"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E6",
+            "beschreibung": "Luftruder und Luftdüsen oder Ruder, Bugstrebe und Lenkdüse als Ruderorgane."
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Wärmesenke ist der Luftstrom von Propeller oder Ventilator oder Seewasser aus Einläufen an Streben oder Wasserstrahlantrieb."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Luftdüsen brauchen einen Abzweig aus der Luftverteilung; Propeller an der Strebe prägen die Tragflügelstreben."
+          }
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E5",
+        "bezeichnung": "Antriebsart",
+        "alternativen": [
+          "Verbrennungsmotor oder Gasturbine mit Kraftstofftank",
+          "Batterieelektrischer Antrieb mit Traktionsbatterie und Traktionsmaschine"
+        ],
+        "auswahlkriterien": [
+          "Abdeckung durch die Kindartikel: batterieelektrisch nur beim Tragflügelboot, beim Luftkissenfahrzeug ausgeschlossen",
+          "Reichweite und Nutzlast gegenüber der vom Tragsystem mitzutragenden Speichermasse",
+          "Lademöglichkeit am Anleger und Emissionsanforderungen des Fahrtgebiets"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E12",
+            "beschreibung": "Batterietemperierung kommt hinzu."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Flügelgröße und Batterie werden gemeinsam ausgelegt."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Traktionsmaschine statt Verbrennungsmotor oder Gasturbine, Abgasanlage entfällt."
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E7",
+        "bezeichnung": "Nutzungsausprägung",
+        "alternativen": [
+          "Fahrgastfähre mit Sitzplätzen und Gepäckraum",
+          "Fracht-, Fahrzeug- oder Landungsfahrzeug mit Ladedeck und Rampen"
+        ],
+        "auswahlkriterien": [
+          "Beförderungsaufgabe: Fahrgäste beim Tragflügelboot, Fahrgäste, Fracht, Fahrzeuge oder Landungsgut beim Luftkissenfahrzeug",
+          "Umschlag über Anleger oder über Strand und Rampe"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Tragfähiges Ladedeck und Rampenanschlüsse oder Fahrgastraum mit Sitzen."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Masse und Schwerpunktlage der Nutzlast bestimmen Hubleistung oder Flügelauftrieb und Trimmung."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Angetriebene Rampen brauchen eine Hydraulikversorgung."
+          }
+        ],
+        "absatz_ids": [
+          "P8",
+          "P11"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Muss das Fahrzeug auch über Land, Watt, Eis, Schlamm oder Strand fahren und dort absetzen können, oder verkehrt es ausschließlich auf Wasser ausreichender Tiefe zwischen festen Anlegern?",
+        "element_ids": [
+          "E1",
+          "E3",
+          "E2"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob das Luftkissenfahrzeug oder das Tragflügelboot das Grundmodell spezialisiert und welches Tragprinzip das Auftriebs- und Trimmsystem erhält.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Soll sich das Fahrzeug im getragenen Zustand allein durch seine Form stabilisieren, oder wird eine geregelte Stabilisierung mit Sensoren, Rechner und Stellantrieben zugunsten von Seegangsverhalten und Fahrkomfort vorgesehen?",
+        "element_ids": [
+          "E3",
+          "E8",
+          "E13"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet, ob Bordnetz, Hydraulikversorgung und Fahrzeugsteuerung flugkritisch und redundant ausgelegt werden müssen.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Sollen Vortrieb und Lenkkräfte in der Luft oder im Wasser erzeugt werden, und ist eine Drift in Kurven auf den vorgesehenen Fahrwegen annehmbar?",
+        "element_ids": [
+          "E4",
+          "E6"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Vortriebseinheit, Ruderorgane und die Wärmesenke des Thermomanagements ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Welche Antriebsart ist vorgesehen, und steht am Anleger eine Ladeeinrichtung oder Landstromversorgung zur Verfügung?",
+        "element_ids": [
+          "E5",
+          "E12"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Die Antwort legt Energiespeicher und Wandler, die Ladeschnittstelle und die Batterietemperierung fest.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Soll das Fahrzeug überwiegend Fahrgäste befördern oder auch Fracht und Fahrzeuge über Rampen aufnehmen, und soll es für die internationale Fahrt als Hochgeschwindigkeitsfahrzeug zertifiziert werden?",
+        "element_ids": [
+          "E7",
+          "E1"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Ladedeck, Rampen, Sitzplatzausstattung und die anzuwendenden Sicherheitsanforderungen ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E3",
+          "E2"
+        ],
+        "thema": "Stabilität in Verdrängerfahrt, Übergangszustand und Nichtverdrängerfahrt",
+        "kenngroessen": [
+          "Übergangszeit zwischen Verdränger- und Nichtverdrängerfahrt",
+          "Aufrichtendes Moment im getragenen Zustand",
+          "Roll- und Stampfstabilität",
+          "Leckstabilität in der Verdrängerfahrt"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "HSC-Code 2000 (IMO; verbindlich über SOLAS Kapitel X für Hochgeschwindigkeitsfahrzeuge in internationaler Fahrt mit Kiellegung ab 1. Juli 2002; Fahrgastfahrzeuge bis vier Stunden, Frachtfahrzeuge ab 500 BRZ bis acht Stunden vom Schutzort), Kapitel 2",
+            "quellen_id": "Q1",
+            "fundstelle": "Anlage, Abschnitte 2.3 bis 2.6, insbesondere 2.4.5 und 2.5.1"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E3",
+          "E8",
+          "E9",
+          "E13"
+        ],
+        "thema": "Ausfallverhalten der Stabilisierung",
+        "kenngroessen": [
+          "Bewegungsgrenzen nach Ausfall einer Stabilisierungseinrichtung",
+          "Auslöseschwellen der automatischen Sicherheitssteuerung",
+          "Redundanzgrad von Stellenergie- und Stromversorgung"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "HSC-Code 2000 (IMO; verbindlich über SOLAS Kapitel X für Hochgeschwindigkeitsfahrzeuge in internationaler Fahrt mit Kiellegung ab 1. Juli 2002; Fahrgastfahrzeuge bis vier Stunden, Frachtfahrzeuge ab 500 BRZ bis acht Stunden vom Schutzort), Kapitel 16",
+            "quellen_id": "Q1",
+            "fundstelle": "Anlage, Abschnitte 16.2 und 16.3"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E6"
+        ],
+        "thema": "Richtungssteuerung und ihre Redundanz",
+        "kenngroessen": [
+          "Wirksamkeit der Richtungssteuerung über den Geschwindigkeitsbereich",
+          "Umschaltzeit auf die Hilfsbetätigung",
+          "Wirkung eines Vollausschlags eines Steuerorgans"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "HSC-Code 2000 (IMO; verbindlich über SOLAS Kapitel X für Hochgeschwindigkeitsfahrzeuge in internationaler Fahrt mit Kiellegung ab 1. Juli 2002; Fahrgastfahrzeuge bis vier Stunden, Frachtfahrzeuge ab 500 BRZ bis acht Stunden vom Schutzort), Kapitel 5",
+            "quellen_id": "Q1",
+            "fundstelle": "Anlage, Abschnitte 5.1 bis 5.3"
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E4"
+        ],
+        "thema": "Festigkeit und Umweltbeständigkeit der Hub- und Vortriebseinrichtungen",
+        "kenngroessen": [
+          "Beständigkeit gegen Gischt, Salz, Sand, Treibgut und Vereisung",
+          "Schutz gegen Fremdkörperansaugung",
+          "Lasten aus Manövrieren und Umsteuern"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "HSC-Code 2000 (IMO; verbindlich über SOLAS Kapitel X für Hochgeschwindigkeitsfahrzeuge in internationaler Fahrt mit Kiellegung ab 1. Juli 2002; Fahrgastfahrzeuge bis vier Stunden, Frachtfahrzeuge ab 500 BRZ bis acht Stunden vom Schutzort), Abschnitt 9.6",
+            "quellen_id": "Q1",
+            "fundstelle": "Anlage, Abschnitte 9.6.1 bis 9.6.5"
+          }
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Taxonomie: Seitenwand-Luftkissenschiffe (Surface Effect Ships, nach Q1 Abschnitt 1.4.56 eine Bauart des Luftkissenfahrzeugs), elektrische und hybride Luftkissenfahrzeuge, Hoverplattformen und Hoverbarges ohne eigenen Vortrieb sowie Foilboards und eFoils deckt kein Kindartikel ab; im Inventar klären, ob Artikel unter Spezialplattformen vorgesehen sind. Bodeneffektfahrzeuge schließt Q1 aus den Hochgeschwindigkeitsfahrzeugen aus (Abschnitt 1.4.30); ihre Zuordnung im Inventar bestätigen.",
+    "Glossarklärung: Für Übersichten über Wasserfahrzeuge mit unterschiedlichem Bedienraum fehlt ein übergreifender Name der Kategorie bedienraum (Brücke beim Luftkissenfahrzeug, Fahrgastraum beim Tragflügelboot); diese Übersicht führt bedienraum als entfallene Kategorie mit abstraktem Teil.",
+    "Vereinheitlichung Kindartikel: Zuordnung der Fahrgastkabine (Aufbau und Ladung in A-0087, Fahrgastraum in A-0088) und der Feuerlöschanlage (Fahrerassistenz und Sicherheit in A-0087, Neben- und Versorgungssysteme in A-0088) angleichen, bevor das Grundmodell der Spezialplattformen zusammengeführt wird.",
+    "Recherche Norm: Volltext des DSC-Codes (IMO-Entschließung A.373(X)) lesen; die in diesem Lauf heruntergeladene Datei wurde nicht ausgewertet. Ziel: Begriff des dynamisch getragenen Fahrzeugs als Beleg für die Taxonabgrenzung in P3.",
+    "Recherche Fachliteratur: fahrzeugartübergreifender Vergleich von Luftkissenfahrzeug und Tragflügelboot (Suchbegriffe: dynamically supported craft comparison, high performance marine vessels air cushion hydrofoil, Yun Bliault High Performance Marine Vessels), um die aus den Kindartikeln hergeleiteten Absätze P6 bis P11 zu belegen."
+  ]
+}
