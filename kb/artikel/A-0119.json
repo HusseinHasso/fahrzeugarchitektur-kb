@@ -244,12 +244,12 @@
         },
         {
           "absatz_id": "P6",
-          "text": "Generisch umfasst das Antriebssystem Haupttriebwerke für Phasenflug, Bahnanhebung der Station und Bremszündung, Lageregelungstriebwerke für Lageregelung und Feinannäherung sowie Ventile und Leitungen zur Treibstoffversorgung. Das Fahrzeugmanagement öffnet über das Bussystem die Ventile; der Schub wirkt über die Servicemodulstruktur und angekoppelt über das Kopplungssystem auf die Station. Ein Lenksystem entfällt, weil die Lageregelungstriebwerke die Ausrichtung übernehmen. Strukturändernd ist die Reboost-Fähigkeit: eigener Antrieb, eigenständiges Boost-Modul im Außenfrachtraum oder keine.",
+          "text": "Bei verlorenen Frachtern umfasst das Antriebssystem Haupttriebwerke für Phasenflug, Bahnanhebung der Station und Bremszündung, Lageregelungstriebwerke für Lageregelung und Feinannäherung sowie Ventile und Leitungen zur Treibstoffversorgung. Das Fahrzeugmanagement öffnet über das Bussystem die Ventile; der Schub wirkt über die Servicemodulstruktur und angekoppelt über das Kopplungssystem auf die Station. Bei der wiederverwendbaren Kapsel kann eine einheitliche Triebwerksgruppe in der Kapsel beide Aufgaben übernehmen; der Schub wirkt dann über die Kapselstruktur, und der verlorene Trunk trägt keinen Primärantrieb. Ein eigenes Lenksystem entfällt, weil im Orbit die Lageregelungstriebwerke die Ausrichtung übernehmen. Strukturändernd ist die Reboost-Fähigkeit: eigener Antrieb, eigenständiges Boost-Modul im Außenfrachtraum oder keine.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P5", "P21", "Ein Triebwerk braucht Treibstoffzufuhr, Ventilansteuerung und eine Struktur, die den Schub aufnimmt."],
-            "schluss": "Das Antriebssystem besteht aus Haupttriebwerken, Lageregelungstriebwerken sowie Ventilen und Leitungen; die Reboost-Fähigkeit ist eine Variante."
+            "praemissen": ["P5", "P21", "P26 (Triebwerke und Treibstoffspeicher bei Dragon 2 in der wiederverwendbaren Kapsel)", "Ein Triebwerk braucht Treibstoffzufuhr, Ventilansteuerung und eine Struktur, die den Schub aufnimmt."],
+            "schluss": "Bei verlorenen Frachtern besteht das Antriebssystem aus Haupttriebwerken, Lageregelungstriebwerken sowie Ventilen und Leitungen; bei der Kapsel kann eine einheitliche Triebwerksgruppe in der Kapsel beide Aufgaben übernehmen; die Reboost-Fähigkeit ist eine Variante."
           },
           "sicherheit": "mittel",
           "aussagetyp": "variante",
@@ -278,12 +278,12 @@
         },
         {
           "absatz_id": "P8",
-          "text": "Das Energieversorgungssystem gliedert sich in die Stromversorgung mit Solargenerator, Bordnetzbatterie und Leistungsregler und die Treibstoffversorgung mit Treibstofftanks und Druckgastanks, deren Gas den Treibstoff zu den Triebwerken drückt. Die Bordnetzbatterie überbrückt Start und Erdschatten, der Leistungsregler speist die Stromverteiler. Angekoppelt ruht der Frachter weitgehend; eine rückkehrende Kapsel braucht nach der Trennung eigene Batterien. Getrennte oder gemeinsame Tanks bestimmen Tankanzahl, Umfüllleitungen und Ventillogik.",
+          "text": "Das Energieversorgungssystem gliedert sich in die Stromversorgung mit Solargenerator, Bordnetzbatterie und Leistungsregler und die Treibstoffversorgung mit Treibstofftanks und Druckgastanks, deren Gas den Treibstoff zu den Triebwerken drückt. Die Bordnetzbatterie überbrückt Start und Erdschatten, der Leistungsregler speist die Stromverteiler. Angekoppelt kann der Frachter weitgehend ruhen wie das ATV, oder er versorgt weiter Nutzlasten wie Cargo Dragon; Leistungsbedarf und Bezug von Stationsstrom im angekoppelten Zustand sind Auslegungsentscheidungen. Eine rückkehrende Kapsel braucht nach der Trennung eigene Batterien. Strukturändernd ist die Art der Stromerzeugung: entfaltbarer Solargenerator am Servicemodul, körperfeste Solarzellen am verlorenen Trunk oder Frachtmodul oder nur Batterien. Getrennte oder gemeinsame Tanks bestimmen Tankanzahl, Umfüllleitungen und Ventillogik.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P7", "P5 (Heliumtank im Boost-Kit)", "Q4 Abschnitt Use and operation: angekoppeltes ATV überwiegend im Ruhebetrieb", "Solarstrom fehlt im Erdschatten und vor dem Entfalten, daher ist ein Speicher nötig."],
-            "schluss": "Die Energieversorgung gliedert sich in Stromversorgung und druckgeförderte Treibstoffversorgung; das Tankkonzept ist eine Variante."
+            "praemissen": ["P7", "P5 (Heliumtank im Boost-Kit)", "Q4 Abschnitt Use and operation: angekoppeltes ATV überwiegend im Ruhebetrieb", "P11 (Cargo Dragon versorgt angedockt einige Nutzlasten mit Strom)", "Solarstrom fehlt im Erdschatten und vor dem Entfalten, daher ist ein Speicher nötig."],
+            "schluss": "Die Energieversorgung gliedert sich in Stromversorgung und druckgeförderte Treibstoffversorgung; Ruhebetrieb oder Nutzlastversorgung im angekoppelten Zustand sind Auslegungsentscheidungen, Art der Stromerzeugung und Tankkonzept sind Varianten."
           },
           "sicherheit": "mittel",
           "aussagetyp": "modellannahme",
@@ -372,12 +372,12 @@
         },
         {
           "absatz_id": "P14",
-          "text": "Angedockte Frachter brauchen ein aktives Andocksystem, eine Rendezvous-Sensorik bis zum Kontakt und eine eigene Abbruchlogik. Angelegte Frachter halten im Nahbereich, sperren ihre Triebwerke und tragen nur den passiven Anlegemechanismus und eine Greifvorrichtung; der Aufwand liegt bei Roboterarm und Besatzung der Station. Die Wahl hängt von Ausstattung der Zielstation, Größe der Frachtstücke und Bedarf an Flüssigfracht ab.",
+          "text": "Beide Kopplungsarten brauchen eine eigene Abbruchlogik und eine Rendezvous-Sensorik; beim Andocken müssen beide bis zum Kontakt wirken, beim Anlegen bis zum Haltepunkt, danach sperrt der Frachter seine Triebwerke. Angedockte Frachter tragen zusätzlich ein aktives Andocksystem, angelegte stattdessen den passiven Anlegemechanismus und eine Greifvorrichtung; das Einfangen übernehmen Roboterarm und Besatzung der Station. Die Wahl hängt von Ausstattung der Zielstation, Größe der Frachtstücke und Bedarf an Flüssigfracht ab.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P13", "P17", "P19", "Q7 Abschnitt Berthing with the ISS: Halten unterhalb der Station und Einfangen durch Canadarm2"],
-            "schluss": "Die Kopplungsart verändert Kopplungssystem, Rendezvous-Sensorik und Sicherheitsfunktionen und verschiebt Aufgaben auf die Zielstation."
+            "praemissen": ["P13", "P17", "P19", "P9 (Halte-, Rückzugs- und Abbruchbefehle in der Annäherung des angelegten HTV)", "Q7 Abschnitt Berthing with the ISS: Halten unterhalb der Station und Einfangen durch Canadarm2"],
+            "schluss": "Beide Kopplungsarten brauchen Abbruchlogik und Rendezvous-Sensorik; die Kopplungsart verschiebt deren Endpunkt, verändert das Kopplungssystem und verlagert das Einfangen auf die Zielstation."
           },
           "sicherheit": "mittel",
           "aussagetyp": "variante",
@@ -541,12 +541,12 @@
         },
         {
           "absatz_id": "P25",
-          "text": "Die Neben- und Versorgungssysteme bestehen aus Druckregelung und Kabinenlüfter. Die Druckregelung hält den Innendruck des Druckfrachtraums in Flug und Liegezeit, die Kabinenlüfter durchmischen die Luft, da in Schwerelosigkeit Konvektion fehlt, und führen bei offener Frachtluke Stationsluft durch den Frachtraum. Beide beziehen Strom aus den Stromverteilern; Gase für die Station befördert dagegen das Flüssigfrachtsystem.",
+          "text": "Die Neben- und Versorgungssysteme bestehen aus Druckregelung, Kabinenlüfter und der Frachtraumausstattung mit Innenbeleuchtung und Rauchmelder. Die Druckregelung hält den Innendruck des Druckfrachtraums in Flug und Liegezeit, die Kabinenlüfter durchmischen die Luft, da in Schwerelosigkeit Konvektion fehlt, und führen bei offener Frachtluke Stationsluft durch den Frachtraum. Weil die Besatzung im Druckfrachtraum arbeitet, beleuchtet die Innenbeleuchtung den Raum, und der Rauchmelder meldet einen Brand an das Fahrzeugmanagement. Alle beziehen Strom aus den Stromverteilern; Gase für die Station befördert dagegen das Flüssigfrachtsystem.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P24", "In Schwerelosigkeit fehlt Auftriebskonvektion, Luft muss mechanisch umgewälzt werden.", "Konkrete Bauweise der Druckregelung bei Frachtern ohne Quelle"],
-            "schluss": "Ein bedruckter Frachtraum braucht Druckregelung und Luftumwälzung."
+            "praemissen": ["P24 (Besatzung betritt den Druckfrachtraum, entlädt Fracht und lädt Abfall ein)", "In Schwerelosigkeit fehlt Auftriebskonvektion, Luft muss mechanisch umgewälzt werden.", "Ein begehbarer, von der Besatzung genutzter Raum braucht Beleuchtung und eine Branderkennung.", "Konkrete Bauweise von Druckregelung, Beleuchtung und Branderkennung bei Frachtern ohne Quelle"],
+            "schluss": "Ein bedruckter, begehbarer Frachtraum braucht Druckregelung, Luftumwälzung, Innenbeleuchtung und Branderkennung."
           },
           "sicherheit": "gering",
           "aussagetyp": "modellannahme",
@@ -561,11 +561,12 @@
       "absaetze": [
         {
           "absatz_id": "P26",
-          "text": "Cargo Dragon besteht aus einer wiederverwendbaren Kapsel und einem verlorenen Trunk; die Kapsel kehrt mit einem Hitzeschild aus PICA-3 an sechs Fallschirmen, zwei Bremsfallschirmen und vier Hauptfallschirmen, zur Wasserung zurück. Der Dream Chaser ist ein wiederverwendbarer Auftriebskörper, der auf Landebahnen landet und Thermalschutzkacheln sowie klappbare Flügel besitzt; sein Frachtmodul verglüht mit Abfall. Progress M konnte mit der Kapsel VBK-Raduga kleine Frachtmengen zur Erde zurückbringen.",
+          "text": "Cargo Dragon besteht aus einer wiederverwendbaren Kapsel und einem verlorenen Trunk; die Kapsel kehrt mit einem Hitzeschild aus PICA-3 an sechs Fallschirmen, zwei Bremsfallschirmen und vier Hauptfallschirmen, zur Wasserung zurück. Triebwerke und Treibstoffspeicher liegen bei Dragon 2 nicht in einem verlorenen Servicemodul, sondern zur Wiederverwendung in der Kapsel. Der Dream Chaser ist als wiederverwendbarer Auftriebskörper ausgelegt, der auf Landebahnen landen soll, mit Thermalschutzkacheln und klappbaren Flügeln; sein Frachtmodul soll mit Abfall verglühen. Er befindet sich in Entwicklung, ist noch nicht geflogen und nicht mehr für die Versorgung der ISS beauftragt. Progress M konnte mit der Kapsel VBK-Raduga kleine Frachtmengen zur Erde zurückbringen.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q9", "fundstelle": "Einleitung; Abschnitt Design, Absatz zu Hitzeschild und Fallschirmen"},
-            {"quellen_id": "Q10", "fundstelle": "Einleitung; Abschnitte Thermal protection system und Shooting Star module; Abschnitt zum Dream Chaser Cargo System"},
+            {"quellen_id": "Q9", "fundstelle": "Einleitung; Abschnitt Design, erster Absatz (Kapsel und Trunk), Absatz zu Triebwerken und Treibstoffspeicher in der Kapsel, Absatz zu Hitzeschild und Fallschirmen"},
+            {"quellen_id": "Q10", "fundstelle": "Einleitung (Entwicklungsstand, erste Mission SSC Demo-1, Landung auf Landebahnen); Abschnitt Thermal protection system; Abschnitt Shooting Star module; Abschnitt Variants, CRS-2 cargo version (klappbare Flügel, verlorenes Frachtmodul mit Abfall)"},
+            {"quellen_id": "Q2", "fundstelle": "Abschnitt Future cargo spacecraft, erster Absatz"},
             {"quellen_id": "Q3", "fundstelle": "Abschnitt Progress M (1989–2009)"}
           ],
           "aussagetyp": "variante",
@@ -573,12 +574,12 @@
         },
         {
           "absatz_id": "P27",
-          "text": "Das Bergungs- und Landesystem besteht nur bei rückkehrfähigen Bauweisen: bei der Kapsel aus dem Fallschirmsystem mit Bremsfallschirmen und Hauptfallschirmen, beim Auftriebskörper aus dem Landefahrwerk, bei sonst verlorenen Frachtern aus einer kleinen Rückführkapsel. Das Fahrzeugmanagement löst nach dem Wiedereintritt die Fallschirme aus, ihre Lasten gehen in den Druckkörper; Hitzeschild und Trennmechanismen gehören zur selben Kette. Die Wahl bestimmt Rückfracht, Bergungsbetrieb und den Anteil wiederverwendbarer Hardware.",
+          "text": "Das Bergungs- und Landesystem besteht nur bei rückkehrfähigen Bauweisen: bei der Kapsel aus dem Fallschirmsystem mit Bremsfallschirmen und Hauptfallschirmen, beim Auftriebskörper aus dem Landefahrwerk und Steuerflächen, bei sonst verlorenen Frachtern aus einer kleinen Rückführkapsel. Das Fahrzeugmanagement löst nach dem Wiedereintritt die Fallschirme aus, ihre Lasten gehen in den Druckkörper; Hitzeschild und Trennmechanismen gehören zur selben Kette. Aerodynamische Steuerflächen führen den Auftriebskörper im Gleitflug zur Landebahn, Radbremsen am Landefahrwerk verzögern ihn nach dem Aufsetzen. Die Wahl bestimmt Rückfracht, Bergungsbetrieb und den Anteil wiederverwendbarer Hardware.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P26", "P4", "Eine Landung auf einer Landebahn setzt ein Fahrwerk voraus, eine Wasserung eine Verzögerung durch Fallschirme."],
-            "schluss": "Das Bergungs- und Landesystem ist eine Variante mit Fallschirmsystem, Landefahrwerk oder Rückführkapsel."
+            "praemissen": ["P26", "P4", "Eine Landung auf einer Landebahn setzt ein Fahrwerk voraus, eine Wasserung eine Verzögerung durch Fallschirme.", "Ein Auftriebskörper, der auf einer Landebahn landet, muss im Gleitflug gesteuert und nach dem Aufsetzen am Boden verzögert werden."],
+            "schluss": "Das Bergungs- und Landesystem ist eine Variante mit Fallschirmsystem, mit Landefahrwerk, Radbremsen und aerodynamischen Steuerflächen oder mit Rückführkapsel."
           },
           "sicherheit": "mittel",
           "aussagetyp": "variante",
@@ -630,7 +631,7 @@
       "absaetze": [
         {
           "absatz_id": "P30",
-          "text": "Stoff: Treibstoff aus Treibstofftanks zu Haupttriebwerken und Lageregelungstriebwerken; Wasser, Gase und Umfülltreibstoff aus Frachttanks über Umfüllleitungen zum Andocksystem; Kabinenluft durch den Druckfrachtraum. Pneumatisch: Druckgas in die Treibstofftanks. Elektrisch: Solargenerator zum Leistungsregler, weiter über Stromverteiler zu Fahrzeugmanagement, Heizer, Kabinenlüfter, Trennmechanismen und Nutzlastanschlüssen. Information: Mess- und Relativdaten zum Fahrzeugmanagement, Ventilkommandos, Telemetrie zum Bodenstationsnetz, Kommandos von Boden und Stationsbedienpult, Abbruch- und Sperrsignale, Auslösekommando der Fallschirme. Thermisch: Abwärme über den Kühlkreislauf zu den Radiatoren. Mechanisch: Schub, Kopplungs- und Fallschirmlasten in die Tragstruktur.",
+          "text": "Stoff: Treibstoff aus Treibstofftanks zu Haupttriebwerken und Lageregelungstriebwerken; Wasser, Gase und Umfülltreibstoff aus Frachttanks über Umfüllleitungen zum Andocksystem; Kabinenluft durch den Druckfrachtraum. Pneumatisch: Druckgas in die Treibstofftanks. Elektrisch: Solargenerator zum Leistungsregler, weiter über Stromverteiler zu Fahrzeugmanagement, Heizer, Kabinenlüfter, Innenbeleuchtung, Rauchmelder, Trennmechanismen und Nutzlastanschlüssen. Information: Mess- und Relativdaten zum Fahrzeugmanagement, Ventilkommandos, Telemetrie zum Bodenstationsnetz, Kommandos von Boden und Stationsbedienpult, Abbruch- und Sperrsignale, Rauchalarm zum Fahrzeugmanagement, Auslösekommando der Fallschirme. Thermisch: Abwärme über den Kühlkreislauf zu den Radiatoren. Mechanisch: Schub, Kopplungs- und Fallschirmlasten in die Tragstruktur.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -649,7 +650,7 @@
       "absaetze": [
         {
           "absatz_id": "P31",
-          "text": "Druckkörper, Servicemodulstruktur, Startadapter und Landefahrwerk: Fahrzeuglasten tragen; Mikrometeoroidenschutz: Mikrometeoroiden abschirmen; Hitzeschild: Wiedereintrittswärme abschirmen; Trennmechanismen: Module trennen; Haupttriebwerke: Antriebsleistung erzeugen, mit Lageregelungstriebwerken Stationsbahn anheben, mit Fahrzeugmanagement Fahrzeug entsorgen; Lageregelungstriebwerke, Ventile und Leitungen: Fahrzeug manövrieren; Bordnetzbatterie und Treibstofftanks: Energie speichern; Solargenerator: Elektrische Energie erzeugen; Leistungsregler, Stromverteiler, Leitungssatz, Nutzlastanschlüsse: Elektrische Energie verteilen; Druckgastanks: Treibstoff fördern; Kontrollzentrum, Bodenrechner, Bodenstationsnetz: Flugbetrieb leiten; Bedienelemente und Stationsbedienpult: Fahrereingaben erfassen; Anzeigeelemente: Fahrerinformationen anzeigen; Frachtgestelle, Außenfrachtpalette, Frachttanks, Rückführkapsel: Ladung aufnehmen; Frachtgestelle: Ladung sichern; Frachtluke und Umfüllleitungen: Ladung entladen; Andocksystem, Anlegemechanismus, Greifvorrichtung: Fahrzeuge kuppeln; Bussystem, Transponder, Antennen, Nahbereichsfunkgerät: Daten übertragen; Fahrzeugmanagement, Datenspeicher, Fehlerüberwachung: Fahrzeugzustand überwachen; Inertialmesseinheit, Sternsensor, Satellitennavigationsempfänger, Funkrendezvoussystem, Nahbereichssensoren: Fahrzeugposition bestimmen; Fahrzeugmanagement: Flugbahn automatisch halten; Annäherungskamera: Fahrersicht sicherstellen; Abbruchrechner und Stationsbedienpult: Flug abbrechen; Triebwerkssperre: Antrieb notabschalten; Kühlkreislauf, Radiatoren, Mehrlagenisolation, Heizer: Betriebstemperatur regeln; Druckregelung und Kabinenlüfter: Innenraum klimatisieren; Bremsfallschirme und Hauptfallschirme: Fahrzeug verzögern.",
+          "text": "Druckkörper, Servicemodulstruktur, Startadapter und Landefahrwerk: Fahrzeuglasten tragen; Mikrometeoroidenschutz: Mikrometeoroiden abschirmen; Hitzeschild: Wiedereintrittswärme abschirmen; Trennmechanismen: Module trennen; Haupttriebwerke: Antriebsleistung erzeugen, mit Lageregelungstriebwerken Stationsbahn anheben, mit Fahrzeugmanagement Fahrzeug entsorgen; Lageregelungstriebwerke, Ventile und Leitungen: Fahrzeug manövrieren; Bordnetzbatterie und Treibstofftanks: Energie speichern; Solargenerator: Elektrische Energie erzeugen; Leistungsregler, Stromverteiler, Leitungssatz, Nutzlastanschlüsse: Elektrische Energie verteilen; Druckgastanks: Treibstoff fördern; Kontrollzentrum, Bodenrechner, Bodenstationsnetz: Flugbetrieb leiten; Bedienelemente und Stationsbedienpult: Fahrereingaben erfassen; Anzeigeelemente: Fahrerinformationen anzeigen; Frachtgestelle, Außenfrachtpalette, Frachttanks, Rückführkapsel: Ladung aufnehmen; Frachtgestelle: Ladung sichern; Frachtluke und Umfüllleitungen: Ladung entladen; Andocksystem, Anlegemechanismus, Greifvorrichtung: Fahrzeuge kuppeln; Bussystem, Transponder, Antennen, Nahbereichsfunkgerät: Daten übertragen; Fahrzeugmanagement, Datenspeicher, Fehlerüberwachung, Rauchmelder: Fahrzeugzustand überwachen; Inertialmesseinheit, Sternsensor, Satellitennavigationsempfänger, Funkrendezvoussystem, Nahbereichssensoren: Fahrzeugposition bestimmen; Fahrzeugmanagement: Flugbahn automatisch halten; Annäherungskamera: Fahrersicht sicherstellen; Abbruchrechner und Stationsbedienpult: Flug abbrechen; Triebwerkssperre: Antrieb notabschalten; Kühlkreislauf, Radiatoren, Mehrlagenisolation, Heizer: Betriebstemperatur regeln; Druckregelung und Kabinenlüfter: Innenraum klimatisieren; Innenbeleuchtung: Innenraum beleuchten; Bremsfallschirme, Hauptfallschirme und Radbremsen: Fahrzeug verzögern; aerodynamische Steuerflächen: Fahrzeug lenken.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -742,11 +743,16 @@
       {"id": "E75", "name": "Neben- und Versorgungssysteme", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P24", "P25"], "kategorie": "nebensysteme"},
       {"id": "E76", "name": "Druckregelung", "typ": "komponente", "eltern_id": "E75", "absatz_ids": ["P24", "P25"]},
       {"id": "E77", "name": "Kabinenlüfter", "typ": "komponente", "eltern_id": "E75", "absatz_ids": ["P25"]},
+      {"id": "E86", "name": "Frachtraumausstattung", "typ": "subsystem", "eltern_id": "E75", "absatz_ids": ["P25"]},
+      {"id": "E87", "name": "Innenbeleuchtung", "typ": "komponente", "eltern_id": "E86", "absatz_ids": ["P25", "P30", "P31"]},
+      {"id": "E88", "name": "Rauchmelder", "typ": "komponente", "eltern_id": "E86", "absatz_ids": ["P25", "P30", "P31"]},
       {"id": "E78", "name": "Bergungs- und Landesystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P26", "P27"], "kategorie": "sonstig"},
       {"id": "E79", "name": "Fallschirmsystem", "typ": "subsystem", "eltern_id": "E78", "absatz_ids": ["P26", "P27"]},
       {"id": "E80", "name": "Bremsfallschirme", "typ": "komponente", "eltern_id": "E79", "absatz_ids": ["P26", "P27"]},
       {"id": "E81", "name": "Hauptfallschirme", "typ": "komponente", "eltern_id": "E79", "absatz_ids": ["P26", "P27"]},
-      {"id": "E82", "name": "Landefahrwerk", "typ": "komponente", "eltern_id": "E78", "absatz_ids": ["P26", "P27"]},
+      {"id": "E82", "name": "Landefahrwerk", "typ": "subsystem", "eltern_id": "E78", "absatz_ids": ["P26", "P27"]},
+      {"id": "E84", "name": "Radbremsen", "typ": "komponente", "eltern_id": "E82", "absatz_ids": ["P27", "P31"]},
+      {"id": "E85", "name": "Aerodynamische Steuerflächen", "typ": "komponente", "eltern_id": "E78", "absatz_ids": ["P27", "P31"]},
       {"id": "E83", "name": "Rückführkapsel", "typ": "komponente", "eltern_id": "E78", "absatz_ids": ["P26", "P27"]}
     ],
     "funktionen": [
@@ -769,7 +775,7 @@
       {"id": "F17", "name": "Ladung entladen", "ausgefuehrt_von": ["E33", "E39"], "absatz_ids": ["P11", "P12", "P31"]},
       {"id": "F18", "name": "Fahrzeuge kuppeln", "ausgefuehrt_von": ["E41", "E42", "E43"], "absatz_ids": ["P13", "P14", "P31"]},
       {"id": "F19", "name": "Daten übertragen", "ausgefuehrt_von": ["E47", "E61", "E62", "E63"], "absatz_ids": ["P16", "P18", "P31"]},
-      {"id": "F20", "name": "Fahrzeugzustand überwachen", "ausgefuehrt_von": ["E50", "E51", "E66"], "absatz_ids": ["P18", "P20", "P31"]},
+      {"id": "F20", "name": "Fahrzeugzustand überwachen", "ausgefuehrt_von": ["E50", "E51", "E66", "E88"], "absatz_ids": ["P18", "P20", "P31", "P25"]},
       {"id": "F21", "name": "Fahrzeugposition bestimmen", "ausgefuehrt_von": ["E53", "E54", "E55", "E57", "E58"], "absatz_ids": ["P17", "P18", "P31"]},
       {"id": "F22", "name": "Flugbahn automatisch halten", "ausgefuehrt_von": ["E50"], "absatz_ids": ["P17", "P18", "P31"]},
       {"id": "F23", "name": "Fahrersicht sicherstellen", "ausgefuehrt_von": ["E59"], "absatz_ids": ["P17", "P18", "P31"]},
@@ -778,7 +784,9 @@
       {"id": "F26", "name": "Fahrzeug entsorgen", "ausgefuehrt_von": ["E12", "E50"], "absatz_ids": ["P6", "P21", "P31"]},
       {"id": "F27", "name": "Betriebstemperatur regeln", "ausgefuehrt_von": ["E70", "E71", "E73", "E74"], "absatz_ids": ["P23", "P31"]},
       {"id": "F28", "name": "Innenraum klimatisieren", "ausgefuehrt_von": ["E76", "E77"], "absatz_ids": ["P25", "P31"]},
-      {"id": "F29", "name": "Fahrzeug verzögern", "ausgefuehrt_von": ["E80", "E81"], "absatz_ids": ["P26", "P27", "P31"]}
+      {"id": "F29", "name": "Fahrzeug verzögern", "ausgefuehrt_von": ["E80", "E81", "E84"], "absatz_ids": ["P26", "P27", "P31"]},
+      {"id": "F30", "name": "Fahrzeug lenken", "ausgefuehrt_von": ["E85"], "absatz_ids": ["P27", "P31"]},
+      {"id": "F31", "name": "Innenraum beleuchten", "ausgefuehrt_von": ["E87"], "absatz_ids": ["P25", "P31"]}
     ],
     "fluesse": [
       {"id": "S1", "von": "E21", "nach": "E12", "art": "stoff", "medium": "Brennstoff und Oxidator", "absatz_ids": ["P6", "P8", "P30"], "schnittstelle": "Treibstoffanschluss Haupttriebwerke"},
@@ -812,29 +820,36 @@
       {"id": "S29", "von": "E70", "nach": "E71", "art": "thermisch", "medium": "Wärmeträger", "absatz_ids": ["P23", "P30"]},
       {"id": "S30", "von": "E77", "nach": "E31", "art": "stoff", "medium": "Kabinenluft", "absatz_ids": ["P25", "P30"], "schnittstelle": "Luftführung im Druckfrachtraum"},
       {"id": "S31", "von": "E50", "nach": "E79", "art": "information", "medium": "Auslösekommando", "absatz_ids": ["P27", "P30"], "schnittstelle": "Auslösekreis Fallschirme"},
-      {"id": "S32", "von": "E81", "nach": "E4", "art": "mechanisch", "medium": "Fallschirmlasten", "absatz_ids": ["P27", "P30"], "schnittstelle": "Fallschirmbefestigung"}
+      {"id": "S32", "von": "E81", "nach": "E4", "art": "mechanisch", "medium": "Fallschirmlasten", "absatz_ids": ["P27", "P30"], "schnittstelle": "Fallschirmbefestigung"},
+      {"id": "S33", "von": "E45", "nach": "E87", "art": "elektrisch", "medium": "Bordnetzspannung", "absatz_ids": ["P25", "P30"], "schnittstelle": "Beleuchtungsversorgung"},
+      {"id": "S34", "von": "E45", "nach": "E88", "art": "elektrisch", "medium": "Bordnetzspannung", "absatz_ids": ["P25", "P30"], "schnittstelle": "Rauchmelderversorgung"},
+      {"id": "S35", "von": "E88", "nach": "E50", "art": "information", "medium": "Rauchalarm", "absatz_ids": ["P25", "P30"], "schnittstelle": "Brandmeldung an das Fahrzeugmanagement"}
     ],
     "entfallene_kategorien": [
-      {"kategorie": "lenkung", "grund": "Kein eigenes Lenksystem: Lage und Bahn ändern die Lageregelungs- und Haupttriebwerke des Antriebssystems, geführt von der Lage- und Bahnregelung (P6)."},
-      {"kategorie": "bremse", "grund": "Kein Bremssystem: Verzögerung im Orbit durch Bremszündung der Haupttriebwerke, bei rückkehrfähigen Bauweisen durch Fallschirmsystem oder Landung im Bergungs- und Landesystem (P6, P27)."},
-      {"kategorie": "beleuchtung_sicht", "grund": "Keine führende Person an Bord; die Sicht des Bedieners auf die Annäherung liefert die Annäherungskamera der Rendezvous-Sensorik (P17, P18)."}
+      {"kategorie": "lenkung", "grund": "Kein eigenes Lenksystem: Lage und Bahn ändern die Lageregelungs- und Haupttriebwerke des Antriebssystems, geführt von der Lage- und Bahnregelung (P6). Bei der Variante Auftriebskörper sind die aerodynamischen Steuerflächen im Bergungs- und Landesystem modelliert (P27)."},
+      {"kategorie": "bremse", "grund": "Kein Bremssystem: Verzögerung im Orbit durch Bremszündung der Haupttriebwerke, bei rückkehrfähigen Bauweisen durch Fallschirmsystem oder Landung im Bergungs- und Landesystem (P6, P27). Die Radbremsen der Variante Auftriebskörper sind im Bergungs- und Landesystem modelliert (P27)."},
+      {"kategorie": "beleuchtung_sicht", "grund": "Keine führende Person an Bord; die Sicht des Bedieners auf die Annäherung liefert die Annäherungskamera der Rendezvous-Sensorik (P17, P18). Die Innenbeleuchtung des Druckfrachtraums ist unter Neben- und Versorgungssysteme modelliert (P25)."}
     ],
     "varianten": [
       {
         "id": "V1",
         "element_id": "E78",
         "bezeichnung": "Rückführfähigkeit",
-        "alternativen": ["Verlorener Frachter mit zerstörendem Wiedereintritt", "Wiederverwendbare Kapsel mit Fallschirmwasserung und verlorenem Trunk", "Wiederverwendbarer Auftriebskörper mit Landebahnlandung und verlorenem Frachtmodul", "Verlorener Frachter mit kleiner Rückführkapsel"],
+        "alternativen": ["Verlorener Frachter mit zerstörendem Wiedereintritt", "Wiederverwendbare Kapsel mit Fallschirmwasserung und verlorenem Trunk", "Wiederverwendbarer Auftriebskörper mit Landebahnlandung und verlorenem Frachtmodul (in Entwicklung)", "Verlorener Frachter mit kleiner Rückführkapsel"],
         "auswahlkriterien": ["Bedarf an Rückfracht", "Wiederverwendung der Hardware", "Belastung empfindlicher Rückfracht bei der Landung", "Verfügbare Bergungsinfrastruktur", "Menge des zu entsorgenden Abfalls"],
         "auswirkungen": [
           {"element_id": "E9", "beschreibung": "Ein Hitzeschild ist nur bei rückkehrenden Teilen nötig."},
           {"element_id": "E10", "beschreibung": "Trennmechanismen trennen Kapsel oder Auftriebskörper vom verlorenen Teil."},
           {"element_id": "E79", "beschreibung": "Das Fallschirmsystem tritt bei der Kapsel hinzu."},
-          {"element_id": "E82", "beschreibung": "Das Landefahrwerk tritt beim Auftriebskörper hinzu."},
+          {"element_id": "E82", "beschreibung": "Das Landefahrwerk mit Radbremsen und die aerodynamischen Steuerflächen treten beim Auftriebskörper hinzu."},
           {"element_id": "E71", "beschreibung": "Radiatoren und Solargenerator liegen im verlorenen Teil; die Kapsel braucht nach der Trennung eine andere Wärmesenke."},
-          {"element_id": "E18", "beschreibung": "Die rückkehrende Kapsel braucht eigenen Batterievorrat."}
+          {"element_id": "E18", "beschreibung": "Die rückkehrende Kapsel braucht eigenen Batterievorrat."},
+          {"element_id": "E12", "beschreibung": "Bei der wiederverwendbaren Kapsel liegen die Triebwerke für Bahnmanöver und Bremszündung in der Kapsel; der verlorene Trunk trägt keinen Primärantrieb."},
+          {"element_id": "E13", "beschreibung": "Bei der wiederverwendbaren Kapsel liegen die Triebwerke für die Lageregelung, auch beim Wiedereintritt, in der Kapsel."},
+          {"element_id": "E21", "beschreibung": "Treibstoff- und Druckgastanks liegen bei der Kapsel im rückkehrenden Teil und müssen Wiedereintritt und Wasserung überstehen."},
+          {"element_id": "E5", "beschreibung": "Bei der Kapsel entfällt eine angetriebene Servicemodulstruktur; der Trunk dient als Startadapter und Träger von Solargenerator und Radiator."}
         ],
-        "absatz_ids": ["P26", "P27", "P4", "P8", "P23"]
+        "absatz_ids": ["P26", "P27", "P4", "P6", "P8", "P23"]
       },
       {
         "id": "V2",
@@ -847,7 +862,7 @@
           {"element_id": "E43", "beschreibung": "Die Greifvorrichtung ist nur beim Anlegen nötig."},
           {"element_id": "E58", "beschreibung": "Beim Andocken müssen die Nahbereichssensoren bis zum Kontakt führen, beim Anlegen nur bis zum Haltepunkt."},
           {"element_id": "E67", "beschreibung": "Die Triebwerkssperre vor dem Einfangen ist beim Anlegen zwingend."},
-          {"element_id": "E65", "beschreibung": "Die Abbruchlogik muss beim Andocken bis zum Kontakt wirksam sein."},
+          {"element_id": "E65", "beschreibung": "Die Abbruchlogik ist bei beiden Kopplungsarten nötig; beim Andocken muss sie bis zum Kontakt wirksam sein, beim Anlegen bis zum Haltepunkt."},
           {"element_id": "E29", "beschreibung": "Beim Anlegen übernimmt die Stationsbesatzung über das Stationsbedienpult und den Roboterarm mehr Aufgaben."}
         ],
         "absatz_ids": ["P13", "P14", "P19", "P20"]
@@ -894,6 +909,20 @@
           {"element_id": "E66", "beschreibung": "Die Fehlerüberwachung muss die verbleibende Eigenreserve überwachen."}
         ],
         "absatz_ids": ["P7", "P8"]
+      },
+      {
+        "id": "V6",
+        "element_id": "E16",
+        "bezeichnung": "Art und Lage der Stromerzeugung",
+        "alternativen": ["Entfaltbarer Solargenerator am Servicemodul", "Körperfeste Solarzellen am verlorenen Trunk oder Frachtmodul", "Nur Batterien ohne Solargenerator"],
+        "auswahlkriterien": ["Missionsdauer bis zum Ankoppeln", "Leistungsbedarf versorgter Nutzlasten", "Stromversorgung durch die Station im angekoppelten Zustand", "Hüllgeometrie unter der Nutzlastverkleidung"],
+        "auswirkungen": [
+          {"element_id": "E18", "beschreibung": "Ohne Solargenerator muss die Bordnetzbatterie den gesamten Energiebedarf bis zum Ankoppeln decken."},
+          {"element_id": "E71", "beschreibung": "Die Radiatorfläche muss neben dem Solargenerator oder den körperfesten Solarzellen Platz finden."},
+          {"element_id": "E10", "beschreibung": "Liegt die Stromerzeugung im verlorenen Teil, trennen die Trennmechanismen auch die Stromversorgung der Kapsel."},
+          {"element_id": "E5", "beschreibung": "Ein entfaltbarer Solargenerator braucht Entfaltmechanismus und Befestigung an der Servicemodulstruktur."}
+        ],
+        "absatz_ids": ["P7", "P8"]
       }
     ],
     "klaerungsfragen": [
@@ -912,7 +941,9 @@
       {"id": "K13", "frage": "Wie lange bleibt der Frachter angekoppelt im Ruhebetrieb, und welche Verbraucher müssen dabei versorgt bleiben?", "element_ids": ["E15", "E16"], "anlass": "betrieb", "relevanz": "Davon hängen Auslegung von Solargenerator, Bordnetzbatterie und Heizerleistung ab."},
       {"id": "K14", "frage": "Welche Nutzlasten im Druckfrachtraum müssen während Flug und Liegezeit gekühlt oder beheizt werden?", "element_ids": ["E68", "E31"], "anlass": "anforderung", "relevanz": "Davon hängen Kühlkreislauf, Radiatoren und Nutzlastanschlüsse ab."},
       {"id": "K15", "frage": "Muss der Druckfrachtraum während des gesamten Fluges unter Druck stehen, oder genügt es, ihn erst nach dem Ankoppeln zu befüllen?", "element_ids": ["E75", "E76"], "anlass": "architekturentscheidung", "relevanz": "Davon hängen Druckregelung, Kabinenlüfter und Dichtheitsanforderungen an den Druckkörper ab."},
-      {"id": "K16", "frage": "Welche Rendezvous-Verfahren und Navigationsquellen soll das Fahrzeugmanagement im Phasenflug nutzen?", "element_ids": ["E48", "E52"], "anlass": "architekturentscheidung", "relevanz": "Davon hängen Sensorausstattung der Lage- und Bahnregelung und Abhängigkeit von Satellitennavigation ab."}
+      {"id": "K16", "frage": "Welche Rendezvous-Verfahren und Navigationsquellen soll das Fahrzeugmanagement im Phasenflug nutzen?", "element_ids": ["E48", "E52"], "anlass": "architekturentscheidung", "relevanz": "Davon hängen Sensorausstattung der Lage- und Bahnregelung und Abhängigkeit von Satellitennavigation ab."},
+      {"id": "K17", "frage": "Wie lange muss der Frachter vor dem Ankoppeln und nach dem Ablegen ohne Strom der Station auskommen, und welche Nutzlasten muss er dabei versorgen?", "element_ids": ["E15", "E16", "E17", "E18"], "anlass": "architekturentscheidung", "relevanz": "Davon hängt ab, ob ein entfaltbarer Solargenerator, körperfeste Solarzellen oder Batterien allein genügen.", "variante_ids": ["V6"]},
+      {"id": "K18", "frage": "Welche Trägerrakete und welche Nutzlastverkleidung sind vorgegeben, oder soll der Frachter für mehrere Trägerraketen ausgelegt werden?", "element_ids": ["E2", "E6"], "anlass": "schnittstelle", "relevanz": "Davon hängen Hüllgeometrie, Startadapter, Startlastpfad und Frachtkapazität ab."}
     ],
     "anforderungsthemen": [
       {"id": "R1", "element_ids": ["E2", "E8"], "thema": "Mikrometeoroiden- und Trümmerschutz", "kenngroessen": ["Durchschlagswahrscheinlichkeit", "Liegedauer an der Station", "Flächenmasse der Schutzstruktur"]},
@@ -921,13 +952,14 @@
       {"id": "R4", "element_ids": ["E15"], "thema": "Energiebilanz", "kenngroessen": ["Elektrische Leistung", "Batteriekapazität", "Dauer des Ruhebetriebs", "Treibstoffmasse"]},
       {"id": "R5", "element_ids": ["E23"], "thema": "Bodenführung und Eingriffsmöglichkeit", "kenngroessen": ["Kontaktabdeckung", "Kommandolaufzeit", "Befehlssatz des Stationsbedienpults"]},
       {"id": "R6", "element_ids": ["E30"], "thema": "Frachtkapazität", "kenngroessen": ["Druckfrachtmasse", "Druckfrachtvolumen", "Außenfrachtmasse", "Flüssigfrachtmasse", "Abfallmasse", "Rückfrachtmasse"]},
-      {"id": "R7", "element_ids": ["E40", "E41", "E42"], "thema": "Kopplungsschnittstelle zur Station", "kenngroessen": ["Anfangskontaktbedingungen", "Fangbereich", "Übertragbare Strukturlasten", "Leckrate der Dichtungen", "Versorgungsanschlüsse"], "regelwerke": [{"bezeichnung": "International Docking System Standard (IDSS) IDD, Revision E: Schnittstellenstandard der ISS-Partner für bemannte und autonome Fahrzeuge vom niedrigen Erdorbit bis zu Explorationsmissionen", "quellen_id": "Q12", "fundstelle": "Abschnitt 1.1 Purpose and Scope; Abschnitte 3.1.1.1 bis 3.1.1.3"}]},
+      {"id": "R7", "element_ids": ["E40", "E41"], "thema": "Kopplungsschnittstelle zur Station", "kenngroessen": ["Anfangskontaktbedingungen", "Fangbereich", "Übertragbare Strukturlasten", "Leckrate der Dichtungen", "Versorgungsanschlüsse"], "regelwerke": [{"bezeichnung": "International Docking System Standard (IDSS) IDD, Revision E: Schnittstellenstandard der ISS-Partner für bemannte und autonome Fahrzeuge vom niedrigen Erdorbit bis zu Explorationsmissionen; gilt für Andocksysteme und mit Anhang F (IDSS-B) für kombinierte Andock- und Anlegesysteme, nicht für reine Anlegeschnittstellen wie den Common Berthing Mechanism", "quellen_id": "Q12", "fundstelle": "Abschnitt 1.1 Purpose and Scope; Abschnitt 3.1.1.1 Docking; Abschnitt 3.1.1.2 Berthing (IDSS-B nach Anhang F, reine Anlegeschnittstellen wie der CBM nicht erfasst); Abschnitt 3.1.1.3 Notes to IDSS Requirements"}]},
       {"id": "R8", "element_ids": ["E44"], "thema": "Bordnetz und Datenbus", "kenngroessen": ["Bordnetzspannung", "Datenrate", "Redundanzgrad"]},
       {"id": "R9", "element_ids": ["E48", "E56"], "thema": "Navigationsgenauigkeit im Rendezvous", "kenngroessen": ["Relativpositionsgenauigkeit", "Relativgeschwindigkeit", "Annäherungsgeschwindigkeit", "Genauigkeit am Haltepunkt"]},
       {"id": "R10", "element_ids": ["E64"], "thema": "Kollisionsschutz der Station und Entsorgung", "kenngroessen": ["Reaktionszeit des Abbruchs", "Fehlertoleranz", "Bodenrisiko durch überlebende Trümmer"], "regelwerke": [{"bezeichnung": "Space Debris Mitigation Guidelines des UN-Weltraumausschusses, Leitlinie 6: freiwillig für Mitgliedstaaten und internationale Organisationen, für neu entworfene Raumfahrzeuge, völkerrechtlich nicht bindend", "quellen_id": "Q13", "fundstelle": "Abschnitt 3 Application; Abschnitt 4, Guideline 6"}]},
       {"id": "R11", "element_ids": ["E68"], "thema": "Temperaturbereiche", "kenngroessen": ["Temperaturbereich des Druckfrachtraums", "Treibstofftemperatur", "Abzuführende Wärmeleistung"]},
       {"id": "R12", "element_ids": ["E75", "E31"], "thema": "Atmosphäre des Druckfrachtraums", "kenngroessen": ["Innendruck", "Leckrate", "Luftzusammensetzung", "Luftumwälzung"]},
-      {"id": "R13", "element_ids": ["E78"], "thema": "Rückfracht und Landung", "kenngroessen": ["Verzögerung beim Wiedereintritt", "Landegenauigkeit", "Zeit bis zur Bergung", "Rückfrachtmasse"]}
+      {"id": "R13", "element_ids": ["E78"], "thema": "Rückfracht und Landung", "kenngroessen": ["Verzögerung beim Wiedereintritt", "Landegenauigkeit", "Zeit bis zur Bergung", "Rückfrachtmasse"]},
+      {"id": "R14", "element_ids": ["E2", "E6"], "thema": "Startlasten und Trägerraketenschnittstelle", "kenngroessen": ["Quasistatische Lastfaktoren", "Niedrigste Eigenfrequenz", "Hüllgeometrie unter der Nutzlastverkleidung", "Startmasse"]}
     ]
   },
   "offene_punkte": [
@@ -942,6 +974,8 @@
     "Recherche Bauweise von Druckregelung und Luftumwälzung im Druckfrachtraum unbemannter Frachter (Suchbegriffe: Cygnus pressurized cargo module ECLS, HTV PLC cabin fan, ATV ICC air revitalization), um P25 abzusichern.",
     "Recherche Thermalkontrolle verlorener Frachter (Suchbegriffe: ATV thermal control system radiator, Cygnus service module thermal control), um P23 abzusichern.",
     "Recherche Anforderungen an Besuchsfahrzeuge der ISS (Suchbegriff: SSP 50808 ISS to Commercial Orbital Transportation Services Interface Requirements Document), um Annäherungszonen, Abbruchfähigkeit und Triebwerkssperre mit Regelwerk zu belegen (P14, P20, R9, R10).",
-    "Recherche Lageregelung und Navigationssensorik von Cygnus und Tianzhou (Suchbegriffe: Cygnus GNC star tracker LIDAR, Tianzhou rendezvous sensors), um P18 abzusichern."
+    "Recherche Lageregelung und Navigationssensorik von Cygnus und Tianzhou (Suchbegriffe: Cygnus GNC star tracker LIDAR, Tianzhou rendezvous sensors), um P18 abzusichern.",
+    "Recherche Innenbeleuchtung und Branderkennung im Druckfrachtraum unbemannter Frachter (Suchbegriffe: Cygnus PCM smoke detector lighting, HTV PLC fire detection), um P25 abzusichern.",
+    "Recherche Schnittstellenstandard für reine Anlegeschnittstellen, die IDSS nicht erfasst (Suchbegriffe: Common Berthing Mechanism interface control document, CBM ICD ISS), um für den Anlegemechanismus (E42) ein Regelwerk unter R7 oder einem eigenen Anforderungsthema zu belegen."
   ]
 }
