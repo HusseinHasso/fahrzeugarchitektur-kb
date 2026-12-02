@@ -4,7 +4,7 @@
   "artikeltyp": "blatt",
   "titel": "Raumgleiter",
   "betrachtungsumfang": "Generische Referenzarchitektur des orbitalen Raumgleiters: wiederverwendbares, geflügeltes oder als Auftriebskörper ausgeführtes Raumfahrzeug, das senkrecht mit einem Trägersystem startet, in der Erdumlaufbahn Besatzung oder Nutzlast befördert, antriebslos gleitend in die Atmosphäre zurückkehrt und horizontal auf einer Landebahn landet, bemannt oder unbemannt. Betrachtete Startkonfigurationen: parallel am abwerfbaren Außentank mit eigenen Haupttriebwerken, auf der Zentralstufe einer Trägerrakete ohne eigene Haupttriebwerke und an der Spitze einer Trägerrakete. Betrachtete Antriebsarten: chemische Flüssigkeitsraketentriebwerke, und zwar Haupttriebwerke mit kryogenem Treibstoff (Energiewandler Haupttriebwerke; der Energiespeicher Außentank gehört zum Trägersystem und erscheint nur über die Treibstoffzuleitung als Schnittstelle) sowie Bahnmanöver- und Lageregelungstriebwerke mit lagerfähigem Treibstoff (Energiespeicher Treibstofftanks). Bordstrom aus Brennstoffzellen mit Reaktantentanks oder aus Solargenerator mit Batterie. Ausgeschlossen sind Hybrid- und luftatmende Triebwerke, suborbitale Raumflugzeuge, einstufige und luftgestartete Konzepte, Raumgleiter mit Gleitschirm- oder Senkrechtlandung, Raumkapseln sowie Trägerrakete, Außentank, Booster, Start- und Landeanlagen und Flugleitung, die nur als Schnittstellen erscheinen.",
-  "status": "in_arbeit",
+  "status": "zu_pruefen",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -70,7 +70,7 @@
     },
     {
       "quellen_id": "Q7",
-      "titel": "Code of Federal Regulations, Title 14, Chapter III (Commercial Space Transportation, Federal Aviation Administration): § 401.7 Definitions, § 450.1 Applicability, §§ 460.1, 460.11, 460.13, 460.15",
+      "titel": "Code of Federal Regulations, Title 14, Chapter III (Commercial Space Transportation, Federal Aviation Administration): § 401.7 Definitions, § 450.1 Applicability, § 450.101 Safety criteria, §§ 460.1, 460.11, 460.13, 460.15",
       "urheber": "Electronic Code of Federal Regulations (eCFR), Office of the Federal Register, USA",
       "stand": "Fassung zum 2026-11-01, abgerufen über die eCFR-Versioner-API",
       "url": "https://www.ecfr.gov/current/title-14/chapter-III",
@@ -201,8 +201,20 @@
           "herangezogene_artikel_ids": []
         },
         {
+          "absatz_id": "P40",
+          "text": "Für Frachtflüge erhält der Dream Chaser klappbare Flügel und passt in eine Nutzlastverkleidung, sodass er auf jeder hinreichend starken Trägerrakete starten kann.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt Variants, CRS-2 cargo version, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
           "absatz_id": "P5",
-          "text": "Fahrzeugstruktur und Fahrwerk gliedern sich in die Rumpfstruktur mit Vorderrumpf, Mittelrumpf, Hinterrumpf und Nutzlastraumtüren, Tragflügel, Seitenleitwerk, Fahrwerk mit Bugfahrwerk, Hauptfahrwerk sowie Räder und Reifen und Trägeranbindung. Luftkräfte fließen vom Tragflügel oder, beim Auftriebskörper, von der Rumpfschale in den Mittelrumpf, Startlasten über Hinterrumpf und Trägeranbindung, je nach Startkonfiguration an Rumpfunterseite oder Heck. Entlüftungsklappen und Abschlussklappen der Tankanschlüsse sperren beim Wiedereintritt heißes Gas aus.",
+          "text": "Fahrzeugstruktur und Fahrwerk gliedern sich in Rumpfstruktur (Vorderrumpf, Mittelrumpf, Hinterrumpf, Nutzlastraumtüren), Tragflügel, Seitenleitwerk, Fahrwerk (Bugfahrwerk, Hauptfahrwerk, Räder und Reifen) und Trägeranbindung. Luftkräfte fließen vom Tragflügel oder, beim Auftriebskörper, von der Rumpfschale in den Mittelrumpf, Startlasten über Hinterrumpf und Trägeranbindung an Rumpfunterseite oder Heck. Klappbare Flügel erlauben den Start unter einer Nutzlastverkleidung. Entlüftungsklappen und Abschlussklappen der Tankanschlüsse sperren beim Wiedereintritt heißes Gas aus.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -210,10 +222,12 @@
               "P4",
               "P39",
               "P1",
+              "P40",
               "Q4 Abschnitt Processing: Start in der Nutzlastverkleidung zusammen mit dem Stufenadapter",
-              "Lastpfad einer Schalenstruktur ohne ausgeprägte Flügel beim Auftriebskörper (Funktionsprinzip)"
+              "Lastpfad einer Schalenstruktur ohne ausgeprägte Flügel beim Auftriebskörper (Funktionsprinzip)",
+              "P37"
             ],
-            "schluss": "Gliederung und Lastpfade folgen aus den belegten Strukturbauteilen; die Lage der Trägeranbindung hängt von der Startkonfiguration ab; die verschließbaren Öffnungen folgen aus den belegten Klappen des Shuttle-Orbiters."
+            "schluss": "Gliederung und Lastpfade folgen aus den belegten Strukturbauteilen; die Lage der Trägeranbindung hängt von der Startkonfiguration ab; die verschließbaren Öffnungen folgen aus den belegten Klappen des Shuttle-Orbiters. Die Folgen der aerodynamischen Grundform folgen aus der belegten Frachtversion mit klappbaren Flügeln und den unterschiedlichen Steuerflächen der Einzelbauweisen."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -309,7 +323,7 @@
         },
         {
           "absatz_id": "P9",
-          "text": "Das Energieversorgungssystem gliedert sich in die Treibstoffversorgung mit Treibstofftanks und Treibstoffzuleitung und die Bordstromerzeugung mit Reaktantentanks, Brennstoffzellen, Solargenerator und Batterie. Brennstoffzellen begrenzen die Missionsdauer, liefern aber Wasser und Abwärme; ein Solargenerator erlaubt lange Missionen, braucht aber eine Batterie für Schattenphasen, Wiedereintritt und Landung.",
+          "text": "Das Energieversorgungssystem gliedert sich in Treibstoffversorgung (Treibstofftanks, Treibstoffzuleitung) und Bordstromerzeugung (Reaktantentanks, Brennstoffzellen, Solargenerator, Batterie). Brennstoffzellen begrenzen die Missionsdauer, liefern aber Wasser und Abwärme; ein Solargenerator erlaubt lange Missionen, braucht aber eine Batterie für Schattenphasen und Landung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -350,7 +364,7 @@
         },
         {
           "absatz_id": "P11",
-          "text": "Das Lenksystem besteht aus den Steuerflächen Elevons, Seitenruder mit Luftbremse und Körperklappe, den Stellantrieben und der Bugradlenkung. Hydraulisch versorgte, vom Bordrechner kommandierte Stellantriebe erzeugen Momente um alle Achsen; in dünner Luft übernehmen die Lageregelungstriebwerke.",
+          "text": "Das Lenksystem besteht aus Steuerflächen (Elevons, Seitenruder mit Luftbremse, Körperklappe), Stellantrieben und Bugradlenkung. Hydraulisch versorgte, vom Bordrechner kommandierte Stellantriebe erzeugen Momente um alle Achsen; in dünner Luft übernehmen die Lageregelungstriebwerke.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -406,16 +420,17 @@
         },
         {
           "absatz_id": "P13",
-          "text": "Das Bremssystem besteht aus Radbremsen am Hauptfahrwerk, Antiblockiersystem und Bremsschirm am Seitenleitwerk; im Flug verzögert die Luftbremse. Weil ein antriebsloser Raumgleiter nicht durchstarten kann, muss das Bremssystem die ganze Landeenergie auf der Landebahn aufnehmen.",
+          "text": "Das Bremssystem besteht aus Radbremsen am Hauptfahrwerk, Antiblockiersystem und Bremsschirm am Seitenleitwerk; im Flug verzögert die Luftbremse. Ein antriebsloser Raumgleiter kann nicht durchstarten; die Verzögerung wird deshalb auf hohe Aufsetzgeschwindigkeit und kurze Bahnen, auch an Ausweichlandeplätzen, ausgelegt.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P12",
               "P10",
-              "Q1 Abschnitt Landing gear, Absatz 2: der Orbiter konnte einen Landeversuch nicht abbrechen"
+              "Q1 Abschnitt Landing gear, Absatz 2: der Orbiter landete mit hoher Geschwindigkeit und konnte einen Landeversuch nicht abbrechen",
+              "Q2 Abschnitt II.O, Absatz 2: Abbruchlandeplätze mit kürzeren Landebahnen als die Hauptlandebahnen, dort zeitweise Überrollbarrieren"
             ],
-            "schluss": "Bestandteile, Kraftfluss und Auslegungsfall folgen aus dem belegten Verzögerungssystem und dem antriebslosen Anflug."
+            "schluss": "Bestandteile und Kraftfluss folgen aus dem belegten Verzögerungssystem; weil kein zweiter Anflug möglich ist, bestimmen hohe Aufsetzgeschwindigkeit und die kürzeste vorgesehene Bahn einschließlich der Abbruchlandeplätze den Auslegungsfall."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -450,7 +465,7 @@
         },
         {
           "absatz_id": "P15",
-          "text": "Das Cockpit gliedert sich in die Druckkabine mit Flugdeck, Mitteldeck und Luftschleuse, die Sitze sowie Bedienelemente und Anzeigeelemente am Bordrechner. Die Druckkabine erhält Atemluft vom Lebenserhaltungssystem und gibt Wärme an die Kühlkreisläufe ab. Unbemannt entfällt das Cockpit; ein Leitstand am Boden führt den Flug.",
+          "text": "Das Cockpit gliedert sich in Druckkabine (Flugdeck, Mitteldeck, Luftschleuse), Sitze, Bedienelemente und Anzeigeelemente am Bordrechner. Die Druckkabine erhält Atemluft vom Lebenserhaltungssystem und gibt Wärme an die Kühlkreisläufe ab. Unbemannt entfällt das Cockpit; ein Leitstand am Boden führt den Flug.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -593,7 +608,7 @@
         },
         {
           "absatz_id": "P21",
-          "text": "Die Fahrzeugsteuerung und Information besteht aus Bordrechner, Navigationssensorik mit Trägheitsmesseinheiten, Sternsensoren, Luftdatensonden, Satellitennavigationsempfänger, Radarhöhenmesser und Rendezvoussensorik sowie der Kommunikationsanlage. Luftdaten lassen sich auch aus Satellitennavigations- und Trägheitsdaten berechnen. Der Bordrechner bildet die Navigationslösung, kommandiert Triebwerke und Stellantriebe, überwacht den Zustand und hält unbemannt die Flugbahn; die Kommunikationsanlage verbindet ihn mit der Flugleitung.",
+          "text": "Die Fahrzeugsteuerung und Information besteht aus Bordrechner, Navigationssensorik mit Trägheitsmesseinheiten, Sternsensoren, Luftdatensonden, Satellitennavigationsempfänger, Radarhöhenmesser und Rendezvoussensorik sowie der Kommunikationsanlage. Luftdaten lassen sich auch aus Satellitennavigations- und Trägheitsdaten berechnen. Der Bordrechner bildet die Navigationslösung, kommandiert Triebwerke und Stellantriebe, überwacht den Zustand und hält unbemannt die Flugbahn; die Kommunikationsanlage verbindet ihn mit der Flugleitung. Über Trennstecker der Trägeranbindung tauscht er Führungs- und Abbruchsignale aus.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -604,9 +619,10 @@
               "Q9 Abschnitt Overview: Radarhöhenmesser und Mikrowellenlande-Empfänger für Wiedereintritt und Landung, Ku-Band-Rendezvousradar und Lasersensor für Rendezvous und Andocken mit Abstand, Abstandsänderung und Winkeln",
               "Q10: Calculated Air Data System, das Luftgeschwindigkeit, Lage und Höhe aus GPS- und Trägheitsnavigationsdaten bestimmt",
               "Q4 Abschnitt Design: automatische Landung",
-              "Q10: elektronisch schwenkbare X-Band-Antenne und Flugleitzentrale am Boden"
+              "Q10: elektronisch schwenkbare X-Band-Antenne und Flugleitzentrale am Boden",
+              "P4"
             ],
-            "schluss": "Bestandteile und Informationsfluss folgen aus den belegten Rechnern, Sensoren und Stellgliedern; die berechneten Luftdaten sind die beim X-37 vorgesehene Alternative zu Luftdatensonden."
+            "schluss": "Bestandteile und Informationsfluss folgen aus den belegten Rechnern, Sensoren und Stellgliedern; die berechneten Luftdaten sind die beim X-37 vorgesehene Alternative zu Luftdatensonden. Der Signalaustausch über die Trägeranbindung folgt daraus, dass Aufstieg, Abbruch und Trennung zwischen Raumgleiter und Trägersystem abgestimmt werden müssen."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -637,21 +653,37 @@
         },
         {
           "absatz_id": "P23",
-          "text": "Fahrerassistenz und Sicherheit umfasst Notausstiegssystem, Brandmeldeanlage und Feuerlöschanlage; Abbruchmodi beim Aufstieg sind Software im Bordrechner. Rettungskonzepte sind Notausstieg im Gleitflug, Schleudersitze oder ein Startrettungssystem mit Abbruchtriebwerken; sie verändern Sitze, Luken, Rumpfstruktur und Treibstoffvorrat. Ohne Besatzung entfallen Notausstieg und Kabinenbrandschutz; das Hauptsystem heißt dann Assistenz und Sicherheit.",
+          "text": "Fahrerassistenz und Sicherheit umfasst Notausstiegssystem, Brandmeldeanlage und Feuerlöschanlage; Abbruchmodi beim Aufstieg sind Software im Bordrechner. Ohne Besatzung entfallen Notausstieg und Kabinenbrandschutz; das Hauptsystem heißt dann Assistenz und Sicherheit.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P22",
               "P20",
-              "Q1 Abschnitt Propulsion, Absatz 2: Bahnmanövertriebwerke für Abbruch in den Orbit und nach einer Erdumrundung",
-              "P35",
-              "Jede Rettungsart braucht eigene Ausstiegsöffnungen, Sitze oder Triebwerke mit Treibstoff (Funktionsprinzip)"
+              "Q1 Abschnitt Propulsion, Absatz 2: Bahnmanövertriebwerke für Abbruch in den Orbit und nach einer Erdumrundung"
             ],
-            "schluss": "Bestandteile und Kopplungen folgen aus den belegten Rettungs- und Brandschutzeinrichtungen; die Folgen der Rettungskonzepte folgen aus ihrem Funktionsprinzip."
+            "schluss": "Bestandteile und Kopplungen folgen aus den belegten Rettungs- und Brandschutzeinrichtungen und den belegten Abbruchmodi."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P41",
+          "text": "Rettungskonzepte sind Notausstieg im Gleitflug, Schleudersitze oder ein Startrettungssystem mit Abbruchtriebwerken; sie verändern Sitze, Luken, Rumpfstruktur und Treibstoffvorrat.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P22",
+              "P35",
+              "Jede Rettungsart braucht eigene Ausstiegsöffnungen, Sitze oder Triebwerke mit Treibstoff (Funktionsprinzip)",
+              "Schleudersitze an einem Raumgleiter sind eine Annahme über eine Bauweise ohne Quelle"
+            ],
+            "schluss": "Notausstieg und Startrettungssystem stützen sich auf belegte Einzelbauweisen, Schleudersitze sind eine Annahme; die Folgen für Sitze, Luken, Struktur und Treibstoff folgen aus dem Funktionsprinzip der Rettungsarten."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante",
           "herangezogene_artikel_ids": []
         },
         {
@@ -755,7 +787,7 @@
         },
         {
           "absatz_id": "P28",
-          "text": "Bei Kachelbauweisen gliedert sich das Thermomanagement in das Thermalschutzsystem mit Hitzeschutzkacheln, Nasenkappe und Flügelvorderkanten sowie Isolationsmatten und die aktive Thermalkontrolle mit Kühlkreisläufen, Radiatoren und Verdampfer. Die Kühlkreisläufe sammeln Abwärme und geben sie je nach Flugphase an Radiatoren oder Verdampfer ab.",
+          "text": "Bei Kachelbauweisen gliedert sich das Thermomanagement in Thermalschutzsystem (Hitzeschutzkacheln, Nasenkappe und Flügelvorderkanten, Isolationsmatten) und aktive Thermalkontrolle (Kühlkreisläufe, Radiatoren, Verdampfer). Die Kühlkreisläufe sammeln Abwärme und geben sie je nach Flugphase an Radiatoren oder Verdampfer ab.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -795,7 +827,7 @@
         },
         {
           "absatz_id": "P30",
-          "text": "Sie umfassen die Hydraulikversorgung mit Hilfsaggregaten und Hydraulikpumpen und das Lebenserhaltungssystem mit Atmosphärenaufbereitung, Wasserversorgung und Abfallsammelsystem. Die Hydraulikversorgung arbeitet vor allem bei Aufstieg, Wiedereintritt und Landung und ist mehrfach redundant, weil Steuerflächen und Fahrwerk von ihr abhängen. Das Lebenserhaltungssystem regelt die Kabinenatmosphäre.",
+          "text": "Sie umfassen Hydraulikversorgung (Hilfsaggregate, Hydraulikpumpen) und Lebenserhaltungssystem (Atmosphärenaufbereitung, Wasserversorgung, Abfallsammelsystem). Die Hydraulikversorgung arbeitet bei Aufstieg, Wiedereintritt und Landung und ist mehrfach redundant, weil Steuerflächen und Fahrwerk an ihr hängen. Das Lebenserhaltungssystem regelt die Kabinenatmosphäre.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -820,7 +852,7 @@
       "absaetze": [
         {
           "absatz_id": "P31",
-          "text": "Der Raumgleiter besteht aus dreizehn Hauptsystemen; eine Struktur trägt die Lasten aller Flugphasen, Thermalschutz, Startkonfiguration und Besatzungsfrage prägen fast alle anderen Hauptsysteme.",
+          "text": "Der Raumgleiter besteht aus dreizehn Hauptsystemen; die Struktur trägt die Lasten aller Flugphasen, Thermalschutz, Startkonfiguration und Besatzungsfrage prägen fast alle anderen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -832,7 +864,7 @@
             ],
             "schluss": "Hauptsysteme und prägende Entscheidungen ergeben sich aus den vorangehenden Abschnitten."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
         }
@@ -844,7 +876,7 @@
       "absaetze": [
         {
           "absatz_id": "P32",
-          "text": "Im SysML-Block `Raumgleiter` führen Dekompositionspfade etwa über `Fahrzeugstruktur und Fahrwerk → Fahrwerk → Hauptfahrwerk`, `Energieversorgungssystem → Bordstromerzeugung → Brennstoffzellen`, `Thermomanagement → Thermalschutzsystem → Hitzeschutzkacheln` und `Neben- und Versorgungssysteme → Hydraulikversorgung → Hydraulikpumpen`. Ports für Trägeranbindung, Andockschnittstelle, Hydraulik, Gleichstrom, Datenbus und Wärmetauscher verbinden Konnektoren im internen Blockdiagramm. Blockdefinitionsdiagramme zeigen die Zerlegung, Aktivitätsdiagramme Flugphasen, Zustandsdiagramme Konfigurationswechsel.",
+          "text": "Dekompositionspfade führen etwa über `Fahrzeugstruktur und Fahrwerk → Fahrwerk → Hauptfahrwerk`, `Energieversorgungssystem → Bordstromerzeugung → Brennstoffzellen`, `Thermomanagement → Thermalschutzsystem → Hitzeschutzkacheln` und `Neben- und Versorgungssysteme → Hydraulikversorgung → Hydraulikpumpen`. Ports für Trägeranbindung, Andockschnittstelle, Hydraulik, Gleichstrom, Datenbus und Wärmetauscher verbinden Konnektoren im internen Blockdiagramm. Blockdefinitionsdiagramme zeigen die Zerlegung, Aktivitätsdiagramme Flugphasen, Zustandsdiagramme Konfigurationswechsel.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -870,7 +902,7 @@
       "absaetze": [
         {
           "absatz_id": "P33",
-          "text": "Stoff: Treibstoff zu den Triebwerken, Reaktanten zu den Brennstoffzellen, Produktwasser zum Verdampfer, Luft und Löschmittel in die Druckkabine. Mechanisch: Lasten in die Rumpfstruktur, Bremskräfte über Räder und Reifen und Bremsschirm. Hydraulisch: Hydraulikpumpen zu Stellantrieben, Haupttriebwerken, Fahrwerk und Radbremsen. Elektrisch: Stromverteiler zu den Verbrauchern. Thermisch: Kühlkreisläufe zu Radiatoren und Verdampfer. Information: Sensorik, Bedienelemente und Kommunikationsanlage zum Bordrechner, Befehle an Stellglieder, Meldungen an die Anzeigeelemente.",
+          "text": "Stoff: Treibstoff zu Triebwerken, Reaktanten zu Brennstoffzellen, Produktwasser zum Verdampfer, Luft und Löschmittel in die Druckkabine. Mechanisch: Lasten in die Rumpfstruktur, Bremskräfte über Räder, Reifen und Bremsschirm. Hydraulisch: Pumpen zu Stellantrieben, Haupttriebwerken, Fahrwerk und Radbremsen. Elektrisch: Stromverteiler zu Verbrauchern. Thermisch: Kühlkreisläufe zu Radiatoren und Verdampfer. Information: Sensorik, Bedienelemente und Kommunikationsanlage zum Bordrechner, Befehle an Stellglieder, Meldungen an Anzeigen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -903,7 +935,7 @@
       "absaetze": [
         {
           "absatz_id": "P34",
-          "text": "Rumpfstruktur, Tragflügel, Seitenleitwerk und Fahrwerk tragen die Fahrzeuglasten, der Tragflügel stellt Auftrieb bereit, die Trägeranbindung trennt die Stufen. Haupt- und Bahnmanövertriebwerke erzeugen Antriebsleistung, Haupttriebwerke schwenken die Schubrichtung, Bahnmanöver- und Lageregelungstriebwerke manövrieren das Fahrzeug. Treibstofftanks, Reaktantentanks und Batterie speichern Energie, die Treibstoffzuleitung fördert Treibstoff, Brennstoffzellen und Solargenerator erzeugen elektrische Energie. Steuerflächen, Stellantriebe und Bugradlenkung lenken das Fahrzeug, Radbremsen, Antiblockiersystem, Bremsschirm und Luftbremse verzögern es. Bedienelemente erfassen Fahrereingaben, Anzeigeelemente zeigen Fahrerinformationen an, Druckkabine, Sitze und Notausstiegssystem schützen die Insassen. Nutzlastraum und Nutzlasthalterungen nehmen Ladung auf und setzen mit dem Manipulator Nutzlast aus; dieser handhabt Objekte, das Andocksystem kuppelt Fahrzeuge. Stromverteiler und Wechselrichter verteilen elektrische Energie, Bussystem und Kommunikationsanlage übertragen Daten, die Navigationssensorik bestimmt die Fahrzeugposition. Der Bordrechner soll die Flugbahn automatisch halten und überwacht mit der Brandmeldeanlage den Fahrzeugzustand; die Feuerlöschanlage fördert Löschmittel. Cockpitfenster und Kameras stellen die Fahrersicht sicher. Das Thermalschutzsystem schirmt Wiedereintrittswärme ab, die aktive Thermalkontrolle regelt die Betriebstemperatur. Hilfsaggregate und Hydraulikpumpen stellen hydraulische Leistung bereit; Atmosphärenaufbereitung, Wasserversorgung und Abfallsammelsystem bereiten Atemluft auf, stellen Frischwasser bereit und sammeln Abwasser.",
+          "text": "Struktur und Fahrwerk tragen die Fahrzeuglasten, der Tragflügel stellt Auftrieb bereit, die Trägeranbindung trennt die Stufen. Die Triebwerke erzeugen Antriebsleistung und manövrieren das Fahrzeug, Haupttriebwerke schwenken die Schubrichtung. Tanks und Batterie speichern Energie, die Treibstoffzuleitung fördert Treibstoff, Brennstoffzellen und Solargenerator erzeugen elektrische Energie. Steuerflächen und Bugradlenkung lenken das Fahrzeug, Radbremsen, Bremsschirm und Luftbremse verzögern es. Bedienelemente erfassen Fahrereingaben, Anzeigeelemente zeigen Fahrerinformationen an, Druckkabine, Sitze und Notausstiegssystem schützen die Insassen. Nutzlastraum und Nutzlasthalterungen nehmen Ladung auf, der Manipulator setzt Nutzlast aus und handhabt Objekte, das Andocksystem kuppelt Fahrzeuge. Stromverteiler und Wechselrichter verteilen elektrische Energie, Bussystem und Kommunikationsanlage übertragen Daten, die Navigationssensorik bestimmt die Fahrzeugposition. Der Bordrechner soll die Flugbahn automatisch halten und überwacht mit der Brandmeldeanlage den Fahrzeugzustand; die Feuerlöschanlage fördert Löschmittel. Cockpitfenster und Kameras stellen die Fahrersicht sicher. Das Thermalschutzsystem schirmt Wiedereintrittswärme ab, die aktive Thermalkontrolle regelt die Betriebstemperatur. Hydraulikpumpen stellen hydraulische Leistung bereit; das Lebenserhaltungssystem bereitet Atemluft auf, stellt Frischwasser bereit und sammelt Abwasser.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -952,7 +984,8 @@
         "absatz_ids": [
           "P4",
           "P5",
-          "P39"
+          "P39",
+          "P40"
         ],
         "kategorie": "struktur_fahrwerk"
       },
@@ -1017,7 +1050,8 @@
         "eltern_id": "E2",
         "absatz_ids": [
           "P4",
-          "P5"
+          "P5",
+          "P40"
         ]
       },
       {
@@ -1082,7 +1116,8 @@
         "eltern_id": "E2",
         "absatz_ids": [
           "P4",
-          "P5"
+          "P5",
+          "P21"
         ]
       },
       {
@@ -1417,7 +1452,7 @@
         "absatz_ids": [
           "P14",
           "P15",
-          "P23"
+          "P41"
         ]
       },
       {
@@ -2804,6 +2839,18 @@
         "absatz_ids": [
           "P21"
         ]
+      },
+      {
+        "id": "S45",
+        "von": "E58",
+        "nach": "E14",
+        "art": "information",
+        "medium": "Führungs- und Abbruchsignale",
+        "absatz_ids": [
+          "P21",
+          "P33"
+        ],
+        "schnittstelle": "elektrische Trennstecker zum Trägersystem"
       }
     ],
     "entfallene_kategorien": [],
@@ -3064,7 +3111,8 @@
         "absatz_ids": [
           "P22",
           "P23",
-          "P35"
+          "P35",
+          "P41"
         ]
       },
       {
@@ -3140,6 +3188,50 @@
         "absatz_ids": [
           "P17",
           "P38"
+        ]
+      },
+      {
+        "id": "V9",
+        "element_id": "E2",
+        "bezeichnung": "Aerodynamische Grundform",
+        "alternativen": [
+          "Deltaflügler mit Seitenleitwerk",
+          "Auftriebskörper mit kleinen Flügeln oder schrägen Leitwerksflossen",
+          "Auftriebskörper mit klappbaren Flügeln für den Start unter einer Nutzlastverkleidung"
+        ],
+        "auswahlkriterien": [
+          "Querreichweite und Gleitzahl",
+          "Nutzlastraumvolumen",
+          "Unterbringung auf oder in der Trägerrakete",
+          "Wärmelast an den Vorderkanten",
+          "Landegeschwindigkeit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E8",
+            "beschreibung": "Tragflügel entfällt weitgehend oder wird klappbar"
+          },
+          {
+            "element_id": "E29",
+            "beschreibung": "Zahl und Anordnung der Steuerflächen, etwa Ruddervators statt Seitenruder"
+          },
+          {
+            "element_id": "E75",
+            "beschreibung": "Lage und Größe der hochbelasteten Vorderkanten"
+          },
+          {
+            "element_id": "E48",
+            "beschreibung": "Querschnitt des Nutzlastraums"
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Anbindung unter einer Nutzlastverkleidung"
+          }
+        ],
+        "absatz_ids": [
+          "P5",
+          "P37",
+          "P40"
         ]
       }
     ],
@@ -3336,6 +3428,32 @@
         "relevanz": "Davon hängen Größe des Nutzlastraums, Lage des Andocksystems sowie Stromerzeugung und Wärmeabgabe im Orbit ab.",
         "variante_ids": [
           "V8"
+        ]
+      },
+      {
+        "id": "K17",
+        "frage": "Führt beim Aufstieg der Bordrechner des Raumgleiters oder die Avionik der Trägerrakete, und welche Strom-, Daten- und Abbruchsignale müssen über die Trägeranbindung laufen?",
+        "element_ids": [
+          "E58",
+          "E14"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Rechner- und Softwareumfang, Stromversorgung vor der Trennung und Steckverbinder der Trägeranbindung ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K18",
+        "frage": "Soll der Raumgleiter als Deltaflügler oder als Auftriebskörper ausgeführt werden, und muss er unter eine Nutzlastverkleidung passen?",
+        "element_ids": [
+          "E2",
+          "E8"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Tragflügel, Steuerflächen, Lage der hochbelasteten Vorderkanten, Querschnitt des Nutzlastraums und die Anbindung an die Trägerrakete ab.",
+        "variante_ids": [
+          "V9"
         ]
       }
     ],
@@ -3581,6 +3699,27 @@
           "Förderstrom",
           "Redundanz",
           "Betriebsdauer der Hilfsaggregate"
+        ]
+      },
+      {
+        "id": "R16",
+        "element_ids": [
+          "E1",
+          "E58"
+        ],
+        "thema": "Sicherheit Dritter bei Start und Wiedereintritt",
+        "kenngroessen": [
+          "Kollektives Risiko für die Öffentlichkeit",
+          "Individualrisiko",
+          "Gefährdungsbereiche für Luft- und Seeverkehr",
+          "Wiedereintrittskorridor"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR § 450.101 (USA, nach 14 CFR Part 450 lizenzierte Starts und Wiedereintritte; Sicherheitskriterien für die Öffentlichkeit)",
+            "quellen_id": "Q7",
+            "fundstelle": "§ 450.101 (a)(1) bis (3) und (b)(1) bis (3); § 450.101 (f)"
+          }
         ]
       }
     ]
