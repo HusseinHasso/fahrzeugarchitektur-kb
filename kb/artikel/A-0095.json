@@ -4,7 +4,7 @@
   "artikeltyp": "blatt",
   "titel": "Hubschrauber",
   "betrachtungsumfang": "Generische Referenzarchitektur des bemannten Hubschraubers (Drehflügler mit triebwerksgetriebenem Hauptrotor für Auftrieb und Vortrieb) vom leichten Schul- und Arbeitshubschrauber bis zum mehrmotorigen Transporthubschrauber, zivil und militärisch ohne Waffenanlage, in Einrotorbauweise mit Heckrotor, Fenestron oder NOTAR sowie als Doppelrotor (Tandem, koaxial, ineinandergreifend). Betrachtete Antriebsart: Verbrennungskraftmaschine (Energiespeicher Kraftstofftank, Energiewandler Triebwerk als Kolbenmotor oder Wellenturbine), ein- oder mehrmotorig. Ausdrücklich ausgeschlossen sind elektrische und hybride Antriebe, Blattspitzenantrieb, muskelkraftbetriebene Hubschrauber, unbemannte Hubschrauber und Multicopter, Tragschrauber, Verbundhubschrauber mit Tragflächen oder Schubpropeller, Wandelflugzeuge mit Kipprotoren sowie Waffenanlagen von Kampfhubschraubern.",
-  "status": "zu_pruefen",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -299,22 +299,22 @@
         },
         {
           "absatz_id": "P12",
-          "text": "Das Energieversorgungssystem gliedert sich in die Kraftstoffanlage mit Kraftstofftank, Kraftstoffpumpe, Absperrventil und Kraftstofffilter sowie Generator, Spannungsregler, Bordnetzbatterie, Anlasser und Bodenstromanschluss. Kraftstoff fließt in dieser Reihenfolge zum Triebwerk. Beim Turbinenhubschrauber treibt das Zubehörgetriebe den Generator als Starter-Generator, der über den Spannungsregler das Bordnetz speist und das Triebwerk andreht; beim Kolbenmotor treibt ein Riemen die Lichtmaschine, ein getrennter Anlasser dreht den Motor an. Am Boden speist der Bodenstromanschluss das Bordnetz. Die Kraftstoffart folgt der Triebwerksart.",
+          "text": "Das Energieversorgungssystem gliedert sich in die Kraftstoffanlage mit Kraftstofftank, Kraftstoffpumpe, Absperrventil und Kraftstofffilter sowie Generator, Spannungsregler, Bordnetzbatterie und Anlasser; hinzukommen kann ein Bodenstromanschluss. Kraftstoff fließt in dieser Reihenfolge zum Triebwerk. Beim Turbinenhubschrauber treibt das Zubehörgetriebe den Generator als Starter-Generator, der über den Spannungsregler das Bordnetz speist und das Triebwerk andreht; beim Kolbenmotor treibt ein Riemen die Lichtmaschine, ein getrennter Anlasser dreht den Motor an. Ein solcher Bodenstromanschluss kann am Boden nur die Anlassausrüstung oder auch das Bordnetz speisen; speist er das Bordnetz, verlangt die US-Bauvorschrift für Drehflügler der Normalkategorie einen Schutz gegen Verpolung und vertauschte Phasenfolge. Die Kraftstoffart folgt der Triebwerksart.",
           "begruendung": "gemischt",
           "belege": [
             {
               "quellen_id": "Q5",
-              "fundstelle": "§ 27.1351(e) (Anschluss von Bodenstrom, Verpolungsschutz)"
+              "fundstelle": "§ 27.1351(e) (External power: optionaler Bodenstromanschluss; Schutz gegen Verpolung und vertauschte Phasenfolge, wenn er mehr als die Anlassausrüstung speisen kann)"
             }
           ],
           "herleitung": {
             "praemissen": [
               "P11",
               "Q1 Kapitel 4, Abschnitt „Electrical Systems“: Spannungsregler zwischen Generator und Sammelschiene; Figure 4-24 mit Anlasser und Anlasserrelais getrennt von der Lichtmaschine",
-              "Q5 § 27.1351(e): Vorkehrungen für den Anschluss von Bodenstrom",
+              "Q5 § 27.1351(e) (USA, Normalkategorie): Sind Vorkehrungen für den Anschluss von Bodenstrom vorgesehen und kann dieser mehr als die Anlassausrüstung speisen, ist ein Schutz gegen Verpolung und vertauschte Phasenfolge vorgeschrieben",
               "Ein Verbrennungstriebwerk braucht Kraftstoffspeicher und Förderung; Kolbenmotor und Wellenturbine nutzen unterschiedliche Kraftstoffe"
             ],
-            "schluss": "Kraftstoffanlage, Generator mit Spannungsregler, Bordnetzbatterie, Anlasser und Bodenstromanschluss bilden die Energieversorgung von Triebwerk und Bordnetz; Starter-Generator und getrennter Anlasser hängen von der Triebwerksart ab."
+            "schluss": "Kraftstoffanlage, Generator mit Spannungsregler, Bordnetzbatterie und Anlasser bilden die Energieversorgung von Triebwerk und Bordnetz, ein optionaler Bodenstromanschluss ergänzt sie am Boden; Starter-Generator und getrennter Anlasser hängen von der Triebwerksart ab."
           },
           "sicherheit": "gering",
           "herangezogene_artikel_ids": [],
