@@ -1,0 +1,1283 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0164",
+  "artikeltyp": "uebersicht",
+  "titel": "Motorisiert",
+  "betrachtungsumfang": "Übersicht über die motorisierten Luftfahrzeuge leichter als Luft, das heißt Luftfahrzeuge, die sich überwiegend aerostatisch tragen und sich mit eigenem Antrieb fortbewegen und steuern (Luftschiffe im weiten Sinn), mit dem einzigen Kindartikel Luftschiff (A-0091: bemanntes Heliumluftschiff in Prall-, halbstarrer und Starrbauweise mit Verbrennungsmotor, nahe am statischen Gleichgewicht betrieben): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Die Antriebsart des Kindartikels (Verbrennungsmotor mit Kraftstofftank) wird nur vergleichend behandelt; Energiespeicher und Energiewandler sind im Blattartikel modelliert. Heißluft-Luftschiffe, Hybridluftschiffe mit wesentlichem aerodynamischem Auftrieb, Wasserstoff als Traggas sowie elektrisch angetriebene und ferngesteuerte Luftschiffe werden nur als Unterscheidungsmerkmale beschrieben und nicht modelliert; Energiespeicher und Energiewandler des elektrischen Antriebs sind ausdrücklich ausgeschlossen. Regelwerksbezug über das deutsche Luftverkehrsgesetz (Begriff Luftfahrzeug, Deutschland) und die Sonderbedingung SC GAS der EASA (Musterzulassung bemannter Gasluftschiffe mit nicht druckbelüfteten Kabinen in der EU). Frei- und Fesselballone nur zur Abgrenzung.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0091"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Luftverkehrsgesetz (LuftVG), § 1",
+      "urheber": "Bundesrepublik Deutschland; konsolidierte Fassung bereitgestellt von buzer.de",
+      "stand": "Neufassung vom 10.05.2007, zuletzt geändert durch Artikel 7 G. v. 06.10.2026; § 1 in der Fassung vom 8. Mai 2012",
+      "url": "https://www.buzer.de/1_LuftVG.htm",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Luftfahrzeug",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "am Abrufdatum abgerufene Fassung",
+      "url": "https://de.wikipedia.org/wiki/Luftfahrzeug",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Initial Airworthiness Special Condition SC GAS: Gas Airships, Issue 1",
+      "urheber": "European Union Aviation Safety Agency (EASA); abgerufen über die Konsultationsseite der UK Civil Aviation Authority",
+      "stand": "Issue 1, Final, 21. Januar 2022",
+      "url": "https://consultations.caa.co.uk/airworthiness-policy-team/part-21-aircraft-airworthiness-special-conditions/user_uploads/18_uk-special_condition---sc-gas---issue-01.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Airship",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "am Abrufdatum abgerufene Fassung",
+      "url": "https://en.wikipedia.org/wiki/Airship",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Hybrid airship",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "am Abrufdatum abgerufene Fassung",
+      "url": "https://en.wikipedia.org/wiki/Hybrid_airship",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "Heißluft-Luftschiff",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "am Abrufdatum abgerufene Fassung",
+      "url": "https://de.wikipedia.org/wiki/Hei%C3%9Fluft-Luftschiff",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q7",
+      "titel": "Thermal airship",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Fassung vom 3. November 2026",
+      "url": "https://en.wikipedia.org/wiki/Thermal_airship",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Das in Deutschland geltende Luftverkehrsgesetz zählt in seinem Katalog der Luftfahrzeuge die Luftschiffe getrennt von den Frei- und Fesselballonen auf. Nach der deutschsprachigen Enzyklopädie schweben Luftfahrzeuge leichter als Luft durch statischen Auftrieb, weil ein weniger dichtes Traggas wie Helium, Wasserstoff oder Heißluft die Luft verdrängt; ohne Kraftantrieb sind es Frei-, Fessel- und Heißluftballone, mit Kraftantrieb Luftschiffe. Gas- und Heißluftballone bewegen sich passiv mit dem Wind, Luftschiffe sind aerodynamisch geformt, haben Motoren und Propeller und sind dadurch steuerbar. Heutige Prallluftschiffe sind meist geringfügig schwerer als Luft und benötigen einen kleinen Teil ihrer Propellerleistung für die verbleibende Auftriebskomponente.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "§ 1 Absatz 2 Satz 1 Nummern 3 und 6"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt „Systematik“, Absatz 1 und Aufzählung; Abschnitt „Leichter als Luft“, Absätze 1 und 2"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Die Agentur der Europäischen Union für Flugsicherheit (EASA) hat mangels veröffentlichter Zulassungsspezifikationen für Luftschiffe die Sonderbedingung SC GAS für Gasluftschiffe erarbeitet (Ausgabe 1, endgültig vom 21. Januar 2022), die als Grundlage für EASA-Musterzulassungen und spätere Änderungen dient. Darin ist ein Luftschiff ein motorgetriebenes Luftfahrzeug leichter als Luft. Die Sonderbedingung entstand an einem starren Gleichgewichtsluftschiff für Fracht und einem nicht starren Hybridluftschiff für Fahrgäste und soll nach Ansicht der Verfasser auf alle bemannten Luftschiffe mit nicht druckbelüfteten Besatzungs- oder Fahrgasträumen anwendbar sein; unbemannte Entwürfe deckt sie nicht ausreichend ab. Für Heißluft-Luftschiffe führt die EASA einen eigenen Spezifikationsentwurf.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Kopfdaten (Doc. No. SC GAS, Issue 1, 21 Jan 2022, Final); Introductory Note, Absätze 1 bis 3 mit Fußnote 2 (EASA inventory of draft CS); SC GAS.2000 (a)(3)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Die motorisierten Luftfahrzeuge leichter als Luft bilden neben den unmotorisierten Ballonen den zweiten Zweig der Luftfahrzeuge leichter als Luft. Sie tragen sich überwiegend aerostatisch und bewegen und steuern sich mit eigenem Antrieb; das Taxon fällt damit mit dem Luftschiff im weiten Sinn zusammen. Einziger Kindartikel ist der Blattartikel Luftschiff: das bemannte Heliumluftschiff in Prall-, halbstarrer und Starrbauweise mit Verbrennungsmotor, nahe am statischen Gleichgewicht betrieben. Heißluft-Luftschiffe, Hybridluftschiffe mit wesentlichem aerodynamischem Auftrieb, Wasserstoff als Traggas sowie elektrisch angetriebene und ferngesteuerte Luftschiffe gehören zum Taxon, fehlen aber im Kindartikel und erscheinen hier als Unterscheidungsmerkmale. Frei- und Fesselballone, auch aerodynamisch geformte Fesselballone, gehören mangels eigenen Antriebs zum unmotorisierten Zweig.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0091"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Inventar A-0162: Kindartikel A-0163 (Unmotorisiert) und A-0164",
+              "Inventar A-0164: einziger Kindartikel A-0091",
+              "A-0091/P1",
+              "A-0091 betrachtungsumfang: Ausschlüsse (Gasturbine, elektrisch und solar, Hybridluftschiffe, Heißluft-Luftschiffe, Wasserstoff, ferngesteuert, Ballone)",
+              "A-0090 betrachtungsumfang: aerodynamisch geformter Aerostat ohne Vortrieb unter Fesselballon"
+            ],
+            "schluss": "Das Taxon umfasst alle aerostatisch getragenen Luftfahrzeuge mit eigenem Antrieb; beschrieben ist davon nur das bemannte Heliumluftschiff mit Verbrennungsmotor, die übrigen Bauarten sind Unterscheidungsmerkmale, Ballone liegen außerhalb."
+          },
+          "sicherheit": "mittel"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Grundmodell und Auftriebsbilanz",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Für das Luftschiff des Kindartikels gilt ein Grundmodell aus dreizehn Hauptsystemen: Fahrzeugstruktur und Fahrwerk, Auftriebs- und Trimmsystem, Antriebssystem, Lenksystem, Energieversorgungssystem, Cockpit, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Ein Bremssystem entfällt mangels Bodenkontakt im Flug; Luftwiderstand, Leistungsrücknahme und gegebenenfalls Schubumkehr verzögern, am Boden hält die Mastkupplung. Für Heißluft-Luftschiffe gilt das Grundmodell nur als Analogieschluss. Hybride mit Anlauf können ein Bremssystem mit Radbremsen brauchen; beim ferngesteuerten Luftschiff ersetzen Leitstand und Assistenz und Sicherheit das Cockpit und Fahrerassistenz und Sicherheit.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0091"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "A-0091/P34",
+              "A-0091 modell.entfallene_kategorien: bremse (Radbremsen am Hauptfahrwerk möglich, nicht Teil der Referenzarchitektur)",
+              "A-0091/P13",
+              "A-0091/P33",
+              "P1",
+              "P3",
+              "P12",
+              "P14"
+            ],
+            "schluss": "Die dreizehn Hauptsysteme des Kindartikels bilden das Grundmodell für Heliumluftschiffe nahe am statischen Gleichgewicht, für Heißluft-Luftschiffe nur als Analogieschluss; Hybridluftschiffe mit Anlauf können ein Bremssystem mit Radbremsen ergänzen, ferngesteuerte Luftschiffe ersetzen Cockpit und Fahrerassistenz und Sicherheit durch Leitstand und Assistenz und Sicherheit."
+          },
+          "sicherheit": "mittel"
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Die Sonderbedingung der EASA behandelt Hülle, Traggas und Ballast als eigene Systeme: Hülle und Verbindungsstruktur müssen alle Lasten des Normalbetriebs ertragen und die aerodynamische Form halten, Traggassysteme müssen Auftriebsleistung und deren Abnahme überwachen und steuern, und im Flug abwerfbarer Ballast muss kontrolliert abgegeben oder umgelagert werden. Zur Konfiguration eines Luftschiffs zählen statische Schwere oder Leichtigkeit, Ballonett- oder Gaszellendruck, Schwerpunkt, Trimmung, Masse und Schwenkung der Schubeinheiten; die Besatzung muss statische Schwere und Trimmung hinreichend genau bestimmen und beherrschen können. Bodenausrüstung wie der Ankermast fällt nicht unter die Musterzulassung, wohl aber die Schnittstelle zum Verankern; verankert darf sich das Luftschiff nicht unbeabsichtigt bewegen oder frei fliegen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "SC GAS.2000 (a)(4), (a)(5) und (a)(12); SC GAS.2100 (d); SC GAS.2350 (a); SC GAS.2355 (a)(2); SC GAS.2360 (a); SC GAS.2380 (d); Introductory Note, Absatz 4"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Gemeinsamer Kern aller Bauarten ist damit die Auftriebsbilanz. Jede Änderung von Kraftstoffvorrat, Nutzlast oder Traggastemperatur verschiebt die statische Schwere, die das Auftriebs- und Trimmsystem über Traggas, Ballonette, Ballast, Heizleistung oder Schub ausgleichen muss. Antriebssystem, Energieversorgungssystem und Nutzlastsystem hängen deshalb eng daran, das Cockpit führt neben Rudern und Leistung auch Auftrieb und Hüllendruck, und die Fahrzeugstruktur und Fahrwerk braucht bei Gasluftschiffen eine Mastschnittstelle.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0091"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P8",
+              "P9",
+              "P12",
+              "A-0091/P6",
+              "A-0091/P9",
+              "A-0091/P10",
+              "A-0091/P17",
+              "A-0091/P19",
+              "A-0091/P21",
+              "A-0091/P31",
+              "Funktionsprinzip: Aerostatischer Auftrieb und Gewicht müssen im Gleichgewicht gehalten werden"
+            ],
+            "schluss": "Die Auftriebsbilanz koppelt Antrieb, Energieversorgung, Nutzlast, Cockpit und Struktur an das Auftriebs- und Trimmsystem; diese Kopplung gilt für das ganze Taxon, wobei beim Heißluft-Luftschiff die Heizleistung als Stellgröße dient, die Mastschnittstelle nur Gasluftschiffe betrifft und beim Hybridluftschiff ein Teil der Bilanz aerodynamisch oder durch Rotoren getragen wird."
+          },
+          "sicherheit": "mittel"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Auftriebsprinzip und Traggas",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Als Traggas dienen nach der englischsprachigen Enzyklopädie im Allgemeinen Wasserstoff, Helium oder Heißluft. Wasserstoff trägt am meisten und ist billig und leicht verfügbar, aber hoch entzündlich und kann mit Luft gemischt detonieren; Helium ist nicht brennbar, trägt etwas weniger, ist selten und viel teurer. Die meisten seit den sechziger Jahren gebauten Luftschiffe nutzen Helium, einige Heißluft. Ist das Traggas giftig, reizend oder brennbar, verlangt die Sonderbedingung der EASA Maßnahmen in Konstruktion und Betrieb zum Schutz der Insassen und der Personen am Boden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Einleitung, Absatz 2; Abschnitt „Construction – Lifting gas“, Absätze 1 und 2"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "SC GAS.2355 (b)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Heißluft-Luftschiffe erhalten ihren statischen Auftrieb aus dem Dichteunterschied zwischen heißer und kalter Luft und sind aus der Heißluftballontechnik abgeleitet. Bei Überdruckbauarten erhöht und stabilisiert ein Gebläse den Hüllendruck, und der Brenner arbeitet in der geschlossenen Hülle. Die meisten Heißluft-Luftschiffe sind Prallluftschiffe, die Druckluft kommt aus einem Kanal hinter dem Propeller oder von einem eigenen Gebläse. Sie werden nach jeder Fahrt entleert und lassen sich verpackt lagern und transportieren, tragen je Volumen aber deutlich weniger als Gasluftschiffe und sind deshalb leicht gebaut, langsamer und schwerer zu steuern.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Einleitung; Abschnitt „Geschichte der Heißluft-Luftschiffe“, Absätze 1 und 2"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Einleitung, Absatz 1; Abschnitt „Advantages and disadvantages“, Absätze 1 und 2; Abschnitt „Envelope structures“, Absatz 1; Abschnitt „Operation“"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P9",
+          "text": "Das Auftriebsprinzip ändert vor allem das Auftriebs- und Trimmsystem. Beim Heliumluftschiff des Kindartikels besteht es aus Traggassystem, Ballonettsystem und Ballastsystem; beim Heißluft-Luftschiff tritt an deren Stelle ein Heizsystem mit Brenner, und der Auftrieb wird über die Heizleistung statt über Ballast und Traggasventile geführt. Den Brennstoff hält das Energieversorgungssystem neben dem Motorkraftstoff vor. Die Formhaltung übernehmen beim Überdrucktyp Gebläse oder Stauluft des Propellers wie beim Ballonett. Das Thermomanagement muss die Hülle gegen Brennerwärme schützen, und Fahrerassistenz und Sicherheit braucht Brandschutz für eine offene Flamme.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0091"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "P8",
+              "A-0091/P7",
+              "A-0091/P10",
+              "A-0091/P26",
+              "A-0091/P30",
+              "A-0091 modell.varianten V2 und V6",
+              "Funktionsprinzip: Ein Brenner braucht einen Brennstoffvorrat und Schutz der Umgebung gegen Flamme und Wärme"
+            ],
+            "schluss": "Heißluft ersetzt Traggas-, Ballonett- und Ballastsystem durch ein Heizsystem und wirkt auf Energieversorgung, Thermomanagement und Sicherheit."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Bauweise des Tragkörpers",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Die Bauweise des Tragkörpers unterscheidet Prall-, halbstarre und Starrluftschiffe; der Kindartikel deckt alle drei ab. Beim Prallluftschiff hängt die Form am Überdruck und damit am Ballonettsystem, das halbstarre Luftschiff ergänzt eine Kielstruktur für Gondel, Motoren und Leitwerk, das Starrluftschiff trägt alle Lasten über ein Gerüst mit Traggaszellen, sodass Ballonette allenfalls trimmen. Das Merkmal ändert die Fahrzeugstruktur und Fahrwerk und das Auftriebs- und Trimmsystem und wirkt auf die Befestigung der Vortriebseinheiten im Antriebssystem und auf den Seilspannungsausgleich im Lenksystem. Bei Heißluft-Luftschiffen kommt eine Bauart mit innerem Rippengerüst ohne Überdruck aus.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0091"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "A-0091/P4",
+              "A-0091/P6",
+              "A-0091 modell.varianten V1",
+              "Q4 (Abschnitt „Classification“, Unterabschnitte Rigid, Semi-rigid, Non-rigid)",
+              "Q7 (Abschnitt „Envelope structures“, Absätze 1 und 2)"
+            ],
+            "schluss": "Die Bauweise des Tragkörpers ist innerhalb des beschriebenen Heliumluftschiffs eine strukturändernde Variante; sie betrifft Struktur, Auftriebs- und Trimmsystem, Antriebs- und Lenksystem."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Auftriebsanteil: statisch oder hybrid",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Ein Hybridluftschiff gewinnt einen Teil seines Auftriebs aerostatisch und einen Teil aerodynamisch. Der Dynastat erzeugt den dynamischen Anteil mit Tragflügeln oder einem tragenden Rumpf und braucht dafür Vorwärtsfahrt, weshalb er eher als Kurzstarter denn als Senkrechtstarter ausgelegt wird; der Rotastat nutzt angetriebene Rotoren wie ein Hubschrauber und kann auch im Schwebeflug heben. Hybridluftschiffe sind insgesamt schwerer als Luft und brauchen keinen Ballast zur Höhensteuerung; aerostatisch tragen sie meist etwa das Leergewicht, die veränderliche Nutzlast dagegen über Antrieb oder Aerodynamik. Als hybrid gilt erst ein Fahrzeug mit erheblichem aerodynamischem oder kinetischem Auftriebsanteil, nicht schon eines mit Schwenkschub.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Einleitung, Absätze 1 bis 3; Abschnitt „Features“, Absatz 3; Abschnitt „Design“, Absätze 1 und 3; Abschnitt „Dynastats“, Absatz 5; Abschnitt „Rotastats“, Absatz 1"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt „Terminology – Hybrid airship“; Abschnitt „Current design projects – Hybrid airships“, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P12",
+          "text": "Der Auftriebsanteil ändert mehrere Hauptsysteme. Mit wachsendem aerodynamischem Anteil wird der Tragkörper der Fahrzeugstruktur und Fahrwerk abgeflacht oder mit Flügeln versehen und muss Luftkräfte wie ein Tragflügel aufnehmen; Start und Landung mit Anlauf erfordern ein Fahrwerk, gegebenenfalls mit Radbremsen. Das Antriebssystem trägt dauerhaft einen Teil des Gewichts, beim Rotastat über Hubrotoren, und wird damit flugkritisch; das Energieversorgungssystem muss mehr Energie bereitstellen. Das Auftriebs- und Trimmsystem verliert an Bedeutung, weil Ballast zur Höhensteuerung entfällt. Das Heliumluftschiff des Kindartikels liegt am statischen Ende dieser Spanne und nutzt dynamischen Auftrieb und Schwenkschub nur begrenzt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0091"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P11",
+              "A-0091/P9",
+              "A-0091/P11",
+              "A-0091 modell.varianten V2",
+              "Funktionsprinzip: Aerodynamisch erzeugter Auftrieb erfordert dauernde Vortriebs- oder Rotorleistung",
+              "A-0091 modell.entfallene_kategorien: bremse (Radbremsen am Hauptfahrwerk möglich)"
+            ],
+            "schluss": "Ein größerer aerodynamischer Auftriebsanteil verlagert die Tragfunktion vom Auftriebs- und Trimmsystem auf Antriebssystem, Energieversorgungssystem und Fahrzeugstruktur und Fahrwerk; ein Fahrwerk für Start und Landung mit Anlauf kann ein Bremssystem mit Radbremsen nach sich ziehen."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Antriebsart und Besatzung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Elektrische Antriebe gab es schon in der Frühzeit der Luftschiffe: Den ersten elektrisch angetriebenen Flug unternahm Gaston Tissandier 1883 mit einem Siemens-Elektromotor, und das französische Militärluftschiff La France landete 1884 mit Elektromotor und Batterie als erstes Luftschiff wieder am Startort. Ferngesteuerte Luftschiffe werden als unbemannte Luftfahrtsysteme für Werbung sowie Luftbild- und Videoaufnahmen eingesetzt, besonders in Hallenstadien. Die Sonderbedingung der EASA versteht unter Energie für den Antrieb Kraftstoffe jeder Art ebenso wie elektrischen Strom und verlangt, dass mehrere Energiespeicher- und Versorgungssysteme voneinander unabhängig sind, sodass der Ausfall eines Systems nicht zum Verlust eines anderen führt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt „History – 19th century“, Absätze zu Tissandier und La France; Abschnitt „Modern airships – Unmanned remote“"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "SC GAS.2400 (f); SC GAS.2430 (a)(1)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P14",
+          "text": "Antriebsart und Besatzung ändern vor allem Energieversorgung und Bedienraum. Ersetzen Batterie und elektrische Maschine Kraftstofftank und Verbrennungsmotor, bleibt die Masse während der Fahrt gleich; die Ballastwasserrückgewinnung aus dem Abgas entfällt, dafür ergänzen Leistungselektronik die Elektrik und Elektronik sowie Batterietemperierung und Kühlung von Maschine und Leistungselektronik das Thermomanagement. Ein ferngesteuertes Luftschiff ersetzt das Cockpit durch einen Leitstand am Boden mit Datenverbindung über Fahrzeugsteuerung und Information; die Notausrüstung für Insassen entfällt, Fahrerassistenz und Sicherheit wird zu Assistenz und Sicherheit.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0091"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P13",
+              "A-0091/P9",
+              "A-0091/P17",
+              "A-0091/P27",
+              "A-0091/P31",
+              "A-0091 betrachtungsumfang",
+              "Glossarvorgaben: Leitstand für ferngesteuerte Fahrzeuge; Assistenz und Sicherheit ohne Fahrer an Bord",
+              "Funktionsprinzip: Eine Batterie verliert beim Entladen keine Masse"
+            ],
+            "schluss": "Elektrischer Antrieb beseitigt den Massenverlust durch Kraftstoffverbrauch und ändert Energieversorgung und Thermomanagement; Fernsteuerung ersetzt den Bedienraum und die Insassensicherheit."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P15",
+          "text": "Motorisierte Luftfahrzeuge leichter als Luft teilen ein Grundmodell mit dem Auftriebs- und Trimmsystem als Kern, beim Heliumluftschiff aus dreizehn Hauptsystemen ohne Bremssystem, das nur rollende Hybride ergänzen. Für die Wahl der Fahrzeugart entscheidet zuerst das Auftriebsprinzip: Langes Schweben mit geringem Energiebedarf und über Ballast oder Traggas ausgleichbare Nutzlasten führen zum Heliumluftschiff; kurze, wetterabhängige und günstige Einsätze mit Abrüsten nach jeder Fahrt zum Heißluft-Luftschiff; höhere Geschwindigkeit und schwere oder wechselnde Nutzlasten ohne Ballastausgleich, bei dauernder Antriebsleistung mit Fahrwerk oder Hubrotor, zum Hybridluftschiff. Danach bestimmen Größe und Bodenhandhabung die Bauweise, Einsatzzweck und Zulassungsweg Antriebsart und Besatzung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0091"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P6",
+              "P8",
+              "P9",
+              "P10",
+              "P11",
+              "P12",
+              "P14",
+              "A-0091/P3",
+              "A-0091/P34"
+            ],
+            "schluss": "Gemeinsames Grundmodell mit Bremssystem nur bei rollenden Hybriden und Wahlregel: zuerst Auftriebsprinzip und Auftriebsanteil nach Schwebedauer, Energiebedarf, Geschwindigkeit und Nutzlastwechsel, dann Bauweise, zuletzt Antriebsart und Besatzung."
+          },
+          "sicherheit": "mittel"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "Grundblock in SysML ist ein abstrakter Block Motorisiertes Luftfahrzeug leichter als Luft mit den dreizehn gemeinsamen Hauptsystemen als Teilen, einer Wertegröße für die statische Schwere und einem Zustandsautomaten mit den Betriebsphasen Mast, Start, Fahrt und Landung. Der Block Luftschiff des Kindartikels spezialisiert ihn für das bemannte Heliumluftschiff. Heißluft-Luftschiff, Hybridluftschiff und ferngesteuertes Luftschiff wären weitere Spezialisierungen: Sie redefinieren das Auftriebs- und Trimmsystem, beim Hybridluftschiff zusätzlich Antriebssystem und Fahrzeugstruktur und Fahrwerk, beim ferngesteuerten Luftschiff das Cockpit. Auftriebsprinzip, Bauweise des Tragkörpers, Auftriebsanteil, Antriebsart und Besatzung werden Variationspunkte.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0091"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P6",
+              "P9",
+              "P10",
+              "P12",
+              "P14",
+              "A-0091/P35"
+            ],
+            "schluss": "Ein abstrakter Grundblock oberhalb des Luftschiffs mit Spezialisierungen je Auftriebsprinzip und Variationspunkten bildet das Taxon ab und hält es für weitere Bauarten offen."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme"
+        },
+        {
+          "absatz_id": "P17",
+          "text": "Wiederverwendbare Teilmodelle sind die Auftriebsbilanz als parametrisches Modell aus Traggasvolumen, Traggas- und Außenlufttemperatur, Masse und Ballast, das Ballonettsystem für druckgetragene Gasluftschiffe, die Vortriebseinheit mit Schwenkeinrichtung und das Leitwerk mit Ruderansteuerung. Taxonweite Ports sind Lasteinleitung in die Hülle, Kraftstoff- oder Energieanschluss der Antriebsmaschine und Bedien- und Anzeigeschnittstelle für Auftrieb und Hüllendruck; Mastschnittstelle am Bug und Ballonettluft gehören zur Spezialisierung Gasluftschiff in Prall- oder halbstarrer Bauweise, der Brennstoffanschluss des Brenners zum Heißluft-Luftschiff. Blockdefinitionsdiagramme zeigen die Spezialisierung, parametrische Diagramme die Auftriebsbilanz.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0091"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P6",
+              "P8",
+              "P9",
+              "P10",
+              "A-0091/P10",
+              "A-0091/P13",
+              "A-0091/P15",
+              "A-0091/P35",
+              "A-0091/P36"
+            ],
+            "schluss": "Teilmodelle und Ports, die alle Bauarten des Taxons betreffen, werden einmal auf Ebene des Grundblocks modelliert; Mastschnittstelle und Ballonettluft gehören zur Spezialisierung Gasluftschiff in Prall- oder halbstarrer Bauweise, der Brennstoffanschluss des Brenners zur Spezialisierung Heißluft-Luftschiff."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Motorisiertes Luftfahrzeug leichter als Luft",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P3",
+          "P15",
+          "P16"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur und Fahrwerk",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P10",
+          "P12"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P9",
+          "P10",
+          "P12"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E4",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P10",
+          "P12"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E5",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P10"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E6",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P9",
+          "P12"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E7",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P14"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E8",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E9",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P14"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E10",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P14"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E11",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P9",
+          "P14"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E12",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E13",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P9",
+          "P14"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E14",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4"
+        ],
+        "kategorie": "nebensysteme"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P1",
+          "P6",
+          "P12"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Hüllendruck halten",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P9"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Hülle füllen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P14"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P12",
+          "P14"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P1",
+          "P3"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P1",
+          "P10"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrzeug festhalten",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P14"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P11"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P14"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P14"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E6",
+        "nach": "E4",
+        "art": "stoff",
+        "medium": "Kraftstoff (Verbrennungsantrieb des Kindartikels)",
+        "absatz_ids": [
+          "P6",
+          "P17"
+        ],
+        "schnittstelle": "Kraftstoff- oder Energieanschluss der Antriebsmaschine"
+      },
+      {
+        "id": "S2",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Auftriebskraft aus Traggas oder Heißluft",
+        "absatz_ids": [
+          "P5",
+          "P17"
+        ],
+        "schnittstelle": "Lasteinleitung in die Hülle"
+      },
+      {
+        "id": "S3",
+        "von": "E4",
+        "nach": "E3",
+        "art": "pneumatisch",
+        "medium": "Stauluft aus dem Propellerabstrom für Ballonette oder Überdruckhülle",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P17"
+        ],
+        "schnittstelle": "Ballonettluft"
+      },
+      {
+        "id": "S4",
+        "von": "E6",
+        "nach": "E3",
+        "art": "stoff",
+        "medium": "Brennstoff für den Brenner (Heißluft-Luftschiff)",
+        "absatz_ids": [
+          "P9"
+        ],
+        "schnittstelle": "Brennstoffanschluss des Brenners"
+      },
+      {
+        "id": "S5",
+        "von": "E4",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub und Hubkräfte",
+        "absatz_ids": [
+          "P10",
+          "P12"
+        ],
+        "schnittstelle": "Befestigung der Vortriebseinheiten"
+      },
+      {
+        "id": "S6",
+        "von": "E8",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Nutzlast",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Lastaufnahme an der Gondel"
+      },
+      {
+        "id": "S7",
+        "von": "E7",
+        "nach": "E3",
+        "art": "information",
+        "medium": "Bedienbefehle für Ventile, Gebläse, Ballast oder Brenner",
+        "absatz_ids": [
+          "P6",
+          "P17"
+        ],
+        "schnittstelle": "Bedien- und Anzeigeschnittstelle für Auftrieb und Hüllendruck"
+      },
+      {
+        "id": "S8",
+        "von": "E10",
+        "nach": "E7",
+        "art": "information",
+        "medium": "Zustands-, Druck- und Navigationsdaten; bei Fernsteuerung über Datenverbindung zum Leitstand",
+        "absatz_ids": [
+          "P5",
+          "P14"
+        ],
+        "schnittstelle": "Bedien- und Anzeigeschnittstelle für Auftrieb und Hüllendruck"
+      },
+      {
+        "id": "S9",
+        "von": "E7",
+        "nach": "E5",
+        "art": "information",
+        "medium": "Ruderbefehle",
+        "absatz_ids": [
+          "P6",
+          "P10"
+        ],
+        "schnittstelle": "Ruderansteuerung"
+      },
+      {
+        "id": "S10",
+        "von": "E6",
+        "nach": "E9",
+        "art": "elektrisch",
+        "medium": "Bordstrom",
+        "absatz_ids": [
+          "P14"
+        ],
+        "schnittstelle": "Bordnetzeinspeisung"
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E3",
+        "bezeichnung": "Auftriebsprinzip und Traggas",
+        "alternativen": [
+          "Helium als Traggas (Kindartikel Luftschiff)",
+          "Heißluft mit Brenner (Heißluft-Luftschiff, nicht durch einen Blattartikel beschrieben)",
+          "Wasserstoff als Traggas (historisch, im Kindartikel ausgeschlossen)"
+        ],
+        "auswahlkriterien": [
+          "Traggas- und Betriebskosten",
+          "Tragfähigkeit je Volumen und Fahrtdauer",
+          "Brand- und Explosionsschutz",
+          "Abrüsten, Lagern und Transport nach jeder Fahrt",
+          "Windempfindlichkeit des Einsatzes"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E6",
+            "beschreibung": "Heißluft: zusätzlicher Brennstoffvorrat für den Brenner neben dem Motorkraftstoff."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Heißluft: Wärmeschutz der Hülle gegen Brennerwärme."
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Heißluft und Wasserstoff: erweiterter Brand- und Explosionsschutz."
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Heißluft: leichte, nach jeder Fahrt entleerbare Hülle, überwiegend in Prallbauweise."
+          }
+        ],
+        "absatz_ids": [
+          "P7",
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E2",
+        "bezeichnung": "Bauweise des Tragkörpers",
+        "alternativen": [
+          "Prallluftschiff",
+          "Halbstarres Luftschiff mit Kielstruktur",
+          "Starrluftschiff mit Gerüst und Traggaszellen"
+        ],
+        "auswahlkriterien": [
+          "Größe und Traggasvolumen",
+          "Strukturmasse und Nutzlast",
+          "Bodenhandhabung und Abrüstbarkeit",
+          "Abdeckung: alle drei Bauweisen im Kindartikel Luftschiff"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Ballonette halten bei Prall- und halbstarrer Bauweise die Form, beim Starrluftschiff trimmen sie allenfalls."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Vortriebseinheiten werden an Gondel, Kielstruktur oder Gerüst befestigt."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Ein Seilspannungsausgleich ist bei Steuerseilzügen entlang einer dehnbaren Hülle nötig."
+          }
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E3",
+        "bezeichnung": "Auftriebsanteil",
+        "alternativen": [
+          "Nahe am statischen Gleichgewicht (Kindartikel Luftschiff)",
+          "Dynastat mit tragendem Rumpf oder Flügeln",
+          "Rotastat mit Hubrotoren"
+        ],
+        "auswahlkriterien": [
+          "Fahrgeschwindigkeit",
+          "Masse und Wechsel der Nutzlast beim Be- und Entladen ohne Ballastausgleich",
+          "Schwebedauer und Energiebedarf",
+          "Start- und Landeverfahren mit Fahrwerk oder Hubrotor"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Abgeflachter oder beflügelter Tragkörper und Fahrwerk für Start und Landung mit Anlauf, an dem ein Bremssystem mit Radbremsen hinzukommen kann."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Vortrieb oder Hubrotoren tragen dauerhaft einen Teil des Gewichts und werden flugkritisch."
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Höherer Energiebedarf durch dauernden aerodynamischen Auftrieb."
+          }
+        ],
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E4",
+        "bezeichnung": "Antriebsart",
+        "alternativen": [
+          "Verbrennungsmotor mit Luftschrauben und Kraftstofftank (Kindartikel Luftschiff)",
+          "Elektrische Maschine mit Batterie (nicht modelliert)"
+        ],
+        "auswahlkriterien": [
+          "Fahrtdauer",
+          "Massenkonstanz während der Fahrt",
+          "Einsatz in Hallen",
+          "Zulassungsweg"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E6",
+            "beschreibung": "Batterie ersetzt den Kraftstofftank."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Ohne Kraftstoffverbrauch entfällt die Ballastwasserrückgewinnung aus dem Abgas."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Batterietemperierung sowie Kühlung von elektrischer Maschine und Leistungselektronik treten an die Stelle von Kühler und Ölkühler des Verbrennungsmotors; die Abgaswärme für die Innenraumheizung entfällt."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Leistungselektronik für die elektrische Maschine kommt hinzu."
+          }
+        ],
+        "absatz_ids": [
+          "P13",
+          "P14"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E7",
+        "bezeichnung": "Besatzung und Führung",
+        "alternativen": [
+          "Bemannt mit Cockpit (Kindartikel Luftschiff)",
+          "Ferngesteuert von einem Leitstand am Boden (nicht modelliert)"
+        ],
+        "auswahlkriterien": [
+          "Einsatzzweck",
+          "Größe und Nutzlast",
+          "Zulassungsweg"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E10",
+            "beschreibung": "Fernsteuerung erfordert eine Datenverbindung zum Leitstand."
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Ohne Insassen entfällt die Notausrüstung; das Hauptsystem wird zu Assistenz und Sicherheit."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Ohne Besatzung entfällt die Fahrgastbeförderung als Nutzlastart."
+          }
+        ],
+        "absatz_ids": [
+          "P13",
+          "P14"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Fahrzeug als Heliumluftschiff, als Heißluft-Luftschiff oder als Hybridluftschiff mit wesentlichem aerodynamischem Auftrieb ausgeführt werden?",
+        "element_ids": [
+          "E1",
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort folgt aus Schwebedauer und Energiebedarf, Einsatzdauer und Abrüsten sowie Geschwindigkeit und Nutzlastwechsel und bestimmt die Fahrzeugart innerhalb des Taxons und damit, ob der Kindartikel Luftschiff als Grundlage genügt.",
+        "variante_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Soll der Tragkörper als Prallluftschiff, als halbstarres oder als starres Luftschiff ausgeführt werden?",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Formhaltung durch Ballonette, Befestigung der Vortriebseinheiten und Seilführung der Ruder ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welcher Teil der Nutzlast darf aerodynamisch oder durch Schub getragen werden, und muss das Fahrzeug ohne Anlauf starten und landen können?",
+        "element_ids": [
+          "E3",
+          "E4",
+          "E2"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort legt fest, ob ein statisch getragenes oder ein hybrides Fahrzeug mit Fahrwerk und flugkritischem Antrieb nötig ist.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Soll der Antrieb mit Verbrennungsmotor und Kraftstofftank oder elektrisch mit Batterie ausgeführt werden?",
+        "element_ids": [
+          "E4",
+          "E6"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Massenausgleich während der Fahrt, Energiespeicher und Thermomanagement ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Soll das Fahrzeug bemannt mit Cockpit oder ferngesteuert von einem Leitstand am Boden betrieben werden?",
+        "element_ids": [
+          "E7",
+          "E10",
+          "E11"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Die Antwort entscheidet über Bedienraum, Datenverbindung und Insassenschutz und darüber, ob die europäische Sonderbedingung für bemannte Gasluftschiffe als Zulassungsgrundlage in Frage kommt.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Muss das Fahrzeug nach jeder Fahrt abgerüstet und auf einem Anhänger transportiert werden können, oder stehen Mast oder Halle zur Verfügung?",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Auftriebsprinzip, Bauweise der Hülle und die Mastschnittstelle ab.",
+        "variante_ids": [
+          "V1",
+          "V2"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E3",
+          "E7"
+        ],
+        "thema": "Auftriebsbilanz und Trimmung",
+        "kenngroessen": [
+          "statische Schwere",
+          "Schwerpunktlage",
+          "Trimmung",
+          "Hüllen- und Ballonettdruck",
+          "Abnahme der Auftriebsleistung"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA Special Condition SC GAS, Gas Airships (Musterzulassung bemannter Gasluftschiffe, EU)",
+            "quellen_id": "Q3",
+            "fundstelle": "SC GAS.2000 (a)(5) und (a)(12); SC GAS.2100 (d); SC GAS.2355 (a)"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E2"
+        ],
+        "thema": "Verankerung und Bodenhandhabung",
+        "kenngroessen": [
+          "zulässiger Bodenwind am Mast",
+          "Mindeststärke der Bodenmannschaft",
+          "Haltekraft der Mastschnittstelle"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA Special Condition SC GAS, Gas Airships (Musterzulassung bemannter Gasluftschiffe, EU)",
+            "quellen_id": "Q3",
+            "fundstelle": "SC GAS.2155 (a) und (b); SC GAS.2380 (a) bis (d)"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E6",
+          "E4"
+        ],
+        "thema": "Energiespeicherung und Energieversorgung des Antriebs",
+        "kenngroessen": [
+          "Unabhängigkeit der Energiespeicher",
+          "Energiereserve",
+          "Blitzschutz",
+          "Trennbarkeit gespeicherter Energie"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA Special Condition SC GAS, Gas Airships (Musterzulassung bemannter Gasluftschiffe, EU)",
+            "quellen_id": "Q3",
+            "fundstelle": "SC GAS.2400 (f); SC GAS.2430 (a)(1) bis (a)(5)"
+          }
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Taxonomie: Das Taxon ist nur mit A-0091 (Luftschiff, bemanntes Heliumluftschiff mit Verbrennungsmotor) besetzt. Heißluft-Luftschiffe, Hybridluftschiffe (Dynastat, Rotastat), elektrisch oder solar angetriebene und ferngesteuerte Luftschiffe erfüllen die Taxondefinition aus P3, sind aber durch keinen Blattartikel abgedeckt; im Inventar klären, ob sie als weitere Kindartikel vorgesehen sind.",
+    "Recherche Norm: EASA-Entwurf CS-31HA (Certification Specifications for Hot Air Airships) als Beleg für den Aufbau des Heißluft-Luftschiffs (Suchbegriffe: EASA CS-31HA hot air airships); Ziel: Beleg für die Herleitung in P9, die bislang nur Sicherheit gering trägt.",
+    "Recherche Norm: FAA Hybrid Certification Criteria for Transport Category Hybrid Airships (in Q3 als Nachweismittel genannt) abrufen; Suchbegriffe: FAA hybrid airship certification criteria transport category; Ziel: Beleg für P12.",
+    "Recherche Fachliteratur: elektrisch und solar angetriebene Luftschiffe und Höhenplattformen (Suchbegriffe: Miller Operational Capability of High Altitude Solar Powered Airships AIAA 2005-7487; solar powered airship architecture); Ziel: Beleg für die Herleitung in P14.",
+    "Recherche Norm: ICAO-Einteilung der Luftfahrzeuge (Annex 7, Tabelle der Luftfahrzeugarten: power-driven lighter-than-air aircraft = airship) als international gültiger Beleg der Taxondefinition; in diesem Lauf nicht abgerufen."
+  ]
+}
