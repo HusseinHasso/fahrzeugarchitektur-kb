@@ -1,0 +1,3162 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0114",
+  "artikeltyp": "blatt",
+  "titel": "Raumsonde",
+  "betrachtungsumfang": "Generische Referenzarchitektur unbemannter Raumsonden für Flüge zu Körpern des Sonnensystems in den Missionsklassen Vorbeiflugsonde, Orbiter, Lander und Atmosphärensonde, Impaktor und Penetrator sowie Probenrückführung, einschließlich des Leitstands am Boden. Antriebsarten: chemisch mit Einstofftreibstoff Hydrazin oder hypergolem Zweistofftreibstoff (Energiespeicher Treibstofftanks mit Druckgastank, Energiewandler Haupttriebwerk und Steuertriebwerke) sowie solarelektrisch (Energiespeicher Xenon in den Treibstofftanks, elektrische Energie aus dem Solargenerator, Energiewandler Ionentriebwerk). Energiequellen: Solargenerator mit Pufferbatterie, Radionuklidgenerator, Primärbatterie. Ausgeschlossen sind Sonnensegel, nuklearelektrische Antriebe, Rover mit Fahrwerk, Ballonsonden, Erdsatelliten und Weltraumteleskope, bemannte Raumfahrzeuge sowie die Trägerrakete.",
+  "status": "in_arbeit",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Basics of Space Flight, Chapter 11: Onboard Systems, Page One (Systems, Subsystems, and Assemblies; Structure Subsystem; Data Handling Subsystems)",
+      "urheber": "NASA Science / Jet Propulsion Laboratory, Basics of Space Flight",
+      "stand": "Fassung vom Abrufdatum",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-1/",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Basics of Space Flight, Chapter 11: Onboard Systems, Page Two (Attitude and Articulation Control Subsystems; Telecommunications Subsystems)",
+      "urheber": "NASA Science / Jet Propulsion Laboratory, Basics of Space Flight",
+      "stand": "Fassung vom Abrufdatum",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-2/",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Basics of Space Flight, Chapter 11: Onboard Systems, Page Three (Electrical Power Supply and Distribution Subsystems)",
+      "urheber": "NASA Science / Jet Propulsion Laboratory, Basics of Space Flight",
+      "stand": "Fassung vom Abrufdatum",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-3/",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Basics of Space Flight, Chapter 11: Onboard Systems, Page Four (Temperature Control, Micro-meteoroid Protection, Propulsion, Mechanical Devices, Redundancy)",
+      "urheber": "NASA Science / Jet Propulsion Laboratory, Basics of Space Flight",
+      "stand": "Fassung vom Abrufdatum",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Basics of Space Flight, Chapter 9: Spacecraft Classification",
+      "urheber": "NASA Science / Jet Propulsion Laboratory, Basics of Space Flight",
+      "stand": "Fassung vom Abrufdatum",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter9-1/",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "Basics of Space Flight, Chapter 13: Navigation, Page One",
+      "urheber": "NASA Science / Jet Propulsion Laboratory, Basics of Space Flight",
+      "stand": "Fassung vom Abrufdatum",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter13-1/",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q7",
+      "titel": "Raumsonde",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "oldid 272489631",
+      "url": "https://de.wikipedia.org/w/index.php?title=Raumsonde&oldid=272489631",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q8",
+      "titel": "Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, including the Moon and Other Celestial Bodies (Resolution 2222 (XXI) der UN-Generalversammlung)",
+      "urheber": "Vereinte Nationen; Wiedergabe durch das United Nations Office for Outer Space Affairs",
+      "stand": "Vertragstext, Fassung vom Abrufdatum",
+      "url": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q9",
+      "titel": "Planetary Protection",
+      "urheber": "NASA Office of Safety and Mission Assurance, Office of Planetary Protection",
+      "stand": "Fassung vom Abrufdatum",
+      "url": "https://sma.nasa.gov/sma-disciplines/planetary-protection",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Eine Raumsonde ist nach der deutschsprachigen Enzyklopädie ein unbemannter Raumflugkörper, der anders als Erdbeobachtungssatelliten und Weltraumteleskope zu einem oder mehreren Untersuchungsobjekten im Sonnensystem geschickt wird. Nach der Aufgabe unterscheidet sie Vorbeiflugsonden, Orbiter, Lander, Impaktoren, Penetratoren und Sonden zur Probenrückführung. Die NASA nennt zusätzlich Atmosphärensonden, die meist eine andere Raumsonde ans Ziel bringt, sowie Rover.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Einleitung; Abschnitt Eigenschaften, Aufzählung der Sondenarten"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitte Types of Spacecraft und Atmospheric Spacecraft"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Die NASA nennt die Raumsonde auch Flugsystem, im Unterschied zum Bodensystem. Typische Subsysteme sind Struktur, Temperaturkontrolle, mechanische Einrichtungen, Datenverarbeitung, Lage- und Ausrichtungsregelung, Telekommunikation, Energieversorgung und -verteilung sowie Antrieb; Atmosphärensonden können Antrieb und Lageregelung ganz fehlen. Wegen großer Signallaufzeiten brauchen Raumsonden Systeme, die Lageregelung und Ablaufsteuerung in gewissem Umfang unabhängig von Bodenstationen ausführen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitte Chapter Objectives und Systems, Subsystems, and Assemblies"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt Eigenschaften, zweiter Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Dieser Artikel beschreibt die generische Referenzarchitektur einer interplanetaren Raumsonde. Die Systemgrenze schließt den Leitstand am Boden ein, weil die Sonde ohne Kommandos und Bahnverfolgung nicht betrieben werden kann; nach dem Start ist die Funkstrecke die einzige Verbindung nach außen. Die Hauptsysteme sind mechanisch, elektrisch, stofflich, thermisch und informationstechnisch gekoppelt und werden im Folgenden bis zu den Komponenten zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P2",
+              "Q6: Bahnbestimmung und Bahnkorrektur erfolgen am Boden aus Bahnverfolgungsdaten, Kommandos werden hochgeladen",
+              "Nach der Trennung von der Trägerrakete besteht keine stoffliche oder mechanische Verbindung zur Erde."
+            ],
+            "schluss": "Die Systemgrenze umfasst Flugsystem und Leitstand; die Kopplung nach außen erfolgt über Funk."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Das Struktursubsystem trägt nach der NASA alle Komponenten und muss Handhabungs- und Startlasten sowie den Triebwerksbetrieb ertragen. Sein Hauptteil, der Sondenbus, nimmt Komponenten innen und außen auf, schützt empfindliche Module und bietet Befestigungspunkte für Ausleger, Antennen und Scanplattformen; Magnetometer sitzen weit außen an einem Ausleger. Isolationsdecken schützen teilweise vor Mikrometeoroiden, Kometensonden tragen massive Schilde. Oft pyrotechnisch ausgelöste Mechanismen trennen die Sonde von der Trägerrakete, entfalten Ausleger, lösen Abdeckungen und werfen den Hitzeschild ab; pyrotechnische Bauteile wirken nur einmal und erzeugen Stöße.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Structure Subsystem"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitte Micro-meteoroid Protection und Mechanical Devices Subsystems"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Im Modell gliedert sich die Fahrzeugstruktur in die Primärstruktur mit Sondenbus, Ausleger und Mikrometeoroidenschutz sowie die Mechanismen mit Pyroelemente genannten Auslösern und Entfaltungsmechanismen. Der Lastpfad führt von der Trennstelle zur Trägerrakete und vom Haupttriebwerk über den Sondenbus zu allen Geräten. Den Zündstrom liefert das Energieversorgungssystem; je nach Sondenart leiten Befestigungen für Tochtersonde, Hitzeschild und Landevorrichtung zusätzliche Lasten ein.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "Q4: Pyrotechnische Einrichtungen werden über eine Schalteinheit des Energiesubsystems gezündet",
+              "Schub- und Startkräfte müssen über ein tragendes Element zu allen Massen geleitet werden."
+            ],
+            "schluss": "Die Fahrzeugstruktur besteht aus Primärstruktur und Mechanismen mit Schnittstellen zu Antrieb, Energieversorgung und Fahrzeugsteuerung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ],
+      "element_id": "E2"
+    },
+    {
+      "ueberschrift": "Antriebssystem",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P6",
+          "text": "Nach dem Start nutzt eine Raumsonde nach der NASA eigene Antriebe für Lagehaltung, Manöver und Bahnkorrekturen. Triebwerke mit mehreren hundert Newton dienen etwa dem Einschuss in eine Umlaufbahn, kleinere mit weniger als einem bis zehn Newton Bahnkorrekturen, der Desaturierung von Reaktionsrädern und der Lagehaltung. Dazu gehören Treibstofftanks, Leitungen mit elektrisch oder pyrotechnisch betätigten Ventilen und Heliumtanks zur Druckbeaufschlagung. Verwendet werden hypergole Zweistofftreibstoffe oder Hydrazin. Ionentriebwerke beschleunigen ionisiertes Xenon elektrisch mit Strom aus Solarzellen und stoßen Elektronen aus, damit sich die Sonde nicht negativ auflädt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Propulsion Subsystems"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Im Modell umfasst das Subsystem Chemischer Antrieb Haupttriebwerk, Steuertriebwerke sowie Ventile und Leitungen; Elektrischer Antrieb umfasst Ionentriebwerk und Neutralisator. Tanks gehören nach der Zuordnungsregel zum Energieversorgungssystem. Beim Manöver bestimmt der Leitstand die Geschwindigkeitsänderung, der Lageregelungsrechner richtet die Sonde aus, die Ventile geben Treibstoff frei, und der Schub wirkt über die Triebwerksbefestigung auf den Sondenbus. Die Antriebsart verändert Tanks, Solargenerator und Wärmehaushalt; Atmosphärensonden kann der Antrieb ganz fehlen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "Q6: Das Bahnkorrekturteam bestimmt den Vektor der Geschwindigkeitsänderung, der in Ausrichtung und Triebwerkszündungen zerlegt wird",
+              "Zuordnungsliste des Glossars: Kraftstofftank gehört zur Energieversorgung",
+              "P2"
+            ],
+            "schluss": "Das Antriebssystem gliedert sich in chemischen und elektrischen Antrieb; Tanks liegen im Energieversorgungssystem."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ],
+      "element_id": "E10"
+    },
+    {
+      "ueberschrift": "Energieversorgungssystem",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Strom liefern nach der NASA heute im Wesentlichen Photovoltaik oder Radionuklid-Energiesysteme; Primärbatterien eignen sich nur für kurzlebige Missionen wie Atmosphärensonden. Jenseits etwa der Marsbahn würden Solarflächen unpraktikabel groß. Radionuklidgeneratoren wandeln Zerfallswärme von Plutonium-238 mit Thermoelementen in Strom; ihre Wärme kann Sonde und Treibstofftanks wärmen, muss aber von Infrarotinstrumenten abgeschirmt werden. Ein Shunt-Regler hält die Busspannung konstant, wiederaufladbare Batterien überbrücken bei Solarbetrieb Schatten und Manöver, und eine Schalteinheit lädt vor Pyrozündungen eine Kondensatorbank. Für NASA-Missionen mit Radionuklid-Energiesystem verlangt der US-amerikanische National Environmental Policy Act eine behördenübergreifende Umweltprüfung. Nach der Enzyklopädie nutzen Sonden zu äußeren Planeten oft Radionuklidbatterien, Juno aber Solarzellen beim Jupiter.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitte Electrical Power Supply and Distribution Subsystems, Photovoltaics, Radioisotope Power Systems, Electrical Power Distribution, Electrical Power Storage"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Mechanical Devices Subsystems, Absatz zur pyrotechnic switching unit"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt Eigenschaften, dritter Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P9",
+          "text": "Das Energieversorgungssystem gliedert sich daher in die Stromerzeugung mit Solargenerator, Radionuklidgenerator oder Primärbatterie, bei Solarbetrieb mit Pufferbatterie, die Energieaufbereitung mit Shunt-Regler und Pyro-Schalteinheit sowie die Treibstoffversorgung mit Treibstofftanks und Druckgastank. Strom fließt vom Generator über den Regler zum Hauptbus, im Schatten aus der Pufferbatterie, bei kurzlebigen Sonden direkt aus der Primärbatterie. Chemischer Treibstoff fließt, vom Druckgas gefördert, zu den Ventilen; Xenon wird über eine Druckregelung zum Ionentriebwerk geführt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P8",
+              "P6",
+              "Zuordnungsliste des Glossars: Kraftstofftank gehört zur Energieversorgung",
+              "Jeder elektrische Verbraucher braucht eine Quelle, eine Spannungsregelung und bei unterbrochener Erzeugung einen Speicher."
+            ],
+            "schluss": "Stromerzeugung, Energieaufbereitung und Treibstoffversorgung bilden die Subsysteme des Energieversorgungssystems."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E18"
+    },
+    {
+      "ueberschrift": "Lenksystem",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Die Lage muss nach der NASA geregelt werden, damit Hochgewinnantenne und Instrumente richtig zeigen, Sonne und Schatten thermisch genutzt werden und Manöver in die richtige Richtung wirken. Drallstabilisierte Sonden nutzen die Kreiselwirkung der Rotation, dreiachsenstabilisierte halten die Lage mit Steuertriebwerken oder Reaktionsrädern, deren überschüssigen Drehimpuls Triebwerke abbauen. Sternsensoren und Sonnensensoren liefern die Himmelsreferenz, Kreisel die Inertialreferenz. Scanplattformen, Solarpaneele und schwenkbare Düsen werden zusätzlich ausgerichtet; Lage und Ausrichtung berechnet ein eigener Rechner.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Attitude and Articulation Control Subsystems (AACS), Unterabschnitte Spin, 3-Axis, Articulation, Celestial Reference, Inertial Reference"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Im Modell übernimmt das Lenksystem diese Lage- und Ausrichtungsregelung, weil eine Raumsonde ihre Bewegungsrichtung nur über Lage und Schubrichtung ändert. Es umfasst die Lagesensorik mit Sternsensor, Sonnensensor und Inertialreferenzeinheit, die Lagestellglieder mit Reaktionsräder genannten Drallrädern, die Ausrichtungsmechanismen Scanplattform und Nachführantriebe sowie den Lageregelungsrechner, der aus den Lagemesswerten Stellbefehle bildet. Überschüssigen Drehimpuls der Reaktionsräder bauen die Steuertriebwerke ab. Bei Drallstabilisierung entfallen Reaktionsräder weitgehend, dafür werden Antennen oder Instrumente entdrallt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P10",
+              "P6",
+              "Ohne Fahrweg ändert ein Raumflugkörper seine Bewegungsrichtung nur durch Schub in geeigneter Richtung."
+            ],
+            "schluss": "Das Lenksystem ist der Regelkreis aus Lagesensorik, Lageregelungsrechner, Lagestellgliedern und Ausrichtungsmechanismen."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ],
+      "element_id": "E29"
+    },
+    {
+      "ueberschrift": "Leitstand",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Navigation umfasst nach der NASA Referenzbahn, Bahnbestimmung und Bahnkorrektur. Weil die Sonde nicht direkt beobachtbar ist, werden Bahnverfolgungsdaten ausgewertet; Korrekturen ergeben sich als Geschwindigkeitsänderung, die in Ausrichtung und Triebwerkszündungen zerlegt und als Kommandos hochgeladen wird. Planungsteams erstellen Kommandosequenzen für den Bordrechner. Die Lichtlaufzeit verhindert sofortige Reaktionen. Nach der Enzyklopädie wird über Doppler-Effekt und Signallaufzeiten navigiert.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Abschnitte The Three Parts of Navigation, Orbit Determination, Flight Path Control"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitte Sequence Storage und Fault Protection and Safing"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt Eigenschaften, erster Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Im Modell besteht der Leitstand aus dem Missionskontrollzentrum für Planung, Navigation und Auswertung und dem Bodenstationsnetz mit Antennen, Sendern und Empfängern. Kommandosequenzen gehen über die Funkstrecke zum Transponder, Telemetrie und Bahnverfolgungsdaten zurück; bei Landern kann ein Orbiter als Relais dazwischenliegen. Mit wachsender Entfernung verlagern sich zeitkritische Entscheidungen an Bord.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P12",
+              "P19",
+              "P2"
+            ],
+            "schluss": "Der Leitstand gliedert sich in Missionskontrollzentrum und Bodenstationsnetz und ist über die Funkstrecke mit der Telekommunikation gekoppelt."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ],
+      "element_id": "E41"
+    },
+    {
+      "ueberschrift": "Nutzlastsystem",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Vorbeiflugsonden beobachten ihre Ziele nach der NASA im Vorüberflug, idealerweise mit nachführbaren optischen Instrumenten. Atmosphärensonden messen direkt Zusammensetzung, Temperatur, Druck, Dichte, Wolken und Blitze; meist bringt sie eine andere Sonde ans Ziel, bei Galileo leitete der Orbiter die Daten weiter. Drallstabilisierung nützt Feld- und Teilcheninstrumenten, Dreiachsenstabilisierung optischen Instrumenten.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitte Flyby Spacecraft und Atmospheric Spacecraft"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt AACS, Absätze zu Vor- und Nachteilen von Drall- und Dreiachsenstabilisierung"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Im Modell gliedert sich das Nutzlastsystem in das Subsystem Wissenschaftliche Instrumente mit Fernerkundungsinstrumenten, Feld- und Teilcheninstrumenten und In-situ-Instrumenten sowie eine optionale Tochtersonde. Die Instrumente beziehen geschaltete Leistung vom Stromverteiler, senden Daten über das Bussystem an den Zentralrechner und stellen Ausrichtungs- und Temperaturforderungen; die Tochtersonde wird über Pyroelemente freigegeben.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P14",
+              "P16",
+              "P18",
+              "P4",
+              "Messgeräte brauchen elektrische Leistung, einen Datenweg und zulässige Betriebsbedingungen."
+            ],
+            "schluss": "Das Nutzlastsystem besteht aus wissenschaftlichen Instrumenten und optional einer Tochtersonde mit Schnittstellen zu Elektrik, Fahrzeugsteuerung, Lenksystem und Thermomanagement."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ],
+      "element_id": "E44"
+    },
+    {
+      "ueberschrift": "Elektrik und Elektronik",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "Fast jede elektrische Komponente lässt sich nach der NASA per Kommando über Relais an den Hauptbus schalten; manchmal müssen Verbraucher abgeschaltet werden, bevor andere einschalten, damit die Last im Rahmen der Versorgung bleibt. Spannungen am Hauptbus und Ströme vieler Komponenten werden telemetriert. Kabel trägt der Sondenbus.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Electrical Power Distribution"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Structure Subsystem, zweiter Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P17",
+          "text": "Im Modell bündelt Elektrik und Elektronik den Stromverteiler mit Hauptbus und Relais, den Leitungssatz und das Bussystem. Der Stromverteiler schaltet die aufbereitete Leistung an Instrumente, Reaktionsräder, Heizelemente, Ionentriebwerk und Pyro-Schalteinheit; das Bussystem verbindet Zentralrechner, Lageregelungsrechner, Instrumente und Temperatursensoren.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P16",
+              "P8",
+              "Jeder geschaltete Verbraucher braucht eine Leitung vom Verteiler, jeder Datenaustausch zwischen Geräten ein Übertragungsmedium."
+            ],
+            "schluss": "Elektrik und Elektronik besteht aus Stromverteiler, Leitungssatz und Bussystem."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E50"
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P18",
+          "text": "Meist steuert nach der NASA ein zentraler Rechner die Sonde, mitunter Command and Data Subsystem genannt: Er führt die Zeit, interpretiert Kommandos, formatiert Telemetrie und verwaltet den übergeordneten Fehlerschutz. Sein Speicher hält hochgeladene Kommandosequenzen. Der Bordzeitgeber taktet fast alle Aktivitäten und versieht Telemetrie mit Zeitmarken. Telemetrie wird in Rahmen oder Pakete, etwa nach CCSDS, gepackt, komprimiert, codiert und bei fehlender Verbindung gespeichert.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitte Data Handling Subsystems, Sequence Storage, Spacecraft Clock, Telemetry Packaging and Coding, Data Storage"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P19",
+          "text": "Die Telekommunikation richtet sich nach Entfernung, Frequenzband, Datenrate, Leistung und Masse. Hochgewinnantennen für die Fernverbindung müssen auf Bruchteile eines Grades zur Erde zeigen und sind fest oder schwenkbar; Niedriggewinnantennen decken fast alle Richtungen bei geringer Datenrate ab. Der Sender erzeugt einen Träger meist im S-, X- oder Ka-Band, ein Halbleiter- oder Wanderfeldröhrenverstärker verstärkt ihn. Der Empfänger liefert über einen Kommandodetektor die Kommandos an den zentralen Rechner; Sender und Empfänger bilden meist einen Transponder. Marsorbiter tragen UHF-Relaisfunk für Fahrzeuge auf der Oberfläche.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitte Telecommunications Subsystems, High-Gain Antennas, Low-Gain Antennas, Medium-gain Antennas, Spacecraft Transmitters, Spacecraft Receivers, Communications Relay"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P20",
+          "text": "Im Modell umfasst Fahrzeugsteuerung und Information die Subsysteme Bordrechner und Datenverarbeitung mit Zentralrechner, Datenspeicher und Bordzeitgeber sowie Telekommunikation mit Hochgewinnantenne, Niedriggewinnantenne, Transponder, Leistungsverstärker und Relaisfunkgerät. Daten laufen von den Instrumenten über Zentralrechner, Transponder und Leistungsverstärker zur Antenne, Kommandos umgekehrt. Eine feste Hochgewinnantenne zwingt die ganze Sonde zur Erdausrichtung, eine schwenkbare braucht Nachführantriebe.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P18",
+              "P19",
+              "P10"
+            ],
+            "schluss": "Bordrechner und Datenverarbeitung sowie Telekommunikation bilden die Subsysteme; die Antennenanordnung koppelt an das Lenksystem."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E54"
+    },
+    {
+      "ueberschrift": "Assistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P21",
+          "text": "Eine robotische Sonde muss sich nach der NASA teilweise selbst überwachen, weil die Lichtlaufzeit sofortige Eingriffe verhindert. Fehlerschutzalgorithmen begrenzen Fehlerfolgen und stellen die Verbindung zur Erde wieder her; eine Reaktion ist der sichere Zustand, dessen Minimalfassung im Festwertspeicher liegt. Ein Kommandoverlust-Zeitgeber schaltet nach ausbleibenden Kommandos auf redundante Hardware um. Die meisten missionskritischen Komponenten sind redundant vorhanden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Fault Protection and Safing"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Redundancy and Flexibility"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P22",
+          "text": "Im Modell fasst Assistenz und Sicherheit Fehlerschutzsoftware, Safing-Festwertspeicher und Kommandoverlust-Zeitgeber zusammen. Es wertet Zustandsdaten aller Hauptsysteme aus, fordert beim Zentralrechner Umschaltungen oder den sicheren Zustand an und lässt über das Lenksystem die Erdrichtung suchen; physisch läuft es auf Rechnern der Fahrzeugsteuerung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P21",
+              "P18"
+            ],
+            "schluss": "Assistenz und Sicherheit ist ein logisch eigenständiges Hauptsystem aus Fehlerschutzsoftware, Safing-Festwertspeicher und Kommandoverlust-Zeitgeber."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ],
+      "element_id": "E65"
+    },
+    {
+      "ueberschrift": "Thermomanagement",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P23",
+          "text": "Interplanetare Sonden erfahren nach der NASA extreme Hitze und Kälte. Passiv wirken Mehrlagenisolation und optische Solarreflektoren aus Quarzspiegelkacheln, aktiv thermostatisch oder vom Boden geschaltete elektrische Heizer, Ersatzheizer und Radionuklid-Heizelemente. Temperatursensoren liefern Telemetrie, Jalousien mit Bimetallantrieb verändern die Abstrahlung. Aktive Kühlung ist meist unpraktisch. Beim Atmosphäreneintritt schützt ein ablativer oder isolierender Hitzeschild.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Temperature Control Subsystems"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P24",
+          "text": "Im Modell gliedert sich das Thermomanagement in Passive Thermalkontrolle mit Mehrlagenisolation, Optische Solarreflektoren, Radiatoren und Jalousien sowie Aktive Thermalkontrolle mit Heizelementen, Temperatursensoren und Radionuklid-Heizelementen. Im Vakuum gibt die Sonde Wärme nur durch Abstrahlung ab, daher bestimmt die Bilanz aus Einstrahlung, Abwärme und Abstrahlung die Oberflächen; Radiatoren und Jalousien geben die Verlustwärme von Shunt-Regler und Instrumenten ins All ab. Heizelemente hängen am Stromverteiler, Temperatursensoren melden an den Zentralrechner; Abwärme des Radionuklidgenerators kann die Treibstofftanks wärmen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P23",
+              "P8",
+              "Im Vakuum wird Wärme nach außen nur durch Strahlung übertragen.",
+              "Ein Shunt-Regler setzt überschüssige elektrische Leistung in Wärme um, die abgeführt werden muss."
+            ],
+            "schluss": "Das Thermomanagement besteht aus passiver und aktiver Thermalkontrolle mit elektrischen und informationstechnischen Schnittstellen."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E69"
+    },
+    {
+      "ueberschrift": "Bergungs- und Landesystem",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P25",
+          "text": "Atmosphärensonden schützt nach der NASA ein Hitzeschild; nach dessen Abwurf öffnen sich Fallschirme, und die Sonde arbeitet mit Batteriestrom weiter. Abwurf und Fallschirmöffnung können pyrotechnisch ausgelöst werden. Lander sollen die Oberfläche erreichen und lange genug überleben, Penetratoren einen Aufprall von Hunderten g überstehen. Nach der Enzyklopädie bleibt ein weich gelandeter Lander funktionsfähig, ein hart gelandeter wird zerstört.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitte Atmospheric Spacecraft, Lander Spacecraft, Penetrator Spacecraft"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Mechanical Devices Subsystems"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt Eigenschaften, Aufzählung der Sondenarten"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P26",
+          "text": "Im Modell umfasst das Bergungs- und Landesystem Hitzeschild, Fallschirmsystem und Landevorrichtung; es gehört zur Sonde oder zur Tochtersonde und entfällt bei Vorbeiflugsonden und Orbitern. Die Landevorrichtung besteht aus Landebeinen mit Bremstriebwerken, Airbags oder einer Aufprallstruktur und leitet Aufsetzkräfte in den Sondenbus. Ein Landeradar misst beim Abstieg Höhe und Geschwindigkeit, damit die Bremstriebwerke geregelt werden können. Probenrückführung verlangt zusätzlich eine Probennahmevorrichtung mit Probenbehälter im Nutzlastsystem und eine Rückkehrkapsel mit eigenem Hitzeschild für den Wiedereintritt.",
+          "begruendung": "modellwissen",
+          "belege": [],
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        }
+      ],
+      "element_id": "E78"
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P27",
+          "text": "Auf oberster Ebene besteht die Raumsonde damit aus Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Lenksystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Thermomanagement sowie Bergungs- und Landesystem; Bremssystem, Beleuchtung und Sicht sowie Neben- und Versorgungssysteme entfallen. Missionsklasse, Energiequelle und Stabilisierungsart bestimmen, welche Hauptsysteme vorhanden und wie sie ausgeprägt sind.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "P5",
+              "P7",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P17",
+              "P20",
+              "P22",
+              "P24",
+              "P26"
+            ],
+            "schluss": "Die Raumsonde besteht aus elf Hauptsystemen, deren Ausprägung von Missionsklasse, Energiequelle und Stabilisierungsart abhängt."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        },
+        {
+          "absatz_id": "P28",
+          "text": "Für Vertragsstaaten gilt der Weltraumvertrag der Vereinten Nationen: Nach Artikel IX sind Himmelskörper ohne schädliche Kontamination zu erforschen und nachteilige Veränderungen der Erdumwelt durch außerirdische Materie zu vermeiden; nach Artikel VI brauchen Tätigkeiten nichtstaatlicher Stellen Genehmigung und laufende Aufsicht. Die NASA ordnet ihre Missionen nach Begegnungsart und Zielkörper einer Planetenschutzkategorie I bis V zu; verbindlich ist dies nach NPD 8700.1, die Vorgaben enthält NPR 8715.24.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q8",
+              "fundstelle": "Vertragstext, Artikel VI und Artikel IX"
+            },
+            {
+              "quellen_id": "Q9",
+              "fundstelle": "Abschnitte International Policy, Missions, Mission Categories, Mission Design and Planning"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P29",
+          "text": "Der SysML-Block Raumsonde enthält die Hauptsysteme als Bestandteile. Dekompositionspfade sind etwa Energieversorgungssystem → Stromerzeugung → Solargenerator, Antriebssystem → Chemischer Antrieb → Haupttriebwerk, Lenksystem → Lagesensorik → Sternsensor, Fahrzeugsteuerung und Information → Telekommunikation → Transponder sowie Fahrzeugstruktur → Mechanismen → Pyroelemente. Ports bilden Hauptbus, Treibstoff- und Xenonleitungen, Triebwerksbefestigung, Bussystem, Pyro-Zündleitungen und Funkstrecke ab. Block Definition Diagrams zeigen die Zerlegung, Internal Block Diagrams die Flüsse, Aktivitäts- und Zustandsdiagramme Manöver, Safing und Betriebsmodi.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P7",
+              "P9",
+              "P11",
+              "P17",
+              "P20",
+              "P22"
+            ],
+            "schluss": "Die Zerlegung und die Schnittstellen der Hauptsystem-Abschnitte lassen sich unmittelbar als Blöcke, Ports und Konnektoren abbilden."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P30",
+          "text": "Elektrisch: Generatoren an Shunt-Regler und Stromverteiler; Pufferbatterie über den Hauptbus; Primärbatterie an Stromverteiler; Stromverteiler an Instrumente, Reaktionsräder, Heizelemente, Ionentriebwerk und Pyro-Schalteinheit, diese an Pyroelemente; Transponder über Leistungsverstärker an Hochgewinnantenne. Stofflich: Druckgastank an Treibstofftanks, Treibstoff über Ventile und Leitungen an die Triebwerke, Xenon an das Ionentriebwerk. Mechanisch: Schub, Hitzeschild und Landevorrichtung an den Sondenbus; Pyroelemente an Entfaltungsmechanismen, Fallschirmsystem und Tochtersonde; Entfaltungsmechanismen an Ausleger. Thermisch: Radionuklidgenerator an Treibstofftanks; Shunt-Regler und Instrumente an Radiatoren. Information: Lagesensorik an Lageregelungsrechner, dieser an Lagestellglieder, Nachführantriebe und Steuertriebwerke; Instrumente, Temperatursensoren, Fehlerschutzsoftware und Relaisfunkgerät an Zentralrechner, dieser an Datenspeicher, Transponder, Heizelemente und Lageregelungsrechner; Funkstrecke zwischen Hochgewinnantenne, Transponder und Bodenstationsnetz, dieses wechselseitig mit dem Missionskontrollzentrum; Kommandoverlust-Zeitgeber an Transponder.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P7",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P17",
+              "P20",
+              "P22",
+              "P24",
+              "P26"
+            ],
+            "schluss": "Die Flüsse ergeben sich aus den Wirkzusammenhängen der Hauptsystem-Abschnitte."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P31",
+          "text": "Funktionszuordnung: Fahrzeuglasten tragen – Primärstruktur, Sondenbus; Bauteile entfalten – Entfaltungsmechanismen, Pyroelemente; Mikrometeoroiden abschirmen – Mikrometeoroidenschutz, Mehrlagenisolation; Antriebsleistung erzeugen – Haupttriebwerk, Steuertriebwerke, Ionentriebwerk; Fahrzeug manövrieren – Antriebssystem, Lageregelungsrechner; Elektrostatische Aufladung ableiten – Neutralisator; Energie speichern – Pufferbatterie, Primärbatterie, Treibstofftanks, Druckgastank; Elektrische Energie erzeugen – Solargenerator, Radionuklidgenerator, Primärbatterie; Treibstoff fördern – Druckgastank, Ventile und Leitungen; Fahrzeug stabilisieren – Lagesensorik, Lagestellglieder, Lageregelungsrechner, Steuertriebwerke; Antennen und Instrumente ausrichten – Ausrichtungsmechanismen, Lageregelungsrechner; Flugbetrieb leiten – Missionskontrollzentrum; Fahrzeugposition bestimmen – Bodenstationsnetz, Transponder; Messdaten erfassen – Wissenschaftliche Instrumente; Nutzlast aussetzen – Tochtersonde, Pyroelemente; Elektrische Energie verteilen – Stromverteiler, Leitungssatz; Daten übertragen – Bussystem, Telekommunikation; Betriebsdaten aufzeichnen – Datenspeicher; Kommandosequenzen ausführen – Zentralrechner, Bordzeitgeber; Fahrzeugzustand überwachen – Zentralrechner, Fehlerschutzsoftware, Safing-Festwertspeicher, Kommandoverlust-Zeitgeber, Temperatursensoren; Betriebstemperatur regeln – Passive Thermalkontrolle, Aktive Thermalkontrolle, Radiatoren; Fahrzeug verzögern – Haupttriebwerk, Hitzeschild, Fallschirmsystem; Fahrzeug abstützen – Landevorrichtung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P7",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P17",
+              "P20",
+              "P22",
+              "P24",
+              "P26"
+            ],
+            "schluss": "Jede Funktion wird von den in den Hauptsystem-Abschnitten beschriebenen Elementen ausgeführt."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Raumsonde",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P27"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Primärstruktur",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Sondenbus",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Ausleger",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Mikrometeoroidenschutz",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E7",
+        "name": "Mechanismen",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Pyroelemente",
+        "typ": "komponente",
+        "eltern_id": "E7",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E9",
+        "name": "Entfaltungsmechanismen",
+        "typ": "komponente",
+        "eltern_id": "E7",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "E10",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E11",
+        "name": "Chemischer Antrieb",
+        "typ": "subsystem",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "E12",
+        "name": "Haupttriebwerk",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "E13",
+        "name": "Steuertriebwerke",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "E14",
+        "name": "Ventile und Leitungen",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "E15",
+        "name": "Elektrischer Antrieb",
+        "typ": "subsystem",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "E16",
+        "name": "Ionentriebwerk",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "E17",
+        "name": "Neutralisator",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "E18",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E19",
+        "name": "Stromerzeugung",
+        "typ": "subsystem",
+        "eltern_id": "E18",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "Solargenerator",
+        "typ": "komponente",
+        "eltern_id": "E19",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E21",
+        "name": "Radionuklidgenerator",
+        "typ": "komponente",
+        "eltern_id": "E19",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E22",
+        "name": "Pufferbatterie",
+        "typ": "komponente",
+        "eltern_id": "E19",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E82",
+        "name": "Primärbatterie",
+        "typ": "komponente",
+        "eltern_id": "E19",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Energieaufbereitung",
+        "typ": "subsystem",
+        "eltern_id": "E18",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E24",
+        "name": "Shunt-Regler",
+        "typ": "komponente",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E25",
+        "name": "Pyro-Schalteinheit",
+        "typ": "komponente",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Treibstoffversorgung",
+        "typ": "subsystem",
+        "eltern_id": "E18",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Treibstofftanks",
+        "typ": "komponente",
+        "eltern_id": "E26",
+        "absatz_ids": [
+          "P6",
+          "P9"
+        ]
+      },
+      {
+        "id": "E28",
+        "name": "Druckgastank",
+        "typ": "komponente",
+        "eltern_id": "E26",
+        "absatz_ids": [
+          "P6",
+          "P9"
+        ]
+      },
+      {
+        "id": "E29",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E30",
+        "name": "Lagesensorik",
+        "typ": "subsystem",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E31",
+        "name": "Sternsensor",
+        "typ": "komponente",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "E32",
+        "name": "Sonnensensor",
+        "typ": "komponente",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Inertialreferenzeinheit",
+        "typ": "komponente",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "E34",
+        "name": "Lagestellglieder",
+        "typ": "subsystem",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E35",
+        "name": "Reaktionsräder",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "E37",
+        "name": "Ausrichtungsmechanismen",
+        "typ": "subsystem",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Scanplattform",
+        "typ": "komponente",
+        "eltern_id": "E37",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "E39",
+        "name": "Nachführantriebe",
+        "typ": "komponente",
+        "eltern_id": "E37",
+        "absatz_ids": [
+          "P11",
+          "P20"
+        ]
+      },
+      {
+        "id": "E40",
+        "name": "Lageregelungsrechner",
+        "typ": "komponente",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "E41",
+        "name": "Leitstand",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E42",
+        "name": "Missionskontrollzentrum",
+        "typ": "komponente",
+        "eltern_id": "E41",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E43",
+        "name": "Bodenstationsnetz",
+        "typ": "komponente",
+        "eltern_id": "E41",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E44",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E45",
+        "name": "Wissenschaftliche Instrumente",
+        "typ": "subsystem",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "Fernerkundungsinstrumente",
+        "typ": "komponente",
+        "eltern_id": "E45",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E47",
+        "name": "Feld- und Teilcheninstrumente",
+        "typ": "komponente",
+        "eltern_id": "E45",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E48",
+        "name": "In-situ-Instrumente",
+        "typ": "komponente",
+        "eltern_id": "E45",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E49",
+        "name": "Tochtersonde",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E84",
+        "name": "Probennahmevorrichtung",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E50",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P16",
+          "P17"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E51",
+        "name": "Stromverteiler",
+        "typ": "komponente",
+        "eltern_id": "E50",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E52",
+        "name": "Leitungssatz",
+        "typ": "komponente",
+        "eltern_id": "E50",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E53",
+        "name": "Bussystem",
+        "typ": "komponente",
+        "eltern_id": "E50",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E54",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P20"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E55",
+        "name": "Bordrechner und Datenverarbeitung",
+        "typ": "subsystem",
+        "eltern_id": "E54",
+        "absatz_ids": [
+          "P20"
+        ]
+      },
+      {
+        "id": "E56",
+        "name": "Zentralrechner",
+        "typ": "komponente",
+        "eltern_id": "E55",
+        "absatz_ids": [
+          "P18",
+          "P20"
+        ]
+      },
+      {
+        "id": "E57",
+        "name": "Datenspeicher",
+        "typ": "komponente",
+        "eltern_id": "E55",
+        "absatz_ids": [
+          "P18",
+          "P20"
+        ]
+      },
+      {
+        "id": "E58",
+        "name": "Bordzeitgeber",
+        "typ": "komponente",
+        "eltern_id": "E55",
+        "absatz_ids": [
+          "P18",
+          "P20"
+        ]
+      },
+      {
+        "id": "E59",
+        "name": "Telekommunikation",
+        "typ": "subsystem",
+        "eltern_id": "E54",
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
+      },
+      {
+        "id": "E60",
+        "name": "Hochgewinnantenne",
+        "typ": "komponente",
+        "eltern_id": "E59",
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
+      },
+      {
+        "id": "E61",
+        "name": "Niedriggewinnantenne",
+        "typ": "komponente",
+        "eltern_id": "E59",
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
+      },
+      {
+        "id": "E62",
+        "name": "Transponder",
+        "typ": "komponente",
+        "eltern_id": "E59",
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
+      },
+      {
+        "id": "E63",
+        "name": "Leistungsverstärker",
+        "typ": "komponente",
+        "eltern_id": "E59",
+        "absatz_ids": [
+          "P20"
+        ]
+      },
+      {
+        "id": "E64",
+        "name": "Relaisfunkgerät",
+        "typ": "komponente",
+        "eltern_id": "E59",
+        "absatz_ids": [
+          "P20"
+        ]
+      },
+      {
+        "id": "E65",
+        "name": "Assistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P21",
+          "P22"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E66",
+        "name": "Fehlerschutzsoftware",
+        "typ": "komponente",
+        "eltern_id": "E65",
+        "absatz_ids": [
+          "P22"
+        ]
+      },
+      {
+        "id": "E67",
+        "name": "Safing-Festwertspeicher",
+        "typ": "komponente",
+        "eltern_id": "E65",
+        "absatz_ids": [
+          "P22"
+        ]
+      },
+      {
+        "id": "E68",
+        "name": "Kommandoverlust-Zeitgeber",
+        "typ": "komponente",
+        "eltern_id": "E65",
+        "absatz_ids": [
+          "P21",
+          "P22"
+        ]
+      },
+      {
+        "id": "E69",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E70",
+        "name": "Passive Thermalkontrolle",
+        "typ": "subsystem",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E71",
+        "name": "Mehrlagenisolation",
+        "typ": "komponente",
+        "eltern_id": "E70",
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "E72",
+        "name": "Optische Solarreflektoren",
+        "typ": "komponente",
+        "eltern_id": "E70",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E73",
+        "name": "Jalousien",
+        "typ": "komponente",
+        "eltern_id": "E70",
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "E83",
+        "name": "Radiatoren",
+        "typ": "komponente",
+        "eltern_id": "E70",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E74",
+        "name": "Aktive Thermalkontrolle",
+        "typ": "subsystem",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E75",
+        "name": "Heizelemente",
+        "typ": "komponente",
+        "eltern_id": "E74",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E76",
+        "name": "Temperatursensoren",
+        "typ": "komponente",
+        "eltern_id": "E74",
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "E77",
+        "name": "Radionuklid-Heizelemente",
+        "typ": "komponente",
+        "eltern_id": "E74",
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "E78",
+        "name": "Bergungs- und Landesystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P25",
+          "P26"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E79",
+        "name": "Hitzeschild",
+        "typ": "komponente",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P25",
+          "P26"
+        ]
+      },
+      {
+        "id": "E80",
+        "name": "Fallschirmsystem",
+        "typ": "komponente",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E81",
+        "name": "Landevorrichtung",
+        "typ": "komponente",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E85",
+        "name": "Rückkehrkapsel",
+        "typ": "komponente",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E86",
+        "name": "Landeradar",
+        "typ": "komponente",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P26"
+        ]
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E4"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P31"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Bauteile entfalten",
+        "ausgefuehrt_von": [
+          "E9",
+          "E8"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P31"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Mikrometeoroiden abschirmen",
+        "ausgefuehrt_von": [
+          "E6",
+          "E71"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P31"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E12",
+          "E13",
+          "E16"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P31"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E10",
+          "E40"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P31"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Elektrostatische Aufladung ableiten",
+        "ausgefuehrt_von": [
+          "E17"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P31"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E22",
+          "E27",
+          "E28",
+          "E82"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P31"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E20",
+          "E21",
+          "E82"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P31"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Treibstoff fördern",
+        "ausgefuehrt_von": [
+          "E28",
+          "E14"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P9",
+          "P31"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E30",
+          "E34",
+          "E40",
+          "E13"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P31"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Antennen und Instrumente ausrichten",
+        "ausgefuehrt_von": [
+          "E37",
+          "E40"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P31"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Flugbetrieb leiten",
+        "ausgefuehrt_von": [
+          "E42"
+        ],
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P31"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E43",
+          "E62"
+        ],
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P31"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Messdaten erfassen",
+        "ausgefuehrt_von": [
+          "E45"
+        ],
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P31"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Nutzlast aussetzen",
+        "ausgefuehrt_von": [
+          "E49",
+          "E8"
+        ],
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P31"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E51",
+          "E52"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P31"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E53",
+          "E59"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P19",
+          "P20",
+          "P31"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Betriebsdaten aufzeichnen",
+        "ausgefuehrt_von": [
+          "E57"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P20",
+          "P31"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Kommandosequenzen ausführen",
+        "ausgefuehrt_von": [
+          "E56",
+          "E58"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P20",
+          "P31"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E56",
+          "E66",
+          "E67",
+          "E68",
+          "E76"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P21",
+          "P22",
+          "P31"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E70",
+          "E74",
+          "E83"
+        ],
+        "absatz_ids": [
+          "P23",
+          "P24",
+          "P31"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E12",
+          "E79",
+          "E80"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P25",
+          "P26",
+          "P31"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Fahrzeug abstützen",
+        "ausgefuehrt_von": [
+          "E81"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P31"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E20",
+        "nach": "E24",
+        "art": "elektrisch",
+        "medium": "Gleichstrom des Solargenerators",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P30"
+        ]
+      },
+      {
+        "id": "S2",
+        "von": "E21",
+        "nach": "E24",
+        "art": "elektrisch",
+        "medium": "Gleichstrom der Thermoelemente",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P30"
+        ]
+      },
+      {
+        "id": "S3",
+        "von": "E24",
+        "nach": "E51",
+        "art": "elektrisch",
+        "medium": "geregelte Busspannung",
+        "absatz_ids": [
+          "P9",
+          "P17",
+          "P30"
+        ],
+        "schnittstelle": "Hauptbus"
+      },
+      {
+        "id": "S4",
+        "von": "E51",
+        "nach": "E22",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P30"
+        ],
+        "schnittstelle": "Hauptbus"
+      },
+      {
+        "id": "S5",
+        "von": "E22",
+        "nach": "E51",
+        "art": "elektrisch",
+        "medium": "Entladestrom in Schattenphasen",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P30"
+        ],
+        "schnittstelle": "Hauptbus"
+      },
+      {
+        "id": "S6",
+        "von": "E51",
+        "nach": "E45",
+        "art": "elektrisch",
+        "medium": "geschaltete Geräteleistung",
+        "absatz_ids": [
+          "P15",
+          "P17",
+          "P30"
+        ],
+        "schnittstelle": "Geräteversorgung über Relais"
+      },
+      {
+        "id": "S7",
+        "von": "E51",
+        "nach": "E35",
+        "art": "elektrisch",
+        "medium": "Motorleistung der Reaktionsräder",
+        "absatz_ids": [
+          "P10",
+          "P17",
+          "P30"
+        ],
+        "schnittstelle": "Geräteversorgung über Relais"
+      },
+      {
+        "id": "S8",
+        "von": "E51",
+        "nach": "E75",
+        "art": "elektrisch",
+        "medium": "Heizstrom",
+        "absatz_ids": [
+          "P17",
+          "P24",
+          "P30"
+        ],
+        "schnittstelle": "Geräteversorgung über Relais"
+      },
+      {
+        "id": "S9",
+        "von": "E51",
+        "nach": "E16",
+        "art": "elektrisch",
+        "medium": "Leistung für das Ionentriebwerk",
+        "absatz_ids": [
+          "P6",
+          "P17",
+          "P30"
+        ],
+        "schnittstelle": "Geräteversorgung über Relais"
+      },
+      {
+        "id": "S10",
+        "von": "E51",
+        "nach": "E25",
+        "art": "elektrisch",
+        "medium": "Ladestrom der Kondensatorbank",
+        "absatz_ids": [
+          "P8",
+          "P17",
+          "P30"
+        ],
+        "schnittstelle": "Geräteversorgung über Relais"
+      },
+      {
+        "id": "S11",
+        "von": "E25",
+        "nach": "E8",
+        "art": "elektrisch",
+        "medium": "Zündstrom",
+        "absatz_ids": [
+          "P5",
+          "P8",
+          "P30"
+        ],
+        "schnittstelle": "Pyro-Zündleitung"
+      },
+      {
+        "id": "S12",
+        "von": "E28",
+        "nach": "E27",
+        "art": "stoff",
+        "medium": "Helium zur Druckbeaufschlagung",
+        "absatz_ids": [
+          "P6",
+          "P9",
+          "P30"
+        ]
+      },
+      {
+        "id": "S13",
+        "von": "E27",
+        "nach": "E14",
+        "art": "stoff",
+        "medium": "Treibstoff",
+        "absatz_ids": [
+          "P6",
+          "P9",
+          "P30"
+        ],
+        "schnittstelle": "Treibstoffleitung"
+      },
+      {
+        "id": "S14",
+        "von": "E14",
+        "nach": "E12",
+        "art": "stoff",
+        "medium": "Treibstoff",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P30"
+        ]
+      },
+      {
+        "id": "S15",
+        "von": "E14",
+        "nach": "E13",
+        "art": "stoff",
+        "medium": "Treibstoff",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P30"
+        ]
+      },
+      {
+        "id": "S16",
+        "von": "E27",
+        "nach": "E16",
+        "art": "stoff",
+        "medium": "Xenon",
+        "absatz_ids": [
+          "P6",
+          "P9",
+          "P30"
+        ],
+        "schnittstelle": "Xenonleitung"
+      },
+      {
+        "id": "S17",
+        "von": "E12",
+        "nach": "E4",
+        "art": "mechanisch",
+        "medium": "Schubkraft",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P30"
+        ],
+        "schnittstelle": "Triebwerksbefestigung"
+      },
+      {
+        "id": "S18",
+        "von": "E40",
+        "nach": "E13",
+        "art": "information",
+        "medium": "Zündbefehle",
+        "absatz_ids": [
+          "P6",
+          "P11",
+          "P30"
+        ],
+        "schnittstelle": "Triebwerksansteuerung"
+      },
+      {
+        "id": "S19",
+        "von": "E30",
+        "nach": "E40",
+        "art": "information",
+        "medium": "Lagemesswerte",
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P30"
+        ]
+      },
+      {
+        "id": "S20",
+        "von": "E40",
+        "nach": "E35",
+        "art": "information",
+        "medium": "Drehzahlvorgaben",
+        "absatz_ids": [
+          "P11",
+          "P30"
+        ]
+      },
+      {
+        "id": "S21",
+        "von": "E40",
+        "nach": "E39",
+        "art": "information",
+        "medium": "Stellbefehle für die Nachführung",
+        "absatz_ids": [
+          "P11",
+          "P30"
+        ]
+      },
+      {
+        "id": "S22",
+        "von": "E45",
+        "nach": "E56",
+        "art": "information",
+        "medium": "Mess- und Bilddaten",
+        "absatz_ids": [
+          "P15",
+          "P17",
+          "P30"
+        ],
+        "schnittstelle": "Bussystem"
+      },
+      {
+        "id": "S23",
+        "von": "E56",
+        "nach": "E57",
+        "art": "information",
+        "medium": "Telemetrie zur Zwischenspeicherung",
+        "absatz_ids": [
+          "P18",
+          "P20",
+          "P30"
+        ]
+      },
+      {
+        "id": "S24",
+        "von": "E56",
+        "nach": "E62",
+        "art": "information",
+        "medium": "formatierte Telemetrie",
+        "absatz_ids": [
+          "P18",
+          "P20",
+          "P30"
+        ]
+      },
+      {
+        "id": "S25",
+        "von": "E62",
+        "nach": "E63",
+        "art": "elektrisch",
+        "medium": "moduliertes Trägersignal",
+        "absatz_ids": [
+          "P19",
+          "P20",
+          "P30"
+        ]
+      },
+      {
+        "id": "S26",
+        "von": "E63",
+        "nach": "E60",
+        "art": "elektrisch",
+        "medium": "verstärktes Mikrowellensignal über Hohlleiter",
+        "absatz_ids": [
+          "P19",
+          "P20",
+          "P30"
+        ]
+      },
+      {
+        "id": "S27",
+        "von": "E60",
+        "nach": "E43",
+        "art": "information",
+        "medium": "Telemetrie im Downlink",
+        "absatz_ids": [
+          "P13",
+          "P20",
+          "P30"
+        ],
+        "schnittstelle": "Funkstrecke Raumsonde–Boden"
+      },
+      {
+        "id": "S28",
+        "von": "E43",
+        "nach": "E62",
+        "art": "information",
+        "medium": "Kommandos im Uplink",
+        "absatz_ids": [
+          "P13",
+          "P19",
+          "P30"
+        ],
+        "schnittstelle": "Funkstrecke Raumsonde–Boden"
+      },
+      {
+        "id": "S29",
+        "von": "E62",
+        "nach": "E56",
+        "art": "information",
+        "medium": "Kommandobits",
+        "absatz_ids": [
+          "P19",
+          "P20",
+          "P30"
+        ]
+      },
+      {
+        "id": "S30",
+        "von": "E42",
+        "nach": "E43",
+        "art": "information",
+        "medium": "Kommandosequenzen",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P30"
+        ]
+      },
+      {
+        "id": "S31",
+        "von": "E43",
+        "nach": "E42",
+        "art": "information",
+        "medium": "Telemetrie und Bahnverfolgungsdaten",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P30"
+        ]
+      },
+      {
+        "id": "S32",
+        "von": "E76",
+        "nach": "E56",
+        "art": "information",
+        "medium": "Temperaturmesswerte",
+        "absatz_ids": [
+          "P23",
+          "P24",
+          "P30"
+        ],
+        "schnittstelle": "Bussystem"
+      },
+      {
+        "id": "S33",
+        "von": "E56",
+        "nach": "E75",
+        "art": "information",
+        "medium": "Heizerbefehle",
+        "absatz_ids": [
+          "P23",
+          "P24",
+          "P30"
+        ],
+        "schnittstelle": "Heizersteuerung"
+      },
+      {
+        "id": "S34",
+        "von": "E21",
+        "nach": "E27",
+        "art": "thermisch",
+        "medium": "Abwärme",
+        "absatz_ids": [
+          "P8",
+          "P24",
+          "P30"
+        ]
+      },
+      {
+        "id": "S35",
+        "von": "E66",
+        "nach": "E56",
+        "art": "information",
+        "medium": "Umschalt- und Safing-Anforderungen",
+        "absatz_ids": [
+          "P21",
+          "P22",
+          "P30"
+        ],
+        "schnittstelle": "Fehlerschutzanforderung an den Zentralrechner"
+      },
+      {
+        "id": "S36",
+        "von": "E68",
+        "nach": "E62",
+        "art": "information",
+        "medium": "Umschaltung auf redundanten Empfangszweig",
+        "absatz_ids": [
+          "P21",
+          "P22",
+          "P30"
+        ],
+        "schnittstelle": "Redundanzumschaltung"
+      },
+      {
+        "id": "S37",
+        "von": "E8",
+        "nach": "E9",
+        "art": "mechanisch",
+        "medium": "Auslöseimpuls",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P30"
+        ]
+      },
+      {
+        "id": "S38",
+        "von": "E9",
+        "nach": "E5",
+        "art": "mechanisch",
+        "medium": "Entfaltbewegung",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P30"
+        ]
+      },
+      {
+        "id": "S39",
+        "von": "E8",
+        "nach": "E80",
+        "art": "mechanisch",
+        "medium": "Auslösen der Fallschirme",
+        "absatz_ids": [
+          "P25",
+          "P26",
+          "P30"
+        ],
+        "schnittstelle": "Pyro-Auslösung Fallschirm"
+      },
+      {
+        "id": "S40",
+        "von": "E8",
+        "nach": "E49",
+        "art": "mechanisch",
+        "medium": "Freigabe der Tochtersonde",
+        "absatz_ids": [
+          "P5",
+          "P15",
+          "P30"
+        ],
+        "schnittstelle": "Trennschnittstelle Tochtersonde"
+      },
+      {
+        "id": "S41",
+        "von": "E79",
+        "nach": "E4",
+        "art": "mechanisch",
+        "medium": "Verzögerungskräfte beim Eintritt",
+        "absatz_ids": [
+          "P5",
+          "P26",
+          "P30"
+        ],
+        "schnittstelle": "Hitzeschildbefestigung"
+      },
+      {
+        "id": "S42",
+        "von": "E81",
+        "nach": "E4",
+        "art": "mechanisch",
+        "medium": "Aufsetzkräfte",
+        "absatz_ids": [
+          "P26",
+          "P30"
+        ],
+        "schnittstelle": "Befestigung Landevorrichtung"
+      },
+      {
+        "id": "S43",
+        "von": "E56",
+        "nach": "E40",
+        "art": "information",
+        "medium": "Sequenzbefehle zur Lageänderung",
+        "absatz_ids": [
+          "P17",
+          "P18",
+          "P30"
+        ],
+        "schnittstelle": "Bussystem"
+      },
+      {
+        "id": "S44",
+        "von": "E64",
+        "nach": "E56",
+        "art": "information",
+        "medium": "Relaisdaten von Oberflächenfahrzeugen",
+        "absatz_ids": [
+          "P19",
+          "P20",
+          "P30"
+        ]
+      },
+      {
+        "id": "S45",
+        "von": "E82",
+        "nach": "E51",
+        "art": "elektrisch",
+        "medium": "Entladestrom der Primärbatterie",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P30"
+        ],
+        "schnittstelle": "Hauptbus"
+      },
+      {
+        "id": "S46",
+        "von": "E24",
+        "nach": "E83",
+        "art": "thermisch",
+        "medium": "Verlustwärme des Shunt-Reglers",
+        "absatz_ids": [
+          "P24",
+          "P30"
+        ],
+        "schnittstelle": "Wärmeleitpfad zum Radiator"
+      },
+      {
+        "id": "S47",
+        "von": "E45",
+        "nach": "E83",
+        "art": "thermisch",
+        "medium": "Abwärme der Instrumente",
+        "absatz_ids": [
+          "P24",
+          "P30"
+        ],
+        "schnittstelle": "Wärmeleitpfad zum Radiator"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "Kein Bremssystem: Verzögert wird über Triebwerksschub, beim Atmosphäreneintritt über Hitzeschild und Fallschirmsystem im Bergungs- und Landesystem; Radbremsen gibt es nur bei Rovern, die nicht betrachtet werden."
+      },
+      {
+        "kategorie": "beleuchtung_sicht",
+        "grund": "Keine Beleuchtung und keine Sicht für eine Besatzung; optische Sensoren gehören zum Lenksystem (Sternsensor, Sonnensensor) und zum Nutzlastsystem (Fernerkundungsinstrumente)."
+      },
+      {
+        "kategorie": "nebensysteme",
+        "grund": "Keine Druckluft-, Hydraulik- oder Unterdruckversorgung und keine Nebenabtriebe; das Druckgas zur Treibstoffförderung gehört zur Treibstoffversorgung im Energieversorgungssystem."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E1",
+        "bezeichnung": "Missionsklasse (Sondenart)",
+        "alternativen": [
+          "Vorbeiflugsonde",
+          "Orbiter",
+          "Lander oder Atmosphärensonde",
+          "Impaktor oder Penetrator",
+          "Probenrückführung"
+        ],
+        "auswahlkriterien": [
+          "Missionsziel und Messart (Fernerkundung oder Messung vor Ort)",
+          "Beschaffenheit des Zielkörpers (Atmosphäre, feste Oberfläche)",
+          "Verfügbarkeit eines Trägers oder Relais für Tochtersonden",
+          "Planetenschutzkategorie aus Zielkörper und Begegnungsart"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E78",
+            "beschreibung": "Bergungs- und Landesystem nur bei Lander, Atmosphärensonde, Penetrator und Probenrückführung."
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Haupttriebwerk mit großem Treibstoffvorrat für den Einschuss beim Orbiter; bei reinen Atmosphärensonden kein Antrieb."
+          },
+          {
+            "element_id": "E64",
+            "beschreibung": "Relaisfunkgerät beim Orbiter, der Daten von Landern oder Tochtersonden weiterleitet."
+          },
+          {
+            "element_id": "E49",
+            "beschreibung": "Tochtersonde mit Trennschnittstelle, wenn eine Atmosphärensonde oder ein Lander mitgeführt wird."
+          },
+          {
+            "element_id": "E48",
+            "beschreibung": "In-situ-Instrumente nur bei Kontakt mit Atmosphäre oder Oberfläche."
+          },
+          {
+            "element_id": "E85",
+            "beschreibung": "Rückkehrkapsel mit eigenem Hitzeschild nur bei Probenrückführung."
+          },
+          {
+            "element_id": "E84",
+            "beschreibung": "Probennahmevorrichtung mit Probenbehälter nur bei Probenrückführung."
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Bei Probenrückführung braucht das Antriebssystem zusätzlich Treibstoff für den Rückflug."
+          }
+        ],
+        "absatz_ids": [
+          "P1",
+          "P2",
+          "P25",
+          "P26",
+          "P27"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E18",
+        "bezeichnung": "Primäre Energiequelle",
+        "alternativen": [
+          "Solargenerator mit Pufferbatterie",
+          "Radionuklidgenerator",
+          "Primärbatterie für kurze Missionen"
+        ],
+        "auswahlkriterien": [
+          "Sonnenabstand und Dauer von Schattenphasen",
+          "Missionsdauer",
+          "Strahlen- und Temperaturumgebung",
+          "Genehmigungs- und Sicherheitsaufwand für radioaktives Material",
+          "Störung von Infrarotinstrumenten durch Wärmestrahlung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E39",
+            "beschreibung": "Nachführantriebe für Solarpaneele nur beim Solargenerator."
+          },
+          {
+            "element_id": "E74",
+            "beschreibung": "Abwärme des Radionuklidgenerators kann Heizleistung ersetzen; bei Solarbetrieb fernab der Sonne mehr Heizbedarf."
+          },
+          {
+            "element_id": "E46",
+            "beschreibung": "Infrarotinstrumente müssen vom Radionuklidgenerator abgeschirmt werden."
+          },
+          {
+            "element_id": "E15",
+            "beschreibung": "Elektrischer Antrieb setzt in diesem Betrachtungsumfang einen leistungsstarken Solargenerator voraus."
+          },
+          {
+            "element_id": "E49",
+            "beschreibung": "Eine als Atmosphärensonde ausgeführte Tochtersonde wird für ihre kurze Betriebszeit aus einer eigenen Primärbatterie versorgt."
+          }
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E29",
+        "bezeichnung": "Lagestabilisierung",
+        "alternativen": [
+          "Drallstabilisierung",
+          "Dreiachsenstabilisierung mit Steuertriebwerken",
+          "Dreiachsenstabilisierung mit Reaktionsrädern und Desaturierung"
+        ],
+        "auswahlkriterien": [
+          "Ausrichtungsgenauigkeit und Ruhe für optische Instrumente",
+          "Bedarf an fortlaufender Abtastung für Feld- und Teilcheninstrumente",
+          "Masse und mechanische Lebensdauer der Stellglieder",
+          "Treibstoffvorrat für Lagehaltung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E38",
+            "beschreibung": "Bei Drallstabilisierung müssen Antennen oder Instrumente entdrallt oder über eine Scanplattform ausgerichtet werden."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Steuertriebwerke für dauernde Lagehaltung oder nur für die Desaturierung der Reaktionsräder und Drallkorrektur."
+          },
+          {
+            "element_id": "E20",
+            "beschreibung": "Drallstabilisierte Sonden können Solarzellen auf allen zur Sonne weisenden Seiten tragen."
+          },
+          {
+            "element_id": "E60",
+            "beschreibung": "Die Erdausrichtung der Hochgewinnantenne hängt von der Stabilisierungsart ab."
+          }
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P14"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E10",
+        "bezeichnung": "Antriebsart",
+        "alternativen": [
+          "Chemisch mit Einstofftreibstoff Hydrazin",
+          "Chemisch mit hypergolem Zweistofftreibstoff",
+          "Kombiniert chemisch für Haupt- und Steuertriebwerke",
+          "Solarelektrisch mit Ionentriebwerk und Xenon",
+          "Ohne Antrieb (Atmosphärensonde)"
+        ],
+        "auswahlkriterien": [
+          "Benötigte Geschwindigkeitsänderung über die Mission",
+          "Schubniveau für Einschuss- und Landemanöver",
+          "Missionsdauer und zulässige Transferzeit",
+          "Verfügbare elektrische Leistung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E27",
+            "beschreibung": "Anzahl, Inhalt und Anordnung der Treibstofftanks (Hydrazin, getrennte Zweistofftanks oder Xenon)."
+          },
+          {
+            "element_id": "E28",
+            "beschreibung": "Druckgastank zur Förderung bei chemischen Antrieben."
+          },
+          {
+            "element_id": "E20",
+            "beschreibung": "Großer Solargenerator beim solarelektrischen Antrieb."
+          },
+          {
+            "element_id": "E69",
+            "beschreibung": "Treibstofftanks und Leitungen müssen temperiert werden."
+          },
+          {
+            "element_id": "E17",
+            "beschreibung": "Neutralisator nur beim Ionentriebwerk."
+          }
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E60",
+        "bezeichnung": "Anordnung der Hochgewinnantenne",
+        "alternativen": [
+          "Fest am Sondenbus",
+          "Schwenkbar an einem Ausleger oder Arm"
+        ],
+        "auswahlkriterien": [
+          "Gleichzeitiges Beobachten und Senden",
+          "Masse und Mechanismusrisiko",
+          "Zusatzaufgaben der Antenne wie Sonnenschutz"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E39",
+            "beschreibung": "Zusätzliche Nachführantriebe bei schwenkbarer Antenne."
+          },
+          {
+            "element_id": "E40",
+            "beschreibung": "Bei fester Antenne muss der Lageregelungsrechner die ganze Sonde zur Erde drehen."
+          },
+          {
+            "element_id": "E45",
+            "beschreibung": "Bei fester Antenne werden Messungen während der Übertragung unterbrochen."
+          }
+        ],
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E81",
+        "bezeichnung": "Landeverfahren",
+        "alternativen": [
+          "Landebeine mit Bremstriebwerken",
+          "Airbags",
+          "Aufprallstruktur (harte Landung)"
+        ],
+        "auswahlkriterien": [
+          "Landegenauigkeit",
+          "Nutzlastmasse",
+          "Atmosphärendichte des Zielkörpers",
+          "Zulässige Aufprallbelastung der Geräte"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E12",
+            "beschreibung": "Bremstriebwerke und zusätzlicher Treibstoff nur bei Landebeinen mit Bremstriebwerken."
+          },
+          {
+            "element_id": "E40",
+            "beschreibung": "Abstiegsregelung mit Landeradar bei geregelter weicher Landung."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Lasteinleitung in den Sondenbus über Landebeine, Airbaghülle oder Aufprallstruktur."
+          }
+        ],
+        "absatz_ids": [
+          "P26"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll die Raumsonde ihr Ziel nur passieren, in eine Umlaufbahn einschwenken, landen oder eine Atmosphäre durchfliegen, einschlagen oder Proben zur Erde zurückbringen?",
+        "element_ids": [
+          "E1",
+          "E78"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob Bergungs- und Landesystem, Tochtersonde, Relaisfunkgerät und ein großer Einschussantrieb im Modell vorkommen.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Welche Planetenschutzkategorie ergibt sich aus Zielkörper und Begegnungsart, und welche Reinheits- und Sterilisationsauflagen folgen daraus?",
+        "element_ids": [
+          "E1",
+          "E2"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Werkstoffwahl, Montagebedingungen, Bahnplanung und zulässige Einschlagwahrscheinlichkeiten ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welche Ausleger, Antennen, Solarpaneele und Abdeckungen müssen nach dem Start entfaltet oder abgeworfen werden, und dürfen sie einmalig pyrotechnisch ausgelöst werden?",
+        "element_ids": [
+          "E2",
+          "E7"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Art und Zahl der Mechanismen, die Pyro-Schalteinheit und die Stoßlasten auf empfindliche Geräte ab."
+      },
+      {
+        "id": "K4",
+        "frage": "Welche Geschwindigkeitsänderungen und welcher Schub für Einschuss- und Landemanöver sind gefordert, und genügt dafür ein chemischer Antrieb oder ist ein solarelektrischer Antrieb vorgesehen?",
+        "element_ids": [
+          "E10"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Triebwerksbestückung, Tankvolumen und Größe des Solargenerators ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "In welchem Sonnenabstand und wie lange soll die Raumsonde arbeiten, und ist eine Radionuklid-Energiequelle für die Mission zulässig?",
+        "element_ids": [
+          "E18"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob Solargenerator mit Pufferbatterie, Radionuklidgenerator oder Primärbatterie vorgesehen wird.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Brauchen die Instrumente eine ruhige, genaue Ausrichtung auf Ziele oder eine fortlaufende Rundumabtastung?",
+        "element_ids": [
+          "E29",
+          "E44"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob die Sonde drall- oder dreiachsenstabilisiert wird und ob Reaktionsräder und Scanplattform nötig sind.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Welches Bodenstationsnetz steht in welchen Zeitfenstern zur Verfügung, und wer plant und lädt die Kommandosequenzen hoch?",
+        "element_ids": [
+          "E41"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Datenspeichergröße, Autonomiegrad an Bord und die Schnittstelle zwischen Missionskontrollzentrum und Sonde ab."
+      },
+      {
+        "id": "K8",
+        "frage": "Welche Instrumente gehören zur Nutzlast, welche Messart verlangen sie, und soll eine Tochtersonde mitgeführt und ausgesetzt werden?",
+        "element_ids": [
+          "E44",
+          "E49"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Leistungs-, Daten-, Ausrichtungs- und Temperaturanforderungen sowie die Trennschnittstelle ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K9",
+        "frage": "Welche Verbraucher dürfen gleichzeitig eingeschaltet sein, und in welcher Reihenfolge werden sie bei Leistungsmangel abgeschaltet?",
+        "element_ids": [
+          "E50",
+          "E51"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Auslegung des Stromverteilers, Betriebsmodi und Leistungsbilanz ab."
+      },
+      {
+        "id": "K10",
+        "frage": "Muss die Raumsonde während der Messungen gleichzeitig mit der Erde kommunizieren können?",
+        "element_ids": [
+          "E54",
+          "E60"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob die Hochgewinnantenne fest oder schwenkbar mit eigenen Nachführantrieben ausgeführt wird.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K11",
+        "frage": "Wie lange muss der Datenspeicher Messdaten ohne Bodenkontakt aufnehmen, und soll die Raumsonde als Relais für Fahrzeuge auf der Oberfläche dienen?",
+        "element_ids": [
+          "E54",
+          "E57",
+          "E64"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Speicherkapazität, Relaisfunkgerät und Funkschnittstellen zu Landern ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K12",
+        "frage": "Welche Komponenten müssen redundant ausgelegt sein, und welche Reaktionen darf der Fehlerschutz ohne Rückfrage beim Leitstand auslösen?",
+        "element_ids": [
+          "E65"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Zahl der Geräte, Umschaltlogik, sichere Zustände und Masse ab."
+      },
+      {
+        "id": "K13",
+        "frage": "Welche Extremwerte von Sonneneinstrahlung und Kälte durchläuft die Raumsonde auf ihrer Bahn, und sind Radionuklid-Heizelemente zulässig?",
+        "element_ids": [
+          "E69"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Isolation, Reflektorflächen, Jalousien und Heizleistung ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K14",
+        "frage": "Muss die Raumsonde oder eine Tochtersonde in eine Atmosphäre eintreten oder weich landen, und welche Verzögerungsmittel sind dafür vorgesehen?",
+        "element_ids": [
+          "E78"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Hitzeschild, Fallschirmsystem, Landevorrichtung und Antriebsbedarf beim Abstieg ab.",
+        "variante_ids": [
+          "V1",
+          "V4",
+          "V6"
+        ]
+      },
+      {
+        "id": "K15",
+        "frage": "Welche Trägerrakete, welche Startmasse und welcher Nutzlastraum stehen für die Raumsonde zur Verfügung?",
+        "element_ids": [
+          "E1",
+          "E2"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Treibstoffvorrat, Größe von Solargenerator und Hochgewinnantenne sowie Art und Zahl der Entfaltungsmechanismen ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E1"
+        ],
+        "thema": "Planetenschutz und Kontaminationsvermeidung",
+        "kenngroessen": [
+          "Planetenschutzkategorie",
+          "Kontaminationswahrscheinlichkeit des Zielkörpers",
+          "Biologische Belastung",
+          "Einschlagwahrscheinlichkeit"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Weltraumvertrag der Vereinten Nationen, Artikel IX (Vertragsstaaten; Vermeidung schädlicher Kontamination von Himmelskörpern)",
+            "quellen_id": "Q8",
+            "fundstelle": "Vertragstext, Artikel IX"
+          },
+          {
+            "bezeichnung": "Weltraumvertrag der Vereinten Nationen, Artikel VI (Vertragsstaaten; Genehmigung und Aufsicht nichtstaatlicher Weltraumtätigkeiten)",
+            "quellen_id": "Q8",
+            "fundstelle": "Vertragstext, Artikel VI"
+          },
+          {
+            "bezeichnung": "NPR 8715.24 Planetary Protection Provisions for Robotic Extraterrestrial Missions (NASA-Missionen und NASA-Partnermissionen)",
+            "quellen_id": "Q9",
+            "fundstelle": "Abschnitte Policy and Guidance und Mission Design and Planning"
+          },
+          {
+            "bezeichnung": "NPD 8700.1 NASA Policy for Safety and Mission Success (NASA-Missionen; macht Planetenschutz verbindlich)",
+            "quellen_id": "Q9",
+            "fundstelle": "Abschnitt Mission Design and Planning, erster Satz"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E2"
+        ],
+        "thema": "Festigkeit und Lastaufnahme",
+        "kenngroessen": [
+          "Startlasten",
+          "Handhabungslasten",
+          "Steifigkeit",
+          "Strukturmasse",
+          "Pyroschocklast"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E10"
+        ],
+        "thema": "Bahnmanöver",
+        "kenngroessen": [
+          "Geschwindigkeitsänderung",
+          "Schub",
+          "Spezifischer Impuls",
+          "Treibstoffmasse"
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E18"
+        ],
+        "thema": "Elektrische Leistung über die Lebensdauer",
+        "kenngroessen": [
+          "Bedarfsleistung",
+          "Leistung am Lebensdauerende",
+          "Degradation",
+          "Speicherkapazität",
+          "Schattendauer"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "National Environmental Policy Act (USA; Umweltprüfung für NASA-Missionen mit Radionuklid-Energiesystem)",
+            "quellen_id": "Q3",
+            "fundstelle": "Abschnitt Radioisotope Power Systems, letzter Absatz"
+          }
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E29"
+        ],
+        "thema": "Lage und Ausrichtung",
+        "kenngroessen": [
+          "Ausrichtungsgenauigkeit",
+          "Lagestabilität",
+          "Drallspeicherkapazität",
+          "Desaturierungsintervall"
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E41"
+        ],
+        "thema": "Bodenbetrieb und Navigation",
+        "kenngroessen": [
+          "Kontaktzeiten",
+          "Signallaufzeit",
+          "Bahnbestimmungsgenauigkeit",
+          "Kommandovorlaufzeit"
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E44"
+        ],
+        "thema": "Wissenschaftliche Leistungsfähigkeit",
+        "kenngroessen": [
+          "Messgrößen",
+          "Sichtfeld",
+          "Datenvolumen",
+          "Instrumentenleistung"
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E50"
+        ],
+        "thema": "Energieverteilung und Lastmanagement",
+        "kenngroessen": [
+          "Busspannung",
+          "Anzahl schaltbarer Verbraucher",
+          "Messstellen für Strom und Spannung"
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E54"
+        ],
+        "thema": "Datenübertragung und Datenhaltung",
+        "kenngroessen": [
+          "Datenrate",
+          "Frequenzband",
+          "Antennengewinn",
+          "Speicherkapazität",
+          "Telemetrieformat"
+        ]
+      },
+      {
+        "id": "R10",
+        "element_ids": [
+          "E65"
+        ],
+        "thema": "Fehlertoleranz und Autonomie",
+        "kenngroessen": [
+          "Redundanzgrad",
+          "Reaktionszeit des Fehlerschutzes",
+          "Kommandoverlustzeit",
+          "Sichere Zustände"
+        ]
+      },
+      {
+        "id": "R11",
+        "element_ids": [
+          "E69"
+        ],
+        "thema": "Temperaturhaushalt",
+        "kenngroessen": [
+          "Zulässige Temperaturbereiche",
+          "Heizleistung",
+          "Abstrahlleistung",
+          "Sonnenabstand",
+          "Radiatorfläche"
+        ]
+      },
+      {
+        "id": "R12",
+        "element_ids": [
+          "E78"
+        ],
+        "thema": "Eintritt, Abstieg und Landung",
+        "kenngroessen": [
+          "Eintrittsgeschwindigkeit",
+          "Wärmestrom",
+          "Verzögerung",
+          "Landegenauigkeit",
+          "Aufprallbelastung"
+        ]
+      },
+      {
+        "id": "R13",
+        "element_ids": [
+          "E1"
+        ],
+        "thema": "Masse- und Volumenbudget",
+        "kenngroessen": [
+          "Startmasse",
+          "Trockenmasse",
+          "Hüllvolumen",
+          "Schwerpunktlage"
+        ]
+      },
+      {
+        "id": "R14",
+        "element_ids": [
+          "E54",
+          "E18"
+        ],
+        "thema": "Strahlungsfestigkeit und Lebensdauer",
+        "kenngroessen": [
+          "Gesamtdosis",
+          "Einzelereignisrate",
+          "Missionsdauer",
+          "Ausfallwahrscheinlichkeit"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Recherche Fachliteratur: Lehrbuch zur Raumfahrzeugarchitektur (etwa Ley, Wittmann, Hallmann: Handbuch der Raumfahrttechnik; Wertz, Everett, Puschell: Space Mission Engineering – The New SMAD), um die hergeleiteten Absätze P5, P7, P9, P11, P13, P15, P17, P20, P22 und P24 zu belegen.",
+    "Recherche Norm: ECSS-Normen der ESA zur Gliederung von Raumfahrzeugen und zu Subsystemen (Suchbegriffe: ECSS-E-ST-10C system engineering, ECSS-E-ST-31C thermal control, ECSS-E-ST-20C electrical and electronic); in diesem Lauf nicht abgerufen.",
+    "Recherche Norm: COSPAR Policy on Planetary Protection (aktuelle Fassung, cosparhq.cnes.fr); der Abruf lieferte in diesem Lauf nur eine Fehlerseite (nicht gefunden), Planetenschutz ist daher nur über den Weltraumvertrag (Q8) und die NASA (Q9) belegt.",
+    "Nicht herleitbarer Bestandteil: Bauweisen der Landevorrichtung (Landebeine mit Bremstriebwerken, Airbags, Aufprallstruktur) und der Rückkehrkapsel bei Probenrückführung sind nur Modellwissen (P26); Suchbegriffe: Mars Pathfinder airbag landing system, sample return capsule design, lander landing gear spacecraft.",
+    "Taxonomie: Rover und Ballonsonden zählt Q5 zu den robotischen Raumfahrzeugen; im Inventar klären, ob eigene Artikel vorgesehen sind, da sie hier ausgeschlossen sind.",
+    "Glossarvorschlag: Bauteile entfalten (Ausleger, Antennen, Solarpaneele und Abdeckungen nach dem Start in Betriebsstellung bringen).",
+    "Glossarvorschlag: Antennen und Instrumente ausrichten (Anbauteile unabhängig von der Fahrzeuglage auf ein Ziel richten, Articulation).",
+    "Glossarvorschlag: Kommandosequenzen ausführen (gespeicherte, zeitgesteuerte Kommandofolgen an Bord abarbeiten; kein Synonym zu Flugbahn automatisch halten).",
+    "Glossarvorschlag: Mikrometeoroiden abschirmen (Schutz vor Einschlägen kleiner Partikel durch Schilde und Isolationsdecken).",
+    "Recherche Norm: Regelwerk zur Strahlungsumgebung und Strahlungsfestigkeit von Raumfahrzeugen für das Anforderungsthema Strahlungsfestigkeit und Lebensdauer (Suchbegriffe: ECSS space environment standard, ECSS radiation hardness assurance); in diesem Lauf nicht abgerufen."
+  ]
+}
