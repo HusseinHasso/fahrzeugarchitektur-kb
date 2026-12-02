@@ -4,7 +4,7 @@
   "artikeltyp": "blatt",
   "titel": "Raumsonde",
   "betrachtungsumfang": "Generische Referenzarchitektur unbemannter Raumsonden für Flüge zu Körpern des Sonnensystems in den Missionsklassen Vorbeiflugsonde, Orbiter, Lander und Atmosphärensonde, Impaktor und Penetrator sowie Probenrückführung, einschließlich des Leitstands am Boden. Antriebsarten: chemisch mit Einstofftreibstoff Hydrazin oder hypergolem Zweistofftreibstoff (Energiespeicher Treibstofftanks mit Druckgastank, Energiewandler Haupttriebwerk und Steuertriebwerke) sowie solarelektrisch (Energiespeicher Xenon in den Treibstofftanks, elektrische Energie aus dem Solargenerator, Energiewandler Ionentriebwerk). Energiequellen: Solargenerator mit Pufferbatterie, Radionuklidgenerator, Primärbatterie. Ausgeschlossen sind Sonnensegel, nuklearelektrische Antriebe, Rover mit Fahrwerk, Ballonsonden, Erdsatelliten und Weltraumteleskope, bemannte Raumfahrzeuge sowie die Trägerrakete.",
-  "status": "in_arbeit",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -140,7 +140,7 @@
         },
         {
           "absatz_id": "P3",
-          "text": "Dieser Artikel beschreibt die generische Referenzarchitektur einer interplanetaren Raumsonde. Die Systemgrenze schließt den Leitstand am Boden ein, weil die Sonde ohne Kommandos und Bahnverfolgung nicht betrieben werden kann; nach dem Start ist die Funkstrecke die einzige Verbindung nach außen. Die Hauptsysteme sind mechanisch, elektrisch, stofflich, thermisch und informationstechnisch gekoppelt und werden im Folgenden bis zu den Komponenten zerlegt.",
+          "text": "Dieser Artikel beschreibt die generische Referenzarchitektur einer interplanetaren Raumsonde. Die Systemgrenze schließt den Leitstand am Boden ein, weil die Sonde ohne Kommandos und Bahnverfolgung nicht betreibbar ist und nach dem Start nur über die Funkstrecke mit außen verbunden ist. Die mechanisch, elektrisch, stofflich, thermisch und informationstechnisch gekoppelten Hauptsysteme werden bis zu den Komponenten zerlegt.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -180,7 +180,7 @@
         },
         {
           "absatz_id": "P5",
-          "text": "Im Modell gliedert sich die Fahrzeugstruktur in die Primärstruktur mit Sondenbus, Ausleger und Mikrometeoroidenschutz sowie die Mechanismen mit Pyroelemente genannten Auslösern und Entfaltungsmechanismen. Der Lastpfad führt von der Trennstelle zur Trägerrakete und vom Haupttriebwerk über den Sondenbus zu allen Geräten. Den Zündstrom liefert das Energieversorgungssystem; je nach Sondenart leiten Befestigungen für Tochtersonde, Hitzeschild und Landevorrichtung zusätzliche Lasten ein.",
+          "text": "Die Fahrzeugstruktur gliedert sich in die Primärstruktur mit Sondenbus, Ausleger und Mikrometeoroidenschutz sowie die Mechanismen mit Pyroelemente genannten Auslösern und Entfaltungsmechanismen. Lasten laufen von der Trennstelle zur Trägerrakete und vom Haupttriebwerk über den Sondenbus zu allen Geräten. Den Zündstrom liefert das Energieversorgungssystem; Befestigungen für Tochtersonde, Hitzeschild und Landevorrichtung leiten je nach Sondenart weitere Lasten ein.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -217,7 +217,7 @@
         },
         {
           "absatz_id": "P7",
-          "text": "Im Modell umfasst das Subsystem Chemischer Antrieb Haupttriebwerk, Steuertriebwerke sowie Ventile und Leitungen; Elektrischer Antrieb umfasst Ionentriebwerk, Neutralisator, eine Leistungsaufbereitung, die aus der Busspannung die Hochspannungen des Triebwerks erzeugt, und die Xenon-Druckregelung. Tanks gehören nach der Zuordnungsregel zum Energieversorgungssystem. Beim Manöver bestimmt der Leitstand die Geschwindigkeitsänderung, der Lageregelungsrechner richtet die Sonde aus, die Ventile geben Treibstoff frei, und der Schub wirkt über die Triebwerksbefestigung auf den Sondenbus. Die Antriebsart verändert Tanks, Solargenerator und Wärmehaushalt; Atmosphärensonden kann der Antrieb ganz fehlen.",
+          "text": "Im Modell umfasst Chemischer Antrieb Haupttriebwerk, Steuertriebwerke, bei Landern Bremstriebwerke sowie Ventile und Leitungen; Elektrischer Antrieb umfasst Ionentriebwerk, Neutralisator, eine Leistungsaufbereitung für die Hochspannungen des Triebwerks und die Xenon-Druckregelung. Tanks liegen nach der Zuordnungsregel im Energieversorgungssystem. Beim Manöver bestimmt der Leitstand die Geschwindigkeitsänderung, der Lageregelungsrechner richtet die Sonde aus, Ventile geben Treibstoff frei, der Schub wirkt über die Triebwerksbefestigung auf den Sondenbus. Die Antriebsart verändert Tanks, Solargenerator und Wärmehaushalt; Atmosphärensonden kann der Antrieb fehlen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -226,9 +226,10 @@
               "Q6: Das Bahnkorrekturteam bestimmt den Vektor der Geschwindigkeitsänderung, der in Ausrichtung und Triebwerkszündungen zerlegt wird",
               "Zuordnungsliste des Glossars: Kraftstofftank gehört zur Energieversorgung",
               "P2",
-              "Ein Ionentriebwerk braucht Hochspannungen, die der Hauptbus nicht direkt liefert."
+              "Ein Ionentriebwerk braucht Hochspannungen, die der Hauptbus nicht direkt liefert.",
+              "Zuordnungsliste des Glossars: Triebwerk gehört zum Antrieb"
             ],
-            "schluss": "Das Antriebssystem gliedert sich in chemischen und elektrischen Antrieb; Tanks liegen im Energieversorgungssystem."
+            "schluss": "Das Antriebssystem gliedert sich in chemischen Antrieb mit Haupt-, Steuer- und Bremstriebwerken und elektrischen Antrieb; Tanks liegen im Energieversorgungssystem."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -264,7 +265,7 @@
         },
         {
           "absatz_id": "P9",
-          "text": "Das Energieversorgungssystem gliedert sich daher in die Stromerzeugung mit Solargenerator, Radionuklidgenerator oder Primärbatterie, bei Solarbetrieb mit Pufferbatterie, die Energieaufbereitung mit Shunt-Regler und Pyro-Schalteinheit sowie die Treibstoffversorgung mit Treibstofftanks und Druckgastank. Strom fließt vom Generator über den Regler zum Hauptbus, im Schatten aus der Pufferbatterie, bei kurzlebigen Sonden direkt aus der Primärbatterie. Chemischer Treibstoff fließt, vom Druckgas gefördert, zu den Ventilen; Xenon wird über eine Druckregelung zum Ionentriebwerk geführt.",
+          "text": "Das Energieversorgungssystem gliedert sich daher in die Stromerzeugung mit Solargenerator, Radionuklidgenerator oder Primärbatterie, bei Solarbetrieb mit Pufferbatterie, die Energieaufbereitung mit Shunt-Regler und Pyro-Schalteinheit sowie die Treibstoffversorgung mit Treibstofftanks und Druckgastank. Strom erreicht den Hauptbus über den Regler, im Schatten aus der Pufferbatterie. Druckgas fördert chemischen Treibstoff zu den Ventilen, Xenon gelangt über eine Druckregelung zum Ionentriebwerk.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -302,7 +303,7 @@
         },
         {
           "absatz_id": "P11",
-          "text": "Im Modell übernimmt das Lenksystem diese Lage- und Ausrichtungsregelung, weil eine Raumsonde ihre Bewegungsrichtung nur über Lage und Schubrichtung ändert. Es umfasst die Lagesensorik mit Sternsensor, Sonnensensor und Inertialreferenzeinheit, die Lagestellglieder mit Reaktionsräder genannten Drallrädern, die Ausrichtungsmechanismen Scanplattform und Nachführantriebe sowie den Lageregelungsrechner, der aus den Lagemesswerten Stellbefehle bildet. Überschüssigen Drehimpuls der Reaktionsräder bauen die Steuertriebwerke ab. Bei Drallstabilisierung entfallen Reaktionsräder weitgehend, dafür werden Antennen oder Instrumente entdrallt.",
+          "text": "Das Lenksystem regelt Lage und Ausrichtung, weil eine Raumsonde ihre Bewegungsrichtung nur über Lage und Schubrichtung ändert. Es umfasst die Lagesensorik mit Sternsensor, Sonnensensor und Inertialreferenzeinheit, die Lagestellglieder mit Reaktionsräder genannten Drallrädern, die Ausrichtungsmechanismen Scanplattform und Nachführantriebe sowie den Lageregelungsrechner, der aus Lagemesswerten Stellbefehle bildet. Überschüssigen Drall der Reaktionsräder bauen die Steuertriebwerke ab. Bei Drallstabilisierung entfallen Reaktionsräder weitgehend; Antennen oder Instrumente werden dann entdrallt.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -347,7 +348,7 @@
         },
         {
           "absatz_id": "P13",
-          "text": "Im Modell besteht der Leitstand aus dem Missionskontrollzentrum für Planung, Navigation und Auswertung und dem Bodenstationsnetz mit Antennen, Sendern und Empfängern. Kommandosequenzen gehen über die Funkstrecke zum Transponder, Telemetrie und Bahnverfolgungsdaten zurück; bei Landern kann ein Orbiter als Relais dazwischenliegen. Mit wachsender Entfernung verlagern sich zeitkritische Entscheidungen an Bord.",
+          "text": "Im Modell besteht der Leitstand aus dem Missionskontrollzentrum für Planung, Navigation und Auswertung und dem Bodenstationsnetz mit Antennen, Sendern und Empfängern. Kommandosequenzen gehen über die Funkstrecke zum Transponder, Telemetrie und Bahnverfolgungsdaten zurück, bei Landern teils über einen Orbiter als Relais. Mit wachsender Entfernung verlagern sich zeitkritische Entscheidungen an Bord.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -431,7 +432,7 @@
         },
         {
           "absatz_id": "P17",
-          "text": "Im Modell bündelt Elektrik und Elektronik den Stromverteiler mit Hauptbus und Relais, den Leitungssatz und das Bussystem. Der Stromverteiler schaltet die aufbereitete Leistung an Instrumente, Reaktionsräder, Heizelemente, die Leistungsaufbereitung des Ionentriebwerks und die Pyro-Schalteinheit; ein Bussystem oder Punkt-zu-Punkt-Datenleitungen verbinden Zentralrechner, Lageregelungsrechner, Instrumente und Temperatursensoren.",
+          "text": "Im Modell bündelt Elektrik und Elektronik den Stromverteiler mit Hauptbus und Relais, den Leitungssatz und das Bussystem. Der Stromverteiler schaltet die aufbereitete Leistung an die Verbraucher; ein Bussystem oder Punkt-zu-Punkt-Datenleitungen verbinden Zentralrechner, Lageregelungsrechner, Instrumente und Temperatursensoren.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -481,7 +482,7 @@
         },
         {
           "absatz_id": "P20",
-          "text": "Im Modell umfasst Fahrzeugsteuerung und Information die Subsysteme Bordrechner und Datenverarbeitung mit Zentralrechner, Datenspeicher und Bordzeitgeber sowie Telekommunikation mit Hochgewinnantenne, Niedriggewinnantenne, Transponder, Leistungsverstärker und Relaisfunkgerät. Daten laufen von den Instrumenten über Zentralrechner, Transponder und Leistungsverstärker zur Antenne, Kommandos umgekehrt. Die Niedriggewinnantenne hält bei fehlender Erdausrichtung, etwa im sicheren Zustand, eine Verbindung mit geringer Datenrate. Eine feste Hochgewinnantenne zwingt die ganze Sonde zur Erdausrichtung, eine schwenkbare braucht Nachführantriebe.",
+          "text": "Im Modell umfasst Fahrzeugsteuerung und Information Bordrechner und Datenverarbeitung mit Zentralrechner, Datenspeicher und Bordzeitgeber sowie Telekommunikation mit Hochgewinnantenne, Niedriggewinnantenne, Transponder, Leistungsverstärker und Relaisfunkgerät. Daten laufen von den Instrumenten über Zentralrechner, Transponder und Leistungsverstärker zur Antenne, Kommandos umgekehrt. Im sicheren Zustand ohne Erdausrichtung hält die Niedriggewinnantenne eine Verbindung mit geringer Datenrate. Eine feste Hochgewinnantenne zwingt die ganze Sonde zur Erdausrichtung, eine schwenkbare braucht Nachführantriebe.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -559,7 +560,7 @@
         },
         {
           "absatz_id": "P24",
-          "text": "Im Modell gliedert sich das Thermomanagement in Passive Thermalkontrolle mit Mehrlagenisolation, Optische Solarreflektoren, Radiatoren und Jalousien sowie Aktive Thermalkontrolle mit Heizelementen, Temperatursensoren und Radionuklid-Heizelementen. Im Vakuum gibt die Sonde Wärme nur durch Abstrahlung ab, daher bestimmt die Bilanz aus Einstrahlung, Abwärme und Abstrahlung die Oberflächen; Radiatoren und Jalousien geben die Verlustwärme von Shunt-Regler und Instrumenten ins All ab. Heizelemente hängen am Stromverteiler, Temperatursensoren melden an den Zentralrechner; Abwärme des Radionuklidgenerators kann die Treibstofftanks wärmen.",
+          "text": "Das Thermomanagement gliedert sich in Passive Thermalkontrolle mit Mehrlagenisolation, Optische Solarreflektoren, Radiatoren und Jalousien sowie Aktive Thermalkontrolle mit Heizelementen, Temperatursensoren und Radionuklid-Heizelementen. Da die Sonde Wärme im Vakuum nur abstrahlt, bestimmt die Strahlungsbilanz die Oberflächen; Radiatoren und Jalousien geben die Verlustwärme von Shunt-Regler und Instrumenten ab. Heizelemente hängen am Stromverteiler, Temperatursensoren melden an den Zentralrechner; Abwärme des Radionuklidgenerators kann die Treibstofftanks wärmen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -605,7 +606,7 @@
         },
         {
           "absatz_id": "P26",
-          "text": "Im Modell gliedert sich das Bergungs- und Landesystem in das Eintritts- und Abstiegssystem mit Hitzeschild, Fallschirmsystem, Bremstriebwerken und Landeradar sowie das Aufsetz- und Rückführsystem mit Landevorrichtung und Rückkehrkapsel; es gehört zur Sonde oder zur Tochtersonde und entfällt bei Vorbeiflugsonden und Orbitern. Die Landevorrichtung besteht aus Landebeinen mit Bremstriebwerken, Airbags oder einer Aufprallstruktur und leitet Aufsetzkräfte in den Sondenbus. Ein Landeradar misst beim Abstieg Höhe und Geschwindigkeit, damit die Bremstriebwerke geregelt werden können. Auch Airbaglandungen nutzen Bremstriebwerke, die die Sinkgeschwindigkeit kurz vor dem Aufprall abbauen. Probenrückführung verlangt zusätzlich eine Probennahmevorrichtung mit Probenbehälter im Nutzlastsystem und eine Rückkehrkapsel mit eigenem Hitzeschild für den Wiedereintritt.",
+          "text": "Im Modell gliedert sich das Bergungs- und Landesystem in das Eintritts- und Abstiegssystem mit Hitzeschild, Fallschirmsystem und Landeradar sowie das Aufsetz- und Rückführsystem mit Landevorrichtung und Rückkehrkapsel; es gehört zur Sonde oder Tochtersonde und entfällt bei Vorbeiflugsonden und Orbitern. Die Landevorrichtung aus Landebeinen, Airbags oder Aufprallstruktur leitet Aufsetzkräfte in den Sondenbus. Mit Höhe und Geschwindigkeit vom Landeradar regelt der Lageregelungsrechner die Bremstriebwerke des Antriebssystems, auch kurz vor Airbaglandungen. Probenrückführung verlangt eine Probennahmevorrichtung im Nutzlastsystem und eine Rückkehrkapsel mit eigenem Hitzeschild.",
           "begruendung": "modellwissen",
           "belege": [],
           "sicherheit": "gering",
@@ -621,7 +622,7 @@
       "absaetze": [
         {
           "absatz_id": "P27",
-          "text": "Auf oberster Ebene besteht die Raumsonde damit aus Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Lenksystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Thermomanagement sowie Bergungs- und Landesystem; Bremssystem, Beleuchtung und Sicht sowie Neben- und Versorgungssysteme entfallen. Missionsklasse, Energiequelle und Stabilisierungsart bestimmen, welche Hauptsysteme vorhanden und wie sie ausgeprägt sind.",
+          "text": "Auf oberster Ebene besteht die Raumsonde aus Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Lenksystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Thermomanagement sowie Bergungs- und Landesystem; Bremssystem, Beleuchtung und Sicht sowie Neben- und Versorgungssysteme entfallen. Missionsklasse, Energiequelle und Stabilisierungsart bestimmen Vorhandensein und Ausprägung der Hauptsysteme.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -671,7 +672,7 @@
       "absaetze": [
         {
           "absatz_id": "P29",
-          "text": "Der SysML-Block Raumsonde enthält die Hauptsysteme als Bestandteile. Dekompositionspfade sind etwa Energieversorgungssystem → Stromerzeugung → Solargenerator, Antriebssystem → Chemischer Antrieb → Haupttriebwerk, Lenksystem → Lagesensorik → Sternsensor, Fahrzeugsteuerung und Information → Telekommunikation → Transponder sowie Fahrzeugstruktur → Mechanismen → Pyroelemente. Ports bilden Hauptbus, Treibstoff- und Xenonleitungen, Triebwerksbefestigung, Bussystem, Pyro-Zündleitungen und Funkstrecke ab. Block Definition Diagrams zeigen die Zerlegung, Internal Block Diagrams die Flüsse, Aktivitäts- und Zustandsdiagramme Manöver, Safing und Betriebsmodi.",
+          "text": "Der SysML-Block Raumsonde enthält die Hauptsysteme. Dekompositionspfade sind etwa Energieversorgungssystem → Stromerzeugung → Solargenerator, Antriebssystem → Chemischer Antrieb → Haupttriebwerk, Lenksystem → Lagesensorik → Sternsensor, Fahrzeugsteuerung und Information → Telekommunikation → Transponder sowie Fahrzeugstruktur → Mechanismen → Pyroelemente. Ports bilden Hauptbus, Treibstoff- und Xenonleitungen, Triebwerksbefestigung, Bussystem, Pyro-Zündleitungen und Funkstrecke ab. Block Definition Diagrams zeigen die Zerlegung, Internal Block Diagrams die Flüsse, Aktivitäts- und Zustandsdiagramme Manöver und Betriebsmodi.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -698,7 +699,7 @@
       "absaetze": [
         {
           "absatz_id": "P30",
-          "text": "Elektrisch: Generatoren an Shunt-Regler und Stromverteiler; Pufferbatterie über den Hauptbus; Primärbatterie an Stromverteiler; Stromverteiler an Instrumente, Reaktionsräder, Heizelemente, Leistungsaufbereitung und Pyro-Schalteinheit; Leistungsaufbereitung an Ionentriebwerk, Pyro-Schalteinheit an Pyroelemente; Transponder über Leistungsverstärker an Hoch- und Niedriggewinnantenne. Stofflich: Druckgastank an Treibstofftanks, Treibstoff über Ventile und Leitungen an die Triebwerke, Xenon über die Xenon-Druckregelung an das Ionentriebwerk. Mechanisch: Schub, Hitzeschild und Landevorrichtung an den Sondenbus; Pyroelemente an Entfaltungsmechanismen, Fallschirmsystem und Tochtersonde; Entfaltungsmechanismen an Ausleger. Thermisch: Radionuklidgenerator an Treibstofftanks; Shunt-Regler, Leistungsaufbereitung und Instrumente an Radiatoren. Information: Lagesensorik an Lageregelungsrechner, dieser an Lagestellglieder, Nachführantriebe und Steuertriebwerke; Instrumente, Temperatursensoren, Fehlerschutzsoftware und Relaisfunkgerät an Zentralrechner, dieser an Datenspeicher, Transponder, Heizelemente und Lageregelungsrechner; Funkstrecke zwischen Hoch- und Niedriggewinnantenne und Bodenstationsnetz, die Niedriggewinnantenne als Notverbindung; Hoch- und Niedriggewinnantenne an Transponder; Tochtersonde über Relaisfunk an Relaisfunkgerät; Bodenstationsnetz dieses wechselseitig mit dem Missionskontrollzentrum; Kommandoverlust-Zeitgeber an Transponder.",
+          "text": "Elektrisch: Generatoren über Shunt-Regler an Stromverteiler; Puffer- und Primärbatterie am Hauptbus; Stromverteiler an Instrumente, Reaktionsräder, Heizelemente, Leistungsaufbereitung und Pyro-Schalteinheit, diese an Ionentriebwerk und Pyroelemente; Transponder über Leistungsverstärker an beide Antennen. Stofflich: Druckgastank an Treibstofftanks, Treibstoff über Ventile und Leitungen an Haupt-, Steuer- und Bremstriebwerke, Xenon über Xenon-Druckregelung an Ionentriebwerk. Mechanisch: Schub, Hitzeschild und Landevorrichtung an Sondenbus; Pyroelemente an Entfaltungsmechanismen, Fallschirmsystem und Tochtersonde; Entfaltungsmechanismen an Ausleger. Thermisch: Radionuklidgenerator an Treibstofftanks; Shunt-Regler, Leistungsaufbereitung und Instrumente an Radiatoren. Information: Lagesensorik und Landeradar an Lageregelungsrechner, dieser an Lagestellglieder, Nachführantriebe, Steuer- und Bremstriebwerke; Instrumente, Temperatursensoren, Fehlerschutzsoftware, Relaisfunkgerät und Transponder an Zentralrechner, dieser an Datenspeicher, Transponder, Heizelemente und Lageregelungsrechner; Funkstrecke beider Antennen zum Bodenstationsnetz, dieses mit Missionskontrollzentrum; Antennen an Transponder; Tochtersonde an Relaisfunkgerät; Kommandoverlust-Zeitgeber an Transponder.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -729,7 +730,7 @@
       "absaetze": [
         {
           "absatz_id": "P31",
-          "text": "Funktionszuordnung: Fahrzeuglasten tragen – Primärstruktur, Sondenbus; Bauteile entfalten – Entfaltungsmechanismen, Pyroelemente; Mikrometeoroiden abschirmen – Mikrometeoroidenschutz, Mehrlagenisolation; Antriebsleistung erzeugen – Haupttriebwerk, Steuertriebwerke, Ionentriebwerk; Fahrzeug manövrieren – Antriebssystem, Lageregelungsrechner; Elektrostatische Aufladung ableiten – Neutralisator; Energie speichern – Pufferbatterie, Primärbatterie, Treibstofftanks, Druckgastank; Elektrische Energie erzeugen – Solargenerator, Radionuklidgenerator, Primärbatterie; Treibstoff fördern – Druckgastank, Ventile und Leitungen; Fahrzeug stabilisieren – Lagesensorik, Lagestellglieder, Lageregelungsrechner, Steuertriebwerke; Antennen und Instrumente ausrichten – Ausrichtungsmechanismen, Lageregelungsrechner; Flugbetrieb leiten – Missionskontrollzentrum; Fahrzeugposition bestimmen – Bodenstationsnetz, Transponder; Messdaten erfassen – Wissenschaftliche Instrumente; Nutzlast aussetzen – Tochtersonde, Pyroelemente; Elektrische Energie verteilen – Stromverteiler, Leitungssatz; Daten übertragen – Bussystem, Telekommunikation; Betriebsdaten aufzeichnen – Datenspeicher; Kommandosequenzen ausführen – Zentralrechner, Bordzeitgeber; Fahrzeugzustand überwachen – Zentralrechner, Fehlerschutzsoftware, Safing-Festwertspeicher, Kommandoverlust-Zeitgeber, Temperatursensoren; Betriebstemperatur regeln – Passive Thermalkontrolle, Aktive Thermalkontrolle, Radiatoren; Fahrzeug verzögern – Haupttriebwerk, Hitzeschild, Fallschirmsystem; Fahrzeug abstützen – Landevorrichtung.",
+          "text": "Fahrzeuglasten tragen: Primärstruktur, Sondenbus; Bauteile entfalten: Entfaltungsmechanismen, Pyroelemente; Mikrometeoroiden abschirmen: Mikrometeoroidenschutz, Mehrlagenisolation; Antriebsleistung erzeugen: Haupttriebwerk, Steuertriebwerke, Ionentriebwerk; Fahrzeug manövrieren: Antriebssystem, Lageregelungsrechner; Elektrostatische Aufladung ableiten: Neutralisator; Energie speichern: Puffer- und Primärbatterie, Treibstofftanks, Druckgastank; Elektrische Energie erzeugen: Solargenerator, Radionuklidgenerator, Primärbatterie; Treibstoff fördern: Druckgastank, Ventile und Leitungen; Fahrzeug stabilisieren: Lagesensorik, Lagestellglieder, Lageregelungsrechner, Steuertriebwerke; Antennen und Instrumente ausrichten: Ausrichtungsmechanismen, Lageregelungsrechner; Flugbetrieb leiten: Missionskontrollzentrum; Fahrzeugposition bestimmen: Bodenstationsnetz, Transponder; Messdaten erfassen: Wissenschaftliche Instrumente; Nutzlast aussetzen: Tochtersonde, Pyroelemente; Elektrische Energie verteilen: Stromverteiler, Leitungssatz; Daten übertragen: Bussystem, Telekommunikation; Betriebsdaten aufzeichnen: Datenspeicher; Kommandosequenzen ausführen: Zentralrechner, Bordzeitgeber; Fahrzeugzustand überwachen: Zentralrechner, Fehlerschutzsoftware, Safing-Festwertspeicher, Kommandoverlust-Zeitgeber, Temperatursensoren; Betriebstemperatur regeln: passive und aktive Thermalkontrolle, Radiatoren; Fahrzeug verzögern: Haupttriebwerk, Bremstriebwerke, Hitzeschild, Fallschirmsystem; Fahrzeug abstützen: Landevorrichtung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -896,6 +897,18 @@
         "absatz_ids": [
           "P6",
           "P7"
+        ]
+      },
+      {
+        "id": "E89",
+        "name": "Bremstriebwerke",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P7",
+          "P26",
+          "P30",
+          "P31"
         ]
       },
       {
@@ -1589,21 +1602,13 @@
         ]
       },
       {
-        "id": "E89",
-        "name": "Bremstriebwerke",
-        "typ": "komponente",
-        "eltern_id": "E87",
-        "absatz_ids": [
-          "P26"
-        ]
-      },
-      {
         "id": "E86",
         "name": "Landeradar",
         "typ": "komponente",
         "eltern_id": "E87",
         "absatz_ids": [
-          "P26"
+          "P26",
+          "P30"
         ]
       },
       {
@@ -1920,11 +1925,13 @@
         "name": "Fahrzeug verzögern",
         "ausgefuehrt_von": [
           "E12",
+          "E89",
           "E79",
           "E80"
         ],
         "absatz_ids": [
           "P6",
+          "P7",
           "P25",
           "P26",
           "P31"
@@ -2641,6 +2648,41 @@
           "P30"
         ],
         "schnittstelle": "Relaisfunkstrecke"
+      },
+      {
+        "id": "S57",
+        "von": "E14",
+        "nach": "E89",
+        "art": "stoff",
+        "medium": "Treibstoff",
+        "absatz_ids": [
+          "P7",
+          "P30"
+        ]
+      },
+      {
+        "id": "S58",
+        "von": "E40",
+        "nach": "E89",
+        "art": "information",
+        "medium": "Zünd- und Schubbefehle beim Abstieg",
+        "absatz_ids": [
+          "P26",
+          "P30"
+        ],
+        "schnittstelle": "Triebwerksansteuerung"
+      },
+      {
+        "id": "S59",
+        "von": "E86",
+        "nach": "E40",
+        "art": "information",
+        "medium": "Höhe und Geschwindigkeit beim Abstieg",
+        "absatz_ids": [
+          "P26",
+          "P30"
+        ],
+        "schnittstelle": "Landeradardaten"
       }
     ],
     "entfallene_kategorien": [
@@ -2909,6 +2951,7 @@
           }
         ],
         "absatz_ids": [
+          "P7",
           "P26"
         ]
       }
@@ -3321,7 +3364,6 @@
     "Glossarvorschlag: Antennen und Instrumente ausrichten (Anbauteile unabhängig von der Fahrzeuglage auf ein Ziel richten, Articulation).",
     "Glossarvorschlag: Kommandosequenzen ausführen (gespeicherte, zeitgesteuerte Kommandofolgen an Bord abarbeiten; kein Synonym zu Flugbahn automatisch halten).",
     "Glossarvorschlag: Mikrometeoroiden abschirmen (Schutz vor Einschlägen kleiner Partikel durch Schilde und Isolationsdecken).",
-    "Recherche Norm: Regelwerk zur Strahlungsumgebung und Strahlungsfestigkeit von Raumfahrzeugen für das Anforderungsthema Strahlungsfestigkeit und Lebensdauer (Suchbegriffe: ECSS space environment standard, ECSS radiation hardness assurance); in diesem Lauf nicht abgerufen.",
-    "Zuordnungsabweichung: Die Bremstriebwerke (E89) stehen unter dem Bergungs- und Landesystem (Eintritts- und Abstiegssystem) statt unter dem Antriebssystem, weil sie bei Landern meist eigene Abstiegs- oder Bremstriebwerke der Landestufe sind und nur beim Abstieg arbeiten."
+    "Recherche Norm: Regelwerk zur Strahlungsumgebung und Strahlungsfestigkeit von Raumfahrzeugen für das Anforderungsthema Strahlungsfestigkeit und Lebensdauer (Suchbegriffe: ECSS space environment standard, ECSS radiation hardness assurance); in diesem Lauf nicht abgerufen."
   ]
 }
