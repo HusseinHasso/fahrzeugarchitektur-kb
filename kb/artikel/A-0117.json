@@ -3,8 +3,8 @@
   "artikel_id": "A-0117",
   "artikeltyp": "blatt",
   "titel": "Mondrover",
-  "betrachtungsumfang": "Generische Referenzarchitektur druckloser, radgetriebener Mondrover für die Fortbewegung auf der Mondoberfläche: bemannte Rover mit offenem Fahrerplatz für Besatzung im Raumanzug, unbemannte, vom Leitstand auf der Erde ferngesteuerte Rover und Rover, die beide Betriebsarten verbinden, jeweils einschließlich des Leitstands. Antriebsart: elektrischer Radantrieb (Energiespeicher Bordnetzbatterie, als Primärbatterie oder wiederaufladbar mit Solargenerator; Energiewandler Traktionsmaschinen). Ausgeschlossen sind Druckrover mit Druckkabine (mobile Habitate), hüpfende oder raketengetriebene Kleinsonden, Landefahrzeug und Raumanzüge (nur als Schnittstellen) sowie Rover für andere Himmelskörper.",
-  "status": "in_arbeit",
+  "betrachtungsumfang": "Generische Referenzarchitektur druckloser, radgetriebener Mondrover für die Fortbewegung auf der Mondoberfläche: bemannte Rover mit offenem Fahrerplatz für Besatzung im Raumanzug, unbemannte, vom Leitstand auf der Erde ferngesteuerte Rover und Rover, die beide Betriebsarten verbinden, jeweils einschließlich des Leitstands. Antriebsart: elektrischer Radantrieb (Energiespeicher Bordnetzbatterie, als Primärbatterie oder wiederaufladbar mit Solargenerator oder Radionuklidgenerator; Energiewandler Traktionsmaschinen). Ausgeschlossen sind Druckrover mit Druckkabine (mobile Habitate), hüpfende oder raketengetriebene Kleinsonden, Landefahrzeug und Raumanzüge (nur als Schnittstellen) sowie Rover für andere Himmelskörper.",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -316,18 +316,19 @@
         },
         {
           "absatz_id": "P10",
-          "text": "Das Energieversorgungssystem besteht aus der Bordnetzbatterie und bei nachladbaren Rovern aus Solargenerator und Laderegler. Für kurze Einsätze mit Besatzung genügt eine Primärbatterie, für Fernbetrieb über viele Mondtage ist Nachladung zwingend. Die Energiequelle bestimmt, ob das Thermomanagement die Mondnacht überbrücken muss und wie der Leitstand Fahrten nach Licht und Schatten plant.",
+          "text": "Das Energieversorgungssystem gliedert sich in die Energiespeicherung mit Bordnetzbatterie und Laderegler und, bei nachladbaren Rovern, die Energieerzeugung mit Solargenerator oder einem Radionuklidgenerator, der tageszeitunabhängig die Bordnetzbatterie als Puffer lädt. Für kurze Einsätze mit Besatzung genügt eine Primärbatterie; Fernbetrieb über viele Mondtage braucht Nachladung oder eine vom Sonnenlicht unabhängige Energiequelle. Die Energiequelle bestimmt, ob das Thermomanagement die Mondnacht überbrücken muss und wie der Leitstand Fahrten nach Licht und Schatten plant.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P9",
               "P2 (Fernbetrieb zwischen Besatzungsmissionen)",
-              "Ein Solargenerator braucht einen Regler, der Erzeugung und Ladezustand abgleicht"
+              "Ein Solargenerator braucht einen Regler, der Erzeugung und Ladezustand abgleicht",
+              "Ein Radionuklidgenerator wandelt Zerfallswärme in elektrische Energie; Leistungsspitzen beim Fahren deckt er nur mit einer Pufferbatterie"
             ],
-            "schluss": "Aufbau und Varianten der Energieversorgung mit Folgen für Thermomanagement, Leitstand und Struktur"
+            "schluss": "Gliederung in Energiespeicherung und Energieerzeugung, Varianten der Energieversorgung mit Folgen für Thermomanagement, Leitstand und Struktur"
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "herangezogene_artikel_ids": []
         }
       ],
@@ -523,18 +524,19 @@
         },
         {
           "absatz_id": "P20",
-          "text": "Das Nutzlastsystem gliedert sich in die Nutzlastaufnahme (Geräteplattform, Probenbehälter) und die Instrumentierung (Messinstrumente, Bohrer). Die Geräteplattform leitet Lasten in den Rahmen, die Instrumente beziehen Strom vom Stromverteiler und senden Messdaten an das Fahrzeugmanagement. Mit Besatzung überwiegen handgeführte Werkzeuge, ohne Besatzung fest eingebaute Instrumente.",
+          "text": "Das Nutzlastsystem gliedert sich in die Nutzlastaufnahme (Geräteplattform, Probenbehälter) und die Instrumentierung (Messinstrumente, Bohrer, Manipulator). Die Geräteplattform leitet Lasten in den Rahmen, die Instrumente beziehen Strom vom Stromverteiler und senden Messdaten an das Fahrzeugmanagement. Mit Besatzung überwiegen handgeführte Werkzeuge, ohne Besatzung fest eingebaute Instrumente, die ein Manipulator an Gestein oder Boden ansetzen kann.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P19",
               "P6",
-              "Jedes Instrument braucht Befestigung, Energie und Datenanbindung"
+              "Jedes Instrument braucht Befestigung, Energie und Datenanbindung",
+              "Ohne Besatzung muss ein Instrument, das Kontakt zum Untersuchungsobjekt braucht, mechanisch angesetzt werden (Bauweisenannahme)"
             ],
             "schluss": "Gliederung und Schnittstellen des Nutzlastsystems"
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "herangezogene_artikel_ids": []
         }
       ],
@@ -601,18 +603,20 @@
         },
         {
           "absatz_id": "P24",
-          "text": "Die Fahrzeugsteuerung und Information gliedert sich in das Fahrzeugmanagement als Bordrechner, die Navigation (Kurskreisel, Wegmesser, Navigationsrechner) und die Telekommunikation (Kommunikationsrelaiseinheit, Hochgewinnantenne, Rundstrahlantenne). Das Fahrzeugmanagement empfängt Befehle des Leitstands, koordiniert Antrieb, Lenkung und Nutzlast und meldet den Zustand. Der Autonomiegrad an Bord folgt aus Betriebsart und Verbindungsverfügbarkeit.",
+          "text": "Die Fahrzeugsteuerung und Information gliedert sich in Fahrzeugmanagement als Bordrechner, Navigation und Telekommunikation. Der Navigationsrechner verknüpft eine Lagesensorik aus Inertialmesseinheit und Sonnensensor mit kamerabasierter Odometrie; Kurskreisel und Wegmesser sind die Bauweise des Lunar Roving Vehicle. Zur Telekommunikation gehören Hochgewinnantenne und Rundstrahlantenne, nur bei Besatzung die Kommunikationsrelaiseinheit für deren Sprechfunk. Zur Erde führt eine Direktverbindung oder ein Relais über Lander, Basisstation oder Mondorbiter; ohne dauernde Erdsicht ist ein Relais nötig, etwa auf der Mondrückseite. Das Fahrzeugmanagement empfängt Befehle des Leitstands, koordiniert Antrieb, Lenkung und Nutzlast und meldet den Zustand; den Autonomiegrad bestimmen Betriebsart und Verbindungsverfügbarkeit.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P23",
               "P18",
-              "Q1 (Mastantenne und Kommunikationsrelais am Lunar Roving Vehicle)"
+              "Q1 (Mastantenne und Kommunikationsrelais am Lunar Roving Vehicle)",
+              "Ohne Magnetfeld und Satellitennavigation bleiben für Lage und Position Inertialmessung, Sonnenstand und Kamerabilder (Bauweisenannahme für unbemannte Rover)",
+              "Ohne Sichtverbindung zur Erde braucht eine Funkverbindung ein Relais"
             ],
-            "schluss": "Gliederung der Fahrzeugsteuerung in Bordrechner, Navigation und Telekommunikation"
+            "schluss": "Gliederung der Fahrzeugsteuerung in Bordrechner, Navigation und Telekommunikation mit Reichweite der Bauweisen und Kommunikationswegen"
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "herangezogene_artikel_ids": []
         }
       ],
@@ -713,14 +717,15 @@
         },
         {
           "absatz_id": "P30",
-          "text": "Das Thermomanagement besteht aus der Passiven Thermalkontrolle (Thermalisolierung, Wärmeabstrahlflächen, Wärmespeicher, Staubabdeckungen) und der Aktiven Thermalkontrolle (Elektrische Heizelemente, Radionuklid-Heizelement). Am Mondtag geben die Wärmeabstrahlflächen Abwärme von Batterie und Elektronik ab, in der Mondnacht halten Isolierung und Heizelemente die Mindesttemperatur. Ob der Rover die Nacht übersteht, prägt Energieversorgung, Struktur und Betriebsplanung.",
+          "text": "Das Thermomanagement besteht aus der Passiven Thermalkontrolle (Thermalisolierung, Wärmeabstrahlflächen, Wärmespeicher, Staubabdeckungen und Radionuklid-Heizelement, das seine Zerfallswärme ungeregelt abgibt) und der Aktiven Thermalkontrolle, in der Temperatursensoren und Thermostate die Elektrischen Heizelemente schalten. Am Mondtag geben die Wärmeabstrahlflächen Abwärme von Batterie und Elektronik ab, in der Mondnacht halten Isolierung und Heizelemente die Mindesttemperatur. Ob der Rover die Nacht übersteht, prägt Energieversorgung, Struktur und Betriebsplanung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P29",
               "Q7 (Heizung während der Funkstille bei VIPER)",
-              "Im Vakuum wird Wärme nur abgestrahlt oder geleitet"
+              "Im Vakuum wird Wärme nur abgestrahlt oder geleitet",
+              "Eine geregelte Heizung setzt eine Temperaturerfassung voraus; Zerfallswärme lässt sich nicht abschalten"
             ],
             "schluss": "Passive und aktive Thermalkontrolle mit Nachtüberleben als Kernentscheidung"
           },
@@ -752,16 +757,17 @@
         },
         {
           "absatz_id": "P32",
-          "text": "Die Neben- und Versorgungssysteme umfassen die Hilfssteckdose am Stromverteiler für Zusatzgeräte und die Ausbringungseinrichtung, die teils am Lander, teils am Rover sitzt und die Schnittstelle zum Landefahrzeug bildet. Seilzüge, Rampen oder ein Kran am Lander bestimmen Klappgelenke und Fahrwerk mit. Druckluft und Hydraulik fehlen, da alle Mechanismen elektrisch oder von Hand betätigt werden.",
+          "text": "Die Neben- und Versorgungssysteme umfassen die Hilfssteckdose am Stromverteiler, die Ausbringungseinrichtung als Schnittstelle zum Landefahrzeug und die Startverriegelung, die den Rover bei Start, Flug und Landung am Lander hält und vor dem Absetzen von Hand oder elektrisch gelöst wird. Ob der Rover gefaltet an Seilzügen, starr über Rampen oder per Kran des Landers abgesetzt wird, bestimmt Klappgelenke und Fahrwerk mit. Druckluft und Hydraulik fehlen, da alle Mechanismen elektrisch oder von Hand betätigt werden.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P31",
               "P6",
-              "Jeder Mechanismus braucht eine Energieform; belegt sind nur elektrische und handbetätigte"
+              "Jeder Mechanismus braucht eine Energieform; belegt sind nur elektrische und handbetätigte",
+              "Ein Fahrzeug, das Start- und Landelasten am Lander übersteht, muss bis zum Absetzen festgehalten und dann freigegeben werden"
             ],
-            "schluss": "Nebensysteme Hilfssteckdose und Ausbringungseinrichtung; keine fluidischen Versorgungen"
+            "schluss": "Nebensysteme Hilfssteckdose, Ausbringungseinrichtung und Startverriegelung; Transport- und Ausbringungskonzept als Variante; keine fluidischen Versorgungen"
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": []
@@ -822,7 +828,7 @@
       "absaetze": [
         {
           "absatz_id": "P35",
-          "text": "Elektrisch: Solargenerator über Laderegler an Bordnetzbatterie, diese an Stromverteiler, dieser an Antriebssteuerelektronik, Lenkantriebe, Messinstrumente, Scheinwerfer, Elektrische Heizelemente und Hilfssteckdose. Mechanisch: Traktionsmaschinen über Getriebe an Räder und Reifen, Lenkgestänge und Bremsen an die Räder, Sitze und Geräteplattform an Rahmen, dieser an Radaufhängung, Ausbringungseinrichtung an Klappgelenke. Information: Bedienelemente an Antrieb, Lenkregelung und Betriebsbremse; Betriebszentrum über Bodenstationsnetz und Kommunikationsrelaiseinheit an Fahrzeugmanagement; Kurskreisel und Wegmesser an Navigationsrechner, dieser an Anzeigeelemente; Fahrkameras, Umfeldsensorik, Gefahrenvermeidung und Messinstrumente an Fahrzeugmanagement, Fehlerschutz an Stromverteiler. Thermisch: Elektronik und Batterie an Wärmeabstrahlflächen und Wärmespeicher, Radionuklid-Heizelement an Bordnetzbatterie. Stoff: Bohrer an Messinstrumente.",
+          "text": "Elektrisch: Solargenerator über Laderegler sowie Radionuklidgenerator an Bordnetzbatterie, diese an Stromverteiler, dieser an Antriebssteuerelektronik, Lenkantriebe, Messinstrumente, Manipulator, Scheinwerfer, Elektrische Heizelemente und Hilfssteckdose. Mechanisch: Traktionsmaschinen über Getriebe an Räder und Reifen, Lenkgestänge und Bremsen an die Räder, Sitze und Geräteplattform an Rahmen, dieser an Radaufhängung, Ausbringungseinrichtung an Klappgelenke, Startverriegelung an Rahmen. Information: Bedienelemente an Antrieb, Lenkregelung und Betriebsbremse; Betriebszentrum über Bodenstationsnetz und Hochgewinnantenne an Fahrzeugmanagement; Kurskreisel, Wegmesser, Lagesensorik und Odometrie an Navigationsrechner, dieser an Anzeigeelemente; Umfeldsensorik, Gefahrenvermeidung und Messinstrumente an Fahrzeugmanagement; Fehlerschutz an Stromverteiler; Thermostate an Heizelemente. Thermisch: Elektronik und Batterie an Wärmeabstrahlflächen und Wärmespeicher, Radionuklid-Heizelement an Bordnetzbatterie. Stoff: Bohrer an Messinstrumente.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -852,7 +858,7 @@
       "absaetze": [
         {
           "absatz_id": "P36",
-          "text": "Funktionszuordnung: Fahrzeuglasten tragen: Tragstruktur, Fahrwerk; Fahrzeug fortbewegen: Traktionsmaschinen, Räder und Reifen; Antriebsleistung erzeugen: Traktionsmaschinen, Antriebssteuerelektronik; Drehmoment übertragen: Getriebe; Fahrzeug lenken: Lenkantriebe, Lenkgestänge, Lenkregelung; Fahrzeug verzögern: Betriebsbremse; Fahrzeug festhalten: Feststellbremse; Energie speichern: Bordnetzbatterie; Elektrische Energie erzeugen: Solargenerator; Elektrische Energie verteilen: Laderegler, Stromverteiler, Sicherungen, Leitungssatz; Elektrische Energie abgeben: Hilfssteckdose; Fahrereingaben erfassen: Bedienelemente, Betriebszentrum; Fahrerinformationen anzeigen: Anzeigeelemente; Insassen schützen: Sitze, Sicherheitsgurt, Kotflügel; Ladung aufnehmen: Geräteplattform, Probenbehälter; Messdaten erfassen: Messinstrumente; Bodenproben entnehmen: Bohrer; Daten übertragen: Telekommunikation, Bodenstationsnetz; Fahrzeugposition bestimmen: Navigation; Fahrzeugumfeld erfassen: Umfeldsensorik; Fahrweg autonom planen: Gefahrenvermeidung; Fahrersicht sicherstellen: Fahrkameras; Fahrzeugumgebung ausleuchten: Scheinwerfer; Fahrzeugzustand überwachen: Fahrzeugmanagement, Fehlerschutz; Betriebstemperatur regeln: Passive Thermalkontrolle, Aktive Thermalkontrolle; Fahrzeug aussetzen und bergen: Ausbringungseinrichtung; Fahrzeug zusammenklappen: Klappgelenke.",
+          "text": "Funktionszuordnung: Fahrzeuglasten tragen: Tragstruktur, Fahrwerk; Fahrzeug fortbewegen: Traktionsmaschinen, Räder und Reifen; Antriebsleistung erzeugen: Traktionsmaschinen, Antriebssteuerelektronik; Drehmoment übertragen: Getriebe; Fahrzeug lenken: Lenkantriebe, Lenkgestänge, Lenkregelung; Fahrzeug verzögern: Betriebsbremse; Fahrzeug festhalten: Feststellbremse; Energie speichern: Bordnetzbatterie; Elektrische Energie erzeugen: Solargenerator, Radionuklidgenerator; Elektrische Energie verteilen: Laderegler, Stromverteiler, Sicherungen, Leitungssatz; Elektrische Energie abgeben: Hilfssteckdose; Fahrereingaben erfassen: Bedienelemente, Betriebszentrum; Fahrerinformationen anzeigen: Anzeigeelemente; Insassen schützen: Sitze, Sicherheitsgurt, Kotflügel; Ladung aufnehmen: Geräteplattform, Probenbehälter; Messdaten erfassen: Messinstrumente; Bodenproben entnehmen: Bohrer; Objekte handhaben: Manipulator; Daten übertragen: Telekommunikation, Bodenstationsnetz; Fahrzeugposition bestimmen: Navigation; Fahrzeugumfeld erfassen: Umfeldsensorik; Fahrweg autonom planen: Gefahrenvermeidung; Fahrersicht sicherstellen: Fahrkameras; Fahrzeugumgebung ausleuchten: Scheinwerfer; Fahrzeugzustand überwachen: Fahrzeugmanagement, Fehlerschutz; Betriebstemperatur regeln: Passive Thermalkontrolle, Aktive Thermalkontrolle; Fahrzeug aussetzen und bergen: Ausbringungseinrichtung, Startverriegelung; Fahrzeug zusammenklappen: Klappgelenke.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -1031,21 +1037,21 @@
         "kategorie": "energieversorgung"
       },
       {
-        "id": "E16",
-        "name": "Bordnetzbatterie",
-        "typ": "komponente",
+        "id": "E83",
+        "name": "Energiespeicherung",
+        "typ": "subsystem",
         "eltern_id": "E15",
         "absatz_ids": [
-          "P8",
           "P10"
         ]
       },
       {
-        "id": "E17",
-        "name": "Solargenerator",
+        "id": "E16",
+        "name": "Bordnetzbatterie",
         "typ": "komponente",
-        "eltern_id": "E15",
+        "eltern_id": "E83",
         "absatz_ids": [
+          "P8",
           "P10"
         ]
       },
@@ -1053,7 +1059,34 @@
         "id": "E18",
         "name": "Laderegler",
         "typ": "komponente",
+        "eltern_id": "E83",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E84",
+        "name": "Energieerzeugung",
+        "typ": "subsystem",
         "eltern_id": "E15",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E17",
+        "name": "Solargenerator",
+        "typ": "komponente",
+        "eltern_id": "E84",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E77",
+        "name": "Radionuklidgenerator",
+        "typ": "komponente",
+        "eltern_id": "E84",
         "absatz_ids": [
           "P10"
         ]
@@ -1297,6 +1330,15 @@
         ]
       },
       {
+        "id": "E80",
+        "name": "Manipulator",
+        "typ": "komponente",
+        "eltern_id": "E41",
+        "absatz_ids": [
+          "P20"
+        ]
+      },
+      {
         "id": "E44",
         "name": "Elektrik und Elektronik",
         "typ": "hauptsystem",
@@ -1386,6 +1428,24 @@
       {
         "id": "E53",
         "name": "Navigationsrechner",
+        "typ": "komponente",
+        "eltern_id": "E50",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E78",
+        "name": "Lagesensorik",
+        "typ": "komponente",
+        "eltern_id": "E50",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E79",
+        "name": "Kamerabasierte Odometrie",
         "typ": "komponente",
         "eltern_id": "E50",
         "absatz_ids": [
@@ -1574,10 +1634,19 @@
         ]
       },
       {
+        "id": "E82",
+        "name": "Temperatursensoren und Thermostate",
+        "typ": "komponente",
+        "eltern_id": "E71",
+        "absatz_ids": [
+          "P30"
+        ]
+      },
+      {
         "id": "E73",
         "name": "Radionuklid-Heizelement",
         "typ": "komponente",
-        "eltern_id": "E71",
+        "eltern_id": "E66",
         "absatz_ids": [
           "P29",
           "P30"
@@ -1606,6 +1675,15 @@
       {
         "id": "E76",
         "name": "Ausbringungseinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E74",
+        "absatz_ids": [
+          "P32"
+        ]
+      },
+      {
+        "id": "E81",
+        "name": "Startverriegelung",
         "typ": "komponente",
         "eltern_id": "E74",
         "absatz_ids": [
@@ -1703,7 +1781,8 @@
         "id": "F9",
         "name": "Elektrische Energie erzeugen",
         "ausgefuehrt_von": [
-          "E17"
+          "E17",
+          "E77"
         ],
         "absatz_ids": [
           "P10"
@@ -1889,7 +1968,8 @@
         "id": "F26",
         "name": "Fahrzeug aussetzen und bergen",
         "ausgefuehrt_von": [
-          "E76"
+          "E76",
+          "E81"
         ],
         "absatz_ids": [
           "P32"
@@ -1903,6 +1983,16 @@
         ],
         "absatz_ids": [
           "P6"
+        ]
+      },
+      {
+        "id": "F28",
+        "name": "Objekte handhaben",
+        "ausgefuehrt_von": [
+          "E80"
+        ],
+        "absatz_ids": [
+          "P20"
         ]
       }
     ],
@@ -2091,7 +2181,7 @@
       {
         "id": "S18",
         "von": "E36",
-        "nach": "E55",
+        "nach": "E56",
         "art": "information",
         "medium": "Funksignal",
         "absatz_ids": [
@@ -2102,7 +2192,7 @@
       },
       {
         "id": "S19",
-        "von": "E55",
+        "von": "E56",
         "nach": "E49",
         "art": "information",
         "medium": "Befehle",
@@ -2348,6 +2438,89 @@
           "P32"
         ],
         "schnittstelle": "Landerhalterung"
+      },
+      {
+        "id": "S42",
+        "von": "E77",
+        "nach": "E16",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "S43",
+        "von": "E55",
+        "nach": "E56",
+        "art": "information",
+        "medium": "Sprechfunk und Fernsehbild",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "S44",
+        "von": "E78",
+        "nach": "E53",
+        "art": "information",
+        "medium": "Lage und Drehraten",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "S45",
+        "von": "E79",
+        "nach": "E53",
+        "art": "information",
+        "medium": "Wegstrecke und Lageänderung",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "S46",
+        "von": "E64",
+        "nach": "E79",
+        "art": "information",
+        "medium": "Bilddaten",
+        "absatz_ids": [
+          "P24"
+        ],
+        "schnittstelle": "Kamerabildschnittstelle Navigation"
+      },
+      {
+        "id": "S47",
+        "von": "E45",
+        "nach": "E80",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P20"
+        ],
+        "schnittstelle": "Nutzlastversorgung"
+      },
+      {
+        "id": "S48",
+        "von": "E81",
+        "nach": "E4",
+        "art": "mechanisch",
+        "medium": "Haltekraft",
+        "absatz_ids": [
+          "P32"
+        ],
+        "schnittstelle": "Landerhalterung"
+      },
+      {
+        "id": "S49",
+        "von": "E82",
+        "nach": "E72",
+        "art": "information",
+        "medium": "Schaltsignal",
+        "absatz_ids": [
+          "P30"
+        ]
       }
     ],
     "entfallene_kategorien": [],
@@ -2548,6 +2721,86 @@
           "P29",
           "P30"
         ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E54",
+        "bezeichnung": "Kommunikationsweg zur Erde",
+        "alternativen": [
+          "Direktverbindung zur Erde",
+          "Relais über Lander oder Basisstation",
+          "Relais über Mondorbiter"
+        ],
+        "auswahlkriterien": [
+          "Landeort und Erdsichtbarkeit",
+          "Datenrate",
+          "Masse und Energie",
+          "Verfügbarkeit von Relaisinfrastruktur"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E15",
+            "beschreibung": "Energiebedarf für Sendeleistung und Antennenausrichtung"
+          },
+          {
+            "element_id": "E34",
+            "beschreibung": "Bodenstationsnetz allein oder zusätzlich Relaisbetreiber in der Befehlskette"
+          },
+          {
+            "element_id": "E58",
+            "beschreibung": "Autonomie der Gefahrenvermeidung bei Funklücken"
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Funkschnittstelle zum Landefahrzeug oder zur Basisstation"
+          }
+        ],
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "V7",
+        "element_id": "E74",
+        "bezeichnung": "Transport- und Ausbringungskonzept",
+        "alternativen": [
+          "Gefalteter Rover, mit Seilzügen abgesenkt",
+          "Starrer Rover, fährt über Rampen ab",
+          "Starrer Rover, mit Kran des Landers abgesetzt"
+        ],
+        "auswahlkriterien": [
+          "Stauraum im Landefahrzeug",
+          "Masse am Rover und am Lander",
+          "Ausbringung mit oder ohne Besatzung",
+          "Gelände am Landeplatz"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Klappgelenke und Rahmenteilung nur beim gefalteten Rover"
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Faltbares Fahrwerk oder Fahrwerk für die Rampenabfahrt"
+          },
+          {
+            "element_id": "E76",
+            "beschreibung": "Seilzüge und Haspeln, Rampen oder Anschlagpunkte für den Kran"
+          },
+          {
+            "element_id": "E81",
+            "beschreibung": "Lage der Niederhaltepunkte und Art der Auslösung"
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Mechanische Schnittstelle zum Landefahrzeug"
+          }
+        ],
+        "absatz_ids": [
+          "P6",
+          "P31",
+          "P32"
+        ]
       }
     ],
     "klaerungsfragen": [
@@ -2705,23 +2958,40 @@
       },
       {
         "id": "K15",
-        "frage": "Wie wird der Rover vom Landefahrzeug abgesetzt, und welche Teile der Ausbringungseinrichtung stellt der Lander?",
+        "frage": "Welche Teile von Ausbringungseinrichtung und Startverriegelung stellt der Lander, und welche trägt der Rover selbst?",
         "element_ids": [
           "E74"
         ],
         "anlass": "schnittstelle",
-        "relevanz": "Davon hängen Faltung, Klappgelenke und die Schnittstelle zum Landefahrzeug ab."
+        "relevanz": "Davon hängen die Masse am Rover, die Auslösemechanismen und die Schnittstelle zum Landefahrzeug ab.",
+        "variante_ids": [
+          "V7"
+        ]
       },
       {
         "id": "K16",
         "frage": "Muss der Rover für den Transport gefaltet werden, und welcher Stauraum steht im Landefahrzeug zur Verfügung?",
         "element_ids": [
-          "E2"
+          "E2",
+          "E74"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängen Klappgelenke, Rahmenteilung und Ausbringungsablauf ab.",
+        "relevanz": "Davon hängen Klappgelenke, Rahmenteilung und die Faltung des Fahrwerks ab.",
         "variante_ids": [
-          "V4"
+          "V7"
+        ]
+      },
+      {
+        "id": "K17",
+        "frage": "Hat der Einsatzort durchgehend Sichtverbindung zur Erde, oder muss der Rover über Lander, Basisstation oder Relaissatellit kommunizieren?",
+        "element_ids": [
+          "E54",
+          "E34"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Antennen und Sendeleistung an Bord, der Autonomiebedarf bei Funklücken und die Befehlskette im Leitstand ab.",
+        "variante_ids": [
+          "V6"
         ]
       }
     ],
@@ -2847,6 +3117,7 @@
         "thema": "Navigation und Kommunikation",
         "kenngroessen": [
           "Positionsgenauigkeit",
+          "Lagegenauigkeit",
           "Kursdrift",
           "Datenrate zur Erde",
           "Autonomiegrad"
@@ -2923,6 +3194,33 @@
             "fundstelle": "Artikel IX"
           }
         ]
+      },
+      {
+        "id": "R16",
+        "element_ids": [
+          "E2"
+        ],
+        "thema": "Masse und Packmaß",
+        "kenngroessen": [
+          "Leermasse",
+          "Massenbudget je Hauptsystem",
+          "Packmaß im Transportzustand",
+          "Lage der Befestigungspunkte am Lander"
+        ]
+      },
+      {
+        "id": "R17",
+        "element_ids": [
+          "E1"
+        ],
+        "thema": "Umweltbeständigkeit",
+        "kenngroessen": [
+          "Strahlungsdosis",
+          "Staubdichtheit",
+          "Anzahl der Temperaturzyklen",
+          "Belastungen bei Start und Landung",
+          "Betriebsdauer im Vakuum"
+        ]
       }
     ]
   },
@@ -2931,6 +3229,7 @@
     "Recherche: NSSDC-Eintrag zu Lunochod 1 (nssdc.gsfc.nasa.gov, Kennung 1970-095A) lieferte nur eine Fehlerseite; Brems- und Lenkkonzept der Lunochods (Lenkung über Drehzahlunterschiede, Haltebremsen) über Fachliteratur klären, Suchbegriffe: Lunokhod chassis design, Lunokhod self-propelled chassis brakes.",
     "Nicht herleitbarer Bestandteil: Ob unbemannte Mondrover mechanische Haltebremsen besitzen oder allein über die Traktionsmaschinen verzögern und festhalten (P14), ist nicht belegt; Suchbegriffe: VIPER wheel module brake, Yutu rover mobility system.",
     "Recherche: Aufbau der Rover Yutu und Yutu-2 (CNSA, Chang'e 3 und 4) und Pragyan (ISRO) als weitere solarbetriebene Bauweisen; in diesem Lauf nicht abgerufen.",
+    "Recherche: Roboterarm des Rovers Yutu-2 und weiterer unbemannter Mondrover zum Ansetzen von Instrumenten (P20, Manipulator); Suchbegriffe: Yutu robotic arm, lunar rover manipulator; in diesem Lauf nicht abgerufen.",
     "Recherche Norm: COSPAR Policy on Planetary Protection (Kategorie für Mondmissionen), ECSS-Normen zu Mechanismen und Thermalkontrolle sowie die Anforderungsdokumente der Lunar Terrain Vehicle Services (LTVS-Ausschreibung, Suchbegriff: LTVS RFP requirements attachment); in diesem Lauf nicht abgerufen.",
     "Abweichung Kategorien: Zwei Hauptsysteme der Kategorie bedienraum (Fahrerplatz und Leitstand), weil Mondrover an Bord und vom Leitstand geführt werden und künftige Rover beide Betriebsarten verbinden. Glossarvorschlag: Mondrover in den Vorgaben bei Fahrerplatz (bemannte drucklose Rover) und Leitstand (Fernbetrieb) nennen.",
     "Glossarvorschlag: Bodenproben entnehmen (Bohrkerne, Bohrklein oder Regolith mit Bohrer oder Werkzeug gewinnen; bereits in A-0118 vorgeschlagen).",
