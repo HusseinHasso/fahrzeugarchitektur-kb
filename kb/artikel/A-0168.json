@@ -1,0 +1,1356 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0168",
+  "artikeltyp": "uebersicht",
+  "titel": "Mischformen",
+  "betrachtungsumfang": "Übersicht über die Mischformen der Luftfahrzeuge schwerer als Luft, das heißt bemannte Luftfahrzeuge, die wie ein Drehflügler mit angetriebenen Hub- und Schuberzeugern senkrecht starten, landen und langsam fliegen und im Reiseflug wie ein Flugzeug vom Tragflügel getragen werden (im US-Recht Powered-lift), mit den Kindartikeln Kipprotorflugzeug (A-0097) und VTOL-Flugzeug (A-0098): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Antriebsarten im Umfang der Kindartikel (Wellenturbine beziehungsweise Gasturbine mit Kraftstoff, batterieelektrischer und turboelektrischer Antrieb) werden nur vergleichend behandelt; ihre Energiespeicher und Energiewandler sind in den Kindartikeln modelliert. Begriffsabgrenzung nach 14 CFR § 1.1 (USA) und § 1 Abs. 2 LuftVG (Deutschland). Hubschrauber, Tragschrauber und Flugschrauber nur zur Abgrenzung; Heckstarter, Stopprotor- und Einziehrotorflugzeuge sowie unbemannte Bauweisen sind durch keinen Kindartikel abgedeckt; Waffenanlagen sind ausgeschlossen.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0097",
+    "A-0098"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Wandelflugzeug",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "oldid 271659732 (27. Oktober 2026)",
+      "url": "https://de.wikipedia.org/w/index.php?title=Wandelflugzeug&oldid=271659732",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Convertiplane",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "oldid 1335651250 (30. Januar 2026)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Convertiplane&oldid=1335651250",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Powered lift",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "oldid 1387206568 (23. November 2026)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Powered_lift&oldid=1387206568",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "14 CFR Part 1, § 1.1 General definitions",
+      "urheber": "Federal Aviation Administration, Electronic Code of Federal Regulations",
+      "stand": "Fassung zum 1. November 2026",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-14.xml?part=1&section=1.1",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Luftverkehrsgesetz (LuftVG), § 1",
+      "urheber": "Bundesministerium der Justiz, gesetze-im-internet.de",
+      "stand": null,
+      "url": "https://www.gesetze-im-internet.de/luftvg/__1.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "Historical Overview of V/STOL Aircraft Technology (NASA Technical Memorandum 81280)",
+      "urheber": "Seth B. Anderson, NASA Ames Research Center",
+      "stand": "März 1981",
+      "url": "https://ntrs.nasa.gov/api/citations/19810010574/downloads/19810010574.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Das US-Luftrecht unterscheidet in 14 CFR § 1.1 (Geltungsbereich USA) bei den Luftfahrzeugen schwerer als Luft das Flugzeug, ein triebwerksgetriebenes Starrflügelluftfahrzeug, das von der dynamischen Reaktion der Luft an seinen Flügeln getragen wird, den Drehflügler, der hauptsächlich vom Auftrieb eines oder mehrerer Rotoren getragen wird, und Powered-lift: Luftfahrzeuge, die senkrecht starten, senkrecht landen und langsam fliegen können, dabei hauptsächlich von triebwerksgetriebenen Auftriebseinrichtungen oder Triebwerksschub und im Horizontalflug von nicht rotierenden Tragflächen getragen werden. Die englischsprachige Enzyklopädie gliedert Powered-lift unter anderem in Wandelflugzeuge mit Kipprotor oder Kippflügel, Heckstarter und Bauweisen mit direktem Schub: Schubvektorsteuerung, Kippstrahl, Hubtriebwerke und Hubgebläse.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "§ 1.1, Begriffsbestimmungen Airplane, Rotorcraft und Powered-lift"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitte Convertiplane, Tail-sitter und Direct thrust (Unterabschnitte Vectored thrust, Tiltjet, Lift jets, Lift fans)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Im Deutschen heißt ein senkrecht start- und landefähiges Luftfahrzeug, das im Flug vom Schwebeflug im Hubschraubermodus über die Transition in den Horizontalflug als Starrflügelflugzeug wechselt, Wandelflugzeug; nach von Gersdorff und Knobling zählen dazu Kippflügel-, Kipprotor-, Schwenkrotor-, Einziehrotor- und Stopprotorflugzeuge, die die günstigen Eigenschaften des Drehflüglers mit denen des Starrflüglers vereinen sollen. Rein strahlgetriebene VTOL-Flugzeuge sind danach keine Wandelflugzeuge. Der Tragschrauber gilt als Drehflügler und nicht als Wandelflugzeug, weil sein Rotor weiterdreht und nennenswerten Auftrieb liefert. Das Luftverkehrsgesetz (§ 1 Abs. 2 LuftVG, Geltungsbereich Deutschland) zählt unter anderem Flugzeuge, Drehflügler, Luftschiffe, Segelflugzeuge und Motorsegler als Luftfahrzeuge auf, nennt aber keine eigene Klasse für Wandelflugzeuge.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung, Absatz 1; Abschnitt Definition, Absätze 1 und 2"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Types of convertiplane, Absatz 2"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "§ 1 Abs. 2"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "In dieser Wissensbasis umfasst das Taxon Mischformen die bemannten Luftfahrzeuge schwerer als Luft, die wie ein Drehflügler senkrecht starten und landen und im Reiseflug vom Tragflügel getragen werden, also die Klasse Powered-lift einschließlich der Strahlbauweisen; es ist damit weiter gefasst als der deutsche Begriff Wandelflugzeug. Zwei Blattartikel decken es ab: das Kipprotorflugzeug mit großen schwenkbaren Proprotoren an den Flügelenden und das VTOL-Flugzeug mit Schwenkdüsen, Hubgebläse, getrennten Hub- und Reiseflugantrieben, Kippflügel, Kippgondeln und Kippstrahl. Heckstarter, Stopprotor- und Einziehrotorflugzeuge sowie unbemannte Bauweisen deckt kein Kindartikel ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Inventar A-0168: Recherchepfad Luftfahrzeuge, Schwerer als Luft, Mischformen; Kindartikel A-0097 und A-0098",
+              "A-0097/P1",
+              "A-0098/P1",
+              "Betrachtungsumfang A-0097: bemannt, Querrotoren an den Flügelenden; ausgeschlossen Heckstarter, Stop-Fold-Rotoren und unbemannte Bauweisen",
+              "Betrachtungsumfang A-0098: bemannt, Schwenkdüsen, Hubgebläse, Lift+Cruise, Kippflügel, Kippgondeln, Kippstrahl; ausgeschlossen Kipprotorflugzeuge mit großen Proprotoren, Hubschrauber, Tragschrauber, Flugschrauber, Heckstarter und unbemannte Bauweisen"
+            ],
+            "schluss": "Das Taxon entspricht der Klasse Powered-lift für bemannte Luftfahrzeuge, ist weiter als der Begriff Wandelflugzeug, wird von zwei Kindartikeln abgedeckt und lässt Heckstarter, Stopp- und Einziehrotoren sowie unbemannte Bauweisen offen."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: vierzehn Hauptsysteme und zwei Auftriebsquellen",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Beide Kindartikel führen dieselben vierzehn Hauptsysteme mit denselben Glossarnamen, und keiner lässt eine Kategorie entfallen: Fahrzeugstruktur und Fahrwerk, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Lenksystem, Bremssystem, Cockpit, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Das Grundmodell Mischform-Luftfahrzeug enthält daher alle vierzehn mit voller Reichweite. Prägend sind zwei Auftriebsquellen: Im Schwebe- und Langsamflug tragen angetriebene Hub- und Schuberzeuger, im Reiseflug der Tragflügel des Auftriebs- und Trimmsystems, dessen Leitwerk im Schnellflug stabilisiert.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0097/P32",
+              "A-0098/P31",
+              "A-0097/P8",
+              "A-0098/P2",
+              "A-0098/P6",
+              "Modell A-0097 und A-0098: je vierzehn gleichnamige Hauptsysteme, keine entfallenen Kategorien",
+              "P1"
+            ],
+            "schluss": "Alle vierzehn Hauptsysteme gehören mit voller Reichweite zum gemeinsamen Grundmodell; Kennzeichen ist die Doppelung der Auftriebsquellen aus Hub- und Schuberzeugern und Tragflügel."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Nach einem historischen Überblick der NASA über rund sechzig erprobte V/STOL-Bauarten sollen diese Luftfahrzeuge die Senkrechtstart- und Landefähigkeit des Hubschraubers mit der hohen Reisegeschwindigkeit konventioneller Flugzeuge verbinden; die Merkmale für den Senkrechtflug dürfen die Reiseflugleistung nicht unangemessen beeinträchtigen, und beim Übergang zum aerodynamischen Flug müssen Reserven in Fahrt oder Bahnwinkel bleiben. Ohne nennenswerten Staudruck fehlt im Schwebeflug jede natürliche Stabilität, und die triebwerksinduzierte Strömung bestimmt das Verhalten; Stabilitäts- und Steuerungserhöhungssysteme waren in der Entwicklung notwendig. Der größte Teil der Steuerleistung dient der Trimmung und dem Ausgleich von Störungen. Fällt bei Start oder Landung ein Triebwerk aus, braucht es große Steuerleistung zum Trimmen oder das Abschalten des gegenüberliegenden Triebwerks.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Summary; Abschnitte 2.1.1, 2.1.3, 2.3.1, 2.3.2, 2.3.3 und 2.4"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Aus den zwei Auftriebsquellen folgt in beiden Kindartikeln ein zweigeteiltes Lenksystem: Im Schwebeflug entstehen die Steuermomente aus dem Schub der Hub- und Schuberzeuger, im Reiseflug an Steuerflächen und Leitwerk, und im Übergang blendet ein mechanischer Steuermischer oder ein Flugsteuerungsrechner über. Mechanische und elektrische Flugsteuerung sind in beiden eine Variante. Das Cockpit erfasst zusätzlich zu Steuerknüppel, Pedalen und Leistungshebel die Vorgabe für Schubrichtung oder Übergang und zeigt den Flugzustand an. Die Stabilitätserhöhung liegt beim Kipprotorflugzeug in Fahrerassistenz und Sicherheit, beim VTOL-Flugzeug im Flugsteuerungsrechner der Fahrzeugsteuerung und Information; ein Rettungs- oder Notausstiegssystem für die Besatzung führen beide.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "A-0097/P13",
+              "A-0097/P14",
+              "A-0097/P17",
+              "A-0097/P25",
+              "A-0098/P13",
+              "A-0098/P17",
+              "A-0098/P23",
+              "A-0098/P25",
+              "A-0098/P34"
+            ],
+            "schluss": "Lenksystem und Cockpit sind in beiden Kindartikeln auf Schub- und Flächensteuerung mit Überblendung ausgelegt; die Stabilitätserhöhung ist unterschiedlich zugeordnet."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Im Schwebeflug trägt allein der Schub das Fluggewicht; deshalb begrenzt in beiden Kindartikeln die Schwebeflugleistung die Zuladung des Nutzlastsystems, und wo eine Bahn verfügbar ist, steigert ein Rollstart Nutzlast oder Reichweite. Fahrzeugstruktur und Fahrwerk trägt zwei Lastpfade, die Kräfte der Hub- und Schuberzeuger im Schwebeflug und den Flügelauftrieb im Reiseflug. Radfahrwerk oder Kufen sind in beiden eine Variante. Das Bremssystem mit Betriebsbremse und Feststellbremse wirkt nur am Boden und verliert bei Kufen die Betriebsbremse; in der Luft verzögern Schubvektor oder Blattverstellung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0097/P4",
+              "A-0097/P15",
+              "A-0097/P18",
+              "A-0097/P19",
+              "A-0098/P1",
+              "A-0098/P4",
+              "A-0098/P14",
+              "A-0098/P15",
+              "A-0098/P19",
+              "Funktionsprinzip: ohne Anströmung des Tragflügels muss der Schub das gesamte Fluggewicht tragen"
+            ],
+            "schluss": "Nutzlastgrenze, doppelter Lastpfad, Fahrwerksvariante und bodengebundenes Bremssystem sind beiden Kindartikeln gemeinsam."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Auch die Versorgung folgt aus dem Schwebeflug; die Systeme sind in beiden Kindartikeln vorhanden, aber nach Antriebsart unterschiedlich gegliedert. Das Energieversorgungssystem speichert Energie für die Hub- und Schuberzeuger. Bei Bauweisen mit Triebwerk erzeugt ein Generator den Bordstrom; beim batterieelektrischen VTOL-Flugzeug speist die Bordnetzbatterie das Niedervolt-Bordnetz. Elektrik und Elektronik verteilt ihn über das Niedervolt-Bordnetz und ein Bussystem und wird mehrkanalig ausgelegt, wenn die Flugsteuerung davon abhängt. Das Thermomanagement muss Verlustwärme auch ohne Fahrtwind abführen. Die Neben- und Versorgungssysteme stellen, soweit vorhanden, hydraulische Leistung für Stellantriebe und Fahrwerk bereit, beim Kipprotorflugzeug auch für die Konversionsaktuatoren; bei elektrischen Bauweisen können elektromechanische Stellantriebe sie ersetzen. Fahrzeugsteuerung und Information bestimmt mit der Navigation die Position und überwacht den Zustand; Beleuchtung und Sicht gibt Lichtsignale ab und ergänzt Scheinwerfer für Landungen aus dem Schwebeflug.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0097/P12",
+              "A-0097/P21",
+              "A-0097/P23",
+              "A-0097/P27",
+              "A-0097/P29",
+              "A-0097/P31",
+              "A-0098/P11",
+              "A-0098/P21",
+              "A-0098/P23",
+              "A-0098/P27",
+              "A-0098/P28",
+              "A-0098/P30",
+              "A-0097/P10",
+              "A-0098/P33"
+            ],
+            "schluss": "Energieversorgung, Bordnetz, Kühlung, Hydraulik, Navigation und Beleuchtung sind in beiden Kindartikeln vorhanden und auf den Schwebeflug ausgelegt, aber nach Antriebsart unterschiedlich gegliedert: Bordstrom kommt bei Bauweisen mit Triebwerk vom Generator, beim batterieelektrischen VTOL-Flugzeug aus der Bordnetzbatterie, und die Hydraulik kann bei elektrischen Bauweisen entfallen."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Hub- und Schuberzeuger",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Je höher die Abströmgeschwindigkeit eines Hubsystems, desto weniger effizient ist es im Schwebeflug, weil Leistung und Durchsatz mit der dritten Potenz der Luftgeschwindigkeit wachsen; Strahl- und Hubgebläsebauweisen sind im Reiseflug effizient, bei ausgedehntem Schwebeflug aber ungünstig, Rotoren und Propeller dagegen effizient. Das Kipprotorflugzeug XV-15 gilt als guter Kompromiss. Heißgas-Rückansaugung betraf vor allem Strahlbauweisen, kein Propeller- oder Rotorflugzeug; heiße Abgase können den Boden erodieren und Reifen, Fahrwerksbeine und Rumpfhaut überhitzen. Der senkrecht stehende Kippflügel ist im Schwebeflug böenempfindlich, und sein Kippmechanismus, der große Kräfte überträgt, erhöht die Masse stärker als beim Kipprotor.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Abschnitte 2.1.1, 2.1.4, 2.2 und 2.4"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Konstruktive Auslegung, Unterabschnitt Kippflügel, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P10",
+          "text": "Das erste Unterscheidungsmerkmal ist daher die Bauweise der Hub- und Schuberzeuger. Das Kipprotorflugzeug nutzt wenige große Proprotoren mit kollektiver und zyklischer Blattverstellung, die es dem Auftriebs- und Trimmsystem zuordnet, und steuert im Schwebeflug über Taumelscheiben und Steuermischer des Lenksystems. Das VTOL-Flugzeug fasst Schwenkdüsen, Hubgebläse, Hubrotoren, Reiseflugpropeller für den Vortrieb oder Kippgondeln im Antriebssystem zusammen und erzeugt Steuermomente über Reaktionssteuerdüsen, Schubvektor oder Drehzahlunterschiede verteilter Rotoren. Die Grenze ist nicht scharf: Das Kipprotorflugzeug behandelt auch vier Kipprotoren an Tandemflügeln und Kipp-Propeller ohne zyklische Blattverstellung, das VTOL-Flugzeug verteilte Kippgondeln; maßgeblich für die Zuordnung zum Kipprotorflugzeug sind große Proprotoren mit Wellenturbine und Querwelle, für das VTOL-Flugzeug verteilte, mechanisch unverbundene Erzeuger. Große Rotoren mit geringer Strahlgeschwindigkeit eignen sich für lange Schwebephasen; Strahl- und Gebläsebauweisen verlangen Hitzeschutz an Fahrzeugstruktur und Fahrwerk und belastbare Landeflächen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "A-0097/P8",
+              "A-0097/P13",
+              "A-0097/P14",
+              "A-0098/P7",
+              "A-0098/P8",
+              "A-0098/P9",
+              "A-0098/P12",
+              "A-0098/P13",
+              "A-0097/P7"
+            ],
+            "schluss": "Die Bauweise der Hub- und Schuberzeuger trennt die Kindartikel und ändert Auftriebs- und Trimmsystem, Antriebssystem, Lenksystem sowie Fahrzeugstruktur und Fahrwerk; bei mehreren schwenkbaren Propellern überschneiden sich die Kindartikel, und die Zuordnung folgt aus Größe, Antrieb und mechanischer Kopplung der Erzeuger."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Antriebsart",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Das Kipprotorflugzeug ist auf die Wellenturbine mit Kraftstoff beschränkt und schließt elektrische und hybride Antriebe aus; das VTOL-Flugzeug behandelt Gasturbine, batterieelektrischen und turboelektrischen Antrieb. Die Wahl verändert das Energieversorgungssystem, das beim elektrischen Antrieb ein Hochvolt-Energiesystem mit Traktionsbatterie und Ladeeinrichtung erhält, das Antriebssystem, in dem Traktionsmaschinen mit Wechselrichtern die Antriebsleistung statt oder neben dem Triebwerk erzeugen, das Thermomanagement mit Batterietemperierung sowie die Neben- und Versorgungssysteme, deren Hydraulik elektromechanische Stellantriebe ersetzen können. Ein elektrisches Kipprotorflugzeug deckt kein Kindartikel ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "Betrachtungsumfang A-0097: allein Wellenturbine mit Kraftstoff; elektrische und hybride Antriebe ausgeschlossen",
+              "Betrachtungsumfang A-0098: Gasturbine, batterieelektrisch, turboelektrisch",
+              "A-0098/P9",
+              "A-0098/P11",
+              "A-0098/P28",
+              "A-0098/P30",
+              "A-0097/P10",
+              "A-0097/P12"
+            ],
+            "schluss": "Die Antriebsart trennt die Kindartikel und ändert Energieversorgungssystem, Antriebssystem, Thermomanagement und Neben- und Versorgungssysteme."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Leistungsverbund und Ausfallkonzept",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Für das Kippflügelflugzeug X-18 ohne Querwellenverbindung zeigten Simulatorstudien eine möglicherweise katastrophale Rollstörung bei Ausfall eines Triebwerks im Schwebeflug. Das Kippflügelflugzeug VZ-2 und das Versuchsflugzeug von Doak mit kippbaren Mantelgebläsen trieben ihre Rotoren oder Gebläse dagegen von einer Wellenturbine über Querwellen an.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Abschnitt 2.6, Beschreibungen Hiller X-18 Tilt Wing, Boeing-Vertol VZ-2 Tilt Wing und Doak Ducted Fan"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Das dritte Merkmal ist die Kopplung der Leistungspfade. Das Kipprotorflugzeug verbindet beide Proprotoren über Querwelle und Mittelgetriebe, sodass nach Ausfall eines Triebwerks beide angetrieben bleiben; Wellen und Getriebe im Flügel belasten dafür Antriebssystem und Zelle. Beim getrennten Hub- und Reiseflugantrieb des VTOL-Flugzeugs treiben Motoren ihre Rotoren ohne mechanische Verbindung; Ausfallsicherheit entsteht durch viele verteilte Erzeuger, unabhängige Energiespeicher im Energieversorgungssystem und ein mehrkanaliges Bordnetz in Elektrik und Elektronik, während die Fahrzeugsteuerung und Information den Schub umverteilt. Strahlbauweisen mit einem Triebwerk haben keinen redundanten Hubpfad und schützen die Besatzung über das Rettungssystem.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P12",
+              "A-0097/P9",
+              "A-0097/P10",
+              "A-0098/P5",
+              "A-0098/P7",
+              "A-0098/P8",
+              "A-0098/P10",
+              "A-0098/P21",
+              "A-0098/P22",
+              "A-0098/P24",
+              "A-0098/P25"
+            ],
+            "schluss": "Mechanischer Leistungsverbund und verteilte, unabhängige Antriebe sind alternative Ausfallkonzepte; sie ändern Antriebssystem, Energieversorgungssystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information sowie Fahrerassistenz und Sicherheit."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Schwenkmechanik",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Beide Kindartikel lassen die Schubrichtung schwenken, unterscheiden sich aber darin, welcher Teil schwenkt und wo die Mechanik liegt. Beim Kipprotorflugzeug schwenken Gondeln mit Proprotoren und meist Triebwerken; Konversionsaktuatoren, Verbindungswelle und Drehdurchführungen bilden ein Konversionssystem im Auftriebs- und Trimmsystem, und das Gondellager bündelt Wellen-, Kraftstoff-, Hydraulik-, Zapfluft- und Stromübergänge. Beim VTOL-Flugzeug schwenken je nach Bauweise der ganze Flügel über einen Flügelkippmechanismus im Auftriebs- und Trimmsystem, Gondeln über einen Gondelkippmechanismus im Antriebssystem oder nur Düsen; beim getrennten Hub- und Reiseflugantrieb schwenkt nichts. Mitschwenkende Antriebe verlangen Übergänge für Energieversorgungssystem, Thermomanagement und Neben- und Versorgungssysteme.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0097/P5",
+              "A-0097/P8",
+              "A-0097/P10",
+              "A-0097/P28",
+              "A-0097/P33",
+              "A-0098/P5",
+              "A-0098/P6",
+              "A-0098/P9",
+              "A-0098/P34"
+            ],
+            "schluss": "Schwenkender Teil und Lage der Schwenkmechanik unterscheiden die Bauweisen und bestimmen die Übergänge zwischen fester Zelle und schwenkendem Teil."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P15",
+          "text": "Mischformen teilen ein vollständiges Grundmodell aus vierzehn Hauptsystemen, dessen Kern die zwei Auftriebsquellen und der Übergang zwischen ihnen sind. Gewählt wird zwischen den Kindartikeln nach Bauweise der Hub- und Schuberzeuger, Antriebsart, Ausfallkonzept und Schwenkmechanik. Das Kipprotorflugzeug passt zu wenigen großen Rotoren mit Wellenturbine und mechanischem Leistungsverbund, das VTOL-Flugzeug zu Strahl- oder Gebläsehub, Kippflügel, Kippgondeln und verteilten elektrischen Antrieben.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P10",
+              "P11",
+              "P13",
+              "P14",
+              "A-0097/P32",
+              "A-0098/P31"
+            ],
+            "schluss": "Das Taxon hat ein gemeinsames Grundmodell; die Wahl des Kindartikels folgt aus vier Unterscheidungsmerkmalen."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "In SysML bildet ein abstrakter Block Mischform-Luftfahrzeug das Grundmodell mit den vierzehn Hauptsystemen als Teilen und einem Zustandsautomaten für Schwebeflug, Übergang und Reiseflug. Die Blöcke Kipprotorflugzeug und VTOL-Flugzeug spezialisieren ihn: das erste verfeinert Auftriebs- und Trimmsystem und Lenksystem um Proprotoren, Konversionssystem, Taumelscheibe und Steuermischer, das zweite Antriebssystem und Energieversorgungssystem um Hub- und Schuberzeuger und Hochvolt-Energiesystem. Konnektoren der Hauptsystemebene führen Kraftstoff oder Fahrstrom zum Antriebssystem, Wellenleistung oder Schub zum Auftriebs- und Trimmsystem und Lasten in Fahrzeugstruktur und Fahrwerk, Bedieneingaben vom Cockpit zur Fahrzeugsteuerung und Information, Stellbefehle und hydraulische Leistung zum Lenksystem sowie Bordstrom in Elektrik und Elektronik.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P6",
+              "P8",
+              "P10",
+              "P11",
+              "A-0097/P33",
+              "A-0097/P34",
+              "A-0098/P32",
+              "A-0098/P33"
+            ],
+            "schluss": "Ein abstrakter Grundblock mit zwei Spezialisierungen und gemeinsamen Hauptsystemflüssen bildet das Taxon in SysML ab."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        },
+        {
+          "absatz_id": "P17",
+          "text": "Wiederverwendbare Teilmodelle sind das Bremssystem, das Fahrwerk mit Rad- oder Kufenvariante, Beleuchtung und Sicht, das Cockpit mit dem Bedienelement für die Schubrichtung, die Flugsteuerung in mechanischer oder elektrischer Variante und die Hydraulikanlage. Schwenkwinkel und Flugzustand dienen als Parameter der Konnektoren über Gondellager oder Flügelgelenk. Die abweichenden Zuordnungen der Kindartikel, etwa der Schwenkmechanik, der Stabilitätserhöhung und des Brandschutzes, sollten vor der Wiederverwendung vereinheitlicht werden.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P7",
+              "P8",
+              "P14",
+              "A-0097/P31",
+              "A-0098/P25",
+              "A-0097/P33"
+            ],
+            "schluss": "Gleich gegliederte Hauptsysteme lassen sich als Teilmodelle wiederverwenden, sobald die abweichenden Zuordnungen vereinheitlicht sind."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0097",
+            "A-0098"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Mischform-Luftfahrzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P15",
+          "P16"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur und Fahrwerk",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P10",
+          "P16"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P10",
+          "P14",
+          "P16"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E4",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P10",
+          "P11",
+          "P13",
+          "P14",
+          "P16"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E5",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P8",
+          "P11",
+          "P13",
+          "P14",
+          "P16"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E6",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P10",
+          "P16"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E7",
+        "name": "Bremssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P17"
+        ],
+        "kategorie": "bremse"
+      },
+      {
+        "id": "E8",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P16",
+          "P17"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E9",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E10",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P8",
+          "P13",
+          "P16"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E11",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P8",
+          "P13",
+          "P16"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E12",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P13"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E13",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P8",
+          "P17"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E14",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P8",
+          "P11",
+          "P14"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E15",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P8",
+          "P11",
+          "P14"
+        ],
+        "kategorie": "nebensysteme"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E4"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P10"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Schubrichtung schwenken",
+        "ausgefuehrt_von": [
+          "E3",
+          "E4"
+        ],
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P11",
+          "P13"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P10"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E11",
+          "E12",
+          "E3"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P6"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrzeug festhalten",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P13"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Fahrzeugumgebung ausleuchten",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E14"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P11"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E15"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P16"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E5",
+        "nach": "E4",
+        "art": "stoff",
+        "medium": "Kraftstoff für Triebwerk oder Wellenturbine",
+        "absatz_ids": [
+          "P16"
+        ],
+        "schnittstelle": "Kraftstoffanschluss des Triebwerks"
+      },
+      {
+        "id": "S2",
+        "von": "E5",
+        "nach": "E4",
+        "art": "elektrisch",
+        "medium": "Fahrstrom aus Traktionsbatterie oder Generator (elektrische Bauweisen des VTOL-Flugzeugs)",
+        "absatz_ids": [
+          "P11",
+          "P16"
+        ],
+        "schnittstelle": "Hochvoltanschluss der Wechselrichter"
+      },
+      {
+        "id": "S3",
+        "von": "E4",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Wellenleistung zu den Proprotoren (Kipprotorflugzeug)",
+        "absatz_ids": [
+          "P10",
+          "P16"
+        ],
+        "schnittstelle": "Proprotorwelle am Proprotorgetriebe"
+      },
+      {
+        "id": "S4",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Flügelauftrieb und Rotorschub",
+        "absatz_ids": [
+          "P7",
+          "P16"
+        ],
+        "schnittstelle": "Flügel-Rumpf-Anschluss"
+      },
+      {
+        "id": "S5",
+        "von": "E4",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Hub- und Schubkräfte der Hub- und Schuberzeuger (VTOL-Flugzeug)",
+        "absatz_ids": [
+          "P7",
+          "P16"
+        ],
+        "schnittstelle": "Triebwerks- und Gondelaufhängung"
+      },
+      {
+        "id": "S6",
+        "von": "E8",
+        "nach": "E11",
+        "art": "information",
+        "medium": "Bedieneingaben einschließlich Vorgabe für Schubrichtung oder Übergang",
+        "absatz_ids": [
+          "P6",
+          "P16"
+        ],
+        "schnittstelle": "Mensch-Maschine-Schnittstelle"
+      },
+      {
+        "id": "S7",
+        "von": "E11",
+        "nach": "E6",
+        "art": "information",
+        "medium": "Stellbefehle für Schub- und Flächensteuerung",
+        "absatz_ids": [
+          "P6",
+          "P16"
+        ],
+        "schnittstelle": "Flugsteuerungsschnittstelle"
+      },
+      {
+        "id": "S8",
+        "von": "E15",
+        "nach": "E6",
+        "art": "hydraulisch",
+        "medium": "Hydraulikflüssigkeit unter Druck",
+        "absatz_ids": [
+          "P8",
+          "P16"
+        ],
+        "schnittstelle": "Hydraulikanschluss der Stellantriebe"
+      },
+      {
+        "id": "S9",
+        "von": "E5",
+        "nach": "E10",
+        "art": "elektrisch",
+        "medium": "Bordstrom vom Generator oder aus der Bordnetzbatterie",
+        "absatz_ids": [
+          "P8",
+          "P16"
+        ],
+        "schnittstelle": "Einspeisung in das Niedervolt-Bordnetz"
+      }
+    ],
+    "entfallene_kategorien": [],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E4",
+        "bezeichnung": "Bauweise der Hub- und Schuberzeuger",
+        "alternativen": [
+          "Wenige große Proprotoren mit kollektiver und zyklischer Blattverstellung an den Flügelenden",
+          "Schwenkdüsen eines Mantelstromtriebwerks oder Hubgebläse mit schwenkbarer Heckdüse",
+          "Getrennte Hubrotoren oder Hubtriebwerke und Reiseflugantrieb",
+          "Kippflügel oder Kippgondeln mit Propellern oder Mantelpropellern",
+          "Schwenkbare Strahltriebwerke (Kippstrahl)"
+        ],
+        "auswahlkriterien": [
+          "Anteil und Dauer des Schwebeflugs",
+          "Zulässige Strahlgeschwindigkeit, Heißgas- und Abwindbelastung am Landeplatz",
+          "Geforderte Reisegeschwindigkeit",
+          "Böenempfindlichkeit im Schwebeflug",
+          "Zuordnung: erste Lösung Kipprotorflugzeug, alle übrigen VTOL-Flugzeug"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Proprotoren liegen beim Kipprotorflugzeug im Auftriebs- und Trimmsystem; beim getrennten Hub- und Reiseflugantrieb genügt ein kleiner, auf den Reiseflug ausgelegter Tragflügel"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Proprotoren: Taumelscheibe und Steuermischer; Strahlbauweisen: Reaktionssteuerdüsen oder Schubvektor; verteilte Rotoren: Drehzahlunterschiede"
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Strahl- und Gebläsebauweisen: Hitzeschutz an Fahrwerk und Zelle; Anordnung der Erzeuger um den Schwerpunkt bestimmt die Fahrwerkslage"
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Strahl- und Hubgebläsebauweisen setzen Kraftstoff voraus; verteilte Hubrotoren, Kippgondeln und Kippflügel erlauben elektrische Versorgung (A-0098); das Kipprotorflugzeug ist auf Kraftstoff beschränkt (A-0097)."
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E5",
+        "bezeichnung": "Antriebsart",
+        "alternativen": [
+          "Wellenturbine oder Gasturbine mit Kraftstofftank",
+          "Batterieelektrisch mit Traktionsbatterie",
+          "Turboelektrisch mit Triebwerk, Generator und puffernder Traktionsbatterie"
+        ],
+        "auswahlkriterien": [
+          "Reichweite und Schwebedauer",
+          "Lade- oder Betankungsinfrastruktur am Einsatzort",
+          "Lärm und Emissionen",
+          "Zuordnung: Wellenturbine im Kipprotorflugzeug, alle drei im VTOL-Flugzeug"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Elektrisch: Traktionsmaschinen mit Wechselrichtern statt oder neben dem Triebwerk"
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Elektrisch: Kühlkreislauf mit Batterietemperierung und Kühlerlüfter"
+          },
+          {
+            "element_id": "E15",
+            "beschreibung": "Elektrisch: elektromechanische Stellantriebe können die Hydraulikanlage ersetzen"
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Elektrisch: Hochvoltverteilung neben dem Niedervolt-Bordnetz"
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E4",
+        "bezeichnung": "Leistungsverbund bei Ausfall eines Triebwerks oder Motors",
+        "alternativen": [
+          "Mechanischer Verbund über Querwelle und Mittelgetriebe",
+          "Verteilte Antriebe ohne mechanische Verbindung mit unabhängigen Energiespeichern",
+          "Einzelnes Triebwerk ohne redundanten Hubpfad mit Rettungssystem für die Besatzung"
+        ],
+        "auswahlkriterien": [
+          "Gefordertes Verhalten nach Ausfall im Schwebeflug: Weiterflug oder kontrollierte Notlandung",
+          "Masse und Bauraum für Wellen und Getriebe im Flügel",
+          "Zuordnung: Querwelle im Kipprotorflugzeug, verteilte Antriebe und Einzeltriebwerk im VTOL-Flugzeug"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Mechanischer Verbund: Querwelle und Mittelgetriebe in Flügel und Rumpf"
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Verteilte Antriebe: voneinander unabhängige Energiespeicher- und Versorgungskanäle"
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Verteilte Antriebe: mehrkanaliges, flugkritisches Bordnetz"
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Verteilte Antriebe: Umverteilen des Schubs nach Ausfall eines Erzeugers"
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Einzeltriebwerk: Rettungssystem wie Schleudersitz oder Gesamtrettungsschirm"
+          }
+        ],
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E3",
+        "bezeichnung": "Schwenkender Teil und Lage der Schwenkmechanik",
+        "alternativen": [
+          "Gondeln mit Proprotoren über ein Konversionssystem",
+          "Ganzer Tragflügel über einen Flügelkippmechanismus",
+          "Gondeln mit Antriebsmaschine und Propeller über einen Gondelkippmechanismus",
+          "Nur Schwenkdüsen oder Heckdüse",
+          "Kein schwenkender Teil bei getrenntem Hub- und Reiseflugantrieb"
+        ],
+        "auswahlkriterien": [
+          "Masse und Kräfte des Kippmechanismus",
+          "Anströmung der Steuerflächen im Übergang",
+          "Zahl und Art der Übergänge zwischen fester Zelle und schwenkendem Teil",
+          "Zuordnung: Konversionssystem im Kipprotorflugzeug, übrige Lösungen im VTOL-Flugzeug"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Mitschwenkende Triebwerke oder schwenkbares Getriebe; Gondelkippmechanismus im Antriebssystem beim VTOL-Flugzeug"
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Drehdurchführung für Kraftstoff bei mitschwenkendem Triebwerk"
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Drehdurchführung für Zapfluft und Anströmung des Ölkühlers in jeder Gondelstellung"
+          },
+          {
+            "element_id": "E15",
+            "beschreibung": "Drehdurchführungen der Hydraulikanlage am Gondellager"
+          }
+        ],
+        "absatz_ids": [
+          "P14"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll der Hub im Schwebeflug von wenigen großen, über eine Querwelle verbundenen Proprotoren mit Wellenturbine kommen (Kipprotorflugzeug) oder von Schwenkdüsen, Hubgebläse, verteilten mechanisch unverbundenen Hubrotoren oder Kippgondeln, Kippflügel oder Kippstrahl (VTOL-Flugzeug), und ist ein elektrischer Antrieb vorgesehen?",
+        "element_ids": [
+          "E1",
+          "E3",
+          "E4"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort legt fest, welcher Kindartikel das Grundmodell spezialisiert, und damit Lage der Hub- und Schuberzeuger, Steuerprinzip und Schwenkmechanik. Ein elektrisches Kipprotorflugzeug mit großen Proprotoren deckt kein Kindartikel allein ab.",
+        "variante_ids": [
+          "V1",
+          "V4",
+          "V2"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Wie lange muss das Flugzeug je Einsatz im Schwebeflug verweilen, und welchen Abwind und welche Abgastemperatur dürfen Landeplatz und Umgebung aufnehmen?",
+        "element_ids": [
+          "E4",
+          "E2"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängt ab, ob Rotoren mit geringer Strahlgeschwindigkeit nötig sind oder Strahl- und Gebläsehub mit Hitzeschutz zulässig ist.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welche Antriebsart ist vorgesehen: Wellen- oder Gasturbine mit Kraftstoff, batterieelektrisch oder turboelektrisch?",
+        "element_ids": [
+          "E5",
+          "E4"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort bestimmt Energiespeicher, Energiewandler, Kühlung und Stellantriebe und schließt beim elektrischen Antrieb das Kipprotorflugzeug als alleinige Vorlage aus.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Muss das Flugzeug nach Ausfall eines Triebwerks oder Motors im Schwebeflug weiterfliegen, und soll das über einen mechanischen Leistungsverbund oder über verteilte, unabhängige Antriebe erreicht werden?",
+        "element_ids": [
+          "E4",
+          "E5",
+          "E10"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Querwelle und Mittelgetriebe oder die Zahl unabhängiger Antriebe, Energiespeicher und Bordnetzkanäle ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Darf der Tragflügel mitschwenken, oder müssen Flügel und Rumpfanschluss fest bleiben, sodass nur Gondeln, Düsen oder kein Teil schwenkt?",
+        "element_ids": [
+          "E3",
+          "E2"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort bestimmt Kippmechanismus, Drehdurchführungen und die Zuordnung der Schwenkmechanik zum Auftriebs- und Trimmsystem oder Antriebssystem.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Muss das Flugzeug auch mit Rollstart und Rolllandung betrieben werden, um Nutzlast oder Reichweite zu erhöhen?",
+        "element_ids": [
+          "E2",
+          "E7",
+          "E9"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Radfahrwerk oder Kufen, der Umfang des Bremssystems und die zulässige Zuladung ab."
+      },
+      {
+        "id": "K7",
+        "frage": "Soll die Flugsteuerung mechanisch mit Stabilitätserhöhung oder elektrisch mit Flugsteuerungsrechner ausgeführt werden, und soll der Übergang automatisch ablaufen?",
+        "element_ids": [
+          "E6",
+          "E11",
+          "E8"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort bestimmt, ob ein Steuermischer oder ein Rechner überblendet, wie viele Bordnetzkanäle nötig sind und welche Bedienelemente das Cockpit braucht."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E4",
+          "E3",
+          "E9"
+        ],
+        "thema": "Schwebeflugleistung und Zuladung",
+        "kenngroessen": [
+          "Schubreserve im Schwebeflug",
+          "Schwebeflugdauer",
+          "Abflugmasse beim Senkrechtstart",
+          "Nutzlast beim Senkrechtstart"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E6",
+          "E11",
+          "E12"
+        ],
+        "thema": "Übergang und Steuerbarkeit",
+        "kenngroessen": [
+          "Übergangskorridor in Fahrt und Bahnwinkel",
+          "Steuerleistungsreserve je Achse",
+          "Verhalten nach Ausfall eines Hub- und Schuberzeugers"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E4",
+          "E2"
+        ],
+        "thema": "Umgebungswirkung am Landeplatz",
+        "kenngroessen": [
+          "Abwindgeschwindigkeit am Boden",
+          "Abgastemperatur am Boden",
+          "Schallpegel im Schwebeflug"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Abweichende Zuordnung: Die Hub- und Schuberzeuger liegen beim Kipprotorflugzeug (A-0097, Proprotoren und Konversionssystem) im Auftriebs- und Trimmsystem, beim VTOL-Flugzeug (A-0098, Hubrotoren, Reiseflugpropeller und Gondelkippmechanismus) im Antriebssystem, während der Flügelkippmechanismus dort im Auftriebs- und Trimmsystem steht; Vereinheitlichung bei der nächsten Revision der Kindartikel, damit die Funktion Schubrichtung schwenken einem Hauptsystem zugeordnet werden kann.",
+    "Abweichende Zuordnung: Die Stabilitätserhöhung steht in A-0097 als Automatische Flugsteuerung in Fahrerassistenz und Sicherheit, in A-0098 im Flugsteuerungsrechner der Fahrzeugsteuerung und Information.",
+    "Abweichende Zuordnung: Die Feuerlöschanlage steht in A-0097 in den Neben- und Versorgungssystemen, die Brandschutzanlage in A-0098 in Fahrerassistenz und Sicherheit.",
+    "Recherche Norm: Primärtext der Begriffsbestimmung Powered-lift in ICAO-Anhang 1, Kapitel 1.1 (Suchbegriff „ICAO Annex 1 definitions powered-lift“), um die Klasse mit Geltungsbereich für die ICAO-Vertragsstaaten zu belegen; in diesem Lauf nur über die Enzyklopädie erreichbar.",
+    "Recherche Norm: EU-Begriffsbestimmung für Luftfahrzeuge mit Senkrechtstartfähigkeit in Verordnung (EU) Nr. 1178/2011, Anhang I, FCL.010 (Suchbegriffe „FCL.010 powered-lift aircraft definition“, „EASA Easy Access Rules Aircrew“); EUR-Lex war in diesem Lauf nicht abrufbar.",
+    "Abdeckungslücke: Heckstarter, Stopprotor- und Einziehrotorflugzeuge sowie unbemannte Mischformen haben keinen Kindartikel (Suchbegriffe „tail-sitter VTOL architecture“, „stopped rotor aircraft“, „unmanned tiltrotor“); im Inventar prüfen, ob ein eigener Blattartikel nötig ist.",
+    "Recherche Fachliteratur: neuere Übersicht über Bauweisen und Scheibenbelastung elektrischer VTOL-Flugzeuge (Suchbegriffe „eVTOL configuration disk loading hover efficiency NASA“), um P9 und P10 über die historischen Muster hinaus zu belegen."
+  ]
+}
