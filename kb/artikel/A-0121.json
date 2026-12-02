@@ -192,16 +192,20 @@
         },
         {
           "absatz_id": "P6",
-          "text": "Fahrzeugstruktur und Fahrwerk gliedern sich in den Rumpf mit Karosserie, Radhäusern, Türen und Durchführungsdichtungen sowie das Fahrwerk mit Achse, Radaufhängung, Federung, Rädern und Reifen und gegebenenfalls dem Radeinzug. Die Karosserie trägt an Land die Radlasten und im Wasser den Wasserdruck auf Boden und Seitenwände; Türen brauchen umlaufende Dichtungen. Ob die Räder im Wasser bleiben oder eingezogen werden, ist eine Strukturentscheidung, die Radhäuser, Federung, Wasserlenkung und Hydraulikversorgung verändert.",
+          "text": "Fahrzeugstruktur und Fahrwerk gliedern sich in den Rumpf mit Karosserie, gegebenenfalls Rahmen, Radhäusern, Türen und Durchführungsdichtungen sowie das Fahrwerk mit Achse, Radaufhängung, Federung, Rädern und Reifen und gegebenenfalls dem Radeinzug. Bei selbsttragender Bauweise trägt die Karosserie die Radlasten und den Wasserdruck; bei Rahmenbauweise trägt ein Rahmen die Radlasten, der eingesetzte Rumpf nur den Wasserdruck. Bauweise und Rumpfwerkstoff, etwa Stahl, glasfaserverstärkter Kunststoff oder Aluminium, bestimmen Lastpfad, Durchführungen, Korrosionsschutz und Masse. Türen brauchen umlaufende Dichtungen. Ob die Räder im Wasser bleiben oder eingezogen werden, ist eine Strukturentscheidung, die Radhäuser, Federung, Wasserlenkung und Hydraulikversorgung verändert.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P4",
               "P7",
-              "Eine geschlossene Hülle muss alle Öffnungen unterhalb der Wasserlinie abdichten."
+              "Q3",
+              "Q4",
+              "Q5",
+              "Eine geschlossene Hülle muss alle Öffnungen unterhalb der Wasserlinie abdichten.",
+              "Die Radlasten müssen über ein tragendes Bauteil in die Struktur geleitet werden."
             ],
-            "schluss": "Rumpf und Fahrwerk bilden die Subsysteme; Dichtungen und Radeinzug sind die amphibienspezifischen Komponenten."
+            "schluss": "Rumpf und Fahrwerk bilden die Subsysteme; tragende Struktur und Rumpfwerkstoff, Dichtungen und Radeinzug sind die amphibienspezifischen Strukturentscheidungen."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -268,21 +272,38 @@
         },
         {
           "absatz_id": "P10",
-          "text": "Das Auftriebs- und Trimmsystem gliedert sich in zwei Subsysteme: Die Auftriebseinrichtung umfasst Auftriebskörper aus geschlossenzelligem Schaumstoff, die unabhängig von der Dichtheit der Hülle Auftrieb liefern, und bei nachgerüsteten Fahrzeugen Anbau-Schwimmkörper; die Trimmeinrichtung umfasst Bugwellenbrecher und Trimmklappen. Die Lage des Auftriebsschwerpunkts zum Massenschwerpunkt bestimmt Querstabilität und Trimm; schwere Baugruppen wie Motor, Getriebe und Batterien verschieben ihn und bestimmen so die Wasserlage. Trimmklappen werden über die Hydraulikversorgung verstellt.",
+          "text": "Das Auftriebs- und Trimmsystem gliedert sich in zwei Subsysteme: Die Auftriebseinrichtung umfasst Auftriebskörper aus geschlossenzelligem Schaumstoff, die unabhängig von der Dichtheit der Hülle Auftrieb liefern, und bei nachgerüsteten Fahrzeugen Anbau-Schwimmkörper; dazu kommt die Trimmeinrichtung. Die Lage des Auftriebsschwerpunkts zum Massenschwerpunkt bestimmt Querstabilität und Trimm; schwere Baugruppen wie Motor, Getriebe und Batterien verschieben ihn und bestimmen so die Wasserlage.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P8",
-              "P9",
               "Geschlossene Zellen nehmen kein Wasser auf und behalten ihr Volumen.",
               "Schwimmlage und Stabilität folgen aus der Lage von Auftriebs- und Massenschwerpunkt."
             ],
-            "schluss": "Auftriebskörper und Schwimmkörper als Auftriebseinrichtung sowie Bugwellenbrecher und Trimmklappen als Trimmeinrichtung bilden ein eigenes Hauptsystem mit Kopplung zu Massenverteilung und Hydraulik."
+            "schluss": "Auftriebskörper und Schwimmkörper bilden die Auftriebseinrichtung eines eigenen Hauptsystems, dessen Wirkung von der Massenverteilung abhängt."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P34",
+          "text": "Optional, vor allem bei Gleitern, umfasst die Trimmeinrichtung einen Bugwellenbrecher und Trimmklappen; diese können fest, elektrisch oder über die Hydraulikversorgung verstellt werden.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "P7",
+              "P1",
+              "Die Maßnahmen an der Schwimmlage sind nur als Ansätze zur Widerstandsminderung belegt, nicht an Serienfahrzeugen."
+            ],
+            "schluss": "Die Trimmeinrichtung ist eine optionale Ausstattung, deren Stellantrieb offen ist."
+          },
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
         }
       ],
       "element_id": "E14"
@@ -317,7 +338,7 @@
         },
         {
           "absatz_id": "P13",
-          "text": "Das Antriebssystem gliedert sich in die Antriebsquelle mit Verbrennungsmotor, Abgasanlage und bei elektrischem Landantrieb der Traktionsmaschine, den Landantrieb mit Getriebe, Differenzial und Antriebswelle sowie den Wasserantrieb mit Verteilergetriebe und Propeller oder Wasserstrahlantrieb beziehungsweise einem separaten Außenbordmotor. Mechanische Leistung fließt vom Motor zum Getriebe und von dort über das Differenzial an die Räder oder über das Verteilergetriebe zum Wasservortrieb, beim Ein- und Ausfahren an beide. Wellen, die die Hülle durchdringen, brauchen Dichtungen, und der Abgasaustritt muss so liegen, dass kein Wasser zum Motor zurückläuft.",
+          "text": "Das Antriebssystem gliedert sich in die Antriebsquelle mit Verbrennungsmotor, Abgasanlage und bei elektrischem Landantrieb der Traktionsmaschine, den Landantrieb mit Getriebe, Differenzial und Antriebswelle sowie den Wasserantrieb mit Verteilergetriebe und Propeller oder Wasserstrahlantrieb beziehungsweise einem separaten Außenbordmotor. Mechanische Leistung fließt vom Motor zum Getriebe und von dort über das Differenzial an die Räder oder über das Verteilergetriebe zum Wasservortrieb, beim Ein- und Ausfahren an beide. Beim Wasserstrahlantrieb lenkt eine Umkehrklappe den Strahl für Rückwärtsfahrt und Verzögerung nach vorn um. Wellen, die die Hülle durchdringen, brauchen Dichtungen, und der Abgasaustritt muss so liegen, dass kein Wasser zum Motor zurückläuft.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -326,7 +347,8 @@
               "P12",
               "P4",
               "Q5",
-              "Ein Motor kann zwei Abtriebe nur über ein Verteil- oder Schaltelement versorgen."
+              "Ein Motor kann zwei Abtriebe nur über ein Verteil- oder Schaltelement versorgen.",
+              "Ein Wasserstrahlantrieb hat keine Drehrichtungsumkehr und braucht für Rückwärtsschub eine Strahlumlenkung."
             ],
             "schluss": "Das Antriebssystem hat einen Land- und einen Wasserzweig, die über das Verteilergetriebe an einer gemeinsamen Antriebsquelle hängen."
           },
@@ -421,14 +443,15 @@
       "absaetze": [
         {
           "absatz_id": "P18",
-          "text": "Das Bremssystem umfasst Betriebsbremse, Feststellbremse und Antiblockiersystem und wirkt nur an Land. Im Wasser verzögert das Amphibienauto durch Wasserwiderstand und Umkehrschub, etwa über umsteuerbare Propeller, sodass dort das Antriebssystem die Verzögerung übernimmt. Die Radbremsen werden bei jeder Wasserfahrt geflutet; nasse Reibflächen mindern die Bremswirkung bis zum Trocknen, und Salzwasser fördert Korrosion. Das Festhalten auf dem Wasser übernimmt das Ankergeschirr der Neben- und Versorgungssysteme.",
+          "text": "Das Bremssystem umfasst Betriebsbremse, Feststellbremse und Antiblockiersystem und wirkt nur an Land. Im Wasser verzögert das Amphibienauto durch Wasserwiderstand und Umkehrschub, etwa über umsteuerbare Propeller oder die Umkehrklappe eines Wasserstrahlantriebs, sodass dort das Antriebssystem die Verzögerung übernimmt. Die Radbremsen werden bei jeder Wasserfahrt geflutet; nasse Reibflächen mindern die Bremswirkung bis zum Trocknen, und Salzwasser fördert Korrosion. Das Festhalten auf dem Wasser übernimmt das Ankergeschirr der Neben- und Versorgungssysteme.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P12",
               "Radbremsen wirken über den Reifen-Fahrbahn-Kontakt, der im Wasser fehlt.",
-              "Wasser zwischen Reibpartnern senkt den Reibwert."
+              "Wasser zwischen Reibpartnern senkt den Reibwert.",
+              "P13"
             ],
             "schluss": "Die Bremse ist ein reines Landsystem, dessen Auslegung die Wasserfahrt als Belastung berücksichtigen muss."
           },
@@ -494,18 +517,19 @@
       "absaetze": [
         {
           "absatz_id": "P21",
-          "text": "Elektrik und Elektronik umfassen das Niedervolt-Bordnetz mit Leitungssatz, Sicherungen und Stromverteiler sowie ein Bussystem zwischen den Steuergeräten. Der Leitungssatz verläuft teils unterhalb der Wasserlinie und durch die Hülle; Steckverbinder und Durchführungen müssen wasserdicht und korrosionsbeständig sein. Elektrische Bauteile in Räumen mit Benzinmotor oder Kraftstofftank müssen zündgeschützt sein, sonst ist der Raum zu belüften.",
+          "text": "Elektrik und Elektronik umfassen das Niedervolt-Bordnetz mit Leitungssatz, Sicherungen und Stromverteiler sowie ein Bussystem zwischen den Steuergeräten. Der Leitungssatz verläuft teils unterhalb der Wasserlinie und durch die Hülle; Steckverbinder und Durchführungen müssen wasserdicht und korrosionsbeständig sein. Nach US-Bootsrecht brauchen Räume mit fest eingebautem Benzinmotor stets eine Belüftung, Räume mit Kraftstofftank sobald dort nicht zündgeschützte elektrische Bauteile liegen; das Bordnetz muss daher Zündschutz und Lage der Bauteile zu Motor und Tank berücksichtigen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P4",
+              "P28",
               "Q8",
               "Ein Bordnetz braucht Verteilung und Absicherung."
             ],
-            "schluss": "Das Bordnetz entspricht dem Pkw, mit zusätzlichen Anforderungen an Dichtheit und Zündschutz."
+            "schluss": "Das Bordnetz entspricht dem Pkw, mit zusätzlichen Anforderungen an Dichtheit sowie an Zündschutz und Lage der Bauteile zu Motor und Tank."
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "loesung"
         }
@@ -530,7 +554,7 @@
         },
         {
           "absatz_id": "P23",
-          "text": "Fahrzeugsteuerung und Information umfassen das Fahrzeugmanagement, die Betriebsartensteuerung und die Navigation. Die Betriebsartensteuerung koordiniert den Wechsel zwischen Land- und Wasserbetrieb: Sie prüft Freigaben wie geschlossene Türen und laufende Lenzpumpe, schaltet das Verteilergetriebe, betätigt den Radeinzug und schaltet die Beleuchtung um. Bei einfachen Ausführungen erfolgt die Umschaltung mechanisch über Hebel, bei Fahrzeugen mit Radeinzug lohnt eine Ablaufsteuerung. Die Navigation ergänzt Straßenkarten um Gewässerdaten.",
+          "text": "Fahrzeugsteuerung und Information umfassen das Fahrzeugmanagement, die Betriebsartensteuerung und die Navigation. Der Wechsel zwischen Land und Wasser folgt einer festen Schrittfolge aus Leerlauf, Umlegen des Verteilergetriebes und gegebenenfalls Radeinzug, beim Verlassen des Wassers umgekehrt; bei einfachen Ausführungen betätigt der Fahrer die Schritte über einzelne Hebel. Die Navigation ergänzt Straßenkarten um Gewässerdaten.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -539,9 +563,26 @@
               "P22",
               "Mehrere voneinander abhängige Schaltvorgänge brauchen eine definierte Reihenfolge."
             ],
-            "schluss": "Die Betriebsartensteuerung ist die zentrale Logik des Amphibienautos."
+            "schluss": "Die Umschaltschritte der belegten Fahrzeuge bilden den Kern der Betriebsartensteuerung, die im einfachsten Fall von Hand ausgeführt wird."
           },
           "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P35",
+          "text": "Alternativ führt eine elektrisch verriegelte Ablaufsteuerung, die sich vor allem bei Radeinzug anbietet, die Schritte aus: Sie prüft Freigaben wie geschlossene Türen und laufende Lenzpumpe und schaltet Verteilergetriebe, Radeinzug und Beleuchtung um.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P23",
+              "P22",
+              "Eine Ablaufsteuerung kann Schaltschritte nur ausführen, wenn sie die Freigabebedingungen erfasst."
+            ],
+            "schluss": "Die automatisierte Umschaltung ist eine Modellannahme ohne belegtes Serienbeispiel."
+          },
+          "sicherheit": "gering",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "modellannahme"
         }
@@ -678,7 +719,7 @@
       "absaetze": [
         {
           "absatz_id": "P30",
-          "text": "Auf oberster Ebene umfasst das Amphibienauto Fahrzeugstruktur und Fahrwerk, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Lenksystem, Bremssystem, Fahrgastraum, Laderaum und Anhängevorrichtung, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Gegenüber dem Pkw kommen Rumpf, Auftrieb, Wasserantrieb, Wasserlenkung, Lenzen und die Betriebsartensteuerung hinzu, die alle Systeme über die Umschaltung zwischen Land und Wasser koppelt.",
+          "text": "Auf oberster Ebene umfasst das Amphibienauto Fahrzeugstruktur und Fahrwerk, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Lenksystem, Bremssystem, Fahrgastraum, Laderaum und Anhängevorrichtung, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Gegenüber dem Pkw kommen Rumpf, Auftrieb, Wasserantrieb, Wasserlenkung, Lenzen und die mechanische oder gesteuerte Umschaltung zwischen Land und Wasser hinzu, die mehrere Systeme koppelt.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -729,7 +770,7 @@
       "absaetze": [
         {
           "absatz_id": "P32",
-          "text": "Kraftstoff fließt vom Kraftstofftank über die Kraftstoffpumpe zum Verbrennungsmotor oder Außenbordmotor. Drehmoment fließt über Getriebe, Differenzial und Antriebswelle zu Rädern und Reifen oder über das Verteilergetriebe zu Propeller und Wasserstrahlantrieb; die Traktionsmaschine speist aus der Traktionsbatterie. Hydraulische Leistung geht an Radeinzug und Trimmklappen, Bilgewasser von der Karosserie zur Lenzpumpe, Strom aus Generator und Starterbatterie über das Niedervolt-Bordnetz an Verbraucher. Befehle laufen von den Bedienelementen über die Betriebsartensteuerung an Verteilergetriebe und Hydraulikaggregat, Wärme vom Motor über den Kühlkreislauf an Kühler und Innenraumheizung.",
+          "text": "Kraftstoff fließt vom Kraftstofftank über die Kraftstoffpumpe zum Verbrennungsmotor oder Außenbordmotor. Drehmoment fließt über Getriebe, Differenzial und Antriebswelle zu Rädern und Reifen oder über das Verteilergetriebe zu Propeller und Wasserstrahlantrieb; die Traktionsmaschine speist aus der Traktionsbatterie. Hydraulische Leistung geht an Radeinzug und Trimmklappen, Bilgewasser von der Karosserie zur Lenzpumpe, Strom aus Generator und Starterbatterie über das Niedervolt-Bordnetz an Verbraucher. Der Wasserantriebshebel stellt Verteilergetriebe und Umkehrklappe. Befehle laufen von den Bedienelementen über die Betriebsartensteuerung an Verteilergetriebe und Hydraulikaggregat, Wärme vom Motor über den Kühlkreislauf an Kühler und Innenraumheizung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -754,7 +795,7 @@
       "absaetze": [
         {
           "absatz_id": "P33",
-          "text": "Funktionszuordnung: Fahrzeuglasten tragen Rumpf und Fahrwerk; Auftrieb bereitstellen Karosserie, Auftriebskörper und Anbau-Schwimmkörper; Fahrzeug trimmen Trimmklappen und Bugwellenbrecher; Rumpföffnungen verschließen Türen und Durchführungsdichtungen; Antriebsleistung erzeugen Verbrennungsmotor, Traktionsmaschine und Außenbordmotor; Drehmoment übertragen Getriebe, Differenzial, Antriebswelle und Verteilergetriebe; Fahrzeug fortbewegen Räder und Reifen, Propeller und Wasserstrahlantrieb; Fahrzeug lenken Straßenlenkung und Wasserlenkung; Fahrzeug manövrieren Wasserlenkung und Propeller; Fahrzeug verzögern Betriebsbremse und Antiblockiersystem; Fahrzeug festhalten Feststellbremse und Ankergeschirr; Energie speichern Kraftstofftank, Starterbatterie und Traktionsbatterie; Treibstoff fördern Kraftstoffpumpe; Elektrische Energie erzeugen Generator; Traktionsbatterie laden Ladeeinrichtung; Elektrische Energie verteilen Niedervolt-Bordnetz; Daten übertragen Bussystem; Fahrzeug umrüsten Betriebsartensteuerung und Radeinzug; Fahrzeugzustand überwachen Fahrzeugmanagement und Wassereinbruchwarnung; Fahrzeugposition bestimmen Navigation; Fahrereingaben erfassen Bedienelemente und Wasserantriebshebel; Fahrerinformationen anzeigen Kombiinstrument; Insassen schützen Sitz- und Rückhaltesystem und Rettungsmittel; Ladung aufnehmen Gepäckraum; Anhänger ziehen Anhängevorrichtung; Fahrzeugumgebung ausleuchten Scheinwerfer; Lichtsignale abgeben Leuchten und Navigationslichter; Fahrersicht sicherstellen Scheibenwischer und Außenspiegel; Betriebstemperatur regeln Kühlkreislauf und Außenwasser-Wärmetauscher; Innenraum klimatisieren Innenraumheizung; Bilgewasser lenzen Lenzpumpe; Motorraum belüften Motorraumlüfter; Hydraulische Leistung bereitstellen Hydraulikaggregat.",
+          "text": "Funktionszuordnung: Fahrzeuglasten tragen Rumpf und Fahrwerk; Auftrieb bereitstellen Karosserie, Auftriebskörper und Anbau-Schwimmkörper; Fahrzeug trimmen Trimmklappen und Bugwellenbrecher; Rumpföffnungen verschließen Türen und Durchführungsdichtungen; Antriebsleistung erzeugen Verbrennungsmotor, Traktionsmaschine und Außenbordmotor; Drehmoment übertragen Getriebe, Differenzial, Antriebswelle und Verteilergetriebe; Fahrzeug fortbewegen Räder und Reifen, Propeller und Wasserstrahlantrieb; Fahrzeug lenken Straßenlenkung und Wasserlenkung; Fahrzeug manövrieren Wasserlenkung und Propeller; Fahrzeug verzögern Betriebsbremse, Antiblockiersystem und Umkehrklappe; Fahrzeug festhalten Feststellbremse und Ankergeschirr; Energie speichern Kraftstofftank, Starterbatterie und Traktionsbatterie; Treibstoff fördern Kraftstoffpumpe; Elektrische Energie erzeugen Generator; Traktionsbatterie laden Ladeeinrichtung; Elektrische Energie verteilen Niedervolt-Bordnetz; Daten übertragen Bussystem; Fahrzeug umrüsten Betriebsartensteuerung und Radeinzug; Fahrzeugzustand überwachen Fahrzeugmanagement und Wassereinbruchwarnung; Fahrzeugposition bestimmen Navigation; Fahrereingaben erfassen Bedienelemente und Wasserantriebshebel; Fahrerinformationen anzeigen Kombiinstrument; Insassen schützen Sitz- und Rückhaltesystem und Rettungsmittel; Ladung aufnehmen Gepäckraum; Anhänger ziehen Anhängevorrichtung; Fahrzeugumgebung ausleuchten Scheinwerfer; Lichtsignale abgeben Leuchten und Navigationslichter; Fahrersicht sicherstellen Scheibenwischer und Außenspiegel; Betriebstemperatur regeln Kühlkreislauf und Außenwasser-Wärmetauscher; Innenraum klimatisieren Innenraumheizung; Bilgewasser lenzen Lenzpumpe; Motorraum belüften Motorraumlüfter; Hydraulische Leistung bereitstellen Hydraulikaggregat.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -825,6 +866,15 @@
         "eltern_id": "E3",
         "absatz_ids": [
           "P4",
+          "P6"
+        ]
+      },
+      {
+        "id": "E103",
+        "name": "Rahmen",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
           "P6"
         ]
       },
@@ -921,7 +971,8 @@
         "absatz_ids": [
           "P8",
           "P9",
-          "P10"
+          "P10",
+          "P34"
         ],
         "kategorie": "sonstig"
       },
@@ -940,7 +991,8 @@
         "typ": "subsystem",
         "eltern_id": "E14",
         "absatz_ids": [
-          "P10"
+          "P10",
+          "P34"
         ]
       },
       {
@@ -969,7 +1021,7 @@
         "eltern_id": "E102",
         "absatz_ids": [
           "P9",
-          "P10"
+          "P34"
         ]
       },
       {
@@ -978,7 +1030,7 @@
         "typ": "komponente",
         "eltern_id": "E102",
         "absatz_ids": [
-          "P10"
+          "P34"
         ]
       },
       {
@@ -1117,6 +1169,16 @@
         "absatz_ids": [
           "P13",
           "P17"
+        ]
+      },
+      {
+        "id": "E104",
+        "name": "Umkehrklappe",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P13",
+          "P18"
         ]
       },
       {
@@ -1496,7 +1558,8 @@
         "eltern_id": "E1",
         "absatz_ids": [
           "P22",
-          "P23"
+          "P23",
+          "P35"
         ],
         "kategorie": "steuerung_information"
       },
@@ -1515,7 +1578,8 @@
         "typ": "komponente",
         "eltern_id": "E73",
         "absatz_ids": [
-          "P23"
+          "P23",
+          "P35"
         ]
       },
       {
@@ -1788,7 +1852,7 @@
         ],
         "absatz_ids": [
           "P9",
-          "P10",
+          "P34",
           "P33"
         ]
       },
@@ -1877,10 +1941,12 @@
         "name": "Fahrzeug verzögern",
         "ausgefuehrt_von": [
           "E52",
-          "E54"
+          "E54",
+          "E104"
         ],
         "absatz_ids": [
           "P18",
+          "P13",
           "P33"
         ]
       },
@@ -1975,6 +2041,7 @@
         "absatz_ids": [
           "P22",
           "P23",
+          "P35",
           "P33"
         ]
       },
@@ -2415,7 +2482,7 @@
         "medium": "Hydrauliköl",
         "absatz_ids": [
           "P29",
-          "P10",
+          "P34",
           "P32"
         ],
         "schnittstelle": "Hydraulikanschluss Trimmklappen"
@@ -2465,7 +2532,7 @@
         "art": "information",
         "medium": "Schaltbefehl",
         "absatz_ids": [
-          "P23",
+          "P35",
           "P32"
         ],
         "schnittstelle": "Ansteuerung Verteilergetriebe"
@@ -2477,7 +2544,7 @@
         "art": "information",
         "medium": "Stellbefehl",
         "absatz_ids": [
-          "P23",
+          "P35",
           "P32"
         ],
         "schnittstelle": "Ansteuerung Hydraulik"
@@ -2624,6 +2691,19 @@
           "P20",
           "P32"
         ]
+      },
+      {
+        "id": "S40",
+        "von": "E62",
+        "nach": "E104",
+        "art": "mechanisch",
+        "medium": "Stellbewegung",
+        "absatz_ids": [
+          "P13",
+          "P19",
+          "P32"
+        ],
+        "schnittstelle": "Stellgestänge Umkehrklappe"
       }
     ],
     "entfallene_kategorien": [],
@@ -2658,8 +2738,8 @@
             "beschreibung": "Lage und Anbindung des Wasserantriebs hängen davon ab, ob ein Rumpf vorhanden ist."
           },
           {
-            "element_id": "E99",
-            "beschreibung": "Aufblasbare Schwimmkörper brauchen eine Füllvorrichtung."
+            "element_id": "E16",
+            "beschreibung": "Aufblasbare Schwimmkörper brauchen eine Füllvorrichtung (Kompressor oder Druckluftbehälter) und Zeit zum Füllen."
           }
         ],
         "absatz_ids": [
@@ -2778,7 +2858,8 @@
         "absatz_ids": [
           "P1",
           "P7",
-          "P9"
+          "P9",
+          "P34"
         ]
       },
       {
@@ -2878,6 +2959,76 @@
         ],
         "absatz_ids": [
           "P27"
+        ]
+      },
+      {
+        "id": "V8",
+        "element_id": "E2",
+        "bezeichnung": "Tragende Struktur und Rumpfwerkstoff",
+        "alternativen": [
+          "Selbsttragender Stahlrumpf",
+          "Rahmen mit eingesetztem Rumpf aus glasfaserverstärktem Kunststoff",
+          "Rahmen mit eingesetztem Aluminiumrumpf"
+        ],
+        "auswahlkriterien": [
+          "Masse",
+          "Korrosionsbeständigkeit im Salzwasser",
+          "Stückzahl und Fertigungsverfahren",
+          "Umbau eines Serienfahrzeugs oder Neukonstruktion"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E7",
+            "beschreibung": "Lage und Anzahl der Durchführungen hängen davon ab, ob Achsen und Lenkung am Rahmen oder an der Karosserie angebunden sind."
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Werkstoff und Bauweise bestimmen Masse und Massenschwerpunkt und damit Auftriebsbedarf und Wasserlage."
+          },
+          {
+            "element_id": "E19",
+            "beschreibung": "Motor und Wasserantrieb werden am Rahmen oder an der selbsttragenden Karosserie befestigt."
+          }
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "V9",
+        "element_id": "E75",
+        "bezeichnung": "Umschaltkonzept Land/Wasser",
+        "alternativen": [
+          "Mechanische Einzelbetätigung über Hebel",
+          "Elektrisch verriegelte Ablaufsteuerung"
+        ],
+        "auswahlkriterien": [
+          "Übergangszeit",
+          "Fehlbedienungssicherheit",
+          "Bauaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E60",
+            "beschreibung": "Bei Einzelbetätigung braucht jeder Schaltschritt ein eigenes Bedienelement, bei der Ablaufsteuerung genügt ein Betriebsartenwahlschalter."
+          },
+          {
+            "element_id": "E99",
+            "beschreibung": "Die Ablaufsteuerung braucht eine elektrisch ansteuerbare Hydraulik für den Radeinzug."
+          },
+          {
+            "element_id": "E29",
+            "beschreibung": "Die Ablaufsteuerung braucht einen Schaltaktor am Verteilergetriebe statt eines Schaltgestänges."
+          },
+          {
+            "element_id": "E78",
+            "beschreibung": "Die Ablaufsteuerung wertet Freigabesignale wie Türzustand und Bilgewasserstand aus."
+          }
+        ],
+        "absatz_ids": [
+          "P22",
+          "P23",
+          "P35"
         ]
       }
     ],
@@ -3039,7 +3190,7 @@
         "anlass": "architekturentscheidung",
         "relevanz": "Davon hängen Sensorik, Verriegelungen, Bedienkonzept und Übergangszeit ab.",
         "variante_ids": [
-          "V3"
+          "V9"
         ]
       },
       {
@@ -3069,6 +3220,29 @@
         ],
         "anlass": "betrieb",
         "relevanz": "Davon hängen Lenzanlage, Bordnetzlast und Ausrüstung ab."
+      },
+      {
+        "id": "K18",
+        "frage": "Soll der Rumpf selbsttragend sein oder auf einem separaten Rahmen sitzen, und aus welchem Werkstoff soll er bestehen?",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Lastpfad, Lage der Durchführungen, Korrosionsschutz, Masse und Auftriebsbedarf ab.",
+        "variante_ids": [
+          "V8"
+        ]
+      },
+      {
+        "id": "K19",
+        "frage": "Über welche Rampen oder Uferarten soll das Fahrzeug ins Wasser fahren und es verlassen?",
+        "element_ids": [
+          "E2",
+          "E73"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Böschungswinkel, Rumpfform am Bug und Heck, Traktion und Umschaltablauf ab."
       }
     ],
     "anforderungsthemen": [
@@ -3213,7 +3387,10 @@
         "kenngroessen": [
           "Übergangsdauer",
           "Einfahrgeschwindigkeit",
-          "Verriegelungsbedingungen"
+          "Verriegelungsbedingungen",
+          "Befahrbare Rampensteigung",
+          "Böschungswinkel vorn und hinten",
+          "Wassertiefe beim Übergang"
         ]
       },
       {
