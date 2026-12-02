@@ -3,8 +3,8 @@
   "artikel_id": "A-0116",
   "artikeltyp": "blatt",
   "titel": "Lander",
-  "betrachtungsumfang": "Generische Referenzarchitektur unbemannter, stationärer Lander für weiche Landungen auf Mond, Planeten, Monden und Kleinkörpern, einschließlich Eintrittskapsel, Marschstufe bis zu ihrer Abtrennung und Leitstand am Boden. Antriebsarten: chemischer Einstoffantrieb mit Hydrazin (Energiespeicher Treibstofftanks mit Druckgastank, Energiewandler Abstiegstriebwerke, Lagetriebwerke und Bahnkorrekturtriebwerke) und chemischer Zweistoffantrieb mit hypergolem Treibstoff (Energiespeicher Treibstofftanks für Brennstoff und Oxidator mit Druckgastank, Energiewandler drosselbare Abstiegstriebwerke und Lagetriebwerke). Energiequellen auf der Oberfläche: Solargenerator mit Bordnetzbatterie, Radionuklidgenerator, Primärbatterie. Ausgeschlossen sind Rover als eigenständige Fahrzeuge (ein mitgeführter Rover erscheint nur als Nutzlast), bemannte Mondlandefähren, Aufstiegsstufen zur Probenrückführung, Impaktoren und Penetratoren, Atmosphärensonden ohne Landung, Feststoff-Bremsraketen, elektrische Raumfahrtantriebe sowie Trägerrakete, Orbiter und Antriebsmodul, die nur als Schnittstellenpartner vorkommen.",
-  "status": "in_arbeit",
+  "betrachtungsumfang": "Generische Referenzarchitektur unbemannter, stationärer Lander für weiche Landungen auf Mond, Planeten, Monden und Kleinkörpern, einschließlich Eintrittskapsel, Marschstufe bis zu ihrer Abtrennung und Leitstand am Boden. Antriebsarten: chemischer Einstoffantrieb mit Hydrazin (Energiespeicher Treibstofftanks mit Druckgastank, Energiewandler Abstiegstriebwerke, Lagetriebwerke und Bahnkorrekturtriebwerke) und chemischer Zweistoffantrieb mit hypergolem Treibstoff (Energiespeicher Treibstofftanks für Brennstoff und Oxidator mit Druckgastank, Energiewandler drosselbare Abstiegstriebwerke und Lagetriebwerke). Energiequellen auf der Oberfläche: Solargenerator mit Bordnetzbatterie, Radionuklidgenerator, Primärbatterie. Ausgeschlossen sind Rover als eigenständige Fahrzeuge (ein mitgeführter Rover erscheint nur als Nutzlast), bemannte Mondlandefähren, Aufstiegsstufen zur Probenrückführung, Impaktoren und Penetratoren, Atmosphärensonden ohne Landung, Feststoff-Bremsraketen (Airbaglandungen sind daher nur ohne ihre Bremsstufe modelliert), elektrische Raumfahrtantriebe sowie Trägerrakete, Orbiter und Antriebsmodul, die nur als Schnittstellenpartner vorkommen.",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -146,17 +146,19 @@
         },
         {
           "absatz_id": "P3",
-          "text": "Dieser Artikel beschreibt die generische Referenzarchitektur eines unbemannten, stationären Landers. Die Systemgrenze umfasst Eintrittskapsel und Marschstufe bis zu ihrer Abtrennung sowie den Leitstand am Boden, weil der Lander nach dem Start nur über Funk mit der Erde verbunden ist. Die Hauptsysteme sind mechanisch, elektrisch, stofflich, thermisch und informationstechnisch gekoppelt und werden im Folgenden bis zu den Komponenten zerlegt.",
+          "text": "Dieser Artikel beschreibt die generische Referenzarchitektur eines unbemannten, stationären Landers. Die Systemgrenze umfasst Eintrittskapsel und Marschstufe bis zu ihrer Abtrennung sowie den Leitstand am Boden. Bis zur Trennung ist der Lander mit Trägerrakete, Antriebsmodul oder Orbiter als externen Partnern mechanisch und elektrisch verbunden, danach nur über Funk. Die Hauptsysteme sind mechanisch, elektrisch, stofflich, thermisch und informationstechnisch gekoppelt und werden bis zu den Komponenten zerlegt.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P1",
               "P2",
+              "P4",
               "Q4: Bahnverfolgung und Kommunikation laufen über das Deep Space Network",
-              "Nach der Trennung von der Trägerrakete besteht keine stoffliche oder mechanische Verbindung zur Erde."
+              "Bis zur Trennung tragen Trägerrakete, Antriebsmodul oder Orbiter den Lander und sind elektrisch mit ihm verbunden.",
+              "Nach der Trennung besteht keine stoffliche oder mechanische Verbindung zur Erde."
             ],
-            "schluss": "Die Systemgrenze umfasst Flugsystem und Leitstand; nach außen ist der Lander nur über Funk gekoppelt."
+            "schluss": "Die Systemgrenze umfasst Flugsystem und Leitstand; nach der Trennung von Trägerrakete, Antriebsmodul oder Orbiter ist der Lander nur über Funk gekoppelt, bis dahin bestehen mechanische und elektrische Schnittstellen zu diesen Partnern."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -343,20 +345,21 @@
         },
         {
           "absatz_id": "P11",
-          "text": "Im Modell besteht das Lenksystem aus der Navigationssensorik mit Sternsensor, Sonnensensor, Inertialmesseinheit und Landeradar sowie den Reaktionsräder genannten Lagestellgliedern; weitere Stellglieder sind die Lagetriebwerke des Antriebssystems. Auf Körpern ohne Atmosphäre mit nennenswerter Schwerkraft baut der Antrieb die gesamte Geschwindigkeit ab, sodass die Sensorik über den ganzen Abstieg messen muss. Ohne Marschstufe sitzen Sternsensor und Sonnensensor am Lander selbst.",
+          "text": "Im Modell besteht das Lenksystem aus der Navigationssensorik mit Sternsensor, Sonnensensor, Inertialmesseinheit, Navigationskamera für Horizontalgeschwindigkeit und Position relativ zum Gelände sowie Landeradar; Höhe und Geschwindigkeit misst ein Radar oder ein Laser-Höhen- und Geschwindigkeitsmesser. Die Lage regeln die Lagetriebwerke des Antriebssystems; manche Lander tragen zusätzlich Reaktionsräder. Ohne Atmosphäre baut der Antrieb bei nennenswerter Schwerkraft die gesamte Geschwindigkeit ab, und die Sensorik misst über den ganzen Abstieg. Ohne Marschstufe sitzen Stern- und Sonnensensor am Lander.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
-              "Q3, Q4, Q5 (über P10): drei unabhängige Quellen stützen Navigationssensorik und Reaktionsräder",
+              "Q3, Q4, Q5 (über P10): drei unabhängige Quellen stützen die Navigationssensorik; Reaktionsräder nur Q5",
+              "P10/Q5: Höhe und Geschwindigkeit per Laser- und Hochfrequenz-Altimeter und Laser-Doppler-Velocimeter, Horizontalgeschwindigkeit per Kamera",
               "P10",
               "P6",
               "Ohne Atmosphäre gibt es keine aerodynamische Verzögerung durch Hitzeschild oder Fallschirm.",
               "P24: Auf Kleinkörpern mit sehr geringer Schwerkraft ist ein ballistischer Abstieg ohne Abstiegsantrieb möglich."
             ],
-            "schluss": "Das Lenksystem besteht aus Navigationssensorik und Reaktionsrädern; Zielkörper und Transferkonzept bestimmen Einsatzdauer und Einbauort der Sensoren."
+            "schluss": "Das Lenksystem besteht aus der Navigationssensorik mit Radar- oder Lasermessung von Höhe und Geschwindigkeit und einer Navigationskamera; Stellglieder der Lage sind die Lagetriebwerke, Reaktionsräder kommen nur bei manchen Landern hinzu; Zielkörper und Transferkonzept bestimmen Einsatzdauer und Einbauort der Sensoren."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "modellannahme"
         }
@@ -601,7 +604,7 @@
         },
         {
           "absatz_id": "P22",
-          "text": "Im Modell besteht das Thermomanagement aus passiver Thermalkontrolle mit Mehrlagenisolation, Radiatorflächen und Wärmerohre sowie aktiver Thermalkontrolle mit Heizelemente, Temperatursensoren und Thermostate. Wärme fließt von der Elektronik zu den Radiatorflächen, den Heizstrom liefert der Stromverteiler. Weil die Heizer nachts gespeicherte Energie verbrauchen, werden Thermo- und Energiebilanz gemeinsam ausgelegt; Treibstoffleitungen und Tanks müssen gegen Einfrieren beheizt werden.",
+          "text": "Im Modell besteht das Thermomanagement aus passiver Thermalkontrolle mit Mehrlagenisolation, Radiatorflächen und Wärmerohre sowie aktiver Thermalkontrolle mit Heizelemente, Temperatursensoren und Thermostate. Wärme fließt von der Elektronik zu den Radiatorflächen, den Heizstrom liefert der Stromverteiler. Weil die Heizer nachts gespeicherte Energie verbrauchen, werden Thermo- und Energiebilanz gemeinsam ausgelegt. Treibstoffleitungen und Tanks müssen im Freiflug und bis zur Landung gegen Einfrieren beheizt werden; nach der Landung entfällt dieser Bedarf, sofern der Antrieb nicht erneut gezündet wird.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -609,7 +612,7 @@
               "P21",
               "P9",
               "Ohne Sonneneinstrahlung kann Heizleistung nur aus gespeicherter Energie oder aus Abwärme stammen.",
-              "Hydrazin gefriert bei Temperaturen, die auf Mond und Mars nachts unterschritten werden."
+              "Hydrazin gefriert bei Temperaturen, die im Freiflug ohne Beheizung unterschritten werden können."
             ],
             "schluss": "Das Thermomanagement gliedert sich in passive und aktive Thermalkontrolle und ist eng mit der Energieversorgung gekoppelt."
           },
@@ -664,7 +667,7 @@
         },
         {
           "absatz_id": "P25",
-          "text": "Im Modell umfasst das Bergungs- und Landesystem die Eintrittskapsel mit Hitzeschild, Rückschale und Fallschirmsystem sowie die Landevorrichtung mit Landebeine, Aufsetzsensoren, Airbagsystem und Verankerungssystem, von denen je nach Variante Teile entfallen. Ohne Atmosphäre entfällt die Eintrittskapsel; auf Mond und Planeten ohne Atmosphäre übernimmt der Abstiegsantrieb die gesamte Verzögerung, auf Kleinkörpern mit sehr geringer Schwerkraft genügt ein ballistischer Abstieg mit Dämpfung und Verankerung. In dichter Atmosphäre kann die Eintrittskapsel mit Fallschirm den Lander bis zum Aufsetzen verzögern; dann entfallen Abstiegsantrieb und Landeradar, und die Landebeine müssen eine höhere Aufsetzgeschwindigkeit dämpfen. Die Landebeine leiten die Aufsetzlast in das Landerdeck, die Aufsetzsensoren melden den Bodenkontakt an den Bordrechner.",
+          "text": "Im Modell umfasst das Bergungs- und Landesystem die Eintrittskapsel mit Hitzeschild, Rückschale und Fallschirmsystem sowie die Landevorrichtung mit Landebeine, Aufsetzsensoren, Airbagsystem und Verankerungssystem, je nach Variante teilweise. Ohne Atmosphäre entfällt die Eintrittskapsel, und der Abstiegsantrieb verzögert allein; auf Kleinkörpern mit sehr geringer Schwerkraft genügt ein ballistischer Abstieg mit Dämpfung und Verankerung. In dichter Atmosphäre kann der Fallschirm bis zum Aufsetzen verzögern; dann entfallen Abstiegsantrieb und Landeradar, und die Landebeine dämpfen eine höhere Aufsetzgeschwindigkeit. In heißer Atmosphäre braucht die Primärstruktur einen druckfesten Behälter für Elektronik und Instrumente, das Thermomanagement schützt vor Aufheizung, und die Wärmeaufnahme begrenzt die Betriebsdauer, sodass eine Primärbatterie genügt. Die Landebeine leiten die Aufsetzlast in das Landerdeck, die Aufsetzsensoren melden den Bodenkontakt.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -672,11 +675,12 @@
               "P23",
               "P24",
               "Q1 (Einleitung): Bei Körpern mit Atmosphäre verzögern Eintritt und Fallschirme den Lander auf eine niedrige Endgeschwindigkeit; nur in manchen Fällen zünden kurz vor dem Aufprall kleine Landeraketen",
-              "Ohne Atmosphäre wirken weder Hitzeschild noch Fallschirm."
+              "Ohne Atmosphäre wirken weder Hitzeschild noch Fallschirm.",
+              "In dichter Atmosphäre steigen Druck und Temperatur mit der Tiefe; die Elektronik verträgt weder hohen Außendruck noch hohe Temperatur auf Dauer."
             ],
-            "schluss": "Das Bergungs- und Landesystem besteht aus Eintrittskapsel und Landevorrichtung, deren Bestandteile vom Zielkörper und der Aufsetzart abhängen; je nach Atmosphäre und Schwerkraft verzögern Abstiegsantrieb, Fallschirm allein oder ein ballistischer Abstieg mit Verankerung."
+            "schluss": "Das Bergungs- und Landesystem besteht aus Eintrittskapsel und Landevorrichtung, deren Bestandteile vom Zielkörper und der Aufsetzart abhängen; je nach Atmosphäre und Schwerkraft verzögern Abstiegsantrieb, Fallschirm allein oder ein ballistischer Abstieg mit Verankerung; eine dichte, heiße Atmosphäre verlangt Druckbehälter, Hitzeschutz und eine kurze Betriebsdauer."
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "modellannahme"
         }
@@ -688,7 +692,7 @@
       "absaetze": [
         {
           "absatz_id": "P26",
-          "text": "Auf oberster Ebene besteht der Lander damit aus Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Lenksystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Thermomanagement sowie Bergungs- und Landesystem. Bremssystem, Beleuchtung und Sicht sowie Neben- und Versorgungssysteme entfallen. Alle Hauptsysteme dienen der einmaligen autonomen Landung und dem anschließenden ortsfesten Betrieb, gekoppelt über definierbare Schnittstellen und Flüsse.",
+          "text": "Auf oberster Ebene besteht der Lander aus Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Lenksystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Thermomanagement sowie Bergungs- und Landesystem; Bremssystem, Beleuchtung und Sicht sowie Neben- und Versorgungssysteme entfallen. Alle dienen der einmaligen autonomen Landung und dem anschließenden ortsfesten Betrieb.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -737,7 +741,7 @@
       "absaetze": [
         {
           "absatz_id": "P28",
-          "text": "Treibstofftanks liefern Treibstoff an Abstiegs- und Lagetriebwerke, der Druckgastank fördert ihn. Stromerzeugung und Energiespeicherung speisen den Stromverteiler, der Instrumente, Heizelemente und Trennmechanismen versorgt. Navigationssensorik, Gefahrenerkennungskamera und Aufsetzsensoren melden an den Bordrechner, der die Triebwerkssteuerelektronik ansteuert. Bodenproben gelangen vom Roboterarm zu den Probenanalysegeräten, Messdaten zum Datenspeicher, Telemetrie und Kommandos über die Funkstrecke zwischen Antennen und Bodenstationsnetz. Eintrittskapsel, Abstiegstriebwerke, Landebeine und Marschstufe leiten Kräfte in das Landerdeck; Elektronik und Radionuklidgenerator geben Wärme an die Thermalkontrolle ab.",
+          "text": "Treibstofftanks liefern Treibstoff an Abstiegs- und Lagetriebwerke, gefördert vom Druckgastank. Stromerzeugung und Energiespeicherung speisen den Stromverteiler, dieser Instrumente, Heizelemente und Trennmechanismen. Navigationssensorik, Gefahrenerkennungskamera und Aufsetzsensoren melden an den Bordrechner, der die Triebwerkssteuerelektronik ansteuert. Bodenproben gelangen vom Roboterarm zu den Probenanalysegeräten, Messdaten zum Datenspeicher, Telemetrie und Kommandos über Antennen und Bodenstationsnetz. Eintrittskapsel, Abstiegstriebwerke, Landebeine und Marschstufe leiten Kräfte in das Landerdeck; Elektronik und Radionuklidgenerator geben Wärme an die Thermalkontrolle ab.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -768,7 +772,7 @@
       "absaetze": [
         {
           "absatz_id": "P29",
-          "text": "Die physische Perspektive zerlegt den Lander in Hauptsysteme, Subsysteme und Komponenten, die Flussperspektive verbindet sie über die genannten Schnittstellen. Funktional ausgeführt werden: Fahrzeuglasten tragen von Primärstruktur und Marschstufe; Bauteile entfalten von den Entfaltungsmechanismen; Module trennen von den Trennmechanismen; Antriebsleistung erzeugen vom Antriebssystem; Fahrzeug manövrieren vom Lage- und Bahnkorrekturantrieb; Fahrzeug verzögern von Eintrittskapsel, Abstiegsantrieb und Airbagsystem; Eintrittswärme abschirmen vom Hitzeschild; Energie speichern von Energiespeicherung und Treibstofftanks; Elektrische Energie erzeugen von der Stromerzeugung; Treibstoff fördern von der Treibstoffversorgung; Elektrische Energie verteilen von der Elektrik und Elektronik; Fahrzeug stabilisieren von Reaktionsrädern und Lagetriebwerken; Fahrzeugposition bestimmen von der Navigationssensorik; Flugbetrieb leiten vom Leitstand; Messdaten erfassen von den wissenschaftlichen Instrumenten; Objekte handhaben vom Roboterarm; Nutzlast aussetzen von der Ausbringungsrampe; Daten übertragen von der Telekommunikation; Betriebsdaten aufzeichnen vom Datenspeicher; Fahrzeugzustand überwachen von Flugsoftware und Fehlerschutzsoftware; Fahrzeugumfeld erfassen von der Gefahrenerkennungskamera; Biologische Kontamination verhindern von der Biobarriere; Betriebstemperatur regeln vom Thermomanagement; Fahrzeug abstützen von den Landebeinen; Fahrzeug festhalten vom Verankerungssystem.",
+          "text": "Die physische Perspektive zerlegt den Lander in Hauptsysteme, Subsysteme und Komponenten, die Flussperspektive verbindet sie. Funktionen mit ausführenden Elementen: Fahrzeuglasten tragen – Primärstruktur, Marschstufe; Bauteile entfalten – Entfaltungsmechanismen; Module trennen – Trennmechanismen; Antriebsleistung erzeugen – Antriebssystem; Fahrzeug manövrieren – Lage- und Bahnkorrekturantrieb; Fahrzeug verzögern – Eintrittskapsel, Abstiegsantrieb, Airbagsystem; Eintrittswärme abschirmen – Hitzeschild; Energie speichern – Energiespeicherung, Treibstofftanks; Elektrische Energie erzeugen – Stromerzeugung; Treibstoff fördern – Treibstoffversorgung; Elektrische Energie verteilen – Elektrik und Elektronik; Fahrzeug stabilisieren – Reaktionsräder, Lagetriebwerke; Fahrzeugposition bestimmen – Navigationssensorik; Flugbetrieb leiten – Leitstand; Messdaten erfassen – wissenschaftliche Instrumente; Objekte handhaben – Roboterarm; Nutzlast aussetzen – Ausbringungsrampe; Daten übertragen – Telekommunikation; Betriebsdaten aufzeichnen – Datenspeicher; Fahrzeugzustand überwachen – Flugsoftware, Fehlerschutzsoftware; Fahrzeugumfeld erfassen – Gefahrenerkennungskamera; Biologische Kontamination verhindern – Biobarriere; Betriebstemperatur regeln – Thermomanagement; Fahrzeug abstützen – Landebeine; Fahrzeug festhalten – Verankerungssystem.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -1115,6 +1119,16 @@
         "typ": "komponente",
         "eltern_id": "E31",
         "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E37",
+        "name": "Navigationskamera",
+        "typ": "komponente",
+        "eltern_id": "E31",
+        "absatz_ids": [
+          "P10",
           "P11"
         ]
       },
@@ -2183,6 +2197,18 @@
           "P28"
         ],
         "schnittstelle": "Wärmeübergabe Radionuklidgenerator"
+      },
+      {
+        "id": "S23",
+        "von": "E37",
+        "nach": "E58",
+        "art": "information",
+        "medium": "Bilddaten des Geländes",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ],
+        "schnittstelle": "Bussystem"
       }
     ],
     "entfallene_kategorien": [
@@ -2244,6 +2270,18 @@
           {
             "element_id": "E86",
             "beschreibung": "Landebeine müssen ohne Abstiegsantrieb eine höhere Aufsetzgeschwindigkeit dämpfen."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Bei dichter, heißer Atmosphäre braucht die Primärstruktur einen druckfesten Behälter für Elektronik und Instrumente."
+          },
+          {
+            "element_id": "E70",
+            "beschreibung": "Bei heißer, dichter Atmosphäre schützt das Thermomanagement vor Aufheizung statt vor Auskühlung; die Betriebsdauer ist durch die Wärmeaufnahme begrenzt."
+          },
+          {
+            "element_id": "E26",
+            "beschreibung": "Bei kurzer Betriebsdauer genügt eine Primärbatterie."
           }
         ],
         "absatz_ids": [
@@ -2266,8 +2304,7 @@
           "Nutzlastmasse",
           "Hangneigung und Felsbedeckung des Landegebiets",
           "Schwerkraft und Fluchtgeschwindigkeit des Zielkörpers",
-          "Gewünschte Lage des Landers nach dem Aufsetzen",
-          "Bedarf an einem zusätzlichen Bremsantrieb in der Rückschale bei Airbaglandung"
+          "Gewünschte Lage des Landers nach dem Aufsetzen"
         ],
         "auswirkungen": [
           {
@@ -2289,6 +2326,10 @@
           {
             "element_id": "E8",
             "beschreibung": "Nach Airbaglandung sind Mechanismen zum Aufrichten oder Öffnen des Landers nötig."
+          },
+          {
+            "element_id": "E83",
+            "beschreibung": "Bei Airbaglandung muss die Rückschale einen Bremsantrieb für die Endverzögerung tragen; er ist im Modell nicht abgebildet."
           }
         ],
         "absatz_ids": [
@@ -2484,20 +2525,91 @@
           "P14",
           "P15"
         ]
+      },
+      {
+        "id": "V8",
+        "element_id": "E30",
+        "bezeichnung": "Lagestellglieder",
+        "alternativen": [
+          "Nur Lagetriebwerke",
+          "Reaktionsräder mit Lagetriebwerken"
+        ],
+        "auswahlkriterien": [
+          "Dauer der Freiflug- und Orbitphase",
+          "Anforderungen an die Lagegenauigkeit",
+          "Treibstoffbudget"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E15",
+            "beschreibung": "Bei reiner Triebwerksregelung tragen die Lagetriebwerke die gesamte Lageregelung und verbrauchen entsprechend Treibstoff; mit Reaktionsrädern dienen sie vor allem der Entsättigung und schnellen Manövern."
+          },
+          {
+            "element_id": "E28",
+            "beschreibung": "Der Treibstoffvorrat für die Lageregelung sinkt mit Reaktionsrädern und steigt bei reiner Triebwerksregelung mit der Dauer der Freiflug- und Orbitphase."
+          },
+          {
+            "element_id": "E53",
+            "beschreibung": "Mit Reaktionsrädern muss der Stromverteiler deren Antriebe dauerhaft versorgen."
+          }
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "V9",
+        "element_id": "E65",
+        "bezeichnung": "Landeplatzsicherung",
+        "alternativen": [
+          "Landeplatz vorab aus Orbitaufnahmen gesichert, keine Gefahrenerkennung an Bord",
+          "Autonome Gefahrenerkennung und Ausweichen im Abstieg"
+        ],
+        "auswahlkriterien": [
+          "Hangneigung und Felsbedeckung",
+          "Verfügbare Orbitaufnahmen des Landegebiets",
+          "Treibstoffreserve",
+          "Rechenleistung an Bord"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E67",
+            "beschreibung": "Gefahrenerkennungskamera entfällt bei vorab gesichertem Landeplatz und ist bei autonomer Gefahrenerkennung vorhanden."
+          },
+          {
+            "element_id": "E28",
+            "beschreibung": "Autonomes Ausweichen verlangt eine Treibstoffreserve für den Seitenversatz."
+          },
+          {
+            "element_id": "E58",
+            "beschreibung": "Der Bordrechner muss bei autonomer Gefahrenerkennung die Bilder des Landeplatzes im Abstieg verarbeiten."
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Der Abstiegsantrieb braucht bei autonomem Ausweichen einen Regelbereich für den Seitenversatz."
+          }
+        ],
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
       }
     ],
     "klaerungsfragen": [
       {
         "id": "K1",
-        "frage": "Auf welchem Zielkörper soll der Lander aufsetzen, besitzt dieser eine Atmosphäre, die Hitzeschild und Fallschirm zur Verzögerung nutzbar macht, und ist sie so dicht, dass der Fallschirm bis zum Aufsetzen genügt?",
+        "frage": "Auf welchem Zielkörper soll der Lander aufsetzen, besitzt dieser eine Atmosphäre, die Hitzeschild und Fallschirm zur Verzögerung nutzbar macht, ist sie so dicht, dass der Fallschirm bis zum Aufsetzen genügt, und welcher Druck und welche Temperatur herrschen an der Oberfläche?",
         "element_ids": [
           "E1",
           "E80",
           "E81",
-          "E11"
+          "E11",
+          "E3",
+          "E70"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängt ab, ob eine Eintrittskapsel nötig ist, wie viel Verzögerung der Abstiegsantrieb leisten muss und ob er ganz entfallen kann.",
+        "relevanz": "Davon hängen ab, ob eine Eintrittskapsel nötig ist, wie viel Verzögerung der Abstiegsantrieb leisten muss, ob er ganz entfallen kann und ob Struktur und Thermomanagement gegen Druck und Hitze ausgelegt werden müssen.",
         "variante_ids": [
           "V1"
         ]
@@ -2566,7 +2678,10 @@
           "E67"
         ],
         "anlass": "anforderung",
-        "relevanz": "Davon hängen Umfang der Navigationssensorik, Gefahrenerkennung und Treibstoffreserve für Seitenversatz ab."
+        "relevanz": "Davon hängen Umfang der Navigationssensorik, Gefahrenerkennung und Treibstoffreserve für Seitenversatz ab.",
+        "variante_ids": [
+          "V9"
+        ]
       },
       {
         "id": "K7",
@@ -2666,6 +2781,20 @@
         ],
         "anlass": "architekturentscheidung",
         "relevanz": "Davon hängen der Grad der Bordautonomie, der Umfang der Flugsoftware und die Funkverbindung während des Abstiegs ab."
+      },
+      {
+        "id": "K15",
+        "frage": "Muss der Lander längere Freiflug- oder Orbitphasen mit genauer Lagehaltung durchlaufen, sodass Reaktionsräder statt reiner Triebwerksregelung nötig sind?",
+        "element_ids": [
+          "E30",
+          "E36",
+          "E15"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen der Einbau von Reaktionsrädern, der Treibstoffvorrat für die Lageregelung und die elektrische Versorgung der Lagestellglieder ab.",
+        "variante_ids": [
+          "V8"
+        ]
       }
     ],
     "anforderungsthemen": [
@@ -2716,7 +2845,8 @@
           "Eintrittsverzögerung",
           "Aufsetzlast",
           "Strukturmasse",
-          "Steifigkeit"
+          "Steifigkeit",
+          "Außendruck an der Oberfläche"
         ]
       },
       {
@@ -2757,7 +2887,8 @@
           "Höhenmessgenauigkeit",
           "Geschwindigkeitsmessgenauigkeit",
           "Lagegenauigkeit",
-          "Landegenauigkeit"
+          "Landegenauigkeit",
+          "Genauigkeit der Positionsbestimmung relativ zum Gelände"
         ]
       },
       {
@@ -2847,6 +2978,7 @@
     "Recherche Norm: ECSS-Normen der ESA zur Gliederung von Raumfahrzeugen und zu Subsystemen (Suchbegriffe: ECSS-E-ST-10C, ECSS-E-ST-31C, ECSS-E-ST-20C); in diesem Lauf nicht abgerufen.",
     "Recherche Regelwerk: COSPAR Policy on Planetary Protection (Kategorien für Lander auf Mars, Mond und Kleinkörpern) und NASA NPR 8715.24, um R1 und K11 über den Weltraumvertrag hinaus mit Regelwerk zu belegen; in diesem Lauf nicht abgerufen.",
     "Recherche Bauweise: Feststoff-Bremsraketen im Endabstieg (Suchbegriffe: Mars Pathfinder RAD rockets, Surveyor retro-rocket) und Aufrichtmechanismus nach Airbaglandung (Suchbegriff: Mars Pathfinder lander petals); beides ist im Betrachtungsumfang mangels Beleg ausgeschlossen bzw. nicht modelliert.",
+    "Recherche Bauweise: druckfester Behälter und Thermalauslegung von Landern in dichter, heißer Atmosphäre (Suchbegriff: Venera lander pressure vessel thermal design), um P25 und die Auswirkungen von V1 abzusichern.",
     "Recherche Bauweise: Radionuklid-Heizelemente zum Überstehen der Mondnacht (Suchbegriffe: Chang'e 3 radioisotope heater unit, lunar night survival lander), um V3 und K12 abzusichern.",
     "Nicht herleitbarer Bestandteil: Bauweisen der Landebeine (Stoßdämpfung durch Wabenkerne oder Dämpfer) und der Gefahrenerkennung bei anderen Landern als Chandrayaan-3 sind ohne Quelle; Suchbegriffe: lander landing gear crushable honeycomb, hazard detection and avoidance lunar lander.",
     "Zuordnung: Das Landeradar steht als Navigationssensor im Lenksystem und nicht als Umfeldsensorik unter Assistenz und Sicherheit, weil es Höhe und Geschwindigkeit für den Regelkreis des Abstiegs liefert; die Gefahrenerkennungskamera folgt der Zuordnungsliste (Umfeldsensorik).",
