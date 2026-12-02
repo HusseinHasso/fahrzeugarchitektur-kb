@@ -1,0 +1,866 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0162",
+  "artikeltyp": "uebersicht",
+  "titel": "Leichter als Luft",
+  "betrachtungsumfang": "Übersicht über die Luftfahrzeuge leichter als Luft (Gruppe Luftfahrzeuge, Recherchepfad Luftfahrzeuge – Leichter als Luft), das heißt Luftfahrzeuge, die sich überwiegend aerostatisch tragen, mit den Kindartikeln Unmotorisiert (A-0163: Freiballon und Fesselballon) und Motorisiert (A-0164: Luftschiff als bemanntes Heliumluftschiff in Prall-, halbstarrer und Starrbauweise): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Auftriebsprinzipien wie in den Kindartikeln: Heißluft mit Brenner, Traggas Helium oder Wasserstoff, Rozière-Ballon. Antriebsarten (Verbrennungsmotor des Luftschiffs, Bordstromaggregat des Fesselballons, elektrischer Antrieb als Merkmal) werden nur vergleichend behandelt; ihre Energiespeicher und Energiewandler sind in den Kindartikeln und deren Blattartikeln modelliert oder dort ausgeschlossen und gehören nicht zum Modell dieser Übersicht. Heißluft-Luftschiffe, Hybridluftschiffe und ferngesteuerte Luftschiffe erscheinen nur als Ausprägungen von Unterscheidungsmerkmalen. Nicht abgedeckt sind unbemannte freie Ballone, Solarballone, Ballonbündel, Hebeballone und Drachen ohne Traggas.",
+  "status": "in_arbeit",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0163",
+    "A-0164"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Title 14 Code of Federal Regulations, Part 1 – Definitions and Abbreviations, § 1.1 General definitions",
+      "urheber": "Federal Aviation Administration, U.S. Department of Transportation; Electronic Code of Federal Regulations (eCFR)",
+      "stand": "eCFR-Fassung, Titel 14 aktuell bis 30. November 2026",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-A/part-1/section-1.1",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Balloon Flying Handbook (FAA-H-8083-11B), Chapter 2: Hot Air Balloon Design, Systems, & Theory",
+      "urheber": "Federal Aviation Administration, U.S. Department of Transportation",
+      "stand": "Ausgabe 2024 (ersetzt FAA-H-8083-11A von 2008)",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/Balloon_Flying_Handbook_FAA-H-8083-11B/bfh_chapter_2.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Nach den Begriffsbestimmungen der US-Luftfahrtvorschriften (14 CFR § 1.1, Geltungsbereich USA) sind Luftfahrzeuge leichter als Luft solche, die mit eingeschlossenem Gas aufsteigen und schweben, das weniger wiegt als die von ihm verdrängte Luft. Ein Ballon ist ein Luftfahrzeug leichter als Luft ohne Motorantrieb, das sich durch Gasauftrieb oder einen Heizer an Bord in der Luft hält; ein Luftschiff ist ein motorgetriebenes, lenkbares Luftfahrzeug leichter als Luft. Für die Berechtigungen von Luftfahrern bildet leichter als Luft eine eigene Kategorie, in der Luftschiff und Freiballon als Klassen genannt sind.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "§ 1.1, Begriffe Lighter-than-air aircraft, Balloon, Airship, Category (1) und Class (1)"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Nach dem Ballonhandbuch der US-Luftfahrtbehörde FAA besteht ein Ballon im Grundsatz aus einer Stoffhülle, gefüllt mit einem Gas, das leichter ist als die umgebende Atmosphäre; die Auftriebskraft entspricht dem Gewicht der verdrängten Luft. Anders als andere Luftfahrzeuge bewegt sich ein Ballon mit dem Wind und kann nicht kontrolliert durch die Luft angetrieben werden. Die beiden Hauptarten sind Heißluft- und Gasballon; der Rozière-Ballon nutzt erwärmtes und nicht erwärmtes Traggas zugleich. Beim Heißluftballon wird die Höhe über die Lufttemperatur in der Hülle geändert, und eine längere Fahrt ist nur mit an Bord mitgeführtem Brennstoff möglich.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Chapter 2, Abschnitte Physics (Absätze 1 und 2) und Why Do Balloons Fly? (Absätze 1, 2, 4 und 5)"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "In dieser Wissensbasis umfasst das Taxon Leichter als Luft die Luftfahrzeuge, die sich überwiegend aerostatisch tragen. Es teilt sich in zwei Kindartikel, beide selbst Übersichten: Unmotorisiert mit Freiballon und Fesselballon, also Ballonen ohne Vortrieb, und Motorisiert mit dem Luftschiff, das sich mit eigenem Antrieb fortbewegt und steuert. Die Grenze zieht der eigene Vortrieb, nicht die Hüllenform: Aerodynamisch geformte Fesselballone gehören zum unmotorisierten Zweig. Heißluft-Luftschiffe, Hybridluftschiffe sowie elektrisch angetriebene und ferngesteuerte Luftschiffe gehören zum motorisierten Zweig, erscheinen dort aber nur als Unterscheidungsmerkmale. Unbemannte freie Ballone, Solarballone, Ballonbündel und Hebeballone deckt kein Kindartikel ab. Das Luftfahrzeug leichter als Luft wird über seine Hauptsysteme zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Inventar A-0162: Recherchepfad Luftfahrzeuge → Leichter als Luft, Kindartikel A-0163 und A-0164",
+              "A-0163/P3",
+              "A-0164/P3",
+              "A-0163 Betrachtungsumfang: Ausschlüsse unbemannte freie Ballone, Solarballone, Ballonbündel, Hebeballone, Drachen ohne Traggas",
+              "A-0164 Betrachtungsumfang: Heißluft-, Hybrid-, elektrische und ferngesteuerte Luftschiffe nur als Unterscheidungsmerkmale"
+            ],
+            "schluss": "Das Elterntaxon gliedert sich nach dem eigenen Vortrieb in den unmotorisierten und den motorisierten Zweig; die genannten Bauarten sind nur als Merkmale oder gar nicht abgedeckt."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0163",
+            "A-0164"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Hauptsysteme und Auftriebsbilanz",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Der Ballon gliedert sich im Grundmodell des unmotorisierten Zweigs in sieben gemeinsame Hauptsysteme, das Luftschiff in dreizehn. In Name und Kategorie stimmen fünf überein: Auftriebs- und Trimmsystem, Energieversorgungssystem, Fahrzeugsteuerung und Information, Beleuchtung und Sicht sowie Neben- und Versorgungssysteme. Drei weitere Kategorien besetzen alle Fahrzeugarten, aber unter verschiedenen Glossarnamen: die tragende Struktur als Fahrzeugstruktur beim Ballon und als Fahrzeugstruktur und Fahrwerk beim Luftschiff, den Bedienraum als Cockpit oder Leitstand und das Sicherheitssystem als Fahrerassistenz und Sicherheit oder Assistenz und Sicherheit. Nur die Ballone führen das Bergungs- und Landesystem. Antriebssystem, Nutzlastsystem sowie Elektrik und Elektronik besitzen Luftschiff und Fesselballon, Lenksystem und Thermomanagement nur das Luftschiff. Ein Bremssystem fehlt allen; nur rollende Hybridluftschiffe können eines brauchen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0163/P4",
+              "A-0163/P6",
+              "A-0163 Modell: Elemente E2 bis E8, entfallene Kategorien lenkung, bremse, thermomanagement, bedienraum, assistenz_sicherheit, antrieb, aufbau_nutzlast, elektrik_elektronik",
+              "A-0164/P4",
+              "A-0164 Modell: Elemente E2 bis E14",
+              "Glossarvorgaben: Fahrzeugstruktur und Fahrwerk für Fahrzeuge mit Fahrwerk, Fahrzeugstruktur für Fahrzeuge ohne Fahrwerk"
+            ],
+            "schluss": "Fünf Hauptsysteme sind in beiden Kindartikeln namens- und kategoriegleich; Struktur, Bedienraum und Sicherheitssystem sind nur der Kategorie nach gemeinsam, die übrigen Hauptsysteme zweig- oder artspezifisch."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": [
+            "A-0163",
+            "A-0164"
+          ]
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Gemeinsamer Kern ist die Auftriebsbilanz. Im Auftriebs- und Trimmsystem erzeugt Heißluft oder Traggas in der Hülle den statischen Auftrieb, die Struktur leitet ihn mit dem Gewicht von Korb, Gondel oder Nutzlast in einen Lastpunkt. Jede Änderung von Brennstoffvorrat, Ballast, Nutzlast oder Gastemperatur verschiebt das Gleichgewicht, das ausgeglichen werden muss: beim Freiballon über Brenner, Ventile und Ballast, beim gasgefüllten Fesselballon zusätzlich über die Winde, beim Luftschiff zusätzlich über Ballonette und Schub. Fahrzeugsteuerung und Information erfasst den Zustand der Hülle, die Hüllentemperatur bei Heißluft, den Hüllen- oder Ballonettdruck bei druckgetragenen Hüllen, und meldet ihn an Cockpit oder Leitstand. Beleuchtung und Sicht macht das Fahrzeug für den übrigen Luftverkehr kenntlich.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "A-0163/P5",
+              "A-0163/P8",
+              "A-0164/P5",
+              "A-0164/P6",
+              "Funktionsprinzip: Statischer Auftrieb und Gewicht müssen im Gleichgewicht gehalten werden, jede Massen- oder Dichteänderung erfordert einen Ausgleich"
+            ],
+            "schluss": "Auftriebserzeugung, Lastkette, Ausgleich der statischen Bilanz, Hüllenüberwachung und Kenntlichmachung sind beiden Zweigen gemeinsam; die Stellglieder des Ausgleichs unterscheiden sich je Fahrzeugart."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": [
+            "A-0163",
+            "A-0164"
+          ]
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Die übrigen gemeinsamen Hauptsysteme sind nur dem Namen nach gleich. Das Energieversorgungssystem speichert beim Ballon nur Brennstoff für den Brenner und entfällt beim reinen Gasballon und beim unbeleuchteten Werbeballon; beim Luftschiff liefert es stets Kraftstoff für den Antrieb und Bordstrom. Die Neben- und Versorgungssysteme füllen beim Ballon die Hülle am Boden, beim Luftschiff ordnet der Kindartikel das Füllen dem Auftriebs- und Trimmsystem zu. Auch das Festhalten am Boden liegt verschieden: beim Ballon im Bergungs- und Landesystem, beim Luftschiff an der Mastschnittstelle der Fahrzeugstruktur und Fahrwerk. Diese Zuordnungen sind vor der Wiederverwendung im Grundmodell zu vereinheitlichen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0163/P5",
+              "A-0163/P6",
+              "A-0163/P11",
+              "A-0163 Modell: F9 Hülle füllen durch E8 Neben- und Versorgungssysteme, F11 Fahrzeug festhalten durch E7 Bergungs- und Landesystem",
+              "A-0164/P6",
+              "A-0164 Modell: F5 Hülle füllen durch E3 Auftriebs- und Trimmsystem, F11 Fahrzeug festhalten durch E2 Fahrzeugstruktur und Fahrwerk, S1 Kraftstoff und S10 Bordstrom aus E6"
+            ],
+            "schluss": "Energieversorgung und Neben- und Versorgungssysteme sind gemeinsam, aber verschieden ausgeprägt; Füllen und Festhalten sind in den Kindartikeln verschiedenen Hauptsystemen zugeordnet."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": [
+            "A-0163",
+            "A-0164"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Vortrieb und Bindung an den Boden",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Das taxonbildende Merkmal ist der eigene Vortrieb, verbunden mit der Bindung an den Boden. Der Freiballon fährt frei mit dem Wind, seine einzige Stellgröße ist die Höhe, und er landet an wechselnden Orten. Der Fesselballon hängt am Halteseil; das Kabel- und Tether-Management-System mit Winde und Bodenstation stellt beim Gasballon die Höhe ein, Start und Landung liegen am selben Ort. Das Luftschiff bewegt sich mit eigenem Antrieb und steuert mit Rudern; damit kommen Antriebssystem mit Vortrieb, Lenksystem und Thermomanagement hinzu, und der Kraftstoffverbrauch senkt die Masse, was das Auftriebs- und Trimmsystem ausgleichen muss. Der Fesselballon besitzt ein Antriebssystem nur, wenn ein Bordstromaggregat den Generator treibt. Mit der Wahl ändern sich Höhenstellung, Bergung und Verankerung sowie die Kenntlichmachung, beim Fesselballon als Hindernisbefeuerung an Ballon und Halteseil.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "A-0163/P8",
+              "A-0163/P11",
+              "A-0163 Modell V1",
+              "A-0164/P4",
+              "A-0164/P6",
+              "A-0164/P14"
+            ],
+            "schluss": "Vortrieb und Bindung an den Boden trennen Freiballon, Fesselballon und Luftschiff und ändern Höhenstellung, Energieversorgung, Bergung, Verankerung und Kenntlichmachung; Antriebs-, Lenk- und Thermomanagementsystem treten erst mit dem Vortrieb auf."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0163",
+            "A-0164"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Auftriebsprinzip",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Das Auftriebsprinzip ist ein Variationspunkt, der beide Zweige durchzieht. Heißluft mit Brenner kennen der Freiballon, der im Kindartikel nur hergeleitete Heißluft-Fesselballon und das Heißluft-Luftschiff, das der motorisierte Zweig nur als Merkmal beschreibt. Helium tragen alle drei Fahrzeugarten, Wasserstoff die Ballone; beim Luftschiff ist Wasserstoff im Kindartikel ausgeschlossen. Den Rozière-Ballon mit Heißluft und nicht brennbarem Traggas führt nur der Freiballon. Mit Heißluft speichert das Energieversorgungssystem Brennstoff für den Brenner, beim Luftschiff neben dem Motorkraftstoff; das Sicherheitssystem braucht Brandschutz, beim Ballon stellen die Neben- und Versorgungssysteme ein Füllgebläse, und beim Heißluft-Luftschiff schützt das Thermomanagement die Hülle gegen Brennerwärme. Traggas verlangt dagegen eine Traggasversorgung am Boden und bei Wasserstoff einen Zündschutz.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P2",
+              "A-0163/P9",
+              "A-0163 Modell V2",
+              "A-0164/P7",
+              "A-0164/P8",
+              "A-0164/P9",
+              "A-0164 Modell V1"
+            ],
+            "schluss": "Das Auftriebsprinzip variiert in beiden Zweigen und ändert Energieversorgung, Bodenversorgung, Brandschutz und beim Luftschiff das Thermomanagement."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0163",
+            "A-0164"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Form- und Druckhaltung der Hülle",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Das dritte Merkmal ist die Form- und Druckhaltung der Hülle. Der Heißluftballon hat eine unten offene Hülle in Tropfen- oder Sonderform, der Gas-Freiballon eine Kugel im Ballonnetz; beide müssen sich nicht gegen eine Anströmung halten. Wo eine Anströmung wirkt, am Halteseil oder durch eigene Fahrt, wird die Hülle aerodynamisch geformt und prall gehalten: Gasgefüllter Fesselballon und Prall- oder halbstarres Luftschiff nutzen Ballonett, Gebläse und Druckventile, Heißluft-Luftschiffe in Überdruckbauart ein Gebläse oder Stauluft des Propellers, kleine Werbeballone allein den Überdruck; das Starrluftschiff trägt die Lasten über ein Gerüst mit Traggaszellen. Großer Drachenballon und Gasluftschiff drehen sich in den Wind und brauchen am Boden einen Mast am Bug. Die Wahl ändert Gebläse in den Neben- und Versorgungssystemen, den Bordenergiebedarf und die Druckanzeige in Fahrzeugsteuerung und Information.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "Q2: Chapter 2, Abschnitt Envelope und Figure 2-3 (Mouth/Throat, Tropfenform)",
+              "A-0163/P9",
+              "A-0163/P12",
+              "A-0163 Modell V5",
+              "A-0164/P8",
+              "A-0164/P10",
+              "A-0164/P17",
+              "A-0164 Modell V2"
+            ],
+            "schluss": "Anströmung durch Fesselung oder Fahrt verlangt aerodynamische Form und Druckhaltung; Ballonett, Überdruck oder Gerüst sind die Lösungen und wirken auf Bodenversorgung, Bordenergie, Druckanzeige und Mastschnittstelle."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0163",
+            "A-0164"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Besatzung und Führung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Das vierte Merkmal ist, wer das Fahrzeug führt. Freiballon und Luftschiff des Kindartikels sind bemannt und werden aus dem Cockpit geführt, beim Freiballon aus dem offenen Ballonkorb, der zugleich die Fahrgäste aufnimmt, sodass ein Nutzlastsystem entfällt. Das große Aerostat führt ein Bediener vom Leitstand an der Bodenstation, beim Passagier-Fesselballon teilen sich Ballonführer an Bord und Winde die Führung; ferngesteuerte Luftschiffe beschreibt der motorisierte Zweig nur als Merkmal. Ohne Führung an Bord heißt der Bedienraum Leitstand und das Sicherheitssystem Assistenz und Sicherheit, und Fahrzeugsteuerung und Information erhält eine Telemetrie- oder Datenverbindung zum Boden.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0163/P10",
+              "A-0163 Modell V3",
+              "A-0164/P4",
+              "A-0164/P14",
+              "A-0164 Modell V5",
+              "Glossarvorgaben: Cockpit für Luftfahrzeuge, Leitstand für ferngesteuerte und bodengeführte Fahrzeuge, Assistenz und Sicherheit ohne Fahrer an Bord"
+            ],
+            "schluss": "Der Ort der Führung bestimmt in beiden Zweigen Bedienraum, Sicherheitssystem und Datenverbindung zum Boden."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0163",
+            "A-0164"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Luftfahrzeuge leichter als Luft teilen ein Grundmodell um Hülle, statischen Auftrieb und Auftriebsbilanz aus fünf gleichnamigen Hauptsystemen und drei abstrakten Teilen für Struktur, Bedienraum und Sicherheitssystem; ein Bremssystem fehlt im ganzen Taxon. Sie unterscheiden sich in Vortrieb und Bindung an den Boden, Auftriebsprinzip, Form- und Druckhaltung sowie Besatzung und Führung. Für die Wahl entscheidet zuerst die Bewegungsaufgabe: Freie Fahrt mit dem Wind über wechselnde Strecken führt zum Freiballon, ein fester Standort für Beobachtung, Funkrelais, Werbung oder Passagierfahrten zum Fesselballon, gezielte Fahrt mit Rückkehr zum Startort und langes Schweben zum Luftschiff. Danach legen Auftriebsprinzip und Hüllenbauweise die Spezialisierung fest.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P5",
+              "P7",
+              "P8",
+              "P9",
+              "P10",
+              "A-0163/P13",
+              "A-0164/P15"
+            ],
+            "schluss": "Ein gemeinsames Grundmodell mit vier Unterscheidungsmerkmalen deckt beide Zweige ab; Vortrieb und Bindung an den Boden entscheiden zuerst über die Fahrzeugart."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0163",
+            "A-0164"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "In SysML bildet ein abstrakter Block Luftfahrzeug leichter als Luft den Grundblock mit den fünf gleichnamigen Hauptsystemen als Teilen und Struktur, Bedienraum und Sicherheitssystem als abstrakten Teilen. Ihn spezialisieren die Grundblöcke der Kindartikel: Ballon ergänzt das Bergungs- und Landesystem, Motorisiertes Luftfahrzeug leichter als Luft ergänzt Antriebssystem, Lenksystem, Thermomanagement, Nutzlastsystem sowie Elektrik und Elektronik. Darunter folgen Freiballon, Fesselballon und Luftschiff, etwa Luftfahrzeug leichter als Luft → Ballon → Fesselballon → Kabel- und Tether-Management-System → Winde. Auftriebsprinzip, Form- und Druckhaltung sowie Besatzung und Führung werden Variationspunkte am Grundblock, der Vortrieb wird über die Wahl der Spezialisierung abgebildet.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P7",
+              "P8",
+              "P9",
+              "P10",
+              "A-0163/P14",
+              "A-0164/P16"
+            ],
+            "schluss": "Ein abstrakter Grundblock über den Grundblöcken der Kindartikel mit Variationspunkten bildet Gemeinsamkeiten und Unterschiede des Taxons ab."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0163",
+            "A-0164"
+          ]
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Wiederverwendbare Teilmodelle über beide Zweige sind die Auftriebsbilanz als parametrisches Modell aus Gasvolumen, Gas- und Außenlufttemperatur, Masse und Ballast, das Brennersystem mit Brennstoffanschluss für Heißluftballon, Heißluft-Fesselballon und Heißluft-Luftschiff, das Ballonettsystem mit Gebläse für gasgefüllte Fesselballone und druckgetragene Luftschiffe, die Mastschnittstelle am Bug sowie die Hüllensensorik mit Anzeige. Interne Blockdiagramme zeigen Auftriebs-, Brennstoff- und Datenflüsse, parametrische Diagramme die Auftriebsbilanz, Zustandsautomaten die Phasen Aufrüsten, Fahrt oder Aufstieg, Landung oder Einholen und Abrüsten. Vorher sind Füllen, Festhalten und Notentleerung in den Kindartikeln einheitlich zuzuordnen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P6",
+              "P8",
+              "P9",
+              "A-0163/P7",
+              "A-0163/P15",
+              "A-0164/P17"
+            ],
+            "schluss": "Auftriebsbilanz, Brenner-, Ballonett-, Mast- und Sensorteilmodelle lassen sich über beide Zweige wiederverwenden, sobald die Zuordnungen vereinheitlicht sind; die Übertragung auf nicht durch Blattartikel beschriebene Bauarten ist nur gering gesichert."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0163",
+            "A-0164"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Luftfahrzeug leichter als Luft",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P3",
+          "P11",
+          "P12"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P7",
+          "P8",
+          "P9"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E3",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P7",
+          "P8"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E4",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P9",
+          "P10"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E5",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P7"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E6",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P8",
+          "P9"
+        ],
+        "kategorie": "nebensysteme"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Hüllendruck halten",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P9"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug kenntlich machen",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P7"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Hülle füllen",
+        "ausgefuehrt_von": [
+          "E6",
+          "E2"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E3",
+        "nach": "E2",
+        "art": "stoff",
+        "medium": "Brennstoff zum Brenner, nur bei Heißluft",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Brennstoffanschluss am Brenner"
+      },
+      {
+        "id": "S2",
+        "von": "E2",
+        "nach": "E4",
+        "art": "information",
+        "medium": "Hüllentemperatur oder Hüllen- und Ballonettdruck",
+        "absatz_ids": [
+          "P5",
+          "P9"
+        ],
+        "schnittstelle": "Sensoranschluss der Hüllensensorik"
+      },
+      {
+        "id": "S3",
+        "von": "E6",
+        "nach": "E2",
+        "art": "stoff",
+        "medium": "Kaltluft oder Traggas beim Füllen am Boden (Ballone)",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ],
+        "schnittstelle": "Hüllenöffnung oder Füllansatz"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "struktur_fahrwerk",
+        "grund": "In allen Fahrzeugarten besetzt, aber unter verschiedenen Glossarnamen (Fahrzeugstruktur beim Ballon, Fahrzeugstruktur und Fahrwerk beim Luftschiff); abstrakter Teil des Grundblocks, den die Spezialisierungen festlegen (P4, P12)."
+      },
+      {
+        "kategorie": "bedienraum",
+        "grund": "In allen Fahrzeugarten besetzt, aber unter verschiedenen Glossarnamen (Cockpit bei Freiballon und Luftschiff, Leitstand beim bodengeführten Fesselballon); abstrakter Teil nach Variante V4 (P4, P10)."
+      },
+      {
+        "kategorie": "assistenz_sicherheit",
+        "grund": "In allen Fahrzeugarten besetzt, aber unter verschiedenen Glossarnamen (Fahrerassistenz und Sicherheit mit Führung an Bord, Assistenz und Sicherheit ohne); abstrakter Teil nach Variante V4 (P4, P10)."
+      },
+      {
+        "kategorie": "antrieb",
+        "grund": "Nur Luftschiff (Vortrieb) und Fesselballon mit Bordstromaggregat (nur Generatorantrieb); gehört zur Spezialisierung nach Variante V1 (P4, P7)."
+      },
+      {
+        "kategorie": "lenkung",
+        "grund": "Nur das Luftschiff besitzt ein Lenksystem; Ballone wählen die Richtung über die Windschicht oder stellen sich als Windfahne ein (P4, P7)."
+      },
+      {
+        "kategorie": "bremse",
+        "grund": "In keinem Kindartikel vorhanden; allenfalls rollende Hybridluftschiffe brauchen Radbremsen (P4)."
+      },
+      {
+        "kategorie": "aufbau_nutzlast",
+        "grund": "Nutzlastsystem nur bei Fesselballon und Luftschiff; beim Freiballon nimmt der Ballonkorb die Fahrgäste auf (P4, P10)."
+      },
+      {
+        "kategorie": "elektrik_elektronik",
+        "grund": "Nur Luftschiff und Fesselballon mit Bordenergie; der Freiballon hat kein fahrzeugweites Bordnetz (P4)."
+      },
+      {
+        "kategorie": "thermomanagement",
+        "grund": "Nur das Luftschiff besitzt ein Thermomanagement; bei Ballonen ist Wärme Auftriebsmedium oder wird durch die Druckregelung ausgeglichen (P4, P7)."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E1",
+        "bezeichnung": "Vortrieb und Bindung an den Boden",
+        "alternativen": [
+          "Ohne Vortrieb frei mit dem Wind fahrend",
+          "Ohne Vortrieb über Halteseil an einer Bodenstation gefesselt",
+          "Mit eigenem Antrieb fortbewegt und mit Rudern gesteuert"
+        ],
+        "auswahlkriterien": [
+          "Erste Alternative beim Freiballon, zweite beim Fesselballon (beide im Kindartikel Unmotorisiert), dritte beim Luftschiff (Kindartikel Motorisiert)",
+          "Feste Strecke oder Rückkehr zum Startort gegenüber Fahrt mit dem Wind",
+          "Start und Landung am selben Ort",
+          "Verfügbarkeit von Bodenstation, Mast und Personal am Einsatzort"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Höhenstellung über Brenner, Ventile und Ballast beim Freiballon, über die Winde beim gasgefüllten Fesselballon, zusätzlich über Ballonette und Schub beim Luftschiff, das den Massenverlust durch Kraftstoffverbrauch ausgleichen muss."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Nur Brennstoff für den Brenner beim Ballon, Kraftstoff für den Vortrieb und Bordstrom beim Luftschiff."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Hindernisbefeuerung und Seilmarkierung an Ballon und Halteseil nur beim Fesselballon."
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Hydraulik- und Hilfsaggregat für die Winden beim Fesselballon."
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Bergungs- und Landesystem nur bei Ballonen, Kabel- und Tether-Management-System nur beim Fesselballon, Antriebssystem, Lenksystem und Thermomanagement beim Luftschiff."
+          }
+        ],
+        "absatz_ids": [
+          "P7",
+          "P11"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E2",
+        "bezeichnung": "Auftriebsprinzip",
+        "alternativen": [
+          "Heißluft mit Brenner",
+          "Traggas Helium",
+          "Traggas Wasserstoff",
+          "Heißluft und nicht brennbares Traggas gemeinsam (Rozière-Ballon)"
+        ],
+        "auswahlkriterien": [
+          "Heißluft und Helium in beiden Kindartikeln (Heißluft-Luftschiff im Kindartikel Motorisiert nur als Merkmal), Wasserstoff nur bei den Ballonen (Kindartikel Unmotorisiert), Rozière-Ballon nur beim Freiballon",
+          "Fahrt- oder Standzeit ohne Nachversorgung",
+          "Brennbarkeit, Kosten und Verfügbarkeit des Traggases",
+          "Abrüsten und Transport nach jeder Fahrt"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Brennstoffvorrat für den Brenner nur bei Heißluft, beim Luftschiff neben dem Motorkraftstoff."
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Füllgebläse bei Heißluft, Traggasversorgung bei Traggas."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Hüllentemperaturanzeige bei Heißluft, Druckanzeige bei druckgetragenen Traggashüllen."
+          }
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E2",
+        "bezeichnung": "Form- und Druckhaltung der Hülle",
+        "alternativen": [
+          "Unten offene Heißlufthülle oder Kugel im Ballonnetz ohne Druckhaltung",
+          "Überdruckhülle ohne Ballonett",
+          "Druckgetragene Hülle mit Ballonett, Gebläse und Druckventilen",
+          "Gerüst mit Traggaszellen"
+        ],
+        "auswahlkriterien": [
+          "Erste Alternative beim Freiballon, zweite bei Werbe-Fesselballon und Heißluft-Luftschiff, dritte bei gasgefülltem Fesselballon und Prall- oder halbstarrem Luftschiff, vierte beim Starrluftschiff",
+          "Anströmung durch Fesselung oder eigene Fahrt",
+          "Größe und Traggasvolumen",
+          "Bodenhandhabung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E6",
+            "beschreibung": "Gebläse oder Stauluftzufuhr für Ballonett oder Überdruckhülle."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Bordenergie für Gebläse und Druckventile."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Hüllen- und Ballonettdruck als überwachte Zustandsgröße."
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Mast am Bug für großen Drachenballon und Gasluftschiff."
+          }
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E1",
+        "bezeichnung": "Besatzung und Führung",
+        "alternativen": [
+          "Bemannt mit Führung aus dem Cockpit",
+          "Bemannt mit Ballonführer an Bord und Windenführer am Boden",
+          "Unbemannt mit Führung vom Leitstand"
+        ],
+        "auswahlkriterien": [
+          "Erste Alternative bei Freiballon (Kindartikel Unmotorisiert) und Luftschiff (Kindartikel Motorisiert), zweite beim Passagier-Fesselballon, dritte beim großen Aerostat (Kindartikel Unmotorisiert) und beim ferngesteuerten Luftschiff (Kindartikel Motorisiert, nur als Merkmal)",
+          "Einsatzzweck und Zahl der Fahrgäste",
+          "Zulassungsweg",
+          "Gefährdung von Personen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Telemetrie- oder Datenverbindung zum Leitstand ohne Führung an Bord."
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Bedienraum als Cockpit oder Leitstand, Sicherheitssystem als Fahrerassistenz und Sicherheit oder Assistenz und Sicherheit."
+          }
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Fahrzeug frei mit dem Wind fahren, über ein Halteseil an einem festen Standort gehalten werden oder sich mit eigenem Antrieb gezielt fortbewegen und steuern lassen?",
+        "element_ids": [
+          "E1"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort wählt die Fahrzeugart innerhalb des Taxons (Freiballon, Fesselballon oder Luftschiff) und damit, welcher Kindartikel das Grundmodell spezialisiert.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Soll der Auftrieb mit Heißluft, mit Helium, mit Wasserstoff oder mit Heißluft und nicht brennbarem Traggas gemeinsam erzeugt werden?",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Brenner und Brennstoffvorrat, Füll- und Traggasversorgung sowie Brand- und Zündschutz ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Wird die Hülle im Betrieb angeströmt, durch Wind am Halteseil oder durch eigene Fahrt, und soll ihre Form durch Ballonett, Überdruck oder ein Gerüst gehalten werden?",
+        "element_ids": [
+          "E2",
+          "E6"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Hüllenform, Gebläse, Druckanzeige und Mastschnittstelle ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Wird das Fahrzeug von einer Person an Bord, gemeinsam von Bord und Boden oder allein von einem Leitstand am Boden geführt?",
+        "element_ids": [
+          "E1",
+          "E4"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Bedienraum, Sicherheitssystem und Datenverbindung zum Boden ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Gehören Füllgebläse, Traggasversorgung, Winde und Mast zum Lieferumfang des Fahrzeugs oder zur Bodenausrüstung des Betreibers?",
+        "element_ids": [
+          "E6",
+          "E2"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängt ab, welche Schnittstellen zwischen Fahrzeug und Bodenausrüstung zu spezifizieren sind."
+      },
+      {
+        "id": "K6",
+        "frage": "Wie lange soll das Fahrzeug ohne Nachversorgung mit Brennstoff, Traggas oder Bordenergie in der Luft bleiben?",
+        "element_ids": [
+          "E3",
+          "E2"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Auftriebsprinzip, Größe des Energiespeichers und Ausgleich der Auftriebsbilanz ab.",
+        "variante_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Soll das Fahrzeug auch zwischen Sonnenuntergang und Sonnenaufgang betrieben werden?",
+        "element_ids": [
+          "E5"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Positionsleuchten oder Hindernisbefeuerung und deren Energieversorgung ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2",
+          "E4"
+        ],
+        "thema": "Auftriebsbilanz und Hüllenzustand",
+        "kenngroessen": [
+          "statische Schwere",
+          "Auftriebsüberschuss",
+          "Nutzlastmasse",
+          "Einsatzhöhe",
+          "Hüllentemperatur oder Hüllendruck"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E5"
+        ],
+        "thema": "Kenntlichmachung",
+        "kenngroessen": [
+          "Sichtbarkeit bei Tag",
+          "Befeuerung bei Nacht"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Vereinheitlichung Kindartikel: Funktion Hülle füllen ist in A-0163 den Neben- und Versorgungssystemen, in A-0164 dem Auftriebs- und Trimmsystem zugeordnet; diese Übersicht führt sie vorläufig an beiden (F6).",
+    "Vereinheitlichung Kindartikel: Funktion Fahrzeug festhalten liegt in A-0163 im Bergungs- und Landesystem (Ankermast, Landehilfeleine), in A-0164 in Fahrzeugstruktur und Fahrwerk (Mastschnittstelle); Zuordnung des Masts für Drachenballon und Gasluftschiff angleichen.",
+    "Vereinheitlichung Kindartikel: Notentleerung (Reißbahn im Bergungs- und Landesystem gegenüber Schnellentleerung in Assistenz und Sicherheit) und Traggas nachfüllen gegenüber Hülle füllen, wie in A-0163 offen vermerkt.",
+    "Glossarklärung: Für Übersichten über Luftfahrzeuge mit und ohne Fahrwerk fehlt ein übergreifender Name der Kategorie struktur_fahrwerk (Fahrzeugstruktur, Fahrzeugstruktur und Fahrwerk); ebenso für bedienraum (Cockpit, Leitstand) und assistenz_sicherheit. Diese Übersicht führt alle drei als abstrakte Teile unter entfallene_kategorien.",
+    "Taxonomie: Heißluft-Luftschiffe, Hybridluftschiffe, elektrisch angetriebene und ferngesteuerte Luftschiffe sowie unbemannte freie Ballone, Solarballone, Ballonbündel und Hebeballone sind durch keinen Blattartikel abgedeckt; im Inventar klären, ob weitere Kindartikel vorgesehen sind.",
+    "Recherche Norm: ICAO Annex 7 (Aircraft Nationality and Registration Marks), Einteilung der Luftfahrzeuge leichter als Luft in Freiballon, Fesselballon und Luftschiff, als international gültiger Beleg der Taxondefinition; in diesem Lauf nicht abgerufen.",
+    "Recherche Norm: FAA P-8110-2 Airship Design Criteria (Musterzulassung nichtstarrer Gleichgewichtsluftschiffe, USA) und EASA CS-31HB, CS-31GB, CS-31TGB (Heißluft-, Gas- und Fesselgasballone, EU) als Grundlage taxonweiter Anforderungsthemen mit Regelwerk; FAA P-8110-2 war in diesem Lauf nicht frei abrufbar.",
+    "Recherche Fachliteratur: Gegenüberstellung von Ballon, Fesselballon und Luftschiff nach Aufbau und Auftriebsbilanz (Suchbegriffe: Khoury Airship Technology; lighter-than-air vehicle design comparison aerostat airship), um die hergeleiteten Absätze P5 bis P10 zu belegen."
+  ]
+}
