@@ -1,0 +1,2451 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0101",
+  "artikeltyp": "blatt",
+  "titel": "Hängegleiter",
+  "betrachtungsumfang": "Generische Referenzarchitektur des motorlosen Hängegleiters (Drachen, Deltasegler) als bemanntes, fußstartfähiges Luftsportgerät mit am Tragwerk hängendem Piloten: Flexflügler als Einfach- oder Doppelsegler mit Turm oder turmlos sowie Starrflügler ohne Pilotenverkleidung, ein- und doppelsitzig, einschließlich Gurtzeug, Rettungsgerät, Fluginstrumenten und Schleppklinke für Fußstart, Windenschlepp und UL-Schlepp. Betrachtete Antriebsarten: keine; der Hängegleiter gleitet ohne eigenen Antrieb. Ausgeschlossen sind Hängegleiter mit Motor oder elektrischer Aufstiegshilfe, Drachen-Trikes und gewichtskraftgesteuerte Ultraleichtflugzeuge, Hängegleiter mit Pilotenverkleidung, Gleitschirme und Speedflyer sowie die Bodenausrüstung (Schleppwinde, Startwagen, Schleppflugzeug), die nur als Schnittstelle erscheint.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Hängegleiter",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "Textfassung über die MediaWiki-API abgerufen am 2026-12-02 (Revisionsnummer nicht ermittelt)",
+      "url": "https://de.wikipedia.org/wiki/H%C3%A4ngegleiter",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Hang gliding",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Textfassung über die MediaWiki-API abgerufen am 2026-12-02 (Revisionsnummer nicht ermittelt)",
+      "url": "https://en.wikipedia.org/wiki/Hang_gliding",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Bekanntmachung von Lufttüchtigkeitsforderungen für Hängegleiter und Gleitsegel (LTF-HG/GS) vom 31.08.2020",
+      "urheber": "Luftfahrt-Bundesamt; veröffentlicht als Nachrichten für Luftfahrer NfL 2-565-20 der DFS Deutsche Flugsicherung GmbH; Bereitstellung durch die DHV-Musterprüfstelle",
+      "stand": "NfL 2-565-20 vom 1. September 2020, gültig ab sofort, hebt NfL 2-546-20 auf",
+      "url": "https://www.dhv.de/media/seiten/03_musterpruefstelle/Downloads/Lufttuechtigkeitsforderungen/LTF_GS_HG_ab0321.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "14 CFR Part 103 – Ultralight Vehicles",
+      "urheber": "Federal Aviation Administration, U.S. Department of Transportation; Electronic Code of Federal Regulations",
+      "stand": "aktuelle eCFR-Fassung, abgerufen am 2026-12-02",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Luftverkehrs-Zulassungs-Ordnung (LuftVZO), § 1 Zulassungspflicht und Umfang der Zulassung",
+      "urheber": "Bundesrepublik Deutschland; Wiedergabe auf buzer.de",
+      "stand": "Fassung durch Art. 4 der Verordnung vom 7. Dezember 2021 (BGBl. I S. 5190), in Kraft seit 17. Dezember 2021",
+      "url": "https://www.buzer.de/s1.htm?g=LuftVZO&f=1",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "Luftverkehrsgesetz (LuftVG), § 1",
+      "urheber": "Bundesrepublik Deutschland; Wiedergabe auf buzer.de",
+      "stand": "Fassung durch Art. 1 des Vierzehnten Gesetzes zur Änderung des LuftVG vom 8. Mai 2012 (BGBl. I S. 1032), in Kraft seit 12. Mai 2012",
+      "url": "https://www.buzer.de/1_LuftVG.htm",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q7",
+      "titel": "Dynamics of Ultralight Aircraft – Dive Recovery of Hang Gliders (NASA TM X-73,229)",
+      "urheber": "Robert T. Jones, NASA Ames Research Center",
+      "stand": "Mai 1977",
+      "url": "https://ntrs.nasa.gov/api/citations/19770017109/downloads/19770017109.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Ein Hängegleiter, auch Drachen oder Deltasegler genannt, ist ein motorloses Luftsportgerät, das der Pilot bei Start und Landung tragen kann. Im Flug hängt der Pilot bäuchlings oder sitzend in einem Gurtzeug unter der Tragfläche. Der stoffbespannte Flügel wird von einem Hauptgestell aus Aluminiumrohren oder kohlenstofffaserverstärktem Kunststoff in Form gehalten; Rumpf, Fahrwerk und Leitwerk fehlen, der Hängegleiter ist ein Nurflügler. Klassische Drachen mit flexibler Fläche steuert der Pilot durch Gewichtsverlagerung gegen einen Steuerbügel, Starrflügler um die Längsachse über Störklappen oder Querruder.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung, Absätze 1 und 2"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung, Absatz 1; Abschnitt Triangle control frame"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "In Deutschland zählen Luftsportgeräte zu den Luftfahrzeugen (§ 1 Abs. 2 LuftVG); Hängegleiter fallen in diese Kategorie, Hängegleiter mit Motor dagegen zu den Ultraleichtflugzeugen. Ein- oder zweisitzige Luftsportgeräte mit höchstzulässiger Leermasse von 120 kg einschließlich Gurtzeug und Rettungsgerät sind von der Musterzulassung befreit; der Hersteller weist die Erfüllung der Lufttüchtigkeitsforderungen nach (§ 1 Abs. 4 LuftVZO). In den USA gilt ein motorloses Fahrzeug für einen Insassen zu Sport und Freizeit unter 155 Pfund als Ultraleichtfahrzeug ohne Lufttüchtigkeitszeugnis und Registrierung (14 CFR § 103.1, § 103.7).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "§ 1 Abs. 2 Satz 1 Nr. 10"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Einordnung"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "§ 1 Abs. 4 Satz 1"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "§ 103.1 (a) bis (d); § 103.7 (a) und (c)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Dieser Artikel beschreibt den Hängegleiter als Gesamtsystem aus Tragwerk, Gurtzeug und mitgeführter Ausrüstung, vom Flexflügler bis zum Starrflügler und zum Tandemgerät. Schleppwinde, Startwagen und Schleppflugzeug liegen außerhalb der Systemgrenze und sind über die Schleppklinke angebunden. Der Pilot ist Startfahrwerk, Steuerorgan und bewegliche Hauptmasse zugleich. Die Hauptsysteme sind über mechanische Schnittstellen wie Seilschlösser, Aufhängeschlaufe und Karabiner sowie über Informationsschnittstellen gekoppelt und werden im Folgenden bis zu den Komponenten zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Q3 Abschnitte 1.1.7 und 1.1.8: Schleppklinke verbindet Gurtzeug und Schleppseil, der Startwagen bleibt am Boden"
+            ],
+            "schluss": "Systemgrenze, Varianten und Schnittstellenarten folgen aus den belegten Bestandteilen, Startarten und der Rolle des Piloten."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E2",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Das Hauptgestell aus Aluminiumrohren oder kohlenstofffaserverstärktem Kunststoff hält den Flügel in Form. Bei klassischen Drachen liegt oberhalb der Tragfläche eine Verspannung mit zugehörigem Turm; turmlose Drachen ersetzen sie durch eine selbsttragende Konstruktion aus Aluminium oder Carbon und haben so weniger Luftwiderstand. Für den Transport wird das Gestell ähnlich einem Regenschirm zusammengeklappt. Die deutschen Lufttüchtigkeitsforderungen verlangen neben der Hauptaufhängung eine unabhängige Doppelaufhängung; Aufhängeschlaufe und Doppelaufhängung müssen mindestens 1300 daN Bruchlast tragen. Hängegleiter müssen mit Rädern am Steuerbügel zum Abfangen von Landestößen ausgerüstet werden können, doppelsitzige müssen Räder am Steuerbügel oder ein Fahrwerk mit Spornrad haben.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung, Absatz 2; Abschnitte Klassische Drachen und Turmlose Drachen"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitte 2.1.1 und 2.1.3"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Die Fahrzeugstruktur gliedert sich in das Hauptgestell mit Kielrohr, Flügelrohren und Querrohr, die Verspannung aus Unterverspannung und, beim Turmgerät, Oberverspannung mit Turm, die Aufhängung mit Aufhängeschlaufe und Doppelaufhängung sowie die Landeräder. Die Luftkraft geht in die Flügelrohre und das Querrohr, die Unterverspannung leitet sie in die Ecken des Steuerbügels, dessen Spitze sich am Kielrohr abstützt; dort leitet die Aufhängeschlaufe das Pilotengewicht ein, ihre Lage legt die Trimmgeschwindigkeit fest. Die Oberverspannung hält das Gestell bei negativer Last. Beim turmlosen Gerät entfällt sie, Querrohr und Flügelrohre nehmen dann Biegung auf.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P9",
+              "Seile übertragen nur Zug; Druck und Biegung trägt das Rohrgestell (Funktionsprinzip)",
+              "Q3 Abschnitt 2.1.4: der Hängegleiter muss bei jeder zulässigen Beladung einzutrimmen sein",
+              "Querrohr und Lastrichtung der Oberverspannung (Modellwissen)"
+            ],
+            "schluss": "Gliederung und Lastpfad folgen aus den belegten Bauteilen; der Wegfall der Oberverspannung beim turmlosen Gerät ist eine strukturändernde Variante."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Auftriebs- und Trimmsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E15",
+      "absaetze": [
+        {
+          "absatz_id": "P6",
+          "text": "Klassische Drachen sind aus Polyestertuch und Aluminiumrohren gefertigt. Die Besegelung besteht nur aus einem Obersegel (Einfachsegler) oder aus Ober- und Untersegel (Doppelsegler) mit besserem Gleitwinkel und mehr Gewicht. Gebogene Segellatten aus Aluminiumrohr mit Glasfaserendstück bringen das Obersegel in eine Auftrieb erzeugende Form, gerade Latten spannen das Untersegel. Bei manchen Geräten verändert der Pilot im Flug über einen Flaschenzug den Nasenwinkel (variable Geometrie, VG) und damit Segelspannung und Profil. Die Flugstabilität entsteht durch die Schränkung; Schränkungsanschläge verhindern ihren Verlust, in Turmgeräten als Luff Lines, in turmlosen als Sprogs.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung, Absatz 2; Abschnitte Klassische Drachen, Turmlose Drachen und Geschichte (Schränkungsanschlag)"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Training and safety, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Bei Starrflüglern hält nicht die Tuchspannung zwischen den Flügelrohren die Fläche in Form; sie ist in sich stabil, getragen von einem steifen Holm, oft aus Faserverbundwerkstoff, was eine höhere Streckung erlaubt. Nach einer Untersuchung der NASA reicht die Längssteuerung durch Gewichtsverlagerung nicht immer aus, um einen senkrechten Sturzflug abzufangen; bei Drachen der Rogallo-Bauart hängt das Abfangen von einem leicht positiven Nickmoment bei Nullauftrieb ab, das eine Profilaufbiegung nahe der Hinterkante verlangt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Starrflügler, Absatz 1"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Summary; Introduction, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Das Auftriebs- und Trimmsystem umfasst den Flügel mit Obersegel, Untersegel, Segellatten und beim Starrflügler dem Flügelholm sowie Schränkungsanschläge und VG-Verstellung. Die Luftkraft entsteht am gewölbten Segel und fließt über Segellatten und Segelsaum in die Flügelrohre. Die Schränkungsanschläge stützen die äußere Hinterkante, beim Turmgerät von der Oberverspannung mit Turm aus, und sichern das aufrichtende Nickmoment auch bei entlastetem Flügel. Die VG-Verstellung zieht das Querrohr am Kielrohr entlang und ändert so den Nasenwinkel. Der Starrflügel verändert Lenksystem und Bremssystem.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P7",
+              "P5",
+              "Wirkweise der VG-Verstellung über das Querrohr (Modellwissen)"
+            ],
+            "schluss": "Gliederung, Kraftfluss und Aufgabe der Schränkungsanschläge folgen aus den belegten Bauteilen; die Folgen der Flügelbauart aus P9 und P11."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Lenksystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E23",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Der Steuerbügel besteht aus zwei Seitenrohren (down-tubes) und der Steuerbügelbasis, die ein Dreieck bilden, dessen Spitze am Kiel angeschlossen ist. Der Pilot hält sich nicht fest, sondern verlagert sein Gewicht gegen den Steuerbügel: Heranziehen macht den Drachen schneller, Wegdrücken langsamer, unterhalb der Mindestgeschwindigkeit reißt die Strömung ab. Seitliche Verlagerung verformt das flexible Segel ungleich, die Rollbewegung entsteht aerodynamisch. Beim Starrflügler bewirkt Gewichtsverlagerung keine Rollbewegung; Störklappen oder Querruder werden über Seilzüge vom Steuerbügel zum Flügel betätigt, die sich spannen, wenn der Pilot sich zur Seite schiebt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitte Triangle control frame und Stability and equilibrium (Roll, Pitch)"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitte Im Flug, Geschwindigkeit, Richtung und Starrflügler"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P10",
+          "text": "Das Lenksystem besteht aus dem Steuerbügel mit Steuerbügelbasis und Seitenrohren sowie beim Starrflügler der Rollsteuerung mit Störklappen oder Querrudern und Steuerseilen. Beim Flexflügler verläuft der Steuerfluss vom Piloten über Steuerbügelbasis und Seitenrohre in das Kielrohr; die Verschiebung des Schwerpunkts gegenüber der Aufhängeschlaufe erzeugt Nick- und Rollmomente. Beim Starrflügler kommt der Seilweg über die Steuerseile zu den Klappen hinzu. Weil der Steuerbügel zugleich Teil des Tragwerks ist, bestimmen seine Abmessungen Lastpfad und Steuerweg.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "P4",
+              "P5",
+              "Eine Schwerpunktverschiebung gegenüber dem Aufhängepunkt erzeugt ein Moment (Funktionsprinzip)"
+            ],
+            "schluss": "Bestandteile und Steuerfluss folgen zwingend aus der belegten Gewichtskraftsteuerung und der Seilbetätigung der Klappen."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Bremssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E31",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Gelandet wird gegen den Wind; im Idealfall setzt der Pilot stehend auf, nachdem er kurz vor dem Boden durch maximales Herausdrücken des Trapezes gezielt einen Strömungsabriss herbeigeführt hat. Starre Hängegleiter haben meist Landeklappen, die die Mindestgeschwindigkeit herabsetzen; ihre Wölbklappen werden beim Start, im Thermikkreisen und bei der Landung eingesetzt. Einige Piloten nutzen einen wenige Quadratdezimeter großen Bremsschirm, der den Anflugwinkel steiler macht. Die liegende Landung, vor allem im Tandemflug, endet mit dem Ausrollen auf zwei Rädern an der Trapezstange.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Landung, Absätze 1 bis 5; Abschnitt Starrflügler, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P12",
+          "text": "Das Bremssystem ist schwach ausgeprägt und besteht aus Landeklappen und Bremsschirm; das eigentliche Verzögern vor dem Aufsetzen leistet der Steuerbügel beim Ausstoßen. Die Landeklappen sitzen an der Hinterkante des Starrflügels, sind am Flügelholm gelagert und werden über eine Leine am Steuerbügel betätigt. Als Modellannahme wird der Bremsschirm am Kielrohr angeschlagen und im Endanflug ausgelöst. Beim Flexflügler hängt die Landung allein von Gleitwinkel und Ausstoßen ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P11",
+              "P7",
+              "Lage, Lagerung und Betätigung der Klappen sowie Anschlag des Bremsschirms (Modellwissen)"
+            ],
+            "schluss": "Die Bestandteile folgen aus den belegten Landehilfen; Anordnung und Betätigung sind Annahmen ohne Quelle."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Cockpit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E34",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Der Pilot hängt an einem Gurt, der an seinem Gurtzeug befestigt ist. Es gibt liegende Bauarten wie Pod-, Cocoon- und Kniehänger-Gurtzeug sowie das Supine-Gurtzeug als Sitzgurtzeug. Ein Instrumentenbrett gibt es nicht, die Instrumente werden am Steuerbügel oder am Unterarm befestigt. Nach den deutschen Lufttüchtigkeitsforderungen muss sich der Pilot nach der Landung am Boden oder im Wasser sicher und schnell vom Gurtzeug trennen können, ein Herausfallen darf in keiner Lage möglich sein, und das Gurtzeug braucht gekennzeichnete Befestigungsstellen für Rettungsgerät und Schleppklinke.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitte Stability and equilibrium, Absatz 1; Training and safety, Absatz 2; Instruments"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitte 4.1.4, 4.1.6, 4.1.7 und 4.1.8"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P14",
+          "text": "Das Cockpit ist ein offener Pilotenplatz aus Gurtzeug, Hauptkarabiner und Instrumentenhalterung. Das Gurtzeug ist Liege oder Sitz und Lastträger zugleich: Über den Hauptkarabiner hängt es an der Aufhängeschlaufe, über eine zweite Verbindung an der Doppelaufhängung. Die Instrumentenhalterung trägt die Fluginstrumente an einem Seitenrohr im Blickfeld des Piloten. Die Gurtzeugbauart bestimmt Lage des Rettungsgerätecontainers, Anschlag der Schleppklinke und Luftwiderstand.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P13",
+              "P4",
+              "P19",
+              "P21"
+            ],
+            "schluss": "Bestandteile und Anbindungen folgen aus Aufhängung, Instrumentenbefestigung und den geforderten Befestigungsstellen am Gurtzeug."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Nutzlastsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E38",
+      "absaetze": [
+        {
+          "absatz_id": "P15",
+          "text": "Ein Hängegleiter kann je nach Auslegung einen Passagier tragen, der neben oder über dem Piloten hängt und dessen Steuerbewegungen mitmacht; das Gerät muss für das höhere Abfluggewicht zugelassen sein. Bei der Tandemschulung in Deutschland hängt der Schüler unten, der Lehrer darüber. Ballast erhöht die Masse: Schwerere Gleiter steigen etwas schlechter, fliegen aber bei gleichem Gleitwinkel schneller, was bei starken Aufwinden vorteilhaft ist.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Tandemflug, Absätze 1 und 2"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Performance (Ballast)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P16",
+          "text": "Das Nutzlastsystem besteht aus dem Passagiergurtzeug für den Tandemflug, dem Ballast und dem Gepäckraum im Gurtzeug. Das Passagiergurtzeug hängt an einem eigenen Aufhängepunkt am Kielrohr, die Passagierlast geht über die Aufhängung ins Tragwerk. Ballast und Gepäck sitzen am Gurtzeug nahe der Aufhängung, damit sich die Schwerpunktlage nicht verschiebt. Der Doppelsitzer verlangt Landeräder und einen für das höhere Gewicht ausgelegten Flügel.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P15",
+              "P4",
+              "P13",
+              "Anordnung von Passagieraufhängung und Gepäckraum (Modellwissen)"
+            ],
+            "schluss": "Die Bestandteile folgen aus Tandemflug und Ballast; Aufhängepunkt und Lage der Zuladung sind Annahmen."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E42",
+      "absaetze": [
+        {
+          "absatz_id": "P17",
+          "text": "Die meisten Piloten führen Fluginstrumente mit, vor allem Variometer und Höhenmesser, oft kombiniert; Fortgeschrittene auch Fahrtmesser und Funkgerät, im Wettbewerb und Streckenflug Karten oder GPS. Das Variometer zeigt Steig- oder Sinkgeschwindigkeit optisch und über Tonsignale an; die meist elektronischen Geräte enthalten oft Höhenmesser und Fahrtmesser, bessere einen Barographen zur Flugaufzeichnung und ein GPS. Das Mikrofon des Funkgeräts sitzt am Kopf oder im Helm, die Sprechtaste am Helm oder am Finger. Das GPS dient der Navigation.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitte Instruments, Variometer, Radio und GPS"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P18",
+          "text": "Die Fahrzeugsteuerung und Information besteht aus den Fluginstrumenten Variometer und Fahrtmesser, der Navigation und dem Funkgerät. Es sind eigenständige Geräte mit eigener Stromversorgung ohne Bordnetz. Das Variometer verarbeitet Luftdruck, Fahrtdaten und gegebenenfalls Positionsdaten der Navigation, zeigt Steigen und Höhe an und zeichnet den Flug auf. Das Funkgerät verbindet den Piloten über die Sprechgarnitur im Schutzhelm mit anderen Piloten und dem Bodenteam. Kein Gerät greift in die Steuerung ein.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P17",
+              "P13",
+              "Fehlen eines Bordnetzes und eigene Stromversorgung der Geräte (Modellwissen)"
+            ],
+            "schluss": "Bestandteile und Datenwege folgen aus den belegten Geräten; die Energieversorgung ist eine Annahme."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrerassistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E48",
+      "absaetze": [
+        {
+          "absatz_id": "P19",
+          "text": "Piloten führen einen im Gurtzeug untergebrachten Rettungsfallschirm mit, der im Notfall von Hand oder ballistisch unterstützt ausgelöst wird und Pilot und Gleiter gemeinsam zu Boden bringt. Sie tragen Helme und meist weitere Ausrüstung wie Messer, leichte Seile, Funkgeräte und Erste-Hilfe-Material. Nach den deutschen Lufttüchtigkeitsforderungen muss die Freisetzung in jeder Lage, auch bei beschädigtem Fluggerät, mit einer Hand möglich sein; bei Hängegleiterrettungsgeräten stellt ein zusätzliches Verbindungselement eine von der Hauptaufhängung unabhängige Verbindung zum Gurtzeug her.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Training and safety, Absatz 3"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitte 6.1.5 und 6.1.10"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P20",
+          "text": "Fahrerassistenz und Sicherheit umfasst das Rettungsgerät mit Rettungsfallschirm, Verbindungsgurt und Rettungsgerätecontainer sowie Schutzhelm und Notausrüstung. Der Rettungsgerätecontainer sitzt im Gurtzeug; der Verbindungsgurt führt unabhängig vom Hauptkarabiner zum Gurtzeug, so dass der geöffnete Schirm Pilot und Tragwerk gemeinsam trägt. Schutzhelm und Notausrüstung schützen bei Landeunfällen sowie Baum- und Wasserlandungen. Assistenzfunktionen fehlen; passive Stabilität liefern die Schränkungsanschläge.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P19",
+              "P13",
+              "P6"
+            ],
+            "schluss": "Bestandteile und Anbindung folgen aus dem belegten Rettungsgerät und der geforderten unabhängigen Verbindung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Neben- und Versorgungssysteme",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E55",
+      "absaetze": [
+        {
+          "absatz_id": "P21",
+          "text": "Da Hängegleiter keinen eigenen Antrieb haben, starten sie zu Fuß am Hang, an der Winde oder im UL-Schlepp hinter einem langsamen Ultraleichtflugzeug; im UL-Schlepp liegt der Pilot meist in einem Startwagen, der am Boden zurückbleibt. In der gewünschten Höhe löst sich der Pilot mit einer Schleppklinke vom Seil. Sie ist nach den deutschen Lufttüchtigkeitsforderungen das Verbindungselement zwischen Gurtzeug und Schleppseil und muss ohne Blickkontakt mit einer Hand unter Last auszulösen sein. In England setzte sich ein Schleppgeschirr durch, dessen oberer Strang zum Herzbolzen und dessen unterer zu den Hüften des Piloten führt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitte Start, UL-Schlepp und Windenstart"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitte 1.1.7 und 8.1.1"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Launch, Absatz 2"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P22",
+          "text": "Die Neben- und Versorgungssysteme bestehen aus Schleppklinke und Schleppgeschirr; beide entfallen beim reinen Fußstart. Die Schleppkraft fließt vom Seil über die Schleppklinke in das Schleppgeschirr und von dort in Gurtzeug und Kielrohr, so dass sie nahe am gemeinsamen Schwerpunkt von Pilot und Gerät angreift. Schleppwinde, Sollbruchstelle, Startwagen und Schleppflugzeug bilden die äußere Schnittstelle. Die Startart wirkt auf Gurtzeug und Steuerverhalten im Schlepp.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P21",
+              "P13",
+              "Q3 Abschnitt 1.1.6: Sollbruchstelle gehört zur Schleppwinde"
+            ],
+            "schluss": "Bestandteile, Kraftfluss und Systemgrenze folgen aus der belegten Schleppklinke und dem Schleppgeschirr."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P23",
+          "text": "Architekturell besteht der Hängegleiter aus Fahrzeugstruktur, Auftriebs- und Trimmsystem, Lenksystem, Bremssystem, Cockpit, Nutzlastsystem, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit sowie Neben- und Versorgungssysteme. Kennzeichnend ist, dass Tragwerk, Lenkung und Aufhängung in einem einzigen Rohr- und Seilverband zusammenfallen und der Pilot als bewegliche Masse steuert.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P5",
+              "P8",
+              "P10"
+            ],
+            "schluss": "Hauptsysteme und Kopplung ergeben sich aus den vorangehenden Abschnitten."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P24",
+          "text": "In SysML bildet der Block `Hängegleiter` das Gesamtsystem mit den Hauptsystemen als Bestandteilen. Dekompositionspfade sind etwa `Fahrzeugstruktur → Hauptgestell → Kielrohr`, `Fahrzeugstruktur → Verspannung → Unterverspannung`, `Auftriebs- und Trimmsystem → Flügel → Segellatten`, `Lenksystem → Rollsteuerung → Steuerseile` und `Fahrerassistenz und Sicherheit → Rettungsgerät → Verbindungsgurt`. Ports und Konnektoren bilden Seilschlösser, Steuerbügelkopf, Aufhängeschlaufe, Hauptkarabiner, Rettungsgeräteverbindung und Schleppklinke ab. Dazu passen Block Definition Diagram, Internal Block Diagram für den Lastpfad und Zustandsdiagramme für Start, Schlepp, Gleitflug und Landung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P8",
+              "P10",
+              "P20",
+              "P22"
+            ],
+            "schluss": "Pfade und Ports folgen aus der Zerlegung und den benannten Schnittstellen."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P25",
+          "text": "Kraft: Luftkraft vom Flügel in die Flügelrohre, über Unterverspannung, Steuerbügel und Seitenrohre ins Kielrohr; Pilotengewicht über Aufhängeschlaufe, Hauptkarabiner und Gurtzeug, redundant über die Doppelaufhängung; Passagierlast, Ballast und Gepäck über Gurtzeug und Aufhängung; Bodenlast von den Landerädern in die Steuerbügelbasis; Schleppkraft über Schleppklinke und Schleppgeschirr in Gurtzeug und Kielrohr; Rettungslast über den Verbindungsgurt ins Gurtzeug. Steuerung: von der Steuerbügelbasis in die Seitenrohre, beim Starrflügler über Steuerseile zu Störklappen und Querrudern; VG-Verstellung auf das Querrohr. Information: Fahrt- und Positionsdaten zum Variometer, Sprechfunk zum Schutzhelm.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P8",
+              "P10",
+              "P12",
+              "P14",
+              "P16",
+              "P18",
+              "P20",
+              "P22"
+            ],
+            "schluss": "Die Flüsse verbinden die in den Hauptsystem-Abschnitten beschriebenen Quellen und Ziele."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P26",
+          "text": "Kielrohr, Flügelrohre, Querrohr, Unterverspannung, Oberverspannung mit Turm, Aufhängeschlaufe, Doppelaufhängung, Seitenrohre, Gurtzeug und Hauptkarabiner tragen die Fahrzeuglasten; über Flügelrohre und Querrohr lässt sich das Fahrzeug zusammenklappen. Obersegel, Untersegel, Segellatten und Flügelholm stellen Auftrieb bereit, die Schränkungsanschläge stabilisieren das Fahrzeug, die Aufhängeschlaufe trimmt es, die VG-Verstellung verstellt die Flügelgeometrie. Steuerbügelbasis, Seitenrohre, Störklappen, Querruder und Steuerseile lenken das Fahrzeug; Steuerbügelbasis, Landeklappen und Bremsschirm verzögern es; die Landeräder stützen es ab. Variometer, Fahrtmesser und Instrumentenhalterung zeigen Fahrerinformationen an, das Variometer zeichnet Betriebsdaten auf, die Navigation bestimmt die Fahrzeugposition, das Funkgerät überträgt Daten. Schutzhelm, Notausrüstung, Gurtzeug und Landeräder schützen die Insassen; mit dem Rettungsgerät aus Rettungsfallschirm, Verbindungsgurt und Rettungsgerätecontainer lässt sich der Flug abbrechen. Das Passagiergurtzeug nimmt Fahrgäste auf, Ballast und Gepäckraum nehmen Ladung auf. Schleppklinke und Schleppgeschirr übertragen Längskräfte, die Schleppklinke trennt die Schleppverbindung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P8",
+              "P10",
+              "P12",
+              "P14",
+              "P16",
+              "P18",
+              "P20",
+              "P22"
+            ],
+            "schluss": "Jede Funktion ist den in den Abschnitten beschriebenen ausführenden Elementen zugeordnet."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Hängegleiter",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P3",
+          "P23"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Hauptgestell",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Kielrohr",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Flügelrohre",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Querrohr",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ]
+      },
+      {
+        "id": "E7",
+        "name": "Verspannung",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Unterverspannung",
+        "typ": "komponente",
+        "eltern_id": "E7",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "E9",
+        "name": "Oberverspannung mit Turm",
+        "typ": "komponente",
+        "eltern_id": "E7",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P8"
+        ]
+      },
+      {
+        "id": "E11",
+        "name": "Aufhängung",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E12",
+        "name": "Aufhängeschlaufe",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P14"
+        ]
+      },
+      {
+        "id": "E13",
+        "name": "Doppelaufhängung",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P14"
+        ]
+      },
+      {
+        "id": "E14",
+        "name": "Landeräder",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P11"
+        ]
+      },
+      {
+        "id": "E15",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P8"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E16",
+        "name": "Flügel",
+        "typ": "subsystem",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "E17",
+        "name": "Obersegel",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "E18",
+        "name": "Untersegel",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "E19",
+        "name": "Segellatten",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "Flügelholm",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "E21",
+        "name": "Schränkungsanschläge",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "E22",
+        "name": "VG-Verstellung",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E24",
+        "name": "Steuerbügel",
+        "typ": "subsystem",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "E25",
+        "name": "Steuerbügelbasis",
+        "typ": "komponente",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Seitenrohre",
+        "typ": "komponente",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Rollsteuerung",
+        "typ": "subsystem",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "E28",
+        "name": "Störklappen",
+        "typ": "komponente",
+        "eltern_id": "E27",
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "E29",
+        "name": "Querruder",
+        "typ": "komponente",
+        "eltern_id": "E27",
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "E30",
+        "name": "Steuerseile",
+        "typ": "komponente",
+        "eltern_id": "E27",
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "E31",
+        "name": "Bremssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ],
+        "kategorie": "bremse"
+      },
+      {
+        "id": "E32",
+        "name": "Landeklappen",
+        "typ": "komponente",
+        "eltern_id": "E31",
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Bremsschirm",
+        "typ": "komponente",
+        "eltern_id": "E31",
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ]
+      },
+      {
+        "id": "E34",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P13",
+          "P14"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E35",
+        "name": "Gurtzeug",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P13",
+          "P14"
+        ]
+      },
+      {
+        "id": "E36",
+        "name": "Hauptkarabiner",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E37",
+        "name": "Instrumentenhalterung",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P13",
+          "P14"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P15",
+          "P16"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E39",
+        "name": "Passagiergurtzeug",
+        "typ": "komponente",
+        "eltern_id": "E38",
+        "absatz_ids": [
+          "P15",
+          "P16"
+        ]
+      },
+      {
+        "id": "E40",
+        "name": "Ballast",
+        "typ": "komponente",
+        "eltern_id": "E38",
+        "absatz_ids": [
+          "P15",
+          "P16"
+        ]
+      },
+      {
+        "id": "E41",
+        "name": "Gepäckraum",
+        "typ": "komponente",
+        "eltern_id": "E38",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E42",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E43",
+        "name": "Fluginstrumente",
+        "typ": "subsystem",
+        "eltern_id": "E42",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ]
+      },
+      {
+        "id": "E44",
+        "name": "Variometer",
+        "typ": "komponente",
+        "eltern_id": "E43",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ]
+      },
+      {
+        "id": "E45",
+        "name": "Fahrtmesser",
+        "typ": "komponente",
+        "eltern_id": "E43",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "Navigation",
+        "typ": "komponente",
+        "eltern_id": "E42",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ]
+      },
+      {
+        "id": "E47",
+        "name": "Funkgerät",
+        "typ": "komponente",
+        "eltern_id": "E42",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ]
+      },
+      {
+        "id": "E48",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E49",
+        "name": "Rettungsgerät",
+        "typ": "subsystem",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
+      },
+      {
+        "id": "E50",
+        "name": "Rettungsfallschirm",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
+      },
+      {
+        "id": "E51",
+        "name": "Verbindungsgurt",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
+      },
+      {
+        "id": "E52",
+        "name": "Rettungsgerätecontainer",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P14",
+          "P20"
+        ]
+      },
+      {
+        "id": "E53",
+        "name": "Schutzhelm",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P18",
+          "P20"
+        ]
+      },
+      {
+        "id": "E54",
+        "name": "Notausrüstung",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P19",
+          "P20"
+        ]
+      },
+      {
+        "id": "E55",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P21",
+          "P22"
+        ],
+        "kategorie": "nebensysteme"
+      },
+      {
+        "id": "E56",
+        "name": "Schleppklinke",
+        "typ": "komponente",
+        "eltern_id": "E55",
+        "absatz_ids": [
+          "P21",
+          "P22"
+        ]
+      },
+      {
+        "id": "E57",
+        "name": "Schleppgeschirr",
+        "typ": "komponente",
+        "eltern_id": "E55",
+        "absatz_ids": [
+          "P21",
+          "P22"
+        ]
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E4",
+          "E5",
+          "E6",
+          "E8",
+          "E9",
+          "E12",
+          "E13",
+          "E26",
+          "E35",
+          "E36"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P14",
+          "P26"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Fahrzeug zusammenklappen",
+        "ausgefuehrt_von": [
+          "E5",
+          "E6"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P26"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E17",
+          "E18",
+          "E19",
+          "E20"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P8",
+          "P26"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E21"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8",
+          "P26"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P26"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Flügelgeometrie verstellen",
+        "ausgefuehrt_von": [
+          "E22"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8",
+          "P26"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E25",
+          "E26",
+          "E28",
+          "E29",
+          "E30"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10",
+          "P26"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E25",
+          "E32",
+          "E33"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P12",
+          "P26"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Fahrzeug abstützen",
+        "ausgefuehrt_von": [
+          "E14"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P11",
+          "P26"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E44",
+          "E45",
+          "E37"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P18",
+          "P26"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Betriebsdaten aufzeichnen",
+        "ausgefuehrt_von": [
+          "E44"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P18",
+          "P26"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E46"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P18",
+          "P26"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E47"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P18",
+          "P26"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E53",
+          "E54",
+          "E35",
+          "E14"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P20",
+          "P26"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Flug abbrechen",
+        "ausgefuehrt_von": [
+          "E50",
+          "E51",
+          "E52"
+        ],
+        "absatz_ids": [
+          "P19",
+          "P20",
+          "P26"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrgäste aufnehmen",
+        "ausgefuehrt_von": [
+          "E39"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P16",
+          "P26"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E40",
+          "E41"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P26"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Längskräfte übertragen",
+        "ausgefuehrt_von": [
+          "E56",
+          "E57"
+        ],
+        "absatz_ids": [
+          "P21",
+          "P22",
+          "P26"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Schleppverbindung trennen",
+        "ausgefuehrt_von": [
+          "E56"
+        ],
+        "absatz_ids": [
+          "P21",
+          "P26"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E16",
+        "nach": "E5",
+        "art": "mechanisch",
+        "medium": "Luftkraft",
+        "absatz_ids": [
+          "P8",
+          "P25"
+        ],
+        "schnittstelle": "Segelbefestigung an den Flügelrohren"
+      },
+      {
+        "id": "S2",
+        "von": "E5",
+        "nach": "E8",
+        "art": "mechanisch",
+        "medium": "Luftkraft",
+        "absatz_ids": [
+          "P5",
+          "P25"
+        ]
+      },
+      {
+        "id": "S3",
+        "von": "E8",
+        "nach": "E24",
+        "art": "mechanisch",
+        "medium": "Seilkraft",
+        "absatz_ids": [
+          "P5",
+          "P25"
+        ],
+        "schnittstelle": "Seilschloss an der Steuerbügelecke"
+      },
+      {
+        "id": "S4",
+        "von": "E26",
+        "nach": "E4",
+        "art": "mechanisch",
+        "medium": "Druck- und Steuerkraft",
+        "absatz_ids": [
+          "P5",
+          "P10",
+          "P25"
+        ],
+        "schnittstelle": "Steuerbügelkopf"
+      },
+      {
+        "id": "S5",
+        "von": "E25",
+        "nach": "E26",
+        "art": "mechanisch",
+        "medium": "Steuerkraft",
+        "absatz_ids": [
+          "P10",
+          "P25"
+        ]
+      },
+      {
+        "id": "S6",
+        "von": "E4",
+        "nach": "E12",
+        "art": "mechanisch",
+        "medium": "Tragkraft",
+        "absatz_ids": [
+          "P5",
+          "P25"
+        ]
+      },
+      {
+        "id": "S7",
+        "von": "E12",
+        "nach": "E36",
+        "art": "mechanisch",
+        "medium": "Tragkraft",
+        "absatz_ids": [
+          "P14",
+          "P25"
+        ],
+        "schnittstelle": "Aufhängeschlaufe"
+      },
+      {
+        "id": "S8",
+        "von": "E36",
+        "nach": "E35",
+        "art": "mechanisch",
+        "medium": "Tragkraft",
+        "absatz_ids": [
+          "P14",
+          "P25"
+        ]
+      },
+      {
+        "id": "S9",
+        "von": "E13",
+        "nach": "E35",
+        "art": "mechanisch",
+        "medium": "redundante Tragkraft",
+        "absatz_ids": [
+          "P14",
+          "P25"
+        ],
+        "schnittstelle": "Doppelaufhängung"
+      },
+      {
+        "id": "S10",
+        "von": "E14",
+        "nach": "E25",
+        "art": "mechanisch",
+        "medium": "Bodenlast",
+        "absatz_ids": [
+          "P5",
+          "P25"
+        ],
+        "schnittstelle": "Radlagerung an der Steuerbügelbasis"
+      },
+      {
+        "id": "S11",
+        "von": "E9",
+        "nach": "E21",
+        "art": "mechanisch",
+        "medium": "Stützkraft",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Anschlag der Schränkungsanschläge am Turm"
+      },
+      {
+        "id": "S12",
+        "von": "E21",
+        "nach": "E19",
+        "art": "mechanisch",
+        "medium": "Stützkraft",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "S13",
+        "von": "E22",
+        "nach": "E6",
+        "art": "mechanisch",
+        "medium": "Verstellkraft",
+        "absatz_ids": [
+          "P8",
+          "P25"
+        ],
+        "schnittstelle": "VG-Flaschenzug am Querrohr"
+      },
+      {
+        "id": "S14",
+        "von": "E25",
+        "nach": "E30",
+        "art": "mechanisch",
+        "medium": "Steuerzug",
+        "absatz_ids": [
+          "P10",
+          "P25"
+        ]
+      },
+      {
+        "id": "S15",
+        "von": "E30",
+        "nach": "E28",
+        "art": "mechanisch",
+        "medium": "Steuerzug",
+        "absatz_ids": [
+          "P10",
+          "P25"
+        ]
+      },
+      {
+        "id": "S16",
+        "von": "E30",
+        "nach": "E29",
+        "art": "mechanisch",
+        "medium": "Steuerzug",
+        "absatz_ids": [
+          "P10",
+          "P25"
+        ]
+      },
+      {
+        "id": "S17",
+        "von": "E32",
+        "nach": "E20",
+        "art": "mechanisch",
+        "medium": "Klappenkraft",
+        "absatz_ids": [
+          "P12"
+        ],
+        "schnittstelle": "Klappenlagerung am Flügelholm"
+      },
+      {
+        "id": "S18",
+        "von": "E33",
+        "nach": "E4",
+        "art": "mechanisch",
+        "medium": "Widerstandskraft",
+        "absatz_ids": [
+          "P12"
+        ],
+        "schnittstelle": "Bremsschirmanschlag am Kielrohr"
+      },
+      {
+        "id": "S19",
+        "von": "E37",
+        "nach": "E26",
+        "art": "mechanisch",
+        "medium": "Gewichtskraft der Instrumente",
+        "absatz_ids": [
+          "P14"
+        ],
+        "schnittstelle": "Instrumentenklemme am Seitenrohr"
+      },
+      {
+        "id": "S20",
+        "von": "E39",
+        "nach": "E11",
+        "art": "mechanisch",
+        "medium": "Passagierlast",
+        "absatz_ids": [
+          "P16",
+          "P25"
+        ],
+        "schnittstelle": "Passagieraufhängung am Kielrohr"
+      },
+      {
+        "id": "S21",
+        "von": "E40",
+        "nach": "E35",
+        "art": "mechanisch",
+        "medium": "Gewichtskraft des Ballasts",
+        "absatz_ids": [
+          "P16",
+          "P25"
+        ],
+        "schnittstelle": "Ballastaufnahme am Gurtzeug"
+      },
+      {
+        "id": "S22",
+        "von": "E41",
+        "nach": "E35",
+        "art": "mechanisch",
+        "medium": "Gewichtskraft des Gepäcks",
+        "absatz_ids": [
+          "P16",
+          "P25"
+        ],
+        "schnittstelle": "Gepäckfach im Gurtzeug"
+      },
+      {
+        "id": "S23",
+        "von": "E46",
+        "nach": "E44",
+        "art": "information",
+        "medium": "Positionsdaten",
+        "absatz_ids": [
+          "P18",
+          "P25"
+        ]
+      },
+      {
+        "id": "S24",
+        "von": "E45",
+        "nach": "E44",
+        "art": "information",
+        "medium": "Fahrtdaten",
+        "absatz_ids": [
+          "P18",
+          "P25"
+        ]
+      },
+      {
+        "id": "S25",
+        "von": "E47",
+        "nach": "E53",
+        "art": "information",
+        "medium": "Sprechfunk",
+        "absatz_ids": [
+          "P18",
+          "P25"
+        ],
+        "schnittstelle": "Sprechgarnitur im Schutzhelm"
+      },
+      {
+        "id": "S26",
+        "von": "E50",
+        "nach": "E51",
+        "art": "mechanisch",
+        "medium": "Last am Rettungsgerät",
+        "absatz_ids": [
+          "P20"
+        ]
+      },
+      {
+        "id": "S27",
+        "von": "E51",
+        "nach": "E35",
+        "art": "mechanisch",
+        "medium": "Last am Rettungsgerät",
+        "absatz_ids": [
+          "P20",
+          "P25"
+        ],
+        "schnittstelle": "Rettungsgeräteverbindung am Gurtzeug"
+      },
+      {
+        "id": "S28",
+        "von": "E52",
+        "nach": "E35",
+        "art": "mechanisch",
+        "medium": "Haltekraft",
+        "absatz_ids": [
+          "P20"
+        ],
+        "schnittstelle": "Aufnahmefach für das Rettungsgerät im Gurtzeug"
+      },
+      {
+        "id": "S29",
+        "von": "E56",
+        "nach": "E57",
+        "art": "mechanisch",
+        "medium": "Schleppkraft",
+        "absatz_ids": [
+          "P22",
+          "P25"
+        ]
+      },
+      {
+        "id": "S30",
+        "von": "E57",
+        "nach": "E35",
+        "art": "mechanisch",
+        "medium": "Schleppkraft",
+        "absatz_ids": [
+          "P22",
+          "P25"
+        ],
+        "schnittstelle": "Befestigungsstellen für die Schleppklinke am Gurtzeug"
+      },
+      {
+        "id": "S31",
+        "von": "E57",
+        "nach": "E4",
+        "art": "mechanisch",
+        "medium": "Schleppkraft",
+        "absatz_ids": [
+          "P22",
+          "P25"
+        ],
+        "schnittstelle": "Herzbolzen"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "antrieb",
+        "grund": "Kein eigener Antrieb: Der Hängegleiter gleitet unter Schwerkraft und gewinnt Höhe nur im Aufwind; Starthilfen wie Winde oder Schleppflugzeug liegen außerhalb der Systemgrenze, Motor und elektrische Aufstiegshilfe sind ausgeschlossen."
+      },
+      {
+        "kategorie": "energieversorgung",
+        "grund": "Keine Bordenergie für Antrieb oder Stellglieder; die mitgeführten Geräte versorgen sich selbst."
+      },
+      {
+        "kategorie": "elektrik_elektronik",
+        "grund": "Kein Bordnetz, keine Leitungen und keine Steuergeräte im Tragwerk; elektronische Geräte sind eigenständig und unter Fahrzeugsteuerung und Information erfasst."
+      },
+      {
+        "kategorie": "beleuchtung_sicht",
+        "grund": "Keine Leuchten im generischen Aufbau, Flugbetrieb bei Tageslicht; die Sicht ist durch den offenen, hängenden Pilotenplatz ohne Verglasung gegeben."
+      },
+      {
+        "kategorie": "thermomanagement",
+        "grund": "Keine Wärmequellen und kein Innenraum, daher kein Temperiersystem."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E15",
+        "bezeichnung": "Flügelbauart",
+        "alternativen": [
+          "Flexflügler mit Turm und Oberverspannung",
+          "turmloser Flexflügler mit selbsttragendem Gestell",
+          "Starrflügler mit Flügelholm"
+        ],
+        "auswahlkriterien": [
+          "angestrebte Gleitleistung und Geschwindigkeit",
+          "Handhabung am Boden und beim Transport",
+          "Masse und Packmaß",
+          "Anforderungen an das Können des Piloten"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E9",
+            "beschreibung": "Oberverspannung mit Turm nur beim Turmgerät"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Querrohr und Flügelrohre müssen beim turmlosen Gerät Biegung aufnehmen"
+          },
+          {
+            "element_id": "E27",
+            "beschreibung": "Rollsteuerung mit Störklappen oder Querrudern nur beim Starrflügler"
+          },
+          {
+            "element_id": "E32",
+            "beschreibung": "Landeklappen meist nur beim Starrflügler"
+          },
+          {
+            "element_id": "E21",
+            "beschreibung": "Schränkungsanschläge innenliegend beim turmlosen Gerät"
+          }
+        ],
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P11"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E16",
+        "bezeichnung": "Besegelung des Flexflüglers",
+        "alternativen": [
+          "Einfachsegler mit Obersegel",
+          "Doppelsegler mit Ober- und Untersegel"
+        ],
+        "auswahlkriterien": [
+          "Gleitwinkel",
+          "Masse beim Tragen und Starten",
+          "Erfahrung des Piloten"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E18",
+            "beschreibung": "Untersegel mit geraden Latten nur beim Doppelsegler"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Querrohr liegt beim Doppelsegler zwischen den Segeln und ist schwerer zu kontrollieren"
+          },
+          {
+            "element_id": "E35",
+            "beschreibung": "höhere Gerätemasse wirkt auf Start und Landung zu Fuß"
+          }
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E55",
+        "bezeichnung": "Startart",
+        "alternativen": [
+          "Fußstart am Hang",
+          "Windenschlepp",
+          "UL-Schlepp hinter einem Ultraleichtflugzeug"
+        ],
+        "auswahlkriterien": [
+          "verfügbares Gelände, Hang oder Flachland",
+          "gewünschte Ausgangshöhe",
+          "Bodenorganisation und Aufwand",
+          "Ausbildung des Piloten"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E56",
+            "beschreibung": "Schleppklinke nur bei Winden- und UL-Schlepp"
+          },
+          {
+            "element_id": "E57",
+            "beschreibung": "Schleppgeschirr nur im Schlepp"
+          },
+          {
+            "element_id": "E35",
+            "beschreibung": "Gurtzeug braucht Befestigungsstellen für die Schleppklinke"
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Kielrohr nimmt Schleppgeschirr und beim Schlepp die Auflage des Startwagens auf"
+          }
+        ],
+        "absatz_ids": [
+          "P21",
+          "P22"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E38",
+        "bezeichnung": "Sitzzahl",
+        "alternativen": [
+          "Einsitzer",
+          "Doppelsitzer für Tandemflug"
+        ],
+        "auswahlkriterien": [
+          "Schulungs- oder Passagierbetrieb",
+          "zulässiges Abfluggewicht",
+          "Berechtigung des Piloten für Tandemflüge"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E14",
+            "beschreibung": "Landeräder oder Fahrwerk mit Spornrad beim Doppelsitzer vorgeschrieben"
+          },
+          {
+            "element_id": "E39",
+            "beschreibung": "Passagiergurtzeug nur beim Doppelsitzer"
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "zusätzlicher Aufhängepunkt für den Passagier"
+          },
+          {
+            "element_id": "E16",
+            "beschreibung": "Flügel für höheres Abfluggewicht auszulegen"
+          }
+        ],
+        "absatz_ids": [
+          "P4",
+          "P15",
+          "P16"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E34",
+        "bezeichnung": "Gurtzeugbauart",
+        "alternativen": [
+          "Liegegurtzeug als Pod, Cocoon oder Kniehänger",
+          "Sitzgurtzeug"
+        ],
+        "auswahlkriterien": [
+          "Luftwiderstand im Streckenflug",
+          "Start- und Landeverhalten",
+          "Komfort und Gewöhnung des Piloten"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E52",
+            "beschreibung": "Lage und Auslösegriff des Rettungsgerätecontainers"
+          },
+          {
+            "element_id": "E57",
+            "beschreibung": "Anschlag des Schleppgeschirrs am Gurtzeug"
+          },
+          {
+            "element_id": "E37",
+            "beschreibung": "Lage der Instrumentenhalterung im Blickfeld"
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Länge der Aufhängeschlaufe und Abstand zur Steuerbügelbasis"
+          }
+        ],
+        "absatz_ids": [
+          "P13",
+          "P14"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E23",
+        "bezeichnung": "Rollsteuerung",
+        "alternativen": [
+          "Gewichtsverlagerung mit Segelverformung",
+          "Störklappen über Steuerseile",
+          "Querruder über Steuerseile"
+        ],
+        "auswahlkriterien": [
+          "Flügelbauart",
+          "Rollwendigkeit und Steuerkräfte",
+          "Gewöhnung an die Gewichtskraftsteuerung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E30",
+            "beschreibung": "Steuerseile nur bei aerodynamischer Rollsteuerung"
+          },
+          {
+            "element_id": "E20",
+            "beschreibung": "Flügelholm trägt die Lagerung von Störklappen oder Querrudern"
+          },
+          {
+            "element_id": "E17",
+            "beschreibung": "flexibles Obersegel muss sich bei Gewichtsverlagerung ungleich verformen können"
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll der Hängegleiter als Flexflügler mit Turm, als turmloser Flexflügler oder als Starrflügler ausgelegt werden?",
+        "element_ids": [
+          "E15",
+          "E16"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Verspannung, Rollsteuerung, Landeklappen und Ausführung der Schränkungsanschläge ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Soll der Flügel als Einfachsegler oder als Doppelsegler bespannt werden?",
+        "element_ids": [
+          "E16",
+          "E18"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Gleitleistung, Gerätemasse und Zugänglichkeit des Querrohrs ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "In welchem Bereich muss die Lage der Aufhängeschlaufe am Kielrohr einstellbar sein, um alle vorgesehenen Pilotenmassen einzutrimmen?",
+        "element_ids": [
+          "E2",
+          "E12",
+          "E4"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Trimmgeschwindigkeit, zulässige Startgewichte und die Gestaltung der Aufhängung ab."
+      },
+      {
+        "id": "K4",
+        "frage": "Auf welches Packmaß muss sich das Gestell für den Transport zerlegen lassen?",
+        "element_ids": [
+          "E3",
+          "E5"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Teilungsstellen der Flügelrohre, Segellattenbefestigung und Rüstaufwand ab."
+      },
+      {
+        "id": "K5",
+        "frage": "Soll die Rollsteuerung allein durch Gewichtsverlagerung oder über Störklappen beziehungsweise Querruder erfolgen?",
+        "element_ids": [
+          "E23",
+          "E27"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Steuerseile, Klappenlagerung am Flügelholm und die Steuerkräfte ab.",
+        "variante_ids": [
+          "V6"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Soll der Hängegleiter Landeklappen, einen Bremsschirm oder keine eigene Landehilfe erhalten?",
+        "element_ids": [
+          "E31",
+          "E32",
+          "E33"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Mindestgeschwindigkeit, Anflugwinkel und Bedienelemente am Steuerbügel ab."
+      },
+      {
+        "id": "K7",
+        "frage": "Soll der Pilot in einem Liegegurtzeug oder in einem Sitzgurtzeug fliegen?",
+        "element_ids": [
+          "E34",
+          "E35"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Lage des Rettungsgerätecontainers, Schleppanschlag, Instrumentenposition und Luftwiderstand ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K8",
+        "frage": "Soll der Hängegleiter einsitzig oder doppelsitzig für Tandemflüge ausgelegt werden?",
+        "element_ids": [
+          "E38",
+          "E39"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Landeräder, Passagieraufhängung, Flügelauslegung und Zulassungsumfang ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K9",
+        "frage": "Welche Fluginstrumente sollen am Steuerbügel montiert und welche vom Piloten am Körper getragen werden?",
+        "element_ids": [
+          "E42",
+          "E43",
+          "E37"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Instrumentenhalterung, Ablesbarkeit und Kabelfreiheit am Steuerbügel ab."
+      },
+      {
+        "id": "K10",
+        "frage": "Soll das Rettungsgerät von Hand oder mit ballistischer Unterstützung ausgelöst werden?",
+        "element_ids": [
+          "E48",
+          "E49"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Rettungsgerätecontainer, Auslösegriff und die Prüfung als Einheit mit dem Gurtzeug ab."
+      },
+      {
+        "id": "K11",
+        "frage": "Sind Flüge über Wald oder Wasser vorgesehen?",
+        "element_ids": [
+          "E48",
+          "E54"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängt ab, welche Notausrüstung mitgeführt und wie schnell sich der Pilot vom Gurtzeug trennen können muss."
+      },
+      {
+        "id": "K12",
+        "frage": "Soll der Hängegleiter nur zu Fuß am Hang oder auch an der Winde und im UL-Schlepp starten?",
+        "element_ids": [
+          "E55",
+          "E56"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Schleppklinke, Schleppgeschirr, Befestigungsstellen am Gurtzeug und das Schleppverhalten ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K13",
+        "frage": "In welchem Land und in welcher Geräteklasse soll der Hängegleiter betrieben werden?",
+        "element_ids": [
+          "E1"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen zulässige Leermasse, Sitzzahl, Nachweispflichten und Kennzeichnung ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E1"
+        ],
+        "thema": "Luftrechtliche Einordnung",
+        "kenngroessen": [
+          "Leermasse einschließlich Gurtzeug und Rettungsgerät",
+          "Sitzzahl",
+          "Masse des motorlosen Fahrzeugs",
+          "Nutzungszweck"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Luftverkehrsgesetz § 1 Abs. 2 (Deutschland, Luftsportgeräte als Luftfahrzeuge)",
+            "quellen_id": "Q6",
+            "fundstelle": "§ 1 Abs. 2 Satz 1 Nr. 10"
+          },
+          {
+            "bezeichnung": "Luftverkehrs-Zulassungs-Ordnung § 1 Abs. 4 (Deutschland, ein- oder zweisitzige Luftsportgeräte bis 120 kg Leermasse einschließlich Gurtzeug und Rettungsgerät, Befreiung von der Musterzulassung)",
+            "quellen_id": "Q5",
+            "fundstelle": "§ 1 Abs. 4 Satz 1"
+          },
+          {
+            "bezeichnung": "14 CFR Part 103 (USA, motorlose Ultraleichtfahrzeuge für einen Insassen zu Sport und Freizeit unter 155 Pfund)",
+            "quellen_id": "Q4",
+            "fundstelle": "§ 103.1 (a) bis (d) und § 103.7"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E2",
+          "E11",
+          "E3"
+        ],
+        "thema": "Festigkeit von Tragwerk und Aufhängung",
+        "kenngroessen": [
+          "positives und negatives Lastvielfaches",
+          "Bruchlast von Aufhängeschlaufe und Doppelaufhängung",
+          "Abstand zwischen Aufhängepunkt und Steuerbügelbasis",
+          "Landestoß an den Landerädern"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "LTF-HG/GS (Deutschland, Musterprüfung von Hängegleitern mit Gurtzeug), Gestaltung, Aufhängung und Festigkeit",
+            "quellen_id": "Q3",
+            "fundstelle": "Abschnitte 2.1.1, 2.1.3 und 2.3.1"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E15",
+          "E16",
+          "E21"
+        ],
+        "thema": "Längsstabilität und Flugverhalten",
+        "kenngroessen": [
+          "Nickmoment bei Nullauftrieb und negativem Auftrieb",
+          "Trimmgeschwindigkeit",
+          "höchstzulässige Geschwindigkeit",
+          "Gleitzahl",
+          "Überziehverhalten"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "LTF-HG/GS (Deutschland, Musterprüfung von Hängegleitern), statische Längsstabilität und Betriebsverhalten",
+            "quellen_id": "Q3",
+            "fundstelle": "Abschnitte 2.1.4, 2.2.1, 2.2.2 und 2.4.3"
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E23"
+        ],
+        "thema": "Steuerbarkeit",
+        "kenngroessen": [
+          "Steuerkraft längs und seitlich",
+          "Wechselzeit von Kurve zu Gegenkurve",
+          "Rollreaktion auf Gewichtsverlagerung",
+          "Schleppstabilität"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "LTF-HG/GS (Deutschland, Musterprüfung von Hängegleitern), Betriebsverhalten",
+            "quellen_id": "Q3",
+            "fundstelle": "Abschnitte 2.4.1, 2.4.4 und 2.4.5"
+          }
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E31"
+        ],
+        "thema": "Landeeigenschaften",
+        "kenngroessen": [
+          "Mindestgeschwindigkeit",
+          "Anflugwinkel",
+          "Änderung der Steuerkräfte beim Betätigen von Landehilfen"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "LTF-HG/GS (Deutschland, Musterprüfung von Hängegleitern), Landung zu Fuß und Landehilfen",
+            "quellen_id": "Q3",
+            "fundstelle": "Abschnitt 2.4.2"
+          }
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E34",
+          "E35"
+        ],
+        "thema": "Gurtzeugsicherheit",
+        "kenngroessen": [
+          "Festigkeit an der Pilotenaufhängung in Normal-, Lande- und Überkopflage",
+          "Trennzeit vom Gurtzeug nach der Landung",
+          "Herausfallsicherung",
+          "maximale Anhängelast"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "LTF-HG/GS (Deutschland, Musterprüfung von Hängegleitergurtzeugen), Gestaltung und Festigkeit",
+            "quellen_id": "Q3",
+            "fundstelle": "Abschnitte 4.1.4 bis 4.1.8 und 4.2.1"
+          }
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E38"
+        ],
+        "thema": "Zuladung und Tandembetrieb",
+        "kenngroessen": [
+          "minimales und maximales Startgewicht",
+          "Sitzzahl",
+          "Ballastmasse"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "LTF-HG/GS (Deutschland, Aufschriften an Hängegleitern)",
+            "quellen_id": "Q3",
+            "fundstelle": "Abschnitt 13.1.2"
+          }
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E42"
+        ],
+        "thema": "Fluginformation und Kommunikation",
+        "kenngroessen": [
+          "Ansprechverhalten des Variometers",
+          "Höhenmessgenauigkeit",
+          "Positionsgenauigkeit",
+          "Funkreichweite",
+          "Aufzeichnungsdauer"
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E48",
+          "E49"
+        ],
+        "thema": "Rettungssystem",
+        "kenngroessen": [
+          "Sinkgeschwindigkeit am Rettungsgerät",
+          "Öffnungsstrecke aus geringer Höhe",
+          "Festigkeit des Verbindungsgurts",
+          "Auslösekraft",
+          "maximale Anhängemasse"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "LTF-HG/GS (Deutschland, Musterprüfung von Hängegleiterrettungsgeräten)",
+            "quellen_id": "Q3",
+            "fundstelle": "Abschnitte 6.1.4, 6.1.5, 6.1.10, 6.1.11, 6.1.12 und 6.1.15"
+          }
+        ]
+      },
+      {
+        "id": "R10",
+        "element_ids": [
+          "E55",
+          "E56"
+        ],
+        "thema": "Schleppbetrieb",
+        "kenngroessen": [
+          "Auslösekraft der Schleppklinke unter Last",
+          "Prüflast für Winden- und UL-Schlepp",
+          "Festigkeit der Befestigungsstellen am Gurtzeug in Seilzugrichtung"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "LTF-HG/GS (Deutschland, Musterprüfung von Schleppklinken für Hängegleiter)",
+            "quellen_id": "Q3",
+            "fundstelle": "Abschnitte 8.1.1 bis 8.1.4"
+          },
+          {
+            "bezeichnung": "LTF-HG/GS (Deutschland, Festigkeit der Schleppklinkenbefestigung an Hängegleitergurtzeugen)",
+            "quellen_id": "Q3",
+            "fundstelle": "Abschnitt 4.2.1 d)"
+          }
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Glossarvorschlag: Schleppverbindung trennen (Schleppseil über die Schleppklinke unter Last lösen; kein Synonym zu Fahrzeuge kuppeln oder Längskräfte übertragen).",
+    "Glossarvorschlag: Flügelgeometrie verstellen (Nasenwinkel und Segelspannung über die VG-Verstellung ändern; kein Synonym zu Fahrzeug trimmen, das Längsneigung und Schwerpunktlage meint).",
+    "Glossarklärung: Gewählt wurde Fahrzeugstruktur (Fahrzeuge ohne Fahrwerk), weil der Hängegleiter zu Fuß startet und landet; die Landeräder am Steuerbügel sind als Komponente unter Fahrzeugstruktur geführt. Fahrzeug zusammenklappen stammt aus der Liste der bisher verwendeten Funktionsnamen.",
+    "Recherche: Querrohr und Lastpfad von Unter- und Oberverspannung (Suchbegriff: hang glider crossbar flying wires landing wires load path); P5 stützt sich hierfür auf Modellwissen.",
+    "Recherche: HGMA Airworthiness Standards (Ausgabe 2009) und BHPA-Standard (Ausgabe 2002), in Q3 als gleichwertige Nachweise genannt, in diesem Lauf nicht abgerufen.",
+    "Recherche: Wirkweise und Anordnung der VG-Verstellung (Suchbegriff: hang glider VG system crossbar pulley).",
+    "Recherche: Lagerung und Betätigung der Landeklappen am Starrflügler sowie Anschlag des Bremsschirms (Suchbegriffe: rigid wing hang glider flaps control, hang glider drogue chute attachment); P12 ist bisher Modellannahme.",
+    "Recherche: Passagieraufhängung beim Tandem-Hängegleiter (Suchbegriff: tandem hang glider spreader bar hang loop).",
+    "Recherche: Verordnung zur Prüfung von Luftfahrtgerät § 11 (LuftGerPV), auf die § 1 Abs. 4 LuftVZO verweist; in diesem Lauf nicht abgerufen.",
+    "Recherche: Österreichisches und Schweizer Luftrecht zur Definition des Hängegleiters als zum Fußstart geeignetes Fluggerät zum Segelflug; Primärquellen in diesem Lauf nicht abgerufen.",
+    "Recherche: FAI Sporting Code Section 7 zu den Klassen der Hängegleiter (flexibel, starr, mit Pilotenverkleidung) für die Abgrenzung des Betrachtungsumfangs."
+  ]
+}
