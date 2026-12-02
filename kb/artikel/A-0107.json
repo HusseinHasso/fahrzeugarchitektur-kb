@@ -3,7 +3,7 @@
   "artikel_id": "A-0107",
   "artikeltyp": "blatt",
   "titel": "Rakete",
-  "betrachtungsumfang": "Generische Referenzarchitektur der unbemannten Trägerrakete der Raumfahrt für orbitale und suborbitale Starts, ein- oder mehrstufig, in Einweg- und teilweise wiederverwendbarer Ausführung, einschließlich des Leitstands am Boden als Variante des Bedienraums und der Schnittstellen zur Startanlage. Betrachtete Antriebsarten sind der chemische Flüssigkeitsantrieb mit Brennstofftank und Oxidatortank als Energiespeichern und dem Flüssigkeitstriebwerk als Energiewandler sowie der Feststoffantrieb mit dem Treibstoffblock als Energiespeicher und dem Feststoffmotor als Energiewandler. Ausgeschlossen sind Hybridraketen, elektrische, nukleare und Kaltgasantriebe, Wasser-, Modell-, Feuerwerks- und Signalraketen, militärische Raketen und Lenkflugkörper, Raumfähren mit geflügeltem Orbiter, die Nutzlast selbst einschließlich Raumschiff und Rettungssystem sowie die Startanlage über ihre Schnittstellen hinaus.",
+  "betrachtungsumfang": "Generische Referenzarchitektur der unbemannten Trägerrakete der Raumfahrt für orbitale und suborbitale Starts, ein- oder mehrstufig, in Einweg- und teilweise wiederverwendbarer Ausführung, einschließlich des Leitstands am Boden als Variante des Bedienraums und der Schnittstellen zur Startanlage. Betrachtete Antriebsarten sind der chemische Flüssigkeitsantrieb mit Brennstofftank und Oxidatortank als Energiespeichern und dem Flüssigkeitstriebwerk als Energiewandler sowie der Feststoffantrieb mit dem Treibstoffblock als Energiespeicher und dem Feststoffmotor als Energiewandler. Ausgeschlossen sind Hybridraketen, elektrische und nukleare Antriebe, Kaltgasantriebe als Hauptantrieb, Wasser-, Modell-, Feuerwerks- und Signalraketen, militärische Raketen und Lenkflugkörper, Raumfähren mit geflügeltem Orbiter, die Nutzlast selbst einschließlich Raumschiff und Rettungssystem sowie die Startanlage über ihre Schnittstellen hinaus.",
   "status": "in_arbeit",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
@@ -278,20 +278,35 @@
           "herangezogene_artikel_ids": []
         },
         {
+          "absatz_id": "P35",
+          "text": "Bei Pumpenförderung treiben Turbinen die Treibstoffpumpen an, gespeist mit Hilfstreibstoffen oder mit den Hauptbrennstoffen. In Hauptstromtriebwerken durchströmen alle Treibstoffe die Hauptbrennkammer; die Turbinen treibt entweder eine im Kühlsystem erhitzte Treibstoffkomponente an (Expander-Verfahren) oder ein in einer Vorbrennkammer erzeugtes Arbeitsgas (Staged Combustion). In Nebenstromtriebwerken wird beim Gasgenerator-Verfahren ein Teil der Treibstoffe in einem Gasgenerator verbrannt, und das Arbeitsgas wird über eine eigene Düse oder den divergenten Teil der Hauptdüse abgeführt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Flüssigkeitstriebwerk, Unterabschnitte Treibstoffförderung und Haupt- oder Nebenstrom"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
           "absatz_id": "P9",
-          "text": "Im Modell besteht das Antriebssystem je Stufe aus einem oder mehreren Flüssigkeitstriebwerken mit Einspritzkopf, Brennkammer, Schubdüse, Turbopumpe und Zündeinrichtung oder aus einem Feststoffmotor, dessen Motorgehäuse den Treibstoffblock aufnimmt und als Brennkammer dient. Mischformen kombinieren eine Flüssigkeits-Kernstufe mit Feststoffboostern. Die Antriebsart verändert andere Hauptsysteme: Bei Feststoff entfallen Treibstoffsystem, Tankbedrückung und Regenerativkühlung, die Schubvektorsteuerung setzt an der Düse an, und der Flugabbruch kann nicht durch Abschalten erfolgen.",
+          "text": "Im Modell besteht das Antriebssystem je Stufe aus einem oder mehreren Flüssigkeitstriebwerken mit Einspritzkopf, Brennkammer, Schubdüse, Turbopumpe, Gasgenerator oder Vorbrennkammer und Zündeinrichtung oder aus einem Feststoffmotor, dessen Motorgehäuse den Treibstoffblock aufnimmt und als Brennkammer dient. Hinzu kommen die Hilfstriebwerke, nämlich die Lageregelungstriebwerke für Rollen und antriebslose Phasen sowie die Separationstriebwerke, die nach der Stufentrennung die Oberstufe wegziehen; sie erzeugen Schub, aber keinen Vortrieb der Rakete. Der Triebwerkszyklus entscheidet, ob ein Gasgenerator oder eine Vorbrennkammer die Turbine antreibt oder die Kühlwärme beim Expander-Verfahren; bei Druckgasförderung entfallen Turbopumpe und Turbinenantrieb. Mischformen kombinieren eine Flüssigkeits-Kernstufe mit Feststoffboostern. Die Antriebsart verändert andere Hauptsysteme: Bei Feststoff entfallen Treibstoffsystem, Tankbedrückung und Regenerativkühlung, die Schubvektorsteuerung setzt an der Düse an, und der Flugabbruch kann nicht durch Abschalten erfolgen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P7: Bestandteile des Flüssigkeitstriebwerks",
+              "P35: Turbinenantrieb über Gasgenerator, Vorbrennkammer oder erhitzte Treibstoffkomponente",
               "P8: Feststofftank ist Brennkammer, keine Zuleitungen und Pumpen, nicht abschaltbar",
               "P12: Feststoffdüsen werden geschwenkt oder Flüssigkeit eingespritzt",
               "P20: Feststoffmotoren lassen sich nicht abschalten",
               "P23: regenerative Kühlung mit flüssigem Brennstoff",
-              "P27: seitliche Booster neben einer Hauptstufe"
+              "P27: seitliche Booster neben einer Hauptstufe",
+              "P12: Steuerdüsen für das Rollen und für den Weltraum",
+              "P26: Hilfstriebwerke ziehen die Oberstufe weg"
             ],
-            "schluss": "Die Antriebsart je Stufe legt die Bestandteile des Antriebs fest und bestimmt, welche Elemente in Energieversorgung, Lenksystem, Thermomanagement und Flugsicherheit benötigt werden."
+            "schluss": "Die Antriebsart je Stufe legt die Bestandteile des Antriebs fest und bestimmt, welche Elemente in Energieversorgung, Lenksystem, Thermomanagement und Flugsicherheit benötigt werden; Lageregelungs- und Separationstriebwerke sind als schuberzeugende Hilfstriebwerke Teil des Antriebssystems."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -322,7 +337,7 @@
         },
         {
           "absatz_id": "P11",
-          "text": "Im Modell umfasst das Energieversorgungssystem je Flüssigkeitsstufe das Treibstoffsystem mit Brennstofftank, Oxidatortank sowie Treibstoffleitungen und Ventile, die Tankbedrückung mit Druckgasbehälter und Druckregler und die Bordnetzbatterie für Avionik, Ventile, Aktuatoren und Zündkreise. Die Tankbedrückung ersetzt bei Druckgasförderung die Pumpe; bei Pumpenförderung hält sie den Zulaufdruck, während Treibstoff entnommen wird. Feststoffstufen brauchen weder Treibstoffsystem noch Tankbedrückung.",
+          "text": "Im Modell umfasst das Energieversorgungssystem je Flüssigkeitsstufe das Treibstoffsystem mit Brennstofftank, Oxidatortank sowie Treibstoffleitungen und Ventile, die Tankbedrückung und die Bordnetzbatterie für Avionik, Ventile, Aktuatoren und Zündkreise. Bei Fremdgasbedrückung besteht die Tankbedrückung aus Druckgasbehälter und Druckregler; alternativ wird verdampfter Treibstoff über einen Wärmetauscher am Triebwerk in den Tank zurückgeführt (autogene Bedrückung), was ohne Druckgasbehälter auskommt und Antrieb und Thermomanagement koppelt. Entlüftungs- und Sicherheitsventile begrenzen den Tankdruck, vor allem bei kryogenen Treibstoffen. Die Tankbedrückung ersetzt bei Druckgasförderung die Pumpe; bei Pumpenförderung hält sie den Zulaufdruck, während Treibstoff entnommen wird. Feststoffstufen brauchen weder Treibstoffsystem noch Tankbedrückung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -330,13 +345,35 @@
               "P10: Tanks außerhalb des Triebwerks, Druckgas- oder Pumpenförderung",
               "P7: Ventile und Regler gehören zur Treibstoffförderung",
               "P8: Feststoff ohne Zuleitungen, Ventile und Pumpen",
-              "Funktionsprinzip: Entnommenes Treibstoffvolumen muss durch Gas ersetzt werden, und elektrische Verbraucher an Bord brauchen einen Energiespeicher"
+              "Funktionsprinzip: Entnommenes Treibstoffvolumen muss durch Gas ersetzt werden, und elektrische Verbraucher an Bord brauchen einen Energiespeicher",
+              "P10: kaltverflüssigte Gase in isolierten Tanks",
+              "Funktionsprinzip: Verdampfender kryogener Treibstoff erhöht den Tankdruck, der begrenzt werden muss",
+              "Gegenprobe: Bedrückung mit verdampftem Treibstoff über einen Wärmetauscher am Triebwerk benötigt keinen Druckgasbehälter"
             ],
-            "schluss": "Flüssigkeitsstufen benötigen Tanks, Leitungen mit Ventilen, eine Tankbedrückung und eine elektrische Energiequelle; bei Feststoffstufen bleibt nur die elektrische Versorgung."
+            "schluss": "Flüssigkeitsstufen benötigen Tanks, Leitungen mit Ventilen, eine Tankbedrückung aus Fremdgas oder verdampftem Treibstoff, Ventile zur Druckbegrenzung und eine elektrische Energiequelle; bei Feststoffstufen bleibt nur die elektrische Versorgung."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P36",
+          "text": "Die Treibstoffkombination der Flüssigkeitsstufen, kryogen, halbkryogen oder lagerfähig, bestimmt weitere Elemente: Kryogene Treibstoffe verlangen Tankisolierung sowie Vorkühlung und Nachfüllen über die Bodenversorgung bis kurz vor dem Start, selbstzündende lagerfähige Treibstoffe machen die Zündeinrichtung entbehrlich. Die Lageregelungstriebwerke werden aus einer eigenen Lageregelungs-Treibstoffversorgung mit Druckgas- oder Monergolbehälter und Ventilen oder aus der Tankbedrückung gespeist; Separationstriebwerke sind teils kleine Feststoffmotoren mit eigenem Treibstoff.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P10: aggressive Chemikalien oder kaltverflüssigte Gase in korrosionsfesten oder isolierten Tanks",
+              "P23: Thermalschutz hält tiefe Temperaturen mancher Treibstoffe",
+              "P25: Betankung über den Bodenversorgungsanschluss",
+              "P9: Lageregelungs- und Separationstriebwerke als schuberzeugende Hilfstriebwerke",
+              "Funktionsprinzip: Jedes schuberzeugende Triebwerk braucht einen Treibstoff- oder Druckgasvorrat"
+            ],
+            "schluss": "Die Treibstoffkombination legt Isolierung, Bodenversorgung und Zündung fest; die Hilfstriebwerke brauchen eine eigene oder mitgenutzte Versorgung. Ausführung und Treibstoffart der Hilfstriebwerke sind Annahmen über die Bauweise."
+          },
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
         }
       ]
     },
@@ -363,7 +400,7 @@
         },
         {
           "absatz_id": "P13",
-          "text": "Im Modell umfasst das Lenksystem die Schubvektorsteuerung mit Kardanaufhängung und Schwenkaktuator, Lageregelungstriebwerke für Rollen und antriebslose Phasen sowie Steuerflächen für den Flug in der Atmosphäre. Der Flugrechner bildet aus Soll- und Istlage Stellbefehle, die über das Bussystem den Schwenkaktuator erreichen; dieser schwenkt das Triebwerk um die Kardanaufhängung am Schubgerüst. Das Schwenkverfahren entscheidet, ob eine Hydraulikversorgung nötig ist.",
+          "text": "Im Modell umfasst das Lenksystem die Schubvektorsteuerung mit Kardanaufhängung und Schwenkaktuator sowie Steuerflächen für den Flug in der Atmosphäre; für Rollen und antriebslose Phasen nutzt es die Lageregelungstriebwerke des Antriebssystems, die der Flugrechner direkt ansteuert. Der Flugrechner bildet aus Soll- und Istlage Stellbefehle, die über das Bussystem den Schwenkaktuator erreichen; dieser schwenkt das Triebwerk um die Kardanaufhängung am Schubgerüst. Das Schwenkverfahren entscheidet, ob eine Hydraulikversorgung nötig ist.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -371,7 +408,8 @@
               "P12: Schubvektorsteuerung, Rollsteuerung, Steuerdüsen und Finnen",
               "P12: Aktuatoren elektrisch oder hydraulisch",
               "P6: Schubgerüst nimmt die Triebwerke auf",
-              "P19: Flugrechner berechnet die Lenkbefehle"
+              "P19: Flugrechner berechnet die Lenkbefehle",
+              "P9: Lageregelungstriebwerke gehören als Hilfstriebwerke zum Antriebssystem"
             ],
             "schluss": "Das Lenksystem braucht für jede Flugphase ein wirksames Stellglied; der Befehlsweg führt vom Flugrechner zum Aktuator, dessen Bauart die Energieversorgung festlegt."
           },
@@ -536,7 +574,7 @@
         },
         {
           "absatz_id": "P21",
-          "text": "Autonome Systeme erkennen mit eigenen, GPS-gestützten Rechnern Verstöße gegen Missionsregeln und beenden den Flug ohne Bodenpersonal. In den USA verlangt 14 CFR Part 450, der die Lizenz für Starts und Wiedereintritte regelt, dass das Flugsicherheitssystem den Flug abbricht, wenn gültige Echtzeitdaten eine Verletzung von Flugsicherheitsgrenzen zeigen oder Bahndaten ungültig sind und Weiterflug eine Grenze verletzen könnte.",
+          "text": "Autonome Systeme erkennen mit eigenen, GPS-gestützten Rechnern Verstöße gegen Missionsregeln und beenden den Flug ohne Bodenpersonal. In den USA verlangt 14 CFR Part 450, der die Lizenz für Starts und Wiedereintritte regelt, für von der FAA lizenzierte Starts und Wiedereintritte, sofern der Flugabbruch als Maßnahme zur Gefahrenbeherrschung dient, dass das Flugsicherheitssystem den Flug abbricht, wenn gültige Echtzeitdaten eine Verletzung von Flugsicherheitsgrenzen zeigen oder Bahndaten ungültig sind und Weiterflug eine Grenze verletzen könnte.",
           "begruendung": "belegt",
           "belege": [
             {
@@ -545,23 +583,24 @@
             },
             {
               "quellen_id": "Q12",
-              "fundstelle": "§ 450.1; § 450.108 Absatz (f)(2)"
+              "fundstelle": "§ 450.1; § 450.108 Absatz (a) und Absatz (f)(2)"
             }
           ],
           "herangezogene_artikel_ids": []
         },
         {
           "absatz_id": "P22",
-          "text": "Im Modell umfasst das Flugsicherheitssystem je Stufe den Kommandoempfang mit Empfangsantenne und Empfänger-Decoder, die Zerstöreinrichtung mit Sicher-und-Scharf-Einrichtung und Zerstörladung, die Flugsicherheitsbatterie und gegebenenfalls eine Autonome Flugsicherheitseinheit. Die Kette führt vom Kommando zur Zerstörladung an der Stufenstruktur oder zum Schließbefehl an Treibstoffleitungen und Ventile.",
+          "text": "Im Modell umfasst das Flugsicherheitssystem je Stufe den Kommandoempfang mit Empfangsantenne und Empfänger-Decoder, die Zerstöreinrichtung mit Sicher-und-Scharf-Einrichtung und Zerstörladung, die Flugsicherheitsbatterie und gegebenenfalls eine Autonome Flugsicherheitseinheit. Die Bahnverfolgungseinheit liefert unabhängige Bahndaten an die Flugsicherheitsleitstelle oder die Autonome Flugsicherheitseinheit, denn die Abbruchentscheidung setzt gültige Bahndaten voraus. Die Kette führt vom Kommando zur Zerstörladung an der Stufenstruktur oder zum Schließbefehl an Treibstoffleitungen und Ventile.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P20: Bestandteile und Abbruchverfahren",
               "P21: autonome Abbruchentscheidung an Bord",
+              "P21: Abbruch, wenn gültige Echtzeitdaten eine Grenzverletzung zeigen oder Bahndaten ungültig sind",
               "P11: Treibstoffleitungen und Ventile im Energieversorgungssystem"
             ],
-            "schluss": "Die belegten Bestandteile lassen sich in Empfangs- und Zerstörstrang mit eigener Batterie gliedern; die Wirkung greift an Stufenstruktur oder Ventilen an."
+            "schluss": "Die belegten Bestandteile lassen sich in Empfangs- und Zerstörstrang mit eigener Batterie und eine Bahnverfolgung als Datenquelle der Abbruchentscheidung gliedern; die Wirkung greift an Stufenstruktur oder Ventilen an."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -596,16 +635,18 @@
         },
         {
           "absatz_id": "P24",
-          "text": "Im Modell umfasst das Thermomanagement Thermalschutzsystem, Tankisolierung kryogener Tanks und Regenerativkühlung. Der Brennstoff durchströmt auf dem Weg vom Treibstoffsystem zum Einspritzkopf die Kühlkanäle und nimmt die Wärme der Brennkammerwand auf. Bei Feststoffmotoren entfällt die Regenerativkühlung.",
+          "text": "Im Modell umfasst das Thermomanagement Thermalschutzsystem, Tankisolierung kryogener Tanks und die Kühlung von Brennkammer und Düse, je nach Triebwerk als Regenerativkühlung, als ablative Kühlung durch Beschichtungen oder als Strahlungskühlung von Düsenerweiterungen. Bei Regenerativkühlung durchströmt der Brennstoff auf dem Weg vom Treibstoffsystem zum Einspritzkopf die Kühlkanäle und nimmt die Wärme der Brennkammerwand auf; ablativ oder durch Strahlung gekühlte Bauweisen kommen ohne diesen Brennstoffweg aus. Bei Feststoffmotoren entfällt die Regenerativkühlung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P23: Thermalschutz, Kühlleitungen mit Brennstoff, regenerative Kühlung",
+              "P23: Düsenkühlung auch durch Beschichtungen",
               "P10: kaltverflüssigte Gase in isolierten Tanks",
-              "P8: Feststoffmotor ohne Zuleitungen"
+              "P8: Feststoffmotor ohne Zuleitungen",
+              "Gegenprobe: Oberstufen und kleine Triebwerke nutzen auch ablativ oder durch Strahlung gekühlte Düsen und Düsenerweiterungen"
             ],
-            "schluss": "Die Kühlung liegt als Stofffluss zwischen Treibstoffsystem und Einspritzkopf; ohne flüssigen Treibstoff entfällt sie."
+            "schluss": "Die Kühlung von Brennkammer und Düse ist je nach Triebwerk regenerativ, ablativ oder strahlungsgekühlt; nur bei Regenerativkühlung liegt sie als Stofffluss zwischen Treibstoffsystem und Einspritzkopf, ohne flüssigen Treibstoff entfällt sie."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -672,7 +713,7 @@
         },
         {
           "absatz_id": "P28",
-          "text": "Im Modell umfasst das Stufentrennsystem die Trennvorrichtung jeder Trennebene und die Separationstriebwerke; der Trennbefehl des Flugrechners erreicht die Trennvorrichtung über abgesicherte Zündkreise. Seitliche Booster erfordern radiale Lastanbindungen und eigene Flugsicherheitssysteme, Außentanks Treibstoffleitungen über die Trennebene und heiße Trennung eine offene, hitzefeste Zwischenstufe.",
+          "text": "Im Modell umfasst das Stufentrennsystem die Trennvorrichtung jeder Trennebene und die abgesicherten Trennzündkreise, über die der Trennbefehl des Flugrechners die Trennvorrichtung erreicht; bei Restschub der Unterstufe ziehen die Separationstriebwerke des Antriebssystems die Oberstufe weg. Seitliche Booster erfordern radiale Lastanbindungen und eigene Flugsicherheitssysteme, Außentanks Treibstoffleitungen über die Trennebene und heiße Trennung eine offene, hitzefeste Zwischenstufe. Bei einer einstufigen Rakete entfallen Stufentrennsystem und Zwischenstufenadapter.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -681,9 +722,11 @@
               "P27: Stufenkonfigurationen",
               "P20: jeder Booster trägt ein eigenes Flugabbruchsystem",
               "P5: Zwischenstufenadapter",
-              "Funktionsprinzip: Abgas der vor der Trennung gezündeten Folgestufe muss abströmen können"
+              "Funktionsprinzip: Abgas der vor der Trennung gezündeten Folgestufe muss abströmen können",
+              "P9: Separationstriebwerke gehören als Hilfstriebwerke zum Antriebssystem",
+              "Betrachtungsumfang: ein- oder mehrstufige Raketen"
             ],
-            "schluss": "Trennvorrichtung und Separationstriebwerke bilden das Stufentrennsystem; die gewählte Konfiguration ändert Struktur, Energieversorgung und Flugsicherheit."
+            "schluss": "Trennvorrichtung und Trennzündkreise bilden das Stufentrennsystem, das mit den Separationstriebwerken des Antriebssystems zusammenwirkt; die gewählte Konfiguration ändert Struktur, Energieversorgung und Flugsicherheit."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -784,12 +827,12 @@
       "absaetze": [
         {
           "absatz_id": "P33",
-          "text": "Stoff: Treibstoffsystem → Flüssigkeitstriebwerk; Brennstofftank → Regenerativkühlung → Einspritzkopf; Bodenversorgungsanschluss → Treibstoffsystem. Pneumatisch: Tankbedrückung → Treibstoffsystem. Hydraulisch: Hydraulikversorgung → Schwenkaktuator. Mechanisch: Schub von Flüssigkeitstriebwerk und Feststoffmotor in Schubgerüst und Stufenstruktur; Schwenkaktuator → Flüssigkeitstriebwerk; Lasten von Nutzlastadapter und Landebeinen in die Stufenstruktur. Thermisch: Brennkammer → Regenerativkühlung. Elektrisch: Bordnetzbatterie und Bodenversorgungsanschluss → Stromverteiler → Flugrechner; Flugrechner → Trennvorrichtung und Nutzlasttrennvorrichtung; Flugsicherheitsbatterie → Empfänger-Decoder. Information: Inertialmesseinheit und Satellitennavigationsempfänger → Flugrechner → Bussystem → Schwenkaktuator; Flugrechner → Flüssigkeitstriebwerk und Telemetrieanlage → Telemetrie-Bodenstation; Flugsicherheitsleitstelle → Empfangsantenne → Empfänger-Decoder → Sicher-und-Scharf-Einrichtung → Zerstörladung → Stufenstruktur, alternativ Empfänger-Decoder → Treibstoffleitungen und Ventile.",
+          "text": "Stoff: Treibstoffsystem → Flüssigkeitstriebwerk; bei Regenerativkühlung Brennstofftank → Regenerativkühlung → Einspritzkopf; Bodenversorgungsanschluss → Treibstoffsystem; Lageregelungs-Treibstoffversorgung → Lageregelungstriebwerke. Pneumatisch: Tankbedrückung → Treibstoffsystem. Hydraulisch: Hydraulikversorgung → Schwenkaktuator. Mechanisch: Schub von Flüssigkeitstriebwerk und Feststoffmotor in Schubgerüst und Stufenstruktur; Schwenkaktuator → Flüssigkeitstriebwerk; Lasten von Nutzlastadapter und Landebeinen in die Stufenstruktur. Thermisch: Brennkammer → Regenerativkühlung. Elektrisch: Bordnetzbatterie und Bodenversorgungsanschluss → Stromverteiler → Flugrechner; Flugrechner → Trennzündkreise → Trennvorrichtung; Flugrechner → Nutzlasttrennvorrichtung; Flugsicherheitsbatterie → Empfänger-Decoder. Information: Inertialmesseinheit und Satellitennavigationsempfänger → Flugrechner → Bussystem → Schwenkaktuator; Flugrechner → Flüssigkeitstriebwerk, Hilfstriebwerke und Telemetrieanlage → Telemetrie-Bodenstation; Bahnverfolgungseinheit → Flugsicherheitsleitstelle und Autonome Flugsicherheitseinheit; Flugsicherheitsleitstelle → Empfangsantenne → Empfänger-Decoder → Sicher-und-Scharf-Einrichtung → Zerstörladung → Stufenstruktur, alternativ Empfänger-Decoder → Treibstoffleitungen und Ventile.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
-              "P6, P9, P11, P13, P16, P17, P19, P22, P24, P25, P30"
+              "P6, P9, P11, P13, P16, P17, P19, P22, P24, P25, P30, P36"
             ],
             "schluss": "Die in den Hauptsystem-Abschnitten beschriebenen Wirkzusammenhänge ergeben diese Flüsse mit Ursprung und Ziel."
           },
@@ -804,7 +847,7 @@
       "absaetze": [
         {
           "absatz_id": "P34",
-          "text": "Fahrzeuglasten tragen: Stufenstruktur, Schubgerüst, Zwischenstufenadapter. Energie speichern: Brennstofftank, Oxidatortank, Treibstoffblock, Bordnetzbatterie. Treibstoff fördern: Treibstoffsystem, Tankbedrückung, Turbopumpe, Bodenversorgungsanschluss. Motor starten: Zündeinrichtung. Antriebsleistung erzeugen: Flüssigkeitstriebwerk, Feststoffmotor. Fahrzeug fortbewegen: Antriebssystem. Fahrzeug lenken: Lenksystem, Flugrechner. Schubrichtung schwenken: Kardanaufhängung, Schwenkaktuator. Fahrzeug manövrieren: Lageregelungstriebwerke. Fahrzeug stabilisieren: Finnen, Steuerflächen. Elektrische Energie verteilen: Leitungssatz, Stromverteiler. Daten übertragen: Bussystem, Telemetrieanlage. Fahrzeugposition bestimmen: Navigationssystem. Flugbahn automatisch halten: Flugrechner. Fahrzeugzustand überwachen: Telemetrieanlage, Telemetrie-Bodenstation. Flugbetrieb leiten: Startkontrollzentrum. Flug abbrechen: Flugsicherheitssystem, Flugsicherheitsleitstelle. Stufen trennen: Trennvorrichtung, Separationstriebwerke. Ladung aufnehmen: Nutzlastadapter, Nutzlastverkleidung. Nutzlast aussetzen: Nutzlasttrennvorrichtung, Nutzlastverkleidung. Betriebstemperatur regeln: Thermalschutzsystem, Tankisolierung, Regenerativkühlung. Hydraulische Leistung bereitstellen: Hydraulikversorgung. Fahrzeug bergen: Bergungs- und Landesystem, Fallschirmsystem. Fahrzeug abstützen: Landebeine.",
+          "text": "Fahrzeuglasten tragen: Stufenstruktur, Schubgerüst, Zwischenstufenadapter. Energie speichern: Brennstofftank, Oxidatortank, Treibstoffblock, Bordnetzbatterie. Treibstoff fördern: Treibstoffsystem, Tankbedrückung, Turbopumpe, Bodenversorgungsanschluss, Lageregelungs-Treibstoffversorgung. Motor starten: Zündeinrichtung. Antriebsleistung erzeugen: Flüssigkeitstriebwerk, Feststoffmotor. Fahrzeug fortbewegen: Antriebssystem. Fahrzeug lenken: Lenksystem, Flugrechner. Schubrichtung schwenken: Kardanaufhängung, Schwenkaktuator. Fahrzeug manövrieren: Lageregelungstriebwerke. Fahrzeug stabilisieren: Finnen, Steuerflächen. Elektrische Energie verteilen: Leitungssatz, Stromverteiler. Daten übertragen: Bussystem, Telemetrieanlage. Fahrzeugposition bestimmen: Navigationssystem, Bahnverfolgungseinheit. Flugbahn automatisch halten: Flugrechner. Fahrzeugzustand überwachen: Telemetrieanlage, Telemetrie-Bodenstation. Flugbetrieb leiten: Startkontrollzentrum. Flug abbrechen: Flugsicherheitssystem, Flugsicherheitsleitstelle. Stufen trennen: Trennvorrichtung, Trennzündkreise, Separationstriebwerke. Ladung aufnehmen: Nutzlastadapter, Nutzlastverkleidung. Nutzlast aussetzen: Nutzlasttrennvorrichtung, Nutzlastverkleidung. Betriebstemperatur regeln: Thermalschutzsystem, Tankisolierung, Regenerativkühlung. Hydraulische Leistung bereitstellen: Hydraulikversorgung. Fahrzeug bergen: Bergungs- und Landesystem, Fallschirmsystem. Fahrzeug abstützen: Landebeine.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -917,7 +960,8 @@
         "absatz_ids": [
           "P7",
           "P8",
-          "P9"
+          "P9",
+          "P35"
         ]
       },
       {
@@ -959,7 +1003,8 @@
         "eltern_id": "E9",
         "absatz_ids": [
           "P7",
-          "P9"
+          "P9",
+          "P35"
         ]
       },
       {
@@ -969,7 +1014,18 @@
         "eltern_id": "E9",
         "absatz_ids": [
           "P9",
-          "P34"
+          "P34",
+          "P36"
+        ]
+      },
+      {
+        "id": "E78",
+        "name": "Gasgenerator oder Vorbrennkammer",
+        "typ": "komponente",
+        "eltern_id": "E9",
+        "absatz_ids": [
+          "P9",
+          "P35"
         ]
       },
       {
@@ -1002,6 +1058,17 @@
         ]
       },
       {
+        "id": "E73",
+        "name": "Hilfstriebwerke",
+        "typ": "subsystem",
+        "eltern_id": "E8",
+        "absatz_ids": [
+          "P9",
+          "P26",
+          "P28"
+        ]
+      },
+      {
         "id": "E18",
         "name": "Energieversorgungssystem",
         "typ": "hauptsystem",
@@ -1009,6 +1076,7 @@
         "absatz_ids": [
           "P10",
           "P11",
+          "P36",
           "P31"
         ],
         "kategorie": "energieversorgung"
@@ -1020,7 +1088,8 @@
         "eltern_id": "E18",
         "absatz_ids": [
           "P11",
-          "P24"
+          "P24",
+          "P36"
         ]
       },
       {
@@ -1059,7 +1128,8 @@
         "eltern_id": "E18",
         "absatz_ids": [
           "P6",
-          "P11"
+          "P11",
+          "P36"
         ]
       },
       {
@@ -1082,6 +1152,15 @@
         ]
       },
       {
+        "id": "E77",
+        "name": "Entlüftungs- und Sicherheitsventile",
+        "typ": "komponente",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
         "id": "E26",
         "name": "Bordnetzbatterie",
         "typ": "komponente",
@@ -1089,6 +1168,15 @@
         "absatz_ids": [
           "P11",
           "P17"
+        ]
+      },
+      {
+        "id": "E75",
+        "name": "Lageregelungs-Treibstoffversorgung",
+        "typ": "komponente",
+        "eltern_id": "E18",
+        "absatz_ids": [
+          "P36"
         ]
       },
       {
@@ -1136,10 +1224,12 @@
         "id": "E31",
         "name": "Lageregelungstriebwerke",
         "typ": "komponente",
-        "eltern_id": "E27",
+        "eltern_id": "E73",
         "absatz_ids": [
+          "P9",
           "P13",
-          "P30"
+          "P30",
+          "P36"
         ]
       },
       {
@@ -1424,6 +1514,15 @@
         ]
       },
       {
+        "id": "E76",
+        "name": "Bahnverfolgungseinheit",
+        "typ": "komponente",
+        "eltern_id": "E51",
+        "absatz_ids": [
+          "P22"
+        ]
+      },
+      {
         "id": "E60",
         "name": "Thermomanagement",
         "typ": "hauptsystem",
@@ -1451,7 +1550,8 @@
         "typ": "komponente",
         "eltern_id": "E60",
         "absatz_ids": [
-          "P24"
+          "P24",
+          "P36"
         ]
       },
       {
@@ -1461,7 +1561,8 @@
         "eltern_id": "E60",
         "absatz_ids": [
           "P9",
-          "P24"
+          "P24",
+          "P35"
         ]
       },
       {
@@ -1517,12 +1618,24 @@
         ]
       },
       {
-        "id": "E69",
-        "name": "Separationstriebwerke",
+        "id": "E74",
+        "name": "Trennzündkreise",
         "typ": "komponente",
         "eltern_id": "E67",
         "absatz_ids": [
-          "P28"
+          "P28",
+          "P33"
+        ]
+      },
+      {
+        "id": "E69",
+        "name": "Separationstriebwerke",
+        "typ": "komponente",
+        "eltern_id": "E73",
+        "absatz_ids": [
+          "P9",
+          "P28",
+          "P36"
         ]
       },
       {
@@ -1595,13 +1708,15 @@
           "E19",
           "E23",
           "E13",
-          "E66"
+          "E66",
+          "E75"
         ],
         "absatz_ids": [
           "P7",
           "P10",
           "P11",
           "P25",
+          "P36",
           "P34"
         ]
       },
@@ -1725,11 +1840,13 @@
         "id": "F13",
         "name": "Fahrzeugposition bestimmen",
         "ausgefuehrt_von": [
-          "E47"
+          "E47",
+          "E76"
         ],
         "absatz_ids": [
           "P18",
           "P19",
+          "P22",
           "P34"
         ]
       },
@@ -1790,6 +1907,7 @@
         "name": "Stufen trennen",
         "ausgefuehrt_von": [
           "E68",
+          "E74",
           "E69"
         ],
         "absatz_ids": [
@@ -2087,7 +2205,7 @@
       {
         "id": "S18",
         "von": "E46",
-        "nach": "E68",
+        "nach": "E74",
         "art": "elektrisch",
         "medium": "Trennbefehl",
         "absatz_ids": [
@@ -2265,6 +2383,65 @@
           "P22",
           "P33"
         ]
+      },
+      {
+        "id": "S33",
+        "von": "E74",
+        "nach": "E68",
+        "art": "elektrisch",
+        "medium": "Zündimpuls",
+        "absatz_ids": [
+          "P28",
+          "P33"
+        ]
+      },
+      {
+        "id": "S34",
+        "von": "E46",
+        "nach": "E73",
+        "art": "information",
+        "medium": "Zünd- und Stellbefehle",
+        "absatz_ids": [
+          "P9",
+          "P13",
+          "P33"
+        ],
+        "schnittstelle": "Ansteuerung Hilfstriebwerke"
+      },
+      {
+        "id": "S35",
+        "von": "E75",
+        "nach": "E31",
+        "art": "stoff",
+        "medium": "Druckgas oder Monergol",
+        "absatz_ids": [
+          "P36",
+          "P33"
+        ],
+        "schnittstelle": "Treibstoffzulauf Lageregelungstriebwerke"
+      },
+      {
+        "id": "S36",
+        "von": "E76",
+        "nach": "E36",
+        "art": "information",
+        "medium": "Bahndaten",
+        "absatz_ids": [
+          "P22",
+          "P33"
+        ],
+        "schnittstelle": "Flugsicherheitsfunkstrecke"
+      },
+      {
+        "id": "S37",
+        "von": "E76",
+        "nach": "E59",
+        "art": "information",
+        "medium": "Bahndaten",
+        "absatz_ids": [
+          "P22",
+          "P33"
+        ]
       }
     ],
     "entfallene_kategorien": [
@@ -2366,13 +2543,15 @@
         "alternativen": [
           "Gestapelte Stufen",
           "Kernstufe mit seitlichen Boostern",
-          "Kernstufe mit abwerfbaren Außentanks"
+          "Kernstufe mit abwerfbaren Außentanks",
+          "Einstufige Rakete"
         ],
         "auswahlkriterien": [
           "Nutzlast und Zielbahn",
           "Bauhöhe und Startanlage",
           "Wiederverwendbarkeit einzelner Stufen",
-          "Trennverfahren kalt oder heiß"
+          "Trennverfahren kalt oder heiß",
+          "Zielbahn und erforderliche Geschwindigkeitsänderung"
         ],
         "auswirkungen": [
           {
@@ -2390,6 +2569,14 @@
           {
             "element_id": "E7",
             "beschreibung": "Heiße Trennung verlangt eine offene, hitzefeste Zwischenstufe."
+          },
+          {
+            "element_id": "E67",
+            "beschreibung": "Bei einer einstufigen Rakete entfällt das Stufentrennsystem."
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Bei einer einstufigen Rakete entfällt der Zwischenstufenadapter; die Instanz Stufe gibt es nur einmal."
           }
         ],
         "absatz_ids": [
@@ -2509,6 +2696,10 @@
           {
             "element_id": "E52",
             "beschreibung": "Der Kommandoempfang entfällt bei rein autonomer Auslösung."
+          },
+          {
+            "element_id": "E76",
+            "beschreibung": "Die Bahnverfolgungseinheit liefert die Bahndaten an die Flugsicherheitsleitstelle bei bodenkommandierter oder an die Autonome Flugsicherheitseinheit bei autonomer Auslösung."
           }
         ],
         "absatz_ids": [
@@ -2581,6 +2772,187 @@
           "P18",
           "P19"
         ]
+      },
+      {
+        "id": "V9",
+        "element_id": "E19",
+        "bezeichnung": "Treibstoffkombination der Flüssigkeitsstufen",
+        "alternativen": [
+          "Kryogen: Flüssigsauerstoff mit Flüssigwasserstoff oder Methan",
+          "Halbkryogen: Flüssigsauerstoff mit Kerosin",
+          "Lagerfähig, hypergol"
+        ],
+        "auswahlkriterien": [
+          "Spezifischer Impuls",
+          "Dichte und Tankvolumen",
+          "Lagerfähigkeit und Startbereitschaft",
+          "Toxizität und Bodenhandhabung",
+          "Wiederverwendbarkeit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E62",
+            "beschreibung": "Tankisolierung nur bei kryogenen Treibstoffen."
+          },
+          {
+            "element_id": "E66",
+            "beschreibung": "Kryogene Treibstoffe erfordern Vorkühlung und Nachfüllen über die Bodenversorgung bis kurz vor dem Start."
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Bei selbstzündenden hypergolen Treibstoffen entfällt die Zündeinrichtung."
+          },
+          {
+            "element_id": "E55",
+            "beschreibung": "Lage und Wirkung der Schneidladungen richten sich danach, ob hypergole oder kryogene Tanks geöffnet werden."
+          },
+          {
+            "element_id": "E63",
+            "beschreibung": "Die Treibstoffkombination bestimmt, welche Komponente als Kühlmittel dient."
+          }
+        ],
+        "absatz_ids": [
+          "P10",
+          "P24",
+          "P36"
+        ]
+      },
+      {
+        "id": "V10",
+        "element_id": "E23",
+        "bezeichnung": "Art der Tankbedrückung",
+        "alternativen": [
+          "Fremdgasbedrückung aus Druckgasbehältern",
+          "Autogene Bedrückung mit verdampftem Treibstoff"
+        ],
+        "auswahlkriterien": [
+          "Treibstoffkombination",
+          "Masse des Druckgasvorrats",
+          "Komplexität am Triebwerk",
+          "Verlauf des Tankdrucks"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E24",
+            "beschreibung": "Bei autogener Bedrückung entfällt der Druckgasbehälter für die Haupttanks."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Autogene Bedrückung erfordert einen Wärmetauscher am Triebwerk zum Verdampfen des Treibstoffs."
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "V11",
+        "element_id": "E9",
+        "bezeichnung": "Triebwerkszyklus",
+        "alternativen": [
+          "Gasgenerator-Verfahren",
+          "Hauptstrom mit Vorbrennkammer",
+          "Expander-Verfahren",
+          "Druckgasförderung ohne Pumpe"
+        ],
+        "auswahlkriterien": [
+          "Leistungsklasse und Brennkammerdruck",
+          "Spezifischer Impuls",
+          "Treibstoffkombination",
+          "Komplexität und Wiederverwendbarkeit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E63",
+            "beschreibung": "Beim Expander-Verfahren treibt die in der Kühlung aufgenommene Wärme die Turbine an."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Die Turbopumpe entfällt bei Druckgasförderung."
+          },
+          {
+            "element_id": "E78",
+            "beschreibung": "Gasgenerator oder Vorbrennkammer entfallen beim Expander-Verfahren und bei Druckgasförderung."
+          },
+          {
+            "element_id": "E23",
+            "beschreibung": "Druckgasförderung verlangt einen großen Druckgasvorrat und druckfeste Tanks."
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P35"
+        ]
+      },
+      {
+        "id": "V12",
+        "element_id": "E60",
+        "bezeichnung": "Kühlverfahren von Brennkammer und Düse",
+        "alternativen": [
+          "Regenerativkühlung",
+          "Ablative Kühlung durch Beschichtungen",
+          "Strahlungskühlung von Düsenerweiterungen"
+        ],
+        "auswahlkriterien": [
+          "Brennkammerdruck und Wärmestrom",
+          "Brenndauer und Wiederverwendbarkeit",
+          "Einsatz in Unter- oder Oberstufe"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E10",
+            "beschreibung": "Nur bei Regenerativkühlung erreicht der Brennstoff den Einspritzkopf über die Kühlkanäle."
+          },
+          {
+            "element_id": "E19",
+            "beschreibung": "Der Brennstoffweg über die Kühlkanäle besteht nur bei Regenerativkühlung."
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Die Schubdüse erhält je nach Verfahren Kühlkanäle, eine ablative Auskleidung oder eine hitzefeste Düsenerweiterung."
+          }
+        ],
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "V13",
+        "element_id": "E1",
+        "bezeichnung": "Startart",
+        "alternativen": [
+          "Start von der Startrampe am Boden",
+          "Start von einer schwimmenden Plattform",
+          "Abwurf von einem Trägerflugzeug"
+        ],
+        "auswahlkriterien": [
+          "Zielbahn und Bahnneigung",
+          "Verfügbarkeit von Startanlagen",
+          "Nutzlastklasse",
+          "Betriebsaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E66",
+            "beschreibung": "Beim Abwurf versorgt das Trägerflugzeug die Rakete statt der Startanlage."
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Der Abwurf erfordert Aufhängepunkte für die Anbindung am Trägerflugzeug."
+          },
+          {
+            "element_id": "E33",
+            "beschreibung": "Die Startkontrolle liegt beim Abwurf teilweise an Bord des Trägers."
+          },
+          {
+            "element_id": "E51",
+            "beschreibung": "Die Flugsicherheitsfunkstrecke muss den Start fern vom Startplatz abdecken."
+          }
+        ],
+        "absatz_ids": [
+          "P1"
+        ]
       }
     ],
     "klaerungsfragen": [
@@ -2612,13 +2984,13 @@
       },
       {
         "id": "K3",
-        "frage": "Welche Stufenkonfiguration ist vorgesehen, gestapelte Stufen, seitliche Booster oder abwerfbare Außentanks, und wird kalt oder heiß getrennt?",
+        "frage": "Wie viele Stufen hat die Rakete, in welcher Konfiguration sind sie angeordnet, und wird kalt oder heiß getrennt?",
         "element_ids": [
           "E67",
           "E2"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängen Lastanbindungen, Zahl der Flugsicherheitssysteme und Gestaltung der Zwischenstufen ab.",
+        "relevanz": "Davon hängen Stufentrennsystem, Lastanbindungen, Zahl der Flugsicherheitssysteme und Gestaltung der Zwischenstufen ab.",
         "variante_ids": [
           "V3"
         ]
@@ -2728,13 +3100,17 @@
       },
       {
         "id": "K13",
-        "frage": "Werden kryogene Treibstoffe verwendet, sodass Tankisolierung und eine Vorkühlung am Boden nötig sind?",
+        "frage": "Werden kryogene, halbkryogene oder lagerfähige Treibstoffe verwendet, sodass Tankisolierung und Vorkühlung am Boden nötig sind oder die Zündeinrichtung entfallen kann?",
         "element_ids": [
           "E60",
-          "E62"
+          "E62",
+          "E19"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängen Tankisolierung, Bodenversorgung und Startablauf ab."
+        "relevanz": "Davon hängen Tankisolierung, Bodenversorgung, Zündeinrichtung und Startablauf ab.",
+        "variante_ids": [
+          "V9"
+        ]
       },
       {
         "id": "K14",
@@ -2770,6 +3146,74 @@
         "relevanz": "Die Antwort bestimmt Lebensdauerauslegung von Triebwerken und Struktur sowie den Aufbereitungsaufwand.",
         "variante_ids": [
           "V4"
+        ]
+      },
+      {
+        "id": "K17",
+        "frage": "Welche Zielbahnen und welches Missionsprofil soll die Rakete bedienen, und braucht die Oberstufe mehrere Brennphasen mit antriebslosen Freiflugphasen dazwischen?",
+        "element_ids": [
+          "E1",
+          "E8",
+          "E45"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Stufenzahl, Wiederzündbarkeit, Batteriekapazität, Thermalauslegung und Telemetrieabdeckung ab.",
+        "variante_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "id": "K18",
+        "frage": "Werden die Tanks mit Fremdgas aus Druckgasbehältern oder autogen mit verdampftem Treibstoff bedrückt?",
+        "element_ids": [
+          "E23",
+          "E9"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort bestimmt Druckgasvorrat, Wärmetauscher am Triebwerk und die Kopplung von Antrieb und Thermomanagement.",
+        "variante_ids": [
+          "V10"
+        ]
+      },
+      {
+        "id": "K19",
+        "frage": "Welcher Triebwerkszyklus soll verwendet werden: Gasgenerator, Hauptstrom mit Vorbrennkammer, Expander oder Druckgasförderung ohne Pumpe?",
+        "element_ids": [
+          "E9",
+          "E13"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Turbinenantrieb, Treibstoffwege, Kühlung und Tankauslegung ab.",
+        "variante_ids": [
+          "V11"
+        ]
+      },
+      {
+        "id": "K20",
+        "frage": "Werden Brennkammer und Düse regenerativ, ablativ oder durch Strahlung gekühlt?",
+        "element_ids": [
+          "E60",
+          "E63"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort bestimmt Kühlkanäle, Brennstoffweg zum Einspritzkopf und Ausführung der Schubdüse.",
+        "variante_ids": [
+          "V12"
+        ]
+      },
+      {
+        "id": "K21",
+        "frage": "Soll die Rakete von einer Startrampe am Boden, von einer schwimmenden Plattform oder durch Abwurf von einem Trägerflugzeug starten?",
+        "element_ids": [
+          "E1",
+          "E64",
+          "E33"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Bodenversorgung, Aufhängepunkte der Struktur, Ort der Startkontrolle und Funkabdeckung ab.",
+        "variante_ids": [
+          "V13"
         ]
       }
     ],
@@ -2971,7 +3415,7 @@
     "Recherche: Landebeine und aerodynamische Steuerflächen rückkehrender Erststufen (Suchbegriffe: Falcon 9 landing legs grid fins, New Glenn booster landing), um P30 zu belegen.",
     "Recherche: Leitstand und Startkontrolle (Suchbegriffe: launch control center functions, range safety officer console, telemetry ground station launch), um P14 zu belegen.",
     "Recherche: europäische und nationale Regelwerke für Starts, etwa das französische Weltraumgesetz (Loi relative aux opérations spatiales) mit den technischen Vorschriften der CNES für Starts aus Kourou, als Regelwerke zu R9 und R5; die ESA-Seite Ariane 6 overview lieferte in diesem Lauf nur eine Fehlerseite.",
-    "Abweichung von der Zuordnungsliste: Lageregelungstriebwerke stehen unter dem Lenksystem und Separationstriebwerke unter dem Stufentrennsystem statt unter dem Antriebssystem (Zuordnung Triebwerk, Thruster), weil sie nicht den Vortrieb liefern, sondern Lage bzw. Trennung bewirken. Der Treibstoffblock steht unter dem Antriebssystem, weil das Motorgehäuse des Feststoffmotors zugleich Tank und Brennkammer ist. Der Kraftstofftank ist als Brennstofftank und Oxidatortank geführt.",
+    "Abweichung von der Zuordnungsliste: Der Treibstoffblock steht unter dem Antriebssystem, weil das Motorgehäuse des Feststoffmotors zugleich Tank und Brennkammer ist. Der Kraftstofftank ist als Brennstofftank und Oxidatortank geführt.",
     "Entfallene Komponenten der Zuordnungsliste: Karosserie, Rohbau, Crashstruktur, Rahmen, Türen, Heckklappe, Motorhaube, Radaufhängung, Federung, Räder und Reifen, Achse; Lenkrad, Lenksäule, Lenkgetriebe, Lenkunterstützung; Verbrennungsmotor, Traktionsmaschine, Getriebe, Differenzial, Gelenkwelle, Antriebswelle, Abgasanlage, Abgasnachbehandlung; Generator, Hochvolt-Komponenten und Ladeeinrichtung; Bremskomponenten; Sitze und Rückhaltesysteme; Fahrerassistenz-, Beleuchtungs- und Sichtkomponenten des Straßenfahrzeugs."
   ]
 }

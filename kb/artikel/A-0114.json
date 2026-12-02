@@ -603,7 +603,7 @@
         },
         {
           "absatz_id": "P26",
-          "text": "Im Modell umfasst das Bergungs- und Landesystem Hitzeschild, Fallschirmsystem und Landevorrichtung; es gehört zur Sonde oder zur Tochtersonde und entfällt bei Vorbeiflugsonden und Orbitern. Die Landevorrichtung besteht aus Landebeinen mit Bremstriebwerken, Airbags oder einer Aufprallstruktur und leitet Aufsetzkräfte in den Sondenbus. Ein Landeradar misst beim Abstieg Höhe und Geschwindigkeit, damit die Bremstriebwerke geregelt werden können. Probenrückführung verlangt zusätzlich eine Probennahmevorrichtung mit Probenbehälter im Nutzlastsystem und eine Rückkehrkapsel mit eigenem Hitzeschild für den Wiedereintritt.",
+          "text": "Im Modell gliedert sich das Bergungs- und Landesystem in das Eintritts- und Abstiegssystem mit Hitzeschild, Fallschirmsystem und Landeradar sowie das Aufsetz- und Rückführsystem mit Landevorrichtung und Rückkehrkapsel; es gehört zur Sonde oder zur Tochtersonde und entfällt bei Vorbeiflugsonden und Orbitern. Die Landevorrichtung besteht aus Landebeinen mit Bremstriebwerken, Airbags oder einer Aufprallstruktur und leitet Aufsetzkräfte in den Sondenbus. Ein Landeradar misst beim Abstieg Höhe und Geschwindigkeit, damit die Bremstriebwerke geregelt werden können. Probenrückführung verlangt zusätzlich eine Probennahmevorrichtung mit Probenbehälter im Nutzlastsystem und eine Rückkehrkapsel mit eigenem Hitzeschild für den Wiedereintritt.",
           "begruendung": "modellwissen",
           "belege": [],
           "sicherheit": "gering",
@@ -1540,10 +1540,19 @@
         "kategorie": "sonstig"
       },
       {
+        "id": "E87",
+        "name": "Eintritts- und Abstiegssystem",
+        "typ": "subsystem",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
         "id": "E79",
         "name": "Hitzeschild",
         "typ": "komponente",
-        "eltern_id": "E78",
+        "eltern_id": "E87",
         "absatz_ids": [
           "P25",
           "P26"
@@ -1553,6 +1562,24 @@
         "id": "E80",
         "name": "Fallschirmsystem",
         "typ": "komponente",
+        "eltern_id": "E87",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E86",
+        "name": "Landeradar",
+        "typ": "komponente",
+        "eltern_id": "E87",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E88",
+        "name": "Aufsetz- und Rückführsystem",
+        "typ": "subsystem",
         "eltern_id": "E78",
         "absatz_ids": [
           "P26"
@@ -1562,7 +1589,7 @@
         "id": "E81",
         "name": "Landevorrichtung",
         "typ": "komponente",
-        "eltern_id": "E78",
+        "eltern_id": "E88",
         "absatz_ids": [
           "P26"
         ]
@@ -1571,16 +1598,7 @@
         "id": "E85",
         "name": "Rückkehrkapsel",
         "typ": "komponente",
-        "eltern_id": "E78",
-        "absatz_ids": [
-          "P26"
-        ]
-      },
-      {
-        "id": "E86",
-        "name": "Landeradar",
-        "typ": "komponente",
-        "eltern_id": "E78",
+        "eltern_id": "E88",
         "absatz_ids": [
           "P26"
         ]

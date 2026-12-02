@@ -126,7 +126,7 @@
       "absaetze": [
         {
           "absatz_id": "P1",
-          "text": "Ein Marsrover ist nach der deutschsprachigen Enzyklopädie ein ferngesteuertes Fahrzeug für die Marsforschung mit Messgeräten und Werkzeugen, das per Funk von der Erde gesteuert wird, teils autonom handelt und seine Messergebnisse zur Erde sendet. Anders als ortsfeste Lander kann er nach der englischsprachigen Enzyklopädie mehr Gelände untersuchen und gezielt zu interessanten Stellen fahren. Wegen der Funklaufzeit muss er nach der NASA halbautonom sein. Sojourner und die Mars Exploration Rover waren solarbetrieben, Curiosity nutzt Radionuklidgeneratoren; die Rocker-Bogie-Aufhängung von Sojourner wurde auf alle späteren Marsrover übertragen.",
+          "text": "Ein Marsrover ist nach der deutschsprachigen Enzyklopädie ein ferngesteuertes Fahrzeug für die Marsforschung mit Messgeräten und Werkzeugen, das per Funk von der Erde gesteuert wird, teils autonom handelt und seine Messergebnisse zur Erde sendet. Anders als ortsfeste Lander kann er nach der englischsprachigen Enzyklopädie mehr Gelände untersuchen und gezielt zu interessanten Stellen fahren. Wegen der Funklaufzeit muss er nach der NASA halbautonom sein. Sojourner und die Mars Exploration Rover waren solarbetrieben, Curiosity nutzt Radionuklidgeneratoren; die Rocker-Bogie-Aufhängung von Sojourner wurde nach der NASA auf die späteren NASA-Rover übertragen.",
           "begruendung": "belegt",
           "belege": [
             {
@@ -324,7 +324,7 @@
         },
         {
           "absatz_id": "P10",
-          "text": "Das Lenksystem besteht aus Lenkantrieben an den lenkbaren Rädern und einer Lenkregelung im Rover-Rechner, die die Lenkwinkel aller Räder auf einen gemeinsamen Drehpunkt abstimmt. Lenkrad, Lenksäule und Lenkgetriebe entfallen, weil die Sollwerte vom Leitstand oder aus der Gefahrenvermeidung kommen. Sechs statt vier lenkbare Räder erfordern zusätzliche Lenkantriebe an den Mittelrädern und eine Lenkregelung, die auch den Laufmodus koordiniert.",
+          "text": "Das Lenksystem besteht aus Lenkantrieben an den lenkbaren Rädern und einer Lenkregelung im Rover-Rechner, die die Lenkwinkel aller Räder auf einen gemeinsamen Drehpunkt abstimmt. Lenkrad, Lenksäule und Lenkgetriebe entfallen, weil die Sollwerte vom Leitstand oder aus der Gefahrenvermeidung kommen. Ohne Lenkantriebe lässt sich der Rover auch über Drehzahlunterschiede der Radantriebe lenken, mit mehr Schlupf und Radverschleiß. Sechs statt vier lenkbare Räder erfordern zusätzliche Lenkantriebe an den Mittelrädern und eine Lenkregelung, die auch den Laufmodus koordiniert.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -332,9 +332,10 @@
               "P9",
               "P11",
               "P21",
-              "Mehrere einzeln gelenkte Räder rollen nur dann ohne Verspannung, wenn ihre Lenkwinkel abgestimmt sind."
+              "Mehrere einzeln gelenkte Räder rollen nur dann ohne Verspannung, wenn ihre Lenkwinkel abgestimmt sind.",
+              "Einzeln angetriebene Räder erzeugen bei unterschiedlichen Drehzahlen ein Giermoment, das das Fahrzeug unter Schlupf dreht."
             ],
-            "schluss": "Lenkantriebe und Lenkregelung bilden das Lenksystem; die Zahl lenkbarer Räder ist eine Variante."
+            "schluss": "Lenkantriebe und Lenkregelung bilden das Lenksystem; die Zahl lenkbarer Räder ist eine Variante. Die Lenkart reicht von Einzelradlenkung der Eckräder oder aller Räder bis zum Lenken über Drehzahlunterschiede."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
@@ -537,16 +538,17 @@
         },
         {
           "absatz_id": "P20",
-          "text": "Die Fahrzeugsteuerung und Information gliedert sich in Bordrechner (Rover-Rechner, Datenspeicher), Navigation (Navigationskameras, Inertialmesseinheit, Sonnensensor) und Telekommunikation (Hochgewinnantenne, Niedriggewinnantenne, UHF-Relaisantenne). Der Kommunikationsweg ist eine Architekturentscheidung: Direktverbindung begrenzt das Datenvolumen, ein Relais über Orbiter macht den Betrieb von deren Überflügen abhängig, ein Relais über eine Landestation bindet den Rover an deren Nähe. Der Datenspeicher puffert Daten bis zum nächsten Kontakt.",
+          "text": "Die Fahrzeugsteuerung und Information gliedert sich in Bordrechner (Rover-Rechner, Datenspeicher), Navigation (Navigationskameras, Inertialmesseinheit, Sonnensensor, Radwinkelgeber) und Telekommunikation (Hochgewinnantenne, Niedriggewinnantenne, UHF-Relaisantenne). Der Kommunikationsweg ist eine Architekturentscheidung: Direktverbindung begrenzt das Datenvolumen, ein Relais über Orbiter macht den Betrieb von deren Überflügen abhängig, ein Relais über eine Landestation bindet den Rover an deren Nähe. Der Datenspeicher puffert Daten bis zum nächsten Kontakt. Zwischen den Aufnahmen wird die Position aus den Radumdrehungen fortgeschrieben, die die Radwinkelgeber erfassen, und mit Stereobildern korrigiert.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P18",
               "P19",
-              "P11"
+              "P11",
+              "Q1 (Abschnitt Navigation Cameras): Bei Blindfahrt berechnet der Rover-Rechner die Strecke aus den Radumdrehungen, ohne Radschlupf zu prüfen."
             ],
-            "schluss": "Bordrechner, Navigation und Telekommunikation bilden die Subsysteme; der Kommunikationsweg ist eine Variante mit Folgen für Leitstand und Datenspeicher."
+            "schluss": "Bordrechner, Navigation und Telekommunikation bilden die Subsysteme; der Kommunikationsweg ist eine Variante mit Folgen für Leitstand und Datenspeicher. Radwinkelgeber liefern die Wegmessung zwischen den Stereoaufnahmen."
           },
           "sicherheit": "mittel",
           "aussagetyp": "variante",
@@ -578,16 +580,19 @@
         },
         {
           "absatz_id": "P22",
-          "text": "Assistenz und Sicherheit umfassen Gefahrenerkennungskameras, Gefahrenvermeidungssoftware und den Fehlerschutz, der Grenzwerte überwacht, Fahrten abbricht, auf den Reserverechner umschaltet und nach dem Vorbild von Raumsonden einen sicheren Zustand mit Funkbereitschaft herstellt. Der Autonomiegrad bestimmt Rechenleistung, Kameraabdeckung und Energiebedarf sowie die Planungslast des Leitstands.",
+          "text": "Assistenz und Sicherheit umfassen Gefahrenerkennungskameras, Gefahrenvermeidungssoftware und den Fehlerschutz, der Grenzwerte überwacht, Fahrten abbricht, auf den Reserverechner umschaltet und nach dem Vorbild von Raumsonden einen sicheren Zustand mit Funkbereitschaft herstellt. Der Autonomiegrad bestimmt Rechenleistung, Kameraabdeckung und Energiebedarf sowie die Planungslast des Leitstands. Zur Wahl stehen Fernsteuerung mit vom Leitstand geplanten Fahrwegen als Blindfahrt, Gefahrenvermeidung an Bord mit Haltepausen und autonome Fahrwegplanung an Bord über längere Strecken.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P18",
+              "P5",
+              "P11",
+              "Q1 (Abschnitt Navigation Cameras): Bei Blindfahrt befiehlt das Team Strecke und Richtung, und der Rover-Rechner berechnet die Strecke aus den Radumdrehungen, ohne hinzusehen.",
               "P21",
               "Analogieschluss von der Raumsonde (A-0114/P21): Fehlerschutz mit sicherem Zustand und Umschaltung auf redundante Hardware."
             ],
-            "schluss": "Der Fehlerschutz eines Marsrovers entspricht dem einer Raumsonde; der Autonomiegrad koppelt Assistenz, Steuerung und Leitstand."
+            "schluss": "Der Fehlerschutz eines Marsrovers entspricht dem einer Raumsonde; der Autonomiegrad koppelt Assistenz, Steuerung und Leitstand. Fernsteuerung mit Blindfahrt, Gefahrenvermeidung mit Haltepausen und autonome Fahrwegplanung sind die Alternativen des Autonomiegrads."
           },
           "sicherheit": "gering",
           "aussagetyp": "loesung",
@@ -627,7 +632,7 @@
         },
         {
           "absatz_id": "P24",
-          "text": "Das Thermomanagement besteht aus passiver Thermalkontrolle mit Thermalisolierung und Wärmeabstrahlflächen und aktiver Thermalkontrolle mit elektrischen Heizelementen, Radionuklid-Heizelementen, Temperatursensoren und, bei Radionuklidgenerator, einem Wärmetransportkreislauf, der Abwärme in den Rumpf leitet und Überschuss an die Abstrahlflächen gibt. Ein solarbetriebener Rover überbrückt die Nacht mit Isolation und Heizelementen. Die Temperatursensoren melden an den Rover-Rechner, der die Heizelemente schaltet.",
+          "text": "Das Thermomanagement besteht aus passiver Thermalkontrolle mit Thermalisolierung und Wärmeabstrahlflächen und aktiver Thermalkontrolle mit elektrischen Heizelementen, Radionuklid-Heizelementen, Temperatursensoren und, bei Radionuklidgenerator, einem Wärmetransport, etwa einem gepumpten Flüssigkeitskreislauf als Wärmetransportkreislauf, der Abwärme in den Rumpf leitet und Überschuss an die Abstrahlflächen gibt. Ein solarbetriebener Rover überbrückt die Nacht mit Isolation und Heizelementen. Die Temperatursensoren melden an den Rover-Rechner, der die Heizelemente schaltet.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -635,11 +640,12 @@
               "P23",
               "P7",
               "P18",
-              "Stetig erzeugte Wärme muss verteilt und, soweit nicht benötigt, abgegeben werden."
+              "Stetig erzeugte Wärme muss verteilt und, soweit nicht benötigt, abgegeben werden.",
+              "Annahme über die Bauweise von Rovern mit Radionuklidgenerator ohne Quelle"
             ],
             "schluss": "Passive und aktive Thermalkontrolle bilden die Subsysteme; die Energiequelle bestimmt, ob Abwärme verteilt oder Heizleistung bereitgestellt werden muss."
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "aussagetyp": "variante",
           "herangezogene_artikel_ids": []
         }
@@ -707,7 +713,7 @@
       "absaetze": [
         {
           "absatz_id": "P27",
-          "text": "Elektrisch: Solargenerator und Radionuklidgenerator an Laderegler, dieser an Bordnetzbatterie, diese an Stromverteiler; Stromverteiler an Motorsteuerelektronik, Rover-Rechner, Heizelemente und über den Leitungssatz an die Instrumente; Motorsteuerelektronik an Radantriebe. Mechanisch: Radantriebe und Lenkantriebe an Räder, diese über Aufhängung und Ausgleichsmechanismus an die Warme Elektronikbox; Kameramast an Geräteplattform; Roboterarm an Werkzeugkopf. Thermisch: Radionuklidgenerator über Wärmetransportkreislauf an Rumpf und Abstrahlflächen. Stofflich: Bohrer an Probenhandhabungsmechanismus, dieser an Probenbehälter und Analyselabor. Information: Sensoren und Gefahrenvermeidung an Rover-Rechner, dieser über Bussystem an Antriebe, Arm und Lenkregelung; Antennen über Bodenstationsnetz zum Rover-Betriebszentrum und zurück.",
+          "text": "Elektrisch: Solargenerator und Radionuklidgenerator an Laderegler, dieser an Bordnetzbatterie, diese an Stromverteiler; Stromverteiler an Motorsteuerelektronik, Rover-Rechner, Heizelemente und über den Leitungssatz an die Instrumente; Motorsteuerelektronik an Radantriebe. Mechanisch: Radantriebe und Lenkantriebe an Räder, diese über Aufhängung und Ausgleichsmechanismus an die Warme Elektronikbox; Kameramast an Geräteplattform; Roboterarm an Werkzeugkopf. Thermisch: Radionuklidgenerator über Wärmetransportkreislauf an Rumpf und Abstrahlflächen. Stofflich: Bohrer an Probenhandhabungsmechanismus, dieser an Probenbehälter und Analyselabor. Information: Sensoren, Radwinkelgeber und Gefahrenvermeidung an Rover-Rechner, dieser über Bussystem an Antriebe, Arm und Lenkregelung; Antennen über Bodenstationsnetz zum Rover-Betriebszentrum und zurück.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -736,7 +742,7 @@
       "absaetze": [
         {
           "absatz_id": "P28",
-          "text": "Fahrzeuglasten tragen: Rumpfstruktur, Warme Elektronikbox, Fahrwerk; Fahrzeug fortbewegen: Radantriebe, Räder, Aufhängung, Radschwenkantriebe; Antriebsleistung erzeugen: Radantriebe, Motorsteuerelektronik; Fahrzeug lenken: Lenkantriebe, Lenkregelung; Bauteile entfalten: Entfaltungsmechanismen, Radantriebe; Elektrische Energie erzeugen: Solargenerator, Radionuklidgenerator; Energie speichern: Bordnetzbatterie; Elektrische Energie verteilen: Laderegler, Stromverteiler, Leitungssatz; Fahrereingaben erfassen, Fahrerinformationen anzeigen: Rover-Betriebszentrum; Daten übertragen: Bussystem, Antennen, Bodenstationsnetz; Kommandosequenzen ausführen: Rover-Rechner; Fahrzeugposition bestimmen: Navigation; Fahrzeugumfeld erfassen: Gefahrenerkennungskameras, Navigationskameras; Fahrweg autonom planen: Gefahrenvermeidungssoftware, Rover-Rechner; Fahrzeugzustand überwachen: Fehlerschutz, Temperatursensoren; Antennen und Instrumente ausrichten: Kameramast, Hochgewinnantenne; Objekte handhaben: Roboterarm, Werkzeugkopf; Messdaten erfassen: Instrumente; Umweltparameter messen: Umweltmessstation; Bodenproben entnehmen: Bohrer; Proben verarbeiten: Probenhandhabungsmechanismus, Probenbehälter, Analyselabor; Betriebstemperatur regeln: Thermalkontrolle.",
+          "text": "Fahrzeuglasten tragen: Rumpfstruktur, Warme Elektronikbox, Fahrwerk; Fahrzeug fortbewegen: Radantriebe, Räder, Aufhängung, Radschwenkantriebe; Antriebsleistung erzeugen: Radantriebe, Motorsteuerelektronik; Fahrzeug verzögern, Fahrzeug festhalten: Radantriebe; Fahrzeug lenken: Lenkantriebe, Lenkregelung; Bauteile entfalten: Entfaltungsmechanismen, Radantriebe; Elektrische Energie erzeugen: Solargenerator, Radionuklidgenerator; Energie speichern: Bordnetzbatterie; Elektrische Energie verteilen: Laderegler, Stromverteiler, Leitungssatz; Fahrereingaben erfassen, Fahrerinformationen anzeigen: Rover-Betriebszentrum; Daten übertragen: Bussystem, Antennen, Bodenstationsnetz; Kommandosequenzen ausführen: Rover-Rechner; Fahrzeugposition bestimmen: Navigation, Radwinkelgeber; Fahrzeugumfeld erfassen: Gefahrenerkennungskameras, Navigationskameras; Fahrweg autonom planen: Gefahrenvermeidungssoftware, Rover-Rechner; Fahrzeugzustand überwachen: Fehlerschutz, Temperatursensoren; Antennen und Instrumente ausrichten: Kameramast, Hochgewinnantenne; Objekte handhaben: Roboterarm, Werkzeugkopf; Messdaten erfassen: Instrumente; Umweltparameter messen: Umweltmessstation; Bodenproben entnehmen: Bohrer; Proben verarbeiten: Probenhandhabungsmechanismus, Probenbehälter, Analyselabor; Betriebstemperatur regeln: Thermalkontrolle.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -1321,6 +1327,17 @@
         ]
       },
       {
+        "id": "E71",
+        "name": "Radwinkelgeber",
+        "typ": "komponente",
+        "eltern_id": "E50",
+        "absatz_ids": [
+          "P20",
+          "P27",
+          "P28"
+        ]
+      },
+      {
         "id": "E54",
         "name": "Telekommunikation",
         "typ": "subsystem",
@@ -1669,9 +1686,11 @@
           "E51",
           "E52",
           "E53",
-          "E48"
+          "E48",
+          "E71"
         ],
         "absatz_ids": [
+          "P20",
           "P18",
           "P28"
         ]
@@ -1806,6 +1825,29 @@
         "absatz_ids": [
           "P23",
           "P24",
+          "P28"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P28"
+        ]
+      },
+      {
+        "id": "F25",
+        "name": "Fahrzeug festhalten",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P3",
+          "P5",
           "P28"
         ]
       }
@@ -2322,12 +2364,23 @@
           "P27"
         ],
         "schnittstelle": "X-Band-Kommandoverbindung"
+      },
+      {
+        "id": "S46",
+        "von": "E71",
+        "nach": "E48",
+        "art": "information",
+        "medium": "Radumdrehungen",
+        "absatz_ids": [
+          "P20",
+          "P27"
+        ]
       }
     ],
     "entfallene_kategorien": [
       {
         "kategorie": "bremse",
-        "grund": "Kein eigenes Bremssystem: Der Rover fährt sehr langsam und wird über die Radantriebe verzögert und gehalten; ob die Radantriebe Haltebremsen besitzen, ist nicht belegt (siehe offene Punkte)."
+        "grund": "Kein eigenständiges Bremssystem angenommen: Verzögern und Festhalten übernehmen die Radantriebe; ob sie Haltebremsen besitzen, ist offen (siehe offene Punkte)."
       },
       {
         "kategorie": "beleuchtung_sicht",
@@ -2399,7 +2452,7 @@
           },
           {
             "element_id": "E23",
-            "beschreibung": "Bei schwenkbaren Schwingen sind alle sechs Räder lenkbar, sonst nur die vier äußeren."
+            "beschreibung": "Bei schwenkbaren Schwingen müssen alle sechs Räder für den Laufmodus schwenk- und lenkbar sein."
           },
           {
             "element_id": "E24",
@@ -2524,6 +2577,85 @@
           "P14",
           "P15"
         ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E58",
+        "bezeichnung": "Autonomiegrad der Fahrt",
+        "alternativen": [
+          "Fernsteuerung mit vom Leitstand geplanten Fahrwegen (Blindfahrt)",
+          "Gefahrenvermeidung an Bord mit Haltepausen",
+          "Autonome Fahrwegplanung an Bord über längere Strecken"
+        ],
+        "auswahlkriterien": [
+          "Kommunikationssitzungen je Sol",
+          "Geforderte Fahrstrecke je Sol",
+          "Rechenleistung und Energiebudget",
+          "Geländeschwierigkeit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E48",
+            "beschreibung": "Rechenleistung des Rover-Rechners, gegebenenfalls eigener Bildverarbeitungsrechner bei autonomer Fahrwegplanung."
+          },
+          {
+            "element_id": "E51",
+            "beschreibung": "Abdeckung und Auflösung der Navigationskameras für Karten aus Stereobildern."
+          },
+          {
+            "element_id": "E59",
+            "beschreibung": "Zahl und Blickfeld der Gefahrenerkennungskameras bei Gefahrenvermeidung an Bord."
+          },
+          {
+            "element_id": "E26",
+            "beschreibung": "Planungslast und Planungszyklus des Rover-Betriebszentrums; bei Blindfahrt plant der Leitstand jeden Fahrweg."
+          },
+          {
+            "element_id": "E20",
+            "beschreibung": "Energiebedarf für Rechnen und für Haltepausen beim Fahren."
+          }
+        ],
+        "absatz_ids": [
+          "P21",
+          "P22"
+        ]
+      },
+      {
+        "id": "V7",
+        "element_id": "E22",
+        "bezeichnung": "Lenkart",
+        "alternativen": [
+          "Einzelradlenkung der vier Eckräder",
+          "Einzelradlenkung aller sechs Räder",
+          "Lenken über Drehzahlunterschiede der Radantriebe ohne Lenkantriebe"
+        ],
+        "auswahlkriterien": [
+          "Manövrierbedarf",
+          "Masse und Zahl der Antriebe",
+          "Radverschleiß und Schlupf im Gelände"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E23",
+            "beschreibung": "Zahl der Lenkantriebe: vier, sechs oder keine."
+          },
+          {
+            "element_id": "E24",
+            "beschreibung": "Lenkregelung stimmt Lenkwinkel ab oder regelt beim Lenken über Drehzahlunterschiede die Raddrehzahlen."
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Motorsteuerelektronik muss beim Lenken über Drehzahlunterschiede die Radantriebe einzeln und schlupfgerecht ansteuern."
+          },
+          {
+            "element_id": "E44",
+            "beschreibung": "Leitungssatz zu den Lenkantrieben entfällt oder wächst mit der Zahl gelenkter Räder."
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
       }
     ],
     "klaerungsfragen": [
@@ -2600,7 +2732,10 @@
           "E12"
         ],
         "anlass": "anforderung",
-        "relevanz": "Davon hängen Leistung der Radantriebe, Energiebedarf und Autonomiegrad der Fahrten ab."
+        "relevanz": "Davon hängen Leistung der Radantriebe, Energiebedarf und Autonomiegrad der Fahrten ab.",
+        "variante_ids": [
+          "V6"
+        ]
       },
       {
         "id": "K7",
@@ -2611,7 +2746,7 @@
         "anlass": "architekturentscheidung",
         "relevanz": "Davon hängt ab, wie viele Räder Lenkantriebe brauchen und welche Lenkwinkel die Aufhängung zulassen muss.",
         "variante_ids": [
-          "V2"
+          "V7"
         ]
       },
       {
@@ -2624,7 +2759,8 @@
         "anlass": "betrieb",
         "relevanz": "Davon hängen Planungszyklus, Autonomiebedarf des Rovers und Größe des Datenspeichers ab.",
         "variante_ids": [
-          "V4"
+          "V4",
+          "V6"
         ]
       },
       {
@@ -2694,6 +2830,41 @@
         "variante_ids": [
           "V5"
         ]
+      },
+      {
+        "id": "K15",
+        "frage": "Muss der Rover am Hang auch bei abgeschalteten Radantrieben stehen bleiben?",
+        "element_ids": [
+          "E12",
+          "E13"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängt ab, ob die Radantriebe Haltebremsen brauchen und wie viel Energie das Halten kostet."
+      },
+      {
+        "id": "K16",
+        "frage": "Wie lange soll der Rover betrieben werden, und in welchem Breitengrad- und Höhenbereich liegt das Einsatzgebiet?",
+        "element_ids": [
+          "E1",
+          "E15"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Energiequelle, Heizbedarf und Batteriekapazität ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K17",
+        "frage": "Welche Masse und welches Stauvolumen stellt das Landesystem für den Rover bereit?",
+        "element_ids": [
+          "E2"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Ausbringungsart, Faltbarkeit des Fahrwerks und Umfang der Nutzlast ab.",
+        "variante_ids": [
+          "V3"
+        ]
       }
     ],
     "anforderungsthemen": [
@@ -2758,7 +2929,8 @@
           "Energie je Sol",
           "Batteriekapazität",
           "Leistungsabnahme über die Missionsdauer",
-          "Betriebslebensdauer"
+          "Betriebslebensdauer",
+          "Leistungsminderung durch Staubablagerung"
         ]
       },
       {
@@ -2852,6 +3024,21 @@
           "Heizleistung in der Nacht",
           "Abzuführende Wärmeleistung",
           "Überlebenstemperatur"
+        ]
+      },
+      {
+        "id": "R12",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "thema": "Mechanische Lasten und Stauzustand",
+        "kenngroessen": [
+          "Quasistatische Startlast",
+          "Vibrations- und Schocklasten bei Start und Landung",
+          "Aufsetzlast",
+          "Rovermasse",
+          "Hüllmaße im Stauzustand"
         ]
       }
     ]
