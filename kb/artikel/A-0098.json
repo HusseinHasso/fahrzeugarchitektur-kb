@@ -3,8 +3,8 @@
   "artikel_id": "A-0098",
   "artikeltyp": "blatt",
   "titel": "VTOL-Flugzeug",
-  "betrachtungsumfang": "Generische Referenzarchitektur des bemannten VTOL-Flugzeugs: Starrflügelflugzeug mit Senkrechtstart- und Senkrechtlandefähigkeit (im US-Recht Powered-lift), das im Schwebe- und Langsamflug von angetriebenen Hub- und Schuberzeugern und im Reiseflug vom Tragflügel getragen wird, zivil und militärisch ohne Waffenanlage. Betrachtete Bauweisen: Schubumlenkung über Schwenkdüsen eines Mantelstromtriebwerks, Hubgebläse mit schwenkbarer Heckdüse, getrennte Hub- und Reiseflugantriebe (Lift+Cruise mit Hubrotoren oder Hubtriebwerken) und Kippflügel. Betrachtete Antriebsarten: Gasturbine (Energiespeicher Kraftstofftank, Energiewandler Triebwerk), batterieelektrisch (Energiespeicher Traktionsbatterie, Energiewandler Traktionsmaschine mit Wechselrichter) und turboelektrisch (Energiespeicher Kraftstofftank und Traktionsbatterie, Energiewandler Triebwerk mit Generator sowie Traktionsmaschine). Ausdrücklich ausgeschlossen sind Kipprotorflugzeuge mit großen Proprotoren an den Flügelenden (eigener Artikel A-0097), Hubschrauber, Tragschrauber, Flugschrauber, flügellose Multicopter, Heckstarter, unbemannte VTOL-Luftfahrzeuge, Antriebe mit Wasserstoff-Brennstoffzelle oder Kolbenmotor sowie Waffenanlagen.",
-  "status": "in_arbeit",
+  "betrachtungsumfang": "Generische Referenzarchitektur des bemannten VTOL-Flugzeugs: Starrflügelflugzeug mit Senkrechtstart- und Senkrechtlandefähigkeit (im US-Recht Powered-lift), das im Schwebe- und Langsamflug von angetriebenen Hub- und Schuberzeugern und im Reiseflug vom Tragflügel getragen wird, zivil und militärisch ohne Waffenanlage. Betrachtete Bauweisen: Schubumlenkung über Schwenkdüsen eines Mantelstromtriebwerks, Hubgebläse mit schwenkbarer Heckdüse, getrennte Hub- und Reiseflugantriebe (Lift+Cruise mit Hubrotoren oder Hubtriebwerken), Kippflügel, Kippgondeln (verteilte schwenkbare Propeller oder Mantelpropeller an festem Flügel, ganz oder teilweise schwenkbar) und Kippstrahl (schwenkbare Strahltriebwerke an festem Flügel). Betrachtete Antriebsarten: Gasturbine (Energiespeicher Kraftstofftank, Energiewandler Triebwerk), batterieelektrisch (Energiespeicher Traktionsbatterie, Energiewandler Traktionsmaschine mit Wechselrichter) und turboelektrisch (Energiespeicher Kraftstofftank und Traktionsbatterie, Energiewandler Triebwerk mit Generator sowie Traktionsmaschine). Ausdrücklich ausgeschlossen sind Kipprotorflugzeuge mit großen Proprotoren an den Flügelenden (eigener Artikel A-0097), Hubschrauber, Tragschrauber, Flugschrauber, flügellose Multicopter, Heckstarter, unbemannte VTOL-Luftfahrzeuge, Antriebe mit Wasserstoff-Brennstoffzelle oder Kolbenmotor sowie Waffenanlagen.",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -109,9 +109,18 @@
           "text": "Senkrechtstart und -landung (VTOL) bezeichnet die Fähigkeit eines Luftfahrzeugs, senkrecht und ohne Start- und Landebahn zu starten und zu landen; der Begriff wird in der Regel auf Starrflügelflugzeuge bezogen. Das US-Luftrecht (14 CFR § 1.1, Geltungsbereich USA) nennt diese Klasse Powered-lift: Luftfahrzeuge schwerer als Luft, die senkrecht starten und landen und langsam fliegen können, dabei hauptsächlich von triebwerksgetriebenen Auftriebseinrichtungen oder Triebwerksschub und im Horizontalflug von nicht rotierenden Tragflächen getragen werden. Wo eine Bahn vorhanden ist, starten solche Flugzeuge mit Rollstrecke, weil das Abflugmasse, Reichweite oder Nutzlast erhöht.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q1", "fundstelle": "Einleitung: Begriff Senkrechtstart und -landung, Bezug auf Starrflügelflugzeuge"},
-            {"quellen_id": "Q7", "fundstelle": "§ 1.1 General definitions, Begriffsbestimmung „Powered-lift“"},
-            {"quellen_id": "Q2", "fundstelle": "Einleitung (Nutzung einer Bahn, wenn vorhanden) und Abschnitt „VTOL“ (STOVL steigert Abflugmasse, Reichweite oder Nutzlast)"}
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung: Begriff Senkrechtstart und -landung, Bezug auf Starrflügelflugzeuge"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "§ 1.1 General definitions, Begriffsbestimmung „Powered-lift“"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung (Nutzung einer Bahn, wenn vorhanden) und Abschnitt „VTOL“ (STOVL steigert Abflugmasse, Reichweite oder Nutzlast)"
+            }
           ],
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
@@ -122,7 +131,11 @@
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P1", "Q7", "Tragflügelauftrieb setzt Anströmung voraus und fehlt im Schwebeflug"],
+            "praemissen": [
+              "P1",
+              "Q7",
+              "Tragflügelauftrieb setzt Anströmung voraus und fehlt im Schwebeflug"
+            ],
             "schluss": "Ein VTOL-Flugzeug braucht zwei Auftriebsquellen und einen beherrschten Übergang; daraus folgen die Kopplungen zwischen Antrieb, Steuerung und Struktur."
           },
           "sicherheit": "hoch",
@@ -141,22 +154,33 @@
           "text": "Der Harrier besitzt zwei Fahrwerkseinheiten am Rumpf und je ein Stützfahrwerk nahe den Flügelspitzen. Die EASA-Sonderbedingung SC-VTOL-01 verlangt in VTOL.2305 ein Fahrwerk, das das Flugzeug am Boden stabil abstützt und führt und wahrscheinliche Systemausfälle berücksichtigt; ein betätigtes Fahrwerk muss sicher in Landestellung gehalten werden und sich auf alternativem Weg ausfahren lassen.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q3", "fundstelle": "Abschnitt Design: two landing gear units on the fuselage and two outrigger landing gear units"},
-            {"quellen_id": "Q6", "fundstelle": "VTOL.2305 Landing gear systems, (a) und (c)"}
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Design: two landing gear units on the fuselage and two outrigger landing gear units"
+            },
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "VTOL.2305 Landing gear systems, (a) und (c)"
+            }
           ],
           "aussagetyp": "loesung",
           "herangezogene_artikel_ids": []
         },
         {
           "absatz_id": "P4",
-          "text": "Fahrzeugstruktur und Fahrwerk gliedern sich in die Zelle mit Rumpf und Türen und das Fahrwerk mit Hauptfahrwerk, Stützfahrwerk sowie Räder und Reifen. Die Zelle leitet im Schwebeflug die Kräfte der Hub- und Schuberzeuger, im Reiseflug den Flügelauftrieb in den Rumpf und muss beide Lastpfade tragen. Sitzt ein großes Triebwerk mittig im Rumpf, bleibt Raum nur für ein Tandemfahrwerk mit Stützfahrwerk; Alternative ist ein Bugradfahrwerk, und Flugzeuge ohne Rollbetrieb kommen mit Kufen aus.",
+          "text": "Fahrzeugstruktur und Fahrwerk gliedern sich in die Zelle mit Rumpf und Türen und das Fahrwerk mit Hauptfahrwerk, Stützfahrwerk sowie Räder und Reifen. Die Zelle leitet im Schwebeflug die Kräfte der Hub- und Schuberzeuger, im Reiseflug den Flügelauftrieb in den Rumpf und muss beide Lastpfade tragen. Liegen Triebwerk und Schwenkdüsen mittig am Schwerpunkt, bleibt dort wenig Raum für ein Hauptfahrwerk; der Harrier löst das mit Tandemfahrwerk und Stützfahrwerk an den Flügeln, andere Strahlbauweisen mit Bugradfahrwerk. Flugzeuge ohne Rollbetrieb kommen mit Kufen aus.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P2", "P3", "Q3: Triebwerk im Rumpf eingebaut", "Kufen erlauben kein Rollen am Boden"],
-            "schluss": "Die Zelle trägt zwei Lastpfade; die Fahrwerksanordnung folgt aus Triebwerkslage und geplantem Bodenbetrieb."
+            "praemissen": [
+              "P2",
+              "P3",
+              "Q3: Tandemfahrwerk mit Stützfahrwerk des Harrier (P3)",
+              "Kufen erlauben kein Rollen am Boden"
+            ],
+            "schluss": "Die Zelle trägt zwei Lastpfade; die Fahrwerksanordnung ist eine Entwurfsentscheidung, die von Triebwerkslage und geplantem Bodenbetrieb abhängt."
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "aussagetyp": "variante",
           "herangezogene_artikel_ids": []
         }
@@ -172,22 +196,33 @@
           "text": "Das NASA-Kippflügelkonzept trägt sechs Proprotoren an einem kippbaren, gepfeilten Hauptflügel, damit sie längs versetzt sind und Folgeausfälle vermieden werden, sowie zwei kippbare Proprotoren an den Spitzen eines festen Höhenleitwerks; der Flügel hat konventionelle Klappen. Beim Lift+Cruise-Typ fliegt das Flugzeug möglichst als Starrflügler, die Hubrotoren stehen im Reiseflug still, und ein kleiner, auf den Reiseflug optimierter Flügel genügt.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q9", "fundstelle": "Abstract und Abschnitt zu den Konfigurationsentscheidungen (sechs Proprotoren am Hauptflügel, zwei am T-Leitwerk, gepfeilter Flügel gegen Folgeausfälle, conventional flaps)"},
-            {"quellen_id": "Q8", "fundstelle": "Abschnitt V.C Lift+Cruise VTOL Aircraft, Einleitung und Vorteilsliste Punkt 6"}
+            {
+              "quellen_id": "Q9",
+              "fundstelle": "Abstract und Abschnitt zu den Konfigurationsentscheidungen (sechs Proprotoren am Hauptflügel, zwei am T-Leitwerk, gepfeilter Flügel gegen Folgeausfälle, conventional flaps)"
+            },
+            {
+              "quellen_id": "Q8",
+              "fundstelle": "Abschnitt V.C Lift+Cruise VTOL Aircraft, Einleitung und Vorteilsliste Punkt 6"
+            }
           ],
           "aussagetyp": "variante",
           "herangezogene_artikel_ids": []
         },
         {
           "absatz_id": "P6",
-          "text": "Das Auftriebs- und Trimmsystem gliedert sich in das Tragwerk mit Tragflügel, Landeklappen und, bei Kippflügeln, Flügelkippmechanismus sowie in das Leitwerk. Mit wachsender Fahrt übernimmt der Tragflügel den Auftrieb und entlastet die Hub- und Schuberzeuger. Im Schwebeflug fehlt die Anströmung, Leitwerk und Klappen wirken kaum; die Steuermomente muss dann das Lenksystem über Schub erzeugen.",
+          "text": "Das Auftriebs- und Trimmsystem gliedert sich in das Tragwerk mit Tragflügel, Landeklappen und, bei Kippflügeln, Flügelkippmechanismus sowie in das Leitwerk. Mit wachsender Fahrt übernimmt der Tragflügel den Auftrieb und entlastet die Hub- und Schuberzeuger. Im Schwebeflug fehlt die Anströmung; nicht angeblasene Leitwerks- und Klappenflächen wirken kaum. Bei Kippflügel- und Kippgondelbauweisen liegen Teile des Flügels im Propellerstrahl und behalten eine Restwirkung; die Steuermomente muss dann vor allem das Lenksystem über Schub erzeugen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P2", "P5", "Aerodynamische Kräfte wachsen mit dem Staudruck"],
-            "schluss": "Der Tragflügel übernimmt den Auftrieb erst mit der Fahrt; im Schwebeflug sind aerodynamische Steuer- und Trimmflächen nahezu wirkungslos."
+            "praemissen": [
+              "P2",
+              "P5",
+              "Aerodynamische Kräfte wachsen mit dem Staudruck",
+              "Im Propellerstrahl liegende Flächen werden auch ohne Fahrt angeströmt"
+            ],
+            "schluss": "Der Tragflügel übernimmt den Auftrieb erst mit der Fahrt; im Schwebeflug wirken aerodynamische Steuer- und Trimmflächen nur, soweit sie im Propellerstrahl liegen."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
         }
@@ -203,34 +238,73 @@
           "text": "Der Harrier hat ein Pegasus-Mantelstromtriebwerk im Rumpf mit zwei Lufteinlässen und vier schwenkbaren Düsen, zwei für den Nebenstrom und zwei für den Kernstrom; der Düsenwinkel reicht von 0 bis 98 Grad, für Senkrechtflug werden 90 Grad gesetzt. Die F-35B nutzt statt Hubtriebwerken oder schwenkbarer Nebenstromdüsen ein Hubgebläse vor dem Triebwerk, angetrieben über eine Verlängerungswelle mit Kupplung und Kegelradgetriebe, und eine Schwenkdüse am Heck, die den Abgasstrahl gerade oder nach unten lenkt.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q3", "fundstelle": "Abschnitt Design (Pegasus, zwei Lufteinlässe, vier Düsen) und Abschnitt Flying the Harrier (Schubvektor 0° bis 98°, 90° für VTOL)"},
-            {"quellen_id": "Q4", "fundstelle": "Abschnitte Design and development und Operation (LiftFan, Antriebswelle mit Kupplung und Kegelradgetriebe, 3BSM)"}
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Design (Pegasus, zwei Lufteinlässe, vier Düsen) und Abschnitt Flying the Harrier (Schubvektor 0° bis 98°, 90° für VTOL)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitte Design and development und Operation (LiftFan, Antriebswelle mit Kupplung und Kegelradgetriebe, 3BSM)"
+            }
           ],
           "aussagetyp": "loesung",
           "herangezogene_artikel_ids": []
         },
         {
           "absatz_id": "P8",
-          "text": "Beim Lift+Cruise-Typ sind die Hubrotoren von den Vortriebsrotoren getrennt; das NASA-Konzept hat acht Hubrotoren und einen Druckpropeller. Die kleinen Rotoren werden über die Drehzahl gesteuert, ohne kollektive oder zyklische Blattverstellung, und jeder Motor treibt über ein eigenes Getriebe einen Rotor ohne mechanische Verbindung zu den anderen. Getrennte Hub- und Schubantriebe gibt es auch mit Hubtriebwerken, etwa bei der Mirage III V.",
+          "text": "Beim Lift+Cruise-Typ sind die Hubrotoren von den Vortriebsrotoren getrennt; das NASA-Konzept hat acht Hubrotoren und einen Druckpropeller. Die kleinen Rotoren werden über die Drehzahl gesteuert, ohne kollektive oder zyklische Blattverstellung, und jeder Motor treibt über ein eigenes Getriebe einen Rotor ohne mechanische Verbindung zu den anderen. Getrennte Hub- und Schubantriebe gibt es auch mit Hubtriebwerken, etwa bei der Mirage III V. Bei elektrischen Konvertiplanen schwenkt entweder der ganze Flügel oder nur die Rotoren; Mischbauweisen verbinden feste und schwenkbare Motoren. Zu den kombinierten Hub-/Schubantrieben zählen neben Kipprotor und Kippflügel auch Kippmanteltriebwerke (Tilt Duct) und Strahltriebwerke in Tilt-Jet-Bauweise.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q8", "fundstelle": "Abschnitt V.C Lift+Cruise VTOL Aircraft (getrennte Hubrotoren, acht Hubrotoren und Druckpropeller, Vorteilsliste Punkt 3, keine mechanische Verbindung bei RPM-Steuerung)"},
-            {"quellen_id": "Q1", "fundstelle": "Abschnitt Technik, Getrennte Hub- und Schubantriebe"}
+            {
+              "quellen_id": "Q8",
+              "fundstelle": "Abschnitt V.C Lift+Cruise VTOL Aircraft (getrennte Hubrotoren, acht Hubrotoren und Druckpropeller, Vorteilsliste Punkt 3, keine mechanische Verbindung bei RPM-Steuerung)"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Technik, Getrennte Hub- und Schubantriebe (Mirage III V) und Kombinierte Hub-/Schubantriebe (Kipprotor, Kippmanteltriebwerke/Tilt Duct, Strahltriebwerk Tilt Jet, Kippflügel)"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt Technology – Flight mechanisms (convertiplane: entire wing or just the rotors pivot; hybrid designs employ some fixed and some tilting motors)"
+            }
           ],
           "aussagetyp": "variante",
           "herangezogene_artikel_ids": []
         },
         {
           "absatz_id": "P9",
-          "text": "Das Antriebssystem gliedert sich in die Hub- und Schuberzeuger (Schwenkdüsen, Hubgebläse, Hubrotoren, Reiseflugpropeller, je nach Bauweise nur ein Teil davon), die Antriebsmaschinen (Triebwerk, Traktionsmaschine mit Wechselrichter, bei Gasturbinen zusätzlich ein Hilfstriebwerk) und die Kraftübertragung (Kupplung, Getriebe, Antriebswelle). Die Leistung fließt mechanisch oder elektrisch zu den Hub- und Schuberzeugern. Das Hilfstriebwerk startet das Triebwerk mit Druckluft; bei elektrischen Bauweisen entfällt es. Weil im Schwebeflug allein der Schub trägt, muss die Resultierende der Hubkräfte durch den Schwerpunkt gehen; die Erzeuger werden daher um ihn verteilt. Die Hub-Schub-Anordnung bestimmt Lenksystem, Energieversorgung und Zelle mit.",
+          "text": "Das Antriebssystem gliedert sich in die Hub- und Schuberzeuger (Schwenkdüsen, Hubgebläse, Hubrotoren, Reiseflugpropeller, bei Kippgondeln ein Gondelkippmechanismus, je nach Bauweise nur ein Teil davon), die Antriebsmaschinen (Triebwerk, Traktionsmaschine mit Wechselrichter, bei Gasturbinen gegebenenfalls ein Hilfstriebwerk) und die Kraftübertragung (Kupplung, Getriebe, Antriebswelle). Die Leistung fließt mechanisch oder elektrisch zu den Hub- und Schuberzeugern; bei Kippgondeln schwenken die Gondeln mit Antriebsmaschine und Propeller zwischen Hub- und Vortriebsrichtung. Weil im Schwebeflug allein der Schub trägt, muss die Resultierende der Hubkräfte durch den Schwerpunkt gehen; die Erzeuger werden daher um ihn verteilt. Die Hub-Schub-Anordnung bestimmt Lenksystem, Energieversorgung und Zelle mit.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P7", "P8", "P1", "Momentengleichgewicht im Schwebeflug: Hubkräfte müssen um den Schwerpunkt ausgeglichen sein", "Annahme: Gasturbinen werden mit Druckluft eines Hilfstriebwerks gestartet"],
-            "schluss": "Das Antriebssystem besteht aus Hub- und Schuberzeugern, Antriebsmaschinen (bei Gasturbinen mit Hilfstriebwerk zum Starten) und Kraftübertragung, deren Anordnung um den Schwerpunkt die anderen Hauptsysteme prägt."
+            "praemissen": [
+              "P7",
+              "P8",
+              "P1",
+              "Q5: Abschnitt Flight mechanisms (nur die Rotoren schwenken; feste und schwenkbare Motoren gemischt)",
+              "Momentengleichgewicht im Schwebeflug: Hubkräfte müssen um den Schwerpunkt ausgeglichen sein"
+            ],
+            "schluss": "Das Antriebssystem besteht aus Hub- und Schuberzeugern, bei Kippgondeln mit Gondelkippmechanismus, Antriebsmaschinen und Kraftübertragung, deren Anordnung um den Schwerpunkt die anderen Hauptsysteme prägt."
           },
           "sicherheit": "mittel",
           "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P35",
+          "text": "Gasturbinen werden mit Druckluft eines Hilfstriebwerks oder elektrisch über einen Starter-Generator gestartet; bei turboelektrischem Antrieb kann die Traktionsbatterie die Startenergie liefern. Bei batterieelektrischen Bauweisen entfällt der Triebwerksstart und mit ihm das Hilfstriebwerk.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "P11",
+              "Annahme: Eine Gasturbine braucht zum Anlassen eine fremde Energiequelle, Druckluft oder elektrische Energie"
+            ],
+            "schluss": "Der Triebwerksstart erfolgt je nach Bauweise über Hilfstriebwerk, Starter-Generator oder Traktionsbatterie."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante",
           "herangezogene_artikel_ids": []
         }
       ]
@@ -245,8 +319,14 @@
           "text": "SC-VTOL-01 versteht unter Energie jede Energieart für die Hub-/Schubeinheiten, etwa Kraftstoffe oder elektrischen Strom. VTOL.2430 verlangt voneinander unabhängige Energiespeicher- und Versorgungssysteme, sodass der Ausfall einer Komponente einschließlich Brand nicht die Versorgung eines anderen Systems kostet, ferner Speicher getrennt von Personenräumen, eine Reserve auf Basis eines Standardflugs und gefahrloses Betanken oder Laden. Die meisten eVTOL-Entwürfe nutzen Batterien, deren geringe spezifische Energie die Reichweite begrenzt.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q6", "fundstelle": "VTOL.2400 (f) und VTOL.2430 (a)(1), (b)(2), (b)(4), (c)(3)"},
-            {"quellen_id": "Q5", "fundstelle": "Abschnitt Energy (most current designs are powered by batteries, low specific energy)"}
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "VTOL.2400 (f) und VTOL.2430 (a)(1), (b)(2), (b)(4), (c)(3)"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt Energy (most current designs are powered by batteries, low specific energy)"
+            }
           ],
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
@@ -257,7 +337,11 @@
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P10", "Q8: Batterie des turboelektrischen Lift+Cruise wird für Turbinenausfall mit Schwebeflug ausgelegt", "Jede Antriebsart braucht Speicher und Verteilung ihrer Energieform"],
+            "praemissen": [
+              "P10",
+              "Q8: Batterie des turboelektrischen Lift+Cruise wird für Turbinenausfall mit Schwebeflug ausgelegt",
+              "Jede Antriebsart braucht Speicher und Verteilung ihrer Energieform"
+            ],
             "schluss": "Je nach Antriebsart enthält das Energieversorgungssystem Kraftstoffanlage, Hochvolt-Energiesystem oder beide."
           },
           "sicherheit": "mittel",
@@ -276,21 +360,35 @@
           "text": "Der Harrier besitzt mit Schubvektor und Reaktionssteuersystem zwei Steuerelemente, die konventionelle Flugzeuge nicht haben; kleine Reaktionsdüsen in Nase, Heck und Flügelspitzen halten ihn im Senkrechtflug im Gleichgewicht. Die F-35B rollt über je eine Roll-Post-Düse mit Nebenstromluft in jedem Flügel, nickt durch Ändern der Flächen von Abgasdüse und Gebläseeinlass bei konstantem Gesamthub und giert durch Schwenken der Heckdüse. Beim Lift+Cruise-Typ ist die Gierwirkung über die Drehzahl schwach, daher werden die inneren Rotoren nach außen geneigt.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q3", "fundstelle": "Abschnitt Design (reaction nozzles in nose, tail and wingtips) und Abschnitt Flying the Harrier (thrust vector and reaction control system)"},
-            {"quellen_id": "Q4", "fundstelle": "Abschnitt Operation (roll posts, pitch control, yaw control)"},
-            {"quellen_id": "Q8", "fundstelle": "Abschnitt V.C, Steuerung des Lift+Cruise (yaw authority, inboard rotors canted outward)"}
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Design (reaction nozzles in nose, tail and wingtips) und Abschnitt Flying the Harrier (thrust vector and reaction control system)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Operation (roll posts, pitch control, yaw control)"
+            },
+            {
+              "quellen_id": "Q8",
+              "fundstelle": "Abschnitt V.C, Steuerung des Lift+Cruise (yaw authority, inboard rotors canted outward)"
+            }
           ],
           "aussagetyp": "loesung",
           "herangezogene_artikel_ids": []
         },
         {
           "absatz_id": "P13",
-          "text": "Das Lenksystem umfasst Steuerflächen, Stellantriebe und Reaktionssteuerdüsen. Im Reiseflug erzeugen die Steuerflächen die Momente, im Schwebeflug Reaktionssteuerdüsen oder Schubunterschiede der Hub- und Schuberzeuger, im Übergang beide gemeinsam. Die Stellantriebe bewegen Steuerflächen und Düsenklappen nach Vorgabe des Flugsteuerungsrechners.",
+          "text": "Das Lenksystem umfasst Steuerflächen, Stellantriebe und Reaktionssteuerdüsen. Im Reiseflug erzeugen die Steuerflächen die Momente, im Schwebeflug Reaktionssteuerdüsen oder Schubunterschiede der Hub- und Schuberzeuger, im Übergang beide gemeinsam; bei Kippgondeln entstehen die Steuermomente im Schwebeflug über Schubunterschiede zwischen den Gondeln. Die Stellantriebe bewegen Steuerflächen und Düsenklappen bei elektrischer Flugsteuerung nach Vorgabe des Flugsteuerungsrechners, bei mechanischer Steuerung über Gestänge und Ventile vom Steuerknüppel.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P6", "P12"],
-            "schluss": "Das Lenksystem braucht neben aerodynamischen Steuerflächen eine schubbasierte Momentenerzeugung, die im Übergang mit ihnen gemischt wird."
+            "praemissen": [
+              "P6",
+              "P12",
+              "P9",
+              "P23"
+            ],
+            "schluss": "Das Lenksystem braucht neben aerodynamischen Steuerflächen eine schubbasierte Momentenerzeugung, die im Übergang mit ihnen gemischt wird; die Ansteuerung der Stellantriebe hängt von der Flugsteuerungsarchitektur ab."
           },
           "sicherheit": "mittel",
           "aussagetyp": "funktion",
@@ -308,8 +406,14 @@
           "text": "VTOL.2305 verlangt ein zuverlässiges Mittel, das Flugzeug bei Start und Landung mit ausreichender Aufnahme kinetischer Energie anzuhalten und abgestellt festzuhalten. Der Harrier kann im Flug durch Vorwärtsschwenken der Düsen abrupt verzögern.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q6", "fundstelle": "VTOL.2305 Landing gear systems, (b)"},
-            {"quellen_id": "Q3", "fundstelle": "Abschnitt Flying the Harrier, vectoring in forward flight (sudden braking)"}
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "VTOL.2305 Landing gear systems, (b)"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Flying the Harrier, vectoring in forward flight (sudden braking)"
+            }
           ],
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
@@ -320,7 +424,12 @@
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P1", "P4", "P14", "Radbremsen setzen Räder voraus"],
+            "praemissen": [
+              "P1",
+              "P4",
+              "P14",
+              "Radbremsen setzen Räder voraus"
+            ],
             "schluss": "Das Bremssystem ist ein Bodensystem, dessen Auslegung vom Anteil der Rollstarts und -landungen und von der Fahrwerksanordnung abhängt."
           },
           "sicherheit": "mittel",
@@ -339,18 +448,26 @@
           "text": "Beim Harrier gleicht die Reaktionssteuerung der zyklischen Steuerung eines Hubschraubers und wird über den Steuerknüppel bedient; dass sich der Vertikalflug mit nur einem Hebel steuern ließ, galt als bedeutender Erfolg der Auslegung.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q3", "fundstelle": "Abschnitt Flying the Harrier (reaction control similar to cyclic control; vertical flight with just one lever)"}
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Flying the Harrier (reaction control similar to cyclic control; vertical flight with just one lever)"
+            }
           ],
           "aussagetyp": "loesung",
           "herangezogene_artikel_ids": []
         },
         {
           "absatz_id": "P17",
-          "text": "Das Cockpit gliedert sich in den Arbeitsplatz (Sitze, Rückhaltesystem) sowie Bedienelemente und Anzeigeelemente. Zu Steuerknüppel, Pedalen und Leistungshebel kommt eine Bedienung für Schubrichtung oder Übergang. Die Bedienelemente geben Vorgaben an den Flugsteuerungsrechner, die Anzeigeelemente zeigen Schubreserve, Energiezustand und Flugzustand.",
+          "text": "Das Cockpit gliedert sich in den Arbeitsplatz (Sitze, Rückhaltesystem) sowie Bedienelemente und Anzeigeelemente. Zu Steuerknüppel, Pedalen und Leistungshebel kommt eine Bedienung für Schubrichtung oder Übergang. Die Bedienelemente geben Vorgaben an den Flugsteuerungsrechner oder bei mechanischer Steuerung direkt an Stellantriebe und Steuerventile, die Anzeigeelemente zeigen Schubreserve, Energiezustand und Flugzustand.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P13", "P16", "Jede Stellgröße, die der Pilot vorgibt, braucht ein Bedienelement"],
+            "praemissen": [
+              "P13",
+              "P16",
+              "Jede Stellgröße, die der Pilot vorgibt, braucht ein Bedienelement",
+              "P23"
+            ],
             "schluss": "Das Cockpit eines VTOL-Flugzeugs braucht zusätzlich zu den Flugzeugbedienelementen eine Bedienung für Schubrichtung oder Übergang und Anzeigen zur Schubreserve."
           },
           "sicherheit": "mittel",
@@ -369,9 +486,18 @@
           "text": "Der Harrier trägt Waffen und Zusatztanks an vier Flügel- und drei Rumpfstationen und kann mit voller Waffen- und Kraftstoffzuladung nicht senkrecht starten. Die NASA-Referenzkonzepte für den städtischen Luftverkehr sind für 1200 lb Nutzlast ausgelegt, bis zu sechs Passagiere.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q3", "fundstelle": "Abschnitt Design (four wing and three fuselage pylons)"},
-            {"quellen_id": "Q2", "fundstelle": "Einleitung (Harrier incapable of taking off vertically with full weapons and fuel load)"},
-            {"quellen_id": "Q8", "fundstelle": "Abschnitt II Introduction (1200 lb payload, up to six passengers)"}
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Design (four wing and three fuselage pylons)"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung (Harrier incapable of taking off vertically with full weapons and fuel load)"
+            },
+            {
+              "quellen_id": "Q8",
+              "fundstelle": "Abschnitt II Introduction (1200 lb payload, up to six passengers)"
+            }
           ],
           "aussagetyp": "loesung",
           "herangezogene_artikel_ids": []
@@ -382,7 +508,10 @@
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P9", "P18"],
+            "praemissen": [
+              "P9",
+              "P18"
+            ],
             "schluss": "Zuladung und Nutzlastlage werden beim VTOL-Flugzeug durch Schubreserve und Schwerpunktbereich im Schwebeflug begrenzt."
           },
           "sicherheit": "mittel",
@@ -401,7 +530,10 @@
           "text": "Nach der Präambel von SC-VTOL-01 ist die Systemkomplexität verteilter Antriebe und der zugehörigen fortschrittlichen Flugsteuerung so neuartig, dass bisherige Nachweismittel für Sicherheitsziele nicht mehr als angemessen gelten. VTOL.2525 verlangt, dass Energieerzeugung, -speicherung und -verteilung die angeschlossenen Verbraucher in allen vorgesehenen Betriebszuständen versorgen.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q6", "fundstelle": "Preamble, Link to type of Operations; VTOL.2525 (a)"}
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Preamble, Link to type of Operations; VTOL.2525 (a)"
+            }
           ],
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
@@ -412,7 +544,11 @@
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P13", "P20", "Ein flugkritischer Verbraucher darf nicht von einem einzelnen Versorgungspfad abhängen"],
+            "praemissen": [
+              "P13",
+              "P20",
+              "Ein flugkritischer Verbraucher darf nicht von einem einzelnen Versorgungspfad abhängen"
+            ],
             "schluss": "Bei rechnergestützter Schwebeflugsteuerung werden Bordnetz und Bussystem mehrkanalig ausgeführt."
           },
           "sicherheit": "mittel",
@@ -431,9 +567,18 @@
           "text": "Die Fly-by-Wire-Steuerung gilt als eine Folge der VTOL-Entwicklungen. Beim Lift+Cruise-Konzept ist der Leistungsfluss im Schwebeflug und Übergang eng mit der Steuerung gekoppelt; turboelektrisch wird die Generatorleistung so geregelt, dass der Batterieladezustand konstant bleibt, nach Triebwerksausfall wird rein batterieelektrisch geflogen. VTOL.2555 fordert Flugdatenschreiber, die automatisch aufzeichnen, sobald sich das Flugzeug aus eigener Kraft bewegen kann; Daten dürfen auch fernübertragen werden.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q1", "fundstelle": "Abschnitt Geschichte, letzter Absatz zu zivilen VTOL-Projekten (Fly-by-Wire)"},
-            {"quellen_id": "Q8", "fundstelle": "Abschnitt V.C (power flow tightly coupled with the control; gen amp)"},
-            {"quellen_id": "Q6", "fundstelle": "VTOL.2555 Installation of recorders, (d) und (f)"}
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Geschichte, letzter Absatz zu zivilen VTOL-Projekten (Fly-by-Wire)"
+            },
+            {
+              "quellen_id": "Q8",
+              "fundstelle": "Abschnitt V.C (power flow tightly coupled with the control; gen amp)"
+            },
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "VTOL.2555 Installation of recorders, (d) und (f)"
+            }
           ],
           "aussagetyp": "loesung",
           "herangezogene_artikel_ids": []
@@ -444,7 +589,11 @@
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P12", "P13", "P22"],
+            "praemissen": [
+              "P12",
+              "P13",
+              "P22"
+            ],
             "schluss": "Die Stellgrößenverteilung zwischen Schub- und Flächensteuerung ist die zentrale Aufgabe der Fahrzeugsteuerung des VTOL-Flugzeugs."
           },
           "sicherheit": "mittel",
@@ -463,9 +612,18 @@
           "text": "SC-VTOL-01 gilt für die EASA-Musterzulassung (EU) personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten, höchstens neun Passagiersitzen und höchstens 3 175 kg Startmasse. Kategorie Enhanced, Pflicht über Ballungsgebieten und im gewerblichen Personentransport, verlangt sicheren Weiterflug und Landung nach einem Ausfall, Kategorie Basic eine kontrollierte Notlandung; kein Einzelfehler darf katastrophal wirken. Der Harrier hat Schleudersitze, das Leo-Konzept einen ballistischen Rettungsfallschirm.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q6", "fundstelle": "VTOL.2000 (a), VTOL.2005 (a) und (b); Preamble, Single failure criteria"},
-            {"quellen_id": "Q3", "fundstelle": "Abschnitt Operational history, AV-8A (Martin-Baker ejection seats)"},
-            {"quellen_id": "Q5", "fundstelle": "Abschnitt History, Urban eVTOL Leo (ballistic parachute)"}
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "VTOL.2000 (a), VTOL.2005 (a) und (b); Preamble, Single failure criteria"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Operational history, AV-8A (Martin-Baker ejection seats)"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt History, Urban eVTOL Leo (ballistic parachute)"
+            }
           ],
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
@@ -476,7 +634,11 @@
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P10", "P24", "Annahme: Überwachung und Brandschutz konzentrieren sich auf die Energiewandler und Energiespeicher"],
+            "praemissen": [
+              "P10",
+              "P24",
+              "Annahme: Überwachung und Brandschutz konzentrieren sich auf die Energiewandler und Energiespeicher"
+            ],
             "schluss": "Fahrerassistenz und Sicherheit gliedert sich in Warnsystem, Brandschutzanlage und Rettungssystem."
           },
           "sicherheit": "gering",
@@ -495,7 +657,10 @@
           "text": "VTOL.2530 verlangt, dass Leuchten die Besatzung nicht beeinträchtigen; vorgeschriebene Positionsleuchten zeigen links rot, rechts grün und nach hinten weiß, und Zusammenstoßwarnlichter müssen anderen Luftfahrzeugen rechtzeitiges Ausweichen ermöglichen.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q6", "fundstelle": "VTOL.2530 External and cockpit lighting, (a) bis (c)"}
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "VTOL.2530 External and cockpit lighting, (a) bis (c)"
+            }
           ],
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
@@ -506,7 +671,11 @@
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P1", "P26", "Annahme: Der Pilot setzt bei Senkrechtlandung nach Sicht auf den Landepunkt auf"],
+            "praemissen": [
+              "P1",
+              "P26",
+              "Annahme: Der Pilot setzt bei Senkrechtlandung nach Sicht auf den Landepunkt auf"
+            ],
             "schluss": "Scheinwerfer und Verglasung müssen auf den Raum unter dem Flugzeug ausgerichtet sein."
           },
           "sicherheit": "gering",
@@ -522,11 +691,16 @@
       "absaetze": [
         {
           "absatz_id": "P28",
-          "text": "Das Thermomanagement gliedert sich in den Kühlkreislauf mit Kühlmittelpumpe, Kühler und Batterietemperierung sowie die Klimaanlage. Bei elektrischen Bauweisen führt es Verlustwärme aus Traktionsbatterie, Wechselrichter und Traktionsmaschine ab, bei Gasturbinen betrifft es Schmieröl und Kabine. Der Kühlbedarf ist im Schwebeflug am höchsten, wenn kaum Fahrtwind anströmt, daher braucht der Kühler eine eigene Luftförderung.",
+          "text": "Das Thermomanagement gliedert sich in den Kühlkreislauf mit Kühlmittelpumpe, Kühler und Batterietemperierung sowie die Klimaanlage. Bei elektrischen Bauweisen führt es Verlustwärme aus Traktionsbatterie, Wechselrichter und Traktionsmaschine ab, bei Gasturbinen betrifft es Schmieröl und Kabine. Der Kühlbedarf ist im Schwebeflug am höchsten, wenn kaum Fahrtwind anströmt, daher braucht der Kühler eine eigene Luftförderung durch einen Kühlerlüfter.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P11", "Q8: Leistungsbedarf im Schwebeflug weit über dem im Reiseflug", "Verlustwärme wächst mit der umgesetzten Leistung", "Ohne Fahrt fehlt die Staudruckanströmung des Kühlers"],
+            "praemissen": [
+              "P11",
+              "Q8: Leistungsbedarf im Schwebeflug weit über dem im Reiseflug",
+              "Verlustwärme wächst mit der umgesetzten Leistung",
+              "Ohne Fahrt fehlt die Staudruckanströmung des Kühlers"
+            ],
             "schluss": "Die Kühlung muss für den Schwebeflug ohne Fahrtwind ausgelegt werden."
           },
           "sicherheit": "mittel",
@@ -545,7 +719,10 @@
           "text": "Das Pegasus-Triebwerk ist für Wassereinspritzung ausgerüstet, die Schub und Startleistung bei hohen Temperaturen und in großer Höhe steigert; sie wird zeitlich begrenzt genutzt, vor allem bei senkrechter Landung mit schwerer Waffenlast.",
           "begruendung": "belegt",
           "belege": [
-            {"quellen_id": "Q3", "fundstelle": "Abschnitt Engine (water injection)"}
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Engine (water injection)"
+            }
           ],
           "aussagetyp": "loesung",
           "herangezogene_artikel_ids": []
@@ -556,7 +733,11 @@
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P13", "P15", "P29"],
+            "praemissen": [
+              "P13",
+              "P15",
+              "P29"
+            ],
             "schluss": "Die Nebensysteme hängen von der Antriebsart ab; elektrische Bauweisen kommen ohne Hydraulik und Wassereinspritzung aus."
           },
           "sicherheit": "gering",
@@ -575,7 +756,11 @@
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P2", "P9", "P11"],
+            "praemissen": [
+              "P2",
+              "P9",
+              "P11"
+            ],
             "schluss": "Die Hauptsysteme bilden die oberste Ebene; Hub-Schub-Anordnung und Antriebsart wirken auf fast alle anderen."
           },
           "sicherheit": "hoch",
@@ -594,7 +779,12 @@
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P9", "P11", "P23", "P28"],
+            "praemissen": [
+              "P9",
+              "P11",
+              "P23",
+              "P28"
+            ],
             "schluss": "Die Dekomposition lässt sich als Blockhierarchie mit Varianten und Zustandsmodell der Flugzustände abbilden."
           },
           "sicherheit": "mittel",
@@ -609,11 +799,20 @@
       "absaetze": [
         {
           "absatz_id": "P33",
-          "text": "Stoff: Kraftstoff vom Kraftstofftank, Wasser aus der Wassereinspritzanlage und Löschmittel zum Triebwerk, Triebwerksstrahl zu den Schwenkdüsen. Elektrisch: Generator und Traktionsbatterie über Hochvoltverteilung und Wechselrichter zur Traktionsmaschine, Ladeeinrichtung zur Traktionsbatterie, Bordnetzbatterie zum Stromverteiler und weiter zu Leuchten. Mechanisch: Triebwerk über Kraftübertragung zum Hubgebläse und zum Generator, Traktionsmaschine zu Hubrotoren und Reiseflugpropeller, Schub, Auftrieb und Landestoß in die Zelle. Pneumatisch: Triebwerksluft zu Reaktionssteuerdüsen, Startluft vom Hilfstriebwerk. Hydraulisch: zu Stellantrieben, Fahrwerk und Betriebsbremse. Thermisch: Kühlkreislauf zu Maschine und Batterie, Klimaanlage zur Kabine. Information: Bedienelemente und Navigation zum Flugsteuerungsrechner, von dort zu Stellantrieben, Antriebsmaschinen, Flügelkippmechanismus und Anzeigen.",
+          "text": "Stoff: Kraftstoff vom Kraftstofftank, Wasser aus der Wassereinspritzanlage und Löschmittel zum Triebwerk, Triebwerksstrahl zu den Schwenkdüsen. Elektrisch: Generator und Traktionsbatterie über Hochvoltverteilung und Wechselrichter zur Traktionsmaschine, Ladeeinrichtung zur Traktionsbatterie, Bordnetzbatterie zum Stromverteiler und weiter zu Leuchten. Mechanisch: Triebwerk über Kraftübertragung zum Hubgebläse und zum Generator, Traktionsmaschine zu Hubrotoren und Reiseflugpropeller, Schub, Auftrieb und Landestoß in die Zelle. Pneumatisch: Triebwerksluft zu Reaktionssteuerdüsen, Startluft vom Hilfstriebwerk. Hydraulisch: zu Stellantrieben, Fahrwerk und Betriebsbremse. Thermisch: Kühlkreislauf zu Maschine, Wechselrichter und Batterie, Klimaanlage zur Kabine. Information: Bedienelemente und Navigation zum Flugsteuerungsrechner, von dort zu Stellantrieben, Antriebsmaschinen, Flügelkippmechanismus, Gondelkippmechanismus und Anzeigen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P7", "P9", "P11", "P13", "P21", "P23", "P28", "P30"],
+            "praemissen": [
+              "P7",
+              "P9",
+              "P11",
+              "P13",
+              "P21",
+              "P23",
+              "P28",
+              "P30"
+            ],
             "schluss": "Die Flüsse verbinden die in den Hauptsystem-Abschnitten beschriebenen Elemente mit Ursprung und Ziel."
           },
           "sicherheit": "hoch",
@@ -628,11 +827,27 @@
       "absaetze": [
         {
           "absatz_id": "P34",
-          "text": "Funktionszuordnung: Fahrzeuglasten tragen: Zelle, Fahrwerk; Auftrieb bereitstellen: Tragwerk, Hub- und Schuberzeuger; Schubrichtung schwenken: Schwenkdüsen, Flügelkippmechanismus; Fahrzeug fortbewegen: Reiseflugpropeller, Schwenkdüsen; Antriebsleistung erzeugen: Triebwerk, Traktionsmaschine, Wassereinspritzanlage; Drehmoment übertragen: Kraftübertragung; Energie speichern: Kraftstofftank, Traktionsbatterie, Bordnetzbatterie; Treibstoff fördern: Kraftstoffpumpe; Elektrische Energie erzeugen: Generator; Elektrische Energie verteilen: Hochvoltverteilung, Niedervolt-Bordnetz; Traktionsbatterie laden: Ladeeinrichtung; Fahrzeug lenken: Steuerflächen, Stellantriebe, Reaktionssteuerdüsen; Fahrzeug stabilisieren: Flugsteuerungsrechner, Reaktionssteuerdüsen; Fahrzeug verzögern: Betriebsbremse; Fahrzeug festhalten: Feststellbremse; Fahrereingaben erfassen: Bedienelemente; Fahrerinformationen anzeigen: Anzeigeelemente; Insassen schützen: Rückhaltesystem, Rettungssystem; Fahrgäste aufnehmen: Kabine; Ladung aufnehmen: Laderaum, Außenlaststationen; Daten übertragen: Bussystem, Funkanlage; Fahrzeugposition bestimmen: Navigation; Fahrzeugzustand überwachen: Diagnose, Warnsystem; Betriebsdaten aufzeichnen: Flugdatenschreiber; Löschmittel fördern: Brandschutzanlage; Lichtsignale abgeben: Signalleuchten; Fahrzeugumgebung ausleuchten: Scheinwerfer; Fahrersicht sicherstellen: Cockpitverglasung; Betriebstemperatur regeln: Kühlkreislauf; Innenraum klimatisieren: Klimaanlage; Hydraulische Leistung bereitstellen: Hydraulikanlage; Motor starten: Hilfstriebwerk.",
+          "text": "Funktionszuordnung: Fahrzeuglasten tragen: Zelle, Fahrwerk; Auftrieb bereitstellen: Tragwerk, Hub- und Schuberzeuger; Schubrichtung schwenken: Schwenkdüsen, Flügelkippmechanismus, Gondelkippmechanismus; Fahrzeug fortbewegen: Reiseflugpropeller, Schwenkdüsen; Antriebsleistung erzeugen: Triebwerk, Traktionsmaschine, Wassereinspritzanlage; Drehmoment übertragen: Kraftübertragung; Energie speichern: Kraftstofftank, Traktionsbatterie, Bordnetzbatterie; Treibstoff fördern: Kraftstoffpumpe; Elektrische Energie erzeugen: Generator; Elektrische Energie verteilen: Hochvoltverteilung, Niedervolt-Bordnetz; Traktionsbatterie laden: Ladeeinrichtung; Fahrzeug lenken: Steuerflächen, Stellantriebe, Reaktionssteuerdüsen; Fahrzeug stabilisieren: Flugsteuerungsrechner, Reaktionssteuerdüsen; Fahrzeug verzögern: Betriebsbremse; Fahrzeug festhalten: Feststellbremse; Fahrereingaben erfassen: Bedienelemente; Fahrerinformationen anzeigen: Anzeigeelemente; Insassen schützen: Rückhaltesystem, Rettungssystem; Fahrgäste aufnehmen: Kabine; Ladung aufnehmen: Laderaum, Außenlaststationen; Daten übertragen: Bussystem, Funkanlage; Fahrzeugposition bestimmen: Navigation; Fahrzeugzustand überwachen: Diagnose, Warnsystem; Betriebsdaten aufzeichnen: Flugdatenschreiber; Löschmittel fördern: Brandschutzanlage; Lichtsignale abgeben: Signalleuchten; Fahrzeugumgebung ausleuchten: Scheinwerfer; Fahrersicht sicherstellen: Cockpitverglasung; Betriebstemperatur regeln: Kühlkreislauf, Kühlerlüfter; Innenraum klimatisieren: Klimaanlage; Hydraulische Leistung bereitstellen: Hydraulikanlage; Motor starten: Hilfstriebwerk.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
-            "praemissen": ["P4", "P6", "P9", "P11", "P13", "P15", "P17", "P19", "P21", "P23", "P25", "P27", "P28", "P30"],
+            "praemissen": [
+              "P4",
+              "P6",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P17",
+              "P19",
+              "P21",
+              "P23",
+              "P25",
+              "P27",
+              "P28",
+              "P30",
+              "P35"
+            ],
             "schluss": "Jede Funktion des Modells ist einem ausführenden Element zugeordnet."
           },
           "sicherheit": "hoch",
@@ -644,168 +859,1760 @@
   ],
   "modell": {
     "elemente": [
-      {"id": "E1", "name": "VTOL-Flugzeug", "typ": "gesamtsystem", "eltern_id": null, "absatz_ids": ["P2", "P31", "P32"]},
-      {"id": "E2", "name": "Fahrzeugstruktur und Fahrwerk", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P4", "P31"], "kategorie": "struktur_fahrwerk"},
-      {"id": "E3", "name": "Zelle", "typ": "subsystem", "eltern_id": "E2", "absatz_ids": ["P4", "P33", "P34"]},
-      {"id": "E4", "name": "Rumpf", "typ": "komponente", "eltern_id": "E3", "absatz_ids": ["P3", "P4"]},
-      {"id": "E5", "name": "Türen", "typ": "komponente", "eltern_id": "E3", "absatz_ids": ["P4"]},
-      {"id": "E6", "name": "Fahrwerk", "typ": "subsystem", "eltern_id": "E2", "absatz_ids": ["P3", "P4", "P30"]},
-      {"id": "E7", "name": "Hauptfahrwerk", "typ": "komponente", "eltern_id": "E6", "absatz_ids": ["P4"]},
-      {"id": "E8", "name": "Stützfahrwerk", "typ": "komponente", "eltern_id": "E6", "absatz_ids": ["P3", "P4"]},
-      {"id": "E9", "name": "Räder und Reifen", "typ": "komponente", "eltern_id": "E6", "absatz_ids": ["P4"]},
-      {"id": "E10", "name": "Auftriebs- und Trimmsystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P6", "P31"], "kategorie": "sonstig"},
-      {"id": "E11", "name": "Tragwerk", "typ": "subsystem", "eltern_id": "E10", "absatz_ids": ["P6", "P34"]},
-      {"id": "E12", "name": "Tragflügel", "typ": "komponente", "eltern_id": "E11", "absatz_ids": ["P6"]},
-      {"id": "E13", "name": "Landeklappen", "typ": "komponente", "eltern_id": "E11", "absatz_ids": ["P6"]},
-      {"id": "E14", "name": "Flügelkippmechanismus", "typ": "komponente", "eltern_id": "E11", "absatz_ids": ["P6", "P33"]},
-      {"id": "E15", "name": "Leitwerk", "typ": "komponente", "eltern_id": "E10", "absatz_ids": ["P6"]},
-      {"id": "E16", "name": "Antriebssystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P9", "P31"], "kategorie": "antrieb"},
-      {"id": "E17", "name": "Hub- und Schuberzeuger", "typ": "subsystem", "eltern_id": "E16", "absatz_ids": ["P9", "P13"]},
-      {"id": "E18", "name": "Schwenkdüsen", "typ": "komponente", "eltern_id": "E17", "absatz_ids": ["P9", "P33"]},
-      {"id": "E19", "name": "Hubgebläse", "typ": "komponente", "eltern_id": "E17", "absatz_ids": ["P7", "P9"]},
-      {"id": "E20", "name": "Hubrotoren", "typ": "komponente", "eltern_id": "E17", "absatz_ids": ["P8", "P9"]},
-      {"id": "E21", "name": "Reiseflugpropeller", "typ": "komponente", "eltern_id": "E17", "absatz_ids": ["P9", "P33"]},
-      {"id": "E22", "name": "Antriebsmaschinen", "typ": "subsystem", "eltern_id": "E16", "absatz_ids": ["P9", "P23"]},
-      {"id": "E23", "name": "Triebwerk", "typ": "komponente", "eltern_id": "E22", "absatz_ids": ["P7", "P9", "P11"]},
-      {"id": "E24", "name": "Traktionsmaschine", "typ": "komponente", "eltern_id": "E22", "absatz_ids": ["P9", "P28"]},
-      {"id": "E25", "name": "Wechselrichter", "typ": "komponente", "eltern_id": "E22", "absatz_ids": ["P9", "P11", "P28"]},
-      {"id": "E26", "name": "Kraftübertragung", "typ": "subsystem", "eltern_id": "E16", "absatz_ids": ["P9", "P33"]},
-      {"id": "E27", "name": "Kupplung", "typ": "komponente", "eltern_id": "E26", "absatz_ids": ["P7", "P9"]},
-      {"id": "E28", "name": "Getriebe", "typ": "komponente", "eltern_id": "E26", "absatz_ids": ["P8", "P9"]},
-      {"id": "E29", "name": "Antriebswelle", "typ": "komponente", "eltern_id": "E26", "absatz_ids": ["P9"]},
-      {"id": "E30", "name": "Energieversorgungssystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P11", "P31"], "kategorie": "energieversorgung"},
-      {"id": "E31", "name": "Kraftstoffanlage", "typ": "subsystem", "eltern_id": "E30", "absatz_ids": ["P11"]},
-      {"id": "E32", "name": "Kraftstofftank", "typ": "komponente", "eltern_id": "E31", "absatz_ids": ["P11", "P33"]},
-      {"id": "E33", "name": "Kraftstoffpumpe", "typ": "komponente", "eltern_id": "E31", "absatz_ids": ["P11"]},
-      {"id": "E34", "name": "Hochvolt-Energiesystem", "typ": "subsystem", "eltern_id": "E30", "absatz_ids": ["P11", "P32"]},
-      {"id": "E35", "name": "Traktionsbatterie", "typ": "komponente", "eltern_id": "E34", "absatz_ids": ["P11", "P28"]},
-      {"id": "E36", "name": "Hochvoltverteilung", "typ": "komponente", "eltern_id": "E34", "absatz_ids": ["P11", "P33"]},
-      {"id": "E37", "name": "Generator", "typ": "komponente", "eltern_id": "E34", "absatz_ids": ["P11", "P33"]},
-      {"id": "E38", "name": "Ladeeinrichtung", "typ": "komponente", "eltern_id": "E34", "absatz_ids": ["P11", "P33"]},
-      {"id": "E39", "name": "Bordnetzbatterie", "typ": "komponente", "eltern_id": "E30", "absatz_ids": ["P11", "P33"]},
-      {"id": "E40", "name": "Lenksystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P13", "P31"], "kategorie": "lenkung"},
-      {"id": "E41", "name": "Steuerflächen", "typ": "komponente", "eltern_id": "E40", "absatz_ids": ["P13", "P23"]},
-      {"id": "E42", "name": "Stellantriebe", "typ": "komponente", "eltern_id": "E40", "absatz_ids": ["P13", "P30"]},
-      {"id": "E43", "name": "Reaktionssteuerdüsen", "typ": "komponente", "eltern_id": "E40", "absatz_ids": ["P13", "P23"]},
-      {"id": "E44", "name": "Bremssystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P15", "P31"], "kategorie": "bremse"},
-      {"id": "E45", "name": "Betriebsbremse", "typ": "komponente", "eltern_id": "E44", "absatz_ids": ["P15", "P30"]},
-      {"id": "E46", "name": "Feststellbremse", "typ": "komponente", "eltern_id": "E44", "absatz_ids": ["P15"]},
-      {"id": "E47", "name": "Cockpit", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P17", "P31"], "kategorie": "bedienraum"},
-      {"id": "E48", "name": "Arbeitsplatz", "typ": "subsystem", "eltern_id": "E47", "absatz_ids": ["P17"]},
-      {"id": "E49", "name": "Sitze", "typ": "komponente", "eltern_id": "E48", "absatz_ids": ["P17"]},
-      {"id": "E50", "name": "Rückhaltesystem", "typ": "komponente", "eltern_id": "E48", "absatz_ids": ["P17"]},
-      {"id": "E51", "name": "Bedienelemente", "typ": "komponente", "eltern_id": "E47", "absatz_ids": ["P17", "P33"]},
-      {"id": "E52", "name": "Anzeigeelemente", "typ": "komponente", "eltern_id": "E47", "absatz_ids": ["P17", "P25"]},
-      {"id": "E53", "name": "Nutzlastsystem", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P19", "P31"], "kategorie": "aufbau_nutzlast"},
-      {"id": "E54", "name": "Kabine", "typ": "komponente", "eltern_id": "E53", "absatz_ids": ["P19", "P33"]},
-      {"id": "E55", "name": "Laderaum", "typ": "komponente", "eltern_id": "E53", "absatz_ids": ["P19"]},
-      {"id": "E56", "name": "Außenlaststationen", "typ": "komponente", "eltern_id": "E53", "absatz_ids": ["P19"]},
-      {"id": "E57", "name": "Elektrik und Elektronik", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P21", "P31"], "kategorie": "elektrik_elektronik"},
-      {"id": "E58", "name": "Niedervolt-Bordnetz", "typ": "subsystem", "eltern_id": "E57", "absatz_ids": ["P21", "P27"]},
-      {"id": "E59", "name": "Stromverteiler", "typ": "komponente", "eltern_id": "E58", "absatz_ids": ["P21", "P33"]},
-      {"id": "E60", "name": "Leitungssatz", "typ": "komponente", "eltern_id": "E58", "absatz_ids": ["P21"]},
-      {"id": "E61", "name": "Bussystem", "typ": "komponente", "eltern_id": "E57", "absatz_ids": ["P21"]},
-      {"id": "E62", "name": "Fahrzeugsteuerung und Information", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P23", "P31"], "kategorie": "steuerung_information"},
-      {"id": "E63", "name": "Flugführung", "typ": "subsystem", "eltern_id": "E62", "absatz_ids": ["P23", "P32"]},
-      {"id": "E64", "name": "Flugsteuerungsrechner", "typ": "komponente", "eltern_id": "E63", "absatz_ids": ["P23", "P13", "P33"]},
-      {"id": "E65", "name": "Navigation", "typ": "komponente", "eltern_id": "E63", "absatz_ids": ["P23", "P33"]},
-      {"id": "E66", "name": "Funkanlage", "typ": "komponente", "eltern_id": "E63", "absatz_ids": ["P23"]},
-      {"id": "E67", "name": "Flugdatenschreiber", "typ": "komponente", "eltern_id": "E62", "absatz_ids": ["P22", "P23"]},
-      {"id": "E68", "name": "Diagnose", "typ": "komponente", "eltern_id": "E62", "absatz_ids": ["P23"]},
-      {"id": "E69", "name": "Fahrerassistenz und Sicherheit", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P25", "P31"], "kategorie": "assistenz_sicherheit"},
-      {"id": "E70", "name": "Warnsystem", "typ": "komponente", "eltern_id": "E69", "absatz_ids": ["P25"]},
-      {"id": "E71", "name": "Brandschutzanlage", "typ": "komponente", "eltern_id": "E69", "absatz_ids": ["P25"]},
-      {"id": "E72", "name": "Rettungssystem", "typ": "komponente", "eltern_id": "E69", "absatz_ids": ["P25"]},
-      {"id": "E73", "name": "Beleuchtung und Sicht", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P27", "P31"], "kategorie": "beleuchtung_sicht"},
-      {"id": "E74", "name": "Signalleuchten", "typ": "komponente", "eltern_id": "E73", "absatz_ids": ["P27"]},
-      {"id": "E75", "name": "Scheinwerfer", "typ": "komponente", "eltern_id": "E73", "absatz_ids": ["P27"]},
-      {"id": "E76", "name": "Cockpitverglasung", "typ": "komponente", "eltern_id": "E73", "absatz_ids": ["P27"]},
-      {"id": "E77", "name": "Thermomanagement", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P28", "P31"], "kategorie": "thermomanagement"},
-      {"id": "E78", "name": "Kühlkreislauf", "typ": "subsystem", "eltern_id": "E77", "absatz_ids": ["P28", "P32"]},
-      {"id": "E79", "name": "Kühlmittelpumpe", "typ": "komponente", "eltern_id": "E78", "absatz_ids": ["P28"]},
-      {"id": "E80", "name": "Kühler", "typ": "komponente", "eltern_id": "E78", "absatz_ids": ["P28"]},
-      {"id": "E81", "name": "Batterietemperierung", "typ": "komponente", "eltern_id": "E78", "absatz_ids": ["P28", "P32"]},
-      {"id": "E82", "name": "Klimaanlage", "typ": "komponente", "eltern_id": "E77", "absatz_ids": ["P28", "P33"]},
-      {"id": "E83", "name": "Neben- und Versorgungssysteme", "typ": "hauptsystem", "eltern_id": "E1", "absatz_ids": ["P30", "P31"], "kategorie": "nebensysteme"},
-      {"id": "E84", "name": "Hydraulikanlage", "typ": "komponente", "eltern_id": "E83", "absatz_ids": ["P30"]},
-      {"id": "E85", "name": "Hilfstriebwerk", "typ": "komponente", "eltern_id": "E22", "absatz_ids": ["P9", "P33"]},
-      {"id": "E86", "name": "Wassereinspritzanlage", "typ": "komponente", "eltern_id": "E83", "absatz_ids": ["P30", "P33"]}
+      {
+        "id": "E1",
+        "name": "VTOL-Flugzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P2",
+          "P31",
+          "P32"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur und Fahrwerk",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P31"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Zelle",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P33",
+          "P34"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Rumpf",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Türen",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Fahrwerk",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P30"
+        ]
+      },
+      {
+        "id": "E7",
+        "name": "Hauptfahrwerk",
+        "typ": "komponente",
+        "eltern_id": "E6",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Stützfahrwerk",
+        "typ": "komponente",
+        "eltern_id": "E6",
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "E9",
+        "name": "Räder und Reifen",
+        "typ": "komponente",
+        "eltern_id": "E6",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "E10",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P6",
+          "P31"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E11",
+        "name": "Tragwerk",
+        "typ": "subsystem",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P6",
+          "P34"
+        ]
+      },
+      {
+        "id": "E12",
+        "name": "Tragflügel",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E13",
+        "name": "Landeklappen",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E14",
+        "name": "Flügelkippmechanismus",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P6",
+          "P33"
+        ]
+      },
+      {
+        "id": "E15",
+        "name": "Leitwerk",
+        "typ": "komponente",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E16",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P9",
+          "P31"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E17",
+        "name": "Hub- und Schuberzeuger",
+        "typ": "subsystem",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P9",
+          "P13",
+          "P8"
+        ]
+      },
+      {
+        "id": "E18",
+        "name": "Schwenkdüsen",
+        "typ": "komponente",
+        "eltern_id": "E17",
+        "absatz_ids": [
+          "P9",
+          "P33"
+        ]
+      },
+      {
+        "id": "E19",
+        "name": "Hubgebläse",
+        "typ": "komponente",
+        "eltern_id": "E17",
+        "absatz_ids": [
+          "P7",
+          "P9"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "Hubrotoren",
+        "typ": "komponente",
+        "eltern_id": "E17",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E21",
+        "name": "Reiseflugpropeller",
+        "typ": "komponente",
+        "eltern_id": "E17",
+        "absatz_ids": [
+          "P9",
+          "P33"
+        ]
+      },
+      {
+        "id": "E87",
+        "name": "Gondelkippmechanismus",
+        "typ": "komponente",
+        "eltern_id": "E17",
+        "absatz_ids": [
+          "P9",
+          "P33",
+          "P34"
+        ]
+      },
+      {
+        "id": "E22",
+        "name": "Antriebsmaschinen",
+        "typ": "subsystem",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P9",
+          "P23"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Triebwerk",
+        "typ": "komponente",
+        "eltern_id": "E22",
+        "absatz_ids": [
+          "P7",
+          "P9",
+          "P11"
+        ]
+      },
+      {
+        "id": "E24",
+        "name": "Traktionsmaschine",
+        "typ": "komponente",
+        "eltern_id": "E22",
+        "absatz_ids": [
+          "P9",
+          "P28"
+        ]
+      },
+      {
+        "id": "E25",
+        "name": "Wechselrichter",
+        "typ": "komponente",
+        "eltern_id": "E22",
+        "absatz_ids": [
+          "P9",
+          "P11",
+          "P28"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Kraftübertragung",
+        "typ": "subsystem",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P9",
+          "P33"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Kupplung",
+        "typ": "komponente",
+        "eltern_id": "E26",
+        "absatz_ids": [
+          "P7",
+          "P9"
+        ]
+      },
+      {
+        "id": "E28",
+        "name": "Getriebe",
+        "typ": "komponente",
+        "eltern_id": "E26",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E29",
+        "name": "Antriebswelle",
+        "typ": "komponente",
+        "eltern_id": "E26",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E30",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E31",
+        "name": "Kraftstoffanlage",
+        "typ": "subsystem",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E32",
+        "name": "Kraftstofftank",
+        "typ": "komponente",
+        "eltern_id": "E31",
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Kraftstoffpumpe",
+        "typ": "komponente",
+        "eltern_id": "E31",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E34",
+        "name": "Hochvolt-Energiesystem",
+        "typ": "subsystem",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "E35",
+        "name": "Traktionsbatterie",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P11",
+          "P28"
+        ]
+      },
+      {
+        "id": "E36",
+        "name": "Hochvoltverteilung",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ]
+      },
+      {
+        "id": "E37",
+        "name": "Generator",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Ladeeinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ]
+      },
+      {
+        "id": "E39",
+        "name": "Bordnetzbatterie",
+        "typ": "komponente",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ]
+      },
+      {
+        "id": "E40",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P13",
+          "P31"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E41",
+        "name": "Steuerflächen",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P13",
+          "P23"
+        ]
+      },
+      {
+        "id": "E42",
+        "name": "Stellantriebe",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P13",
+          "P30"
+        ]
+      },
+      {
+        "id": "E43",
+        "name": "Reaktionssteuerdüsen",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P13",
+          "P23"
+        ]
+      },
+      {
+        "id": "E44",
+        "name": "Bremssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P15",
+          "P31"
+        ],
+        "kategorie": "bremse"
+      },
+      {
+        "id": "E45",
+        "name": "Betriebsbremse",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P15",
+          "P30"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "Feststellbremse",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E47",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P17",
+          "P31"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E48",
+        "name": "Arbeitsplatz",
+        "typ": "subsystem",
+        "eltern_id": "E47",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E49",
+        "name": "Sitze",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E50",
+        "name": "Rückhaltesystem",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E51",
+        "name": "Bedienelemente",
+        "typ": "komponente",
+        "eltern_id": "E47",
+        "absatz_ids": [
+          "P17",
+          "P33"
+        ]
+      },
+      {
+        "id": "E52",
+        "name": "Anzeigeelemente",
+        "typ": "komponente",
+        "eltern_id": "E47",
+        "absatz_ids": [
+          "P17",
+          "P25"
+        ]
+      },
+      {
+        "id": "E53",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P19",
+          "P31"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E54",
+        "name": "Kabine",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P19",
+          "P33"
+        ]
+      },
+      {
+        "id": "E55",
+        "name": "Laderaum",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E56",
+        "name": "Außenlaststationen",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E57",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P21",
+          "P31"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E58",
+        "name": "Niedervolt-Bordnetz",
+        "typ": "subsystem",
+        "eltern_id": "E57",
+        "absatz_ids": [
+          "P21",
+          "P27"
+        ]
+      },
+      {
+        "id": "E59",
+        "name": "Stromverteiler",
+        "typ": "komponente",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P21",
+          "P33"
+        ]
+      },
+      {
+        "id": "E60",
+        "name": "Leitungssatz",
+        "typ": "komponente",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E61",
+        "name": "Bussystem",
+        "typ": "komponente",
+        "eltern_id": "E57",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E62",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P23",
+          "P31"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E63",
+        "name": "Flugführung",
+        "typ": "subsystem",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P23",
+          "P32"
+        ]
+      },
+      {
+        "id": "E64",
+        "name": "Flugsteuerungsrechner",
+        "typ": "komponente",
+        "eltern_id": "E63",
+        "absatz_ids": [
+          "P23",
+          "P13",
+          "P33"
+        ]
+      },
+      {
+        "id": "E65",
+        "name": "Navigation",
+        "typ": "komponente",
+        "eltern_id": "E63",
+        "absatz_ids": [
+          "P23",
+          "P33"
+        ]
+      },
+      {
+        "id": "E66",
+        "name": "Funkanlage",
+        "typ": "komponente",
+        "eltern_id": "E63",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
+        "id": "E67",
+        "name": "Flugdatenschreiber",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P22",
+          "P23"
+        ]
+      },
+      {
+        "id": "E68",
+        "name": "Diagnose",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
+        "id": "E69",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P25",
+          "P31"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E70",
+        "name": "Warnsystem",
+        "typ": "komponente",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P25"
+        ]
+      },
+      {
+        "id": "E71",
+        "name": "Brandschutzanlage",
+        "typ": "komponente",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P25"
+        ]
+      },
+      {
+        "id": "E72",
+        "name": "Rettungssystem",
+        "typ": "komponente",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P25"
+        ]
+      },
+      {
+        "id": "E73",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P27",
+          "P31"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E74",
+        "name": "Signalleuchten",
+        "typ": "komponente",
+        "eltern_id": "E73",
+        "absatz_ids": [
+          "P27"
+        ]
+      },
+      {
+        "id": "E75",
+        "name": "Scheinwerfer",
+        "typ": "komponente",
+        "eltern_id": "E73",
+        "absatz_ids": [
+          "P27"
+        ]
+      },
+      {
+        "id": "E76",
+        "name": "Cockpitverglasung",
+        "typ": "komponente",
+        "eltern_id": "E73",
+        "absatz_ids": [
+          "P27"
+        ]
+      },
+      {
+        "id": "E77",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P28",
+          "P31"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E78",
+        "name": "Kühlkreislauf",
+        "typ": "subsystem",
+        "eltern_id": "E77",
+        "absatz_ids": [
+          "P28",
+          "P32"
+        ]
+      },
+      {
+        "id": "E79",
+        "name": "Kühlmittelpumpe",
+        "typ": "komponente",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P28"
+        ]
+      },
+      {
+        "id": "E80",
+        "name": "Kühler",
+        "typ": "komponente",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P28"
+        ]
+      },
+      {
+        "id": "E81",
+        "name": "Batterietemperierung",
+        "typ": "komponente",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P28",
+          "P32"
+        ]
+      },
+      {
+        "id": "E88",
+        "name": "Kühlerlüfter",
+        "typ": "komponente",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P28",
+          "P34"
+        ]
+      },
+      {
+        "id": "E82",
+        "name": "Klimaanlage",
+        "typ": "komponente",
+        "eltern_id": "E77",
+        "absatz_ids": [
+          "P28",
+          "P33"
+        ]
+      },
+      {
+        "id": "E83",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P30",
+          "P31"
+        ],
+        "kategorie": "nebensysteme"
+      },
+      {
+        "id": "E84",
+        "name": "Hydraulikanlage",
+        "typ": "komponente",
+        "eltern_id": "E83",
+        "absatz_ids": [
+          "P30"
+        ]
+      },
+      {
+        "id": "E85",
+        "name": "Hilfstriebwerk",
+        "typ": "komponente",
+        "eltern_id": "E22",
+        "absatz_ids": [
+          "P9",
+          "P33",
+          "P35"
+        ]
+      },
+      {
+        "id": "E86",
+        "name": "Wassereinspritzanlage",
+        "typ": "komponente",
+        "eltern_id": "E83",
+        "absatz_ids": [
+          "P30",
+          "P33"
+        ]
+      }
     ],
     "funktionen": [
-      {"id": "F1", "name": "Fahrzeuglasten tragen", "ausgefuehrt_von": ["E3", "E6"], "absatz_ids": ["P4", "P34"]},
-      {"id": "F2", "name": "Auftrieb bereitstellen", "ausgefuehrt_von": ["E11", "E17"], "absatz_ids": ["P6", "P9", "P34"]},
-      {"id": "F3", "name": "Schubrichtung schwenken", "ausgefuehrt_von": ["E18", "E14"], "absatz_ids": ["P6", "P7", "P34"]},
-      {"id": "F4", "name": "Fahrzeug fortbewegen", "ausgefuehrt_von": ["E21", "E18"], "absatz_ids": ["P9", "P34"]},
-      {"id": "F5", "name": "Antriebsleistung erzeugen", "ausgefuehrt_von": ["E23", "E24", "E86"], "absatz_ids": ["P9", "P29", "P34"]},
-      {"id": "F6", "name": "Drehmoment übertragen", "ausgefuehrt_von": ["E26"], "absatz_ids": ["P9", "P34"]},
-      {"id": "F7", "name": "Energie speichern", "ausgefuehrt_von": ["E32", "E35", "E39"], "absatz_ids": ["P11", "P34"]},
-      {"id": "F8", "name": "Treibstoff fördern", "ausgefuehrt_von": ["E33"], "absatz_ids": ["P11", "P34"]},
-      {"id": "F9", "name": "Elektrische Energie erzeugen", "ausgefuehrt_von": ["E37"], "absatz_ids": ["P11", "P34"]},
-      {"id": "F10", "name": "Elektrische Energie verteilen", "ausgefuehrt_von": ["E36", "E58"], "absatz_ids": ["P11", "P21", "P34"]},
-      {"id": "F11", "name": "Traktionsbatterie laden", "ausgefuehrt_von": ["E38"], "absatz_ids": ["P11", "P34"]},
-      {"id": "F12", "name": "Fahrzeug lenken", "ausgefuehrt_von": ["E41", "E42", "E43"], "absatz_ids": ["P13", "P34"]},
-      {"id": "F13", "name": "Fahrzeug stabilisieren", "ausgefuehrt_von": ["E64", "E43"], "absatz_ids": ["P12", "P23", "P34"]},
-      {"id": "F14", "name": "Fahrzeug verzögern", "ausgefuehrt_von": ["E45"], "absatz_ids": ["P15", "P34"]},
-      {"id": "F15", "name": "Fahrzeug festhalten", "ausgefuehrt_von": ["E46"], "absatz_ids": ["P15", "P34"]},
-      {"id": "F16", "name": "Fahrereingaben erfassen", "ausgefuehrt_von": ["E51"], "absatz_ids": ["P17", "P34"]},
-      {"id": "F17", "name": "Fahrerinformationen anzeigen", "ausgefuehrt_von": ["E52"], "absatz_ids": ["P17", "P34"]},
-      {"id": "F18", "name": "Insassen schützen", "ausgefuehrt_von": ["E50", "E72"], "absatz_ids": ["P17", "P25", "P34"]},
-      {"id": "F19", "name": "Fahrgäste aufnehmen", "ausgefuehrt_von": ["E54"], "absatz_ids": ["P19", "P34"]},
-      {"id": "F20", "name": "Ladung aufnehmen", "ausgefuehrt_von": ["E55", "E56"], "absatz_ids": ["P19", "P34"]},
-      {"id": "F21", "name": "Daten übertragen", "ausgefuehrt_von": ["E61", "E66"], "absatz_ids": ["P21", "P23", "P34"]},
-      {"id": "F22", "name": "Fahrzeugposition bestimmen", "ausgefuehrt_von": ["E65"], "absatz_ids": ["P23", "P34"]},
-      {"id": "F23", "name": "Fahrzeugzustand überwachen", "ausgefuehrt_von": ["E68", "E70"], "absatz_ids": ["P23", "P25", "P34"]},
-      {"id": "F24", "name": "Betriebsdaten aufzeichnen", "ausgefuehrt_von": ["E67"], "absatz_ids": ["P22", "P34"]},
-      {"id": "F25", "name": "Löschmittel fördern", "ausgefuehrt_von": ["E71"], "absatz_ids": ["P25", "P34"]},
-      {"id": "F26", "name": "Lichtsignale abgeben", "ausgefuehrt_von": ["E74"], "absatz_ids": ["P26", "P27", "P34"]},
-      {"id": "F27", "name": "Fahrzeugumgebung ausleuchten", "ausgefuehrt_von": ["E75"], "absatz_ids": ["P27", "P34"]},
-      {"id": "F28", "name": "Fahrersicht sicherstellen", "ausgefuehrt_von": ["E76"], "absatz_ids": ["P27", "P34"]},
-      {"id": "F29", "name": "Betriebstemperatur regeln", "ausgefuehrt_von": ["E78"], "absatz_ids": ["P28", "P34"]},
-      {"id": "F30", "name": "Innenraum klimatisieren", "ausgefuehrt_von": ["E82"], "absatz_ids": ["P28", "P34"]},
-      {"id": "F31", "name": "Hydraulische Leistung bereitstellen", "ausgefuehrt_von": ["E84"], "absatz_ids": ["P30", "P34"]},
-      {"id": "F32", "name": "Motor starten", "ausgefuehrt_von": ["E85"], "absatz_ids": ["P9", "P34"]}
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E6"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P34"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E11",
+          "E17"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P9",
+          "P34"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Schubrichtung schwenken",
+        "ausgefuehrt_von": [
+          "E18",
+          "E14",
+          "E87"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P34",
+          "P9"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E21",
+          "E18"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P34"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E23",
+          "E24",
+          "E86"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P29",
+          "P34"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Drehmoment übertragen",
+        "ausgefuehrt_von": [
+          "E26"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P34"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E32",
+          "E35",
+          "E39"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P34"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Treibstoff fördern",
+        "ausgefuehrt_von": [
+          "E33"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P34"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E37"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P34"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E36",
+          "E58"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P21",
+          "P34"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Traktionsbatterie laden",
+        "ausgefuehrt_von": [
+          "E38"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P34"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E41",
+          "E42",
+          "E43"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P34"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E64",
+          "E43"
+        ],
+        "absatz_ids": [
+          "P12",
+          "P23",
+          "P34"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E45"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P34"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrzeug festhalten",
+        "ausgefuehrt_von": [
+          "E46"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P34"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E51"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P34"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E52"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P34"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E50",
+          "E72"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P25",
+          "P34"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Fahrgäste aufnehmen",
+        "ausgefuehrt_von": [
+          "E54"
+        ],
+        "absatz_ids": [
+          "P19",
+          "P34"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E55",
+          "E56"
+        ],
+        "absatz_ids": [
+          "P19",
+          "P34"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E61",
+          "E66"
+        ],
+        "absatz_ids": [
+          "P21",
+          "P23",
+          "P34"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E65"
+        ],
+        "absatz_ids": [
+          "P23",
+          "P34"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E68",
+          "E70"
+        ],
+        "absatz_ids": [
+          "P23",
+          "P25",
+          "P34"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Betriebsdaten aufzeichnen",
+        "ausgefuehrt_von": [
+          "E67"
+        ],
+        "absatz_ids": [
+          "P22",
+          "P34"
+        ]
+      },
+      {
+        "id": "F25",
+        "name": "Löschmittel fördern",
+        "ausgefuehrt_von": [
+          "E71"
+        ],
+        "absatz_ids": [
+          "P25",
+          "P34"
+        ]
+      },
+      {
+        "id": "F26",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E74"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P27",
+          "P34"
+        ]
+      },
+      {
+        "id": "F27",
+        "name": "Fahrzeugumgebung ausleuchten",
+        "ausgefuehrt_von": [
+          "E75"
+        ],
+        "absatz_ids": [
+          "P27",
+          "P34"
+        ]
+      },
+      {
+        "id": "F28",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E76"
+        ],
+        "absatz_ids": [
+          "P27",
+          "P34"
+        ]
+      },
+      {
+        "id": "F29",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E78",
+          "E88"
+        ],
+        "absatz_ids": [
+          "P28",
+          "P34"
+        ]
+      },
+      {
+        "id": "F30",
+        "name": "Innenraum klimatisieren",
+        "ausgefuehrt_von": [
+          "E82"
+        ],
+        "absatz_ids": [
+          "P28",
+          "P34"
+        ]
+      },
+      {
+        "id": "F31",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E84"
+        ],
+        "absatz_ids": [
+          "P30",
+          "P34"
+        ]
+      },
+      {
+        "id": "F32",
+        "name": "Motor starten",
+        "ausgefuehrt_von": [
+          "E85"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P34",
+          "P35"
+        ]
+      }
     ],
     "fluesse": [
-      {"id": "S1", "von": "E32", "nach": "E23", "art": "stoff", "medium": "Kraftstoff", "absatz_ids": ["P11", "P33"], "schnittstelle": "Kraftstoffzuleitung Triebwerk"},
-      {"id": "S2", "von": "E37", "nach": "E36", "art": "elektrisch", "medium": "Hochvolt-Gleichstrom", "absatz_ids": ["P11", "P33"]},
-      {"id": "S3", "von": "E35", "nach": "E36", "art": "elektrisch", "medium": "Hochvolt-Gleichstrom", "absatz_ids": ["P11", "P33"]},
-      {"id": "S4", "von": "E36", "nach": "E25", "art": "elektrisch", "medium": "Hochvolt-Gleichstrom", "absatz_ids": ["P11", "P33"], "schnittstelle": "Hochvolt-Schnittstelle Antrieb"},
-      {"id": "S5", "von": "E25", "nach": "E24", "art": "elektrisch", "medium": "Drehstrom", "absatz_ids": ["P9", "P33"]},
-      {"id": "S6", "von": "E23", "nach": "E37", "art": "mechanisch", "medium": "Wellenleistung", "absatz_ids": ["P11", "P33"], "schnittstelle": "Generatorantrieb"},
-      {"id": "S7", "von": "E23", "nach": "E26", "art": "mechanisch", "medium": "Wellenleistung", "absatz_ids": ["P7", "P9", "P33"]},
-      {"id": "S8", "von": "E26", "nach": "E19", "art": "mechanisch", "medium": "Wellenleistung", "absatz_ids": ["P7", "P9", "P33"]},
-      {"id": "S9", "von": "E23", "nach": "E18", "art": "stoff", "medium": "Nebenstrom- und Kernstromluft", "absatz_ids": ["P7", "P33"]},
-      {"id": "S10", "von": "E24", "nach": "E20", "art": "mechanisch", "medium": "Wellenleistung", "absatz_ids": ["P8", "P9", "P33"]},
-      {"id": "S11", "von": "E24", "nach": "E21", "art": "mechanisch", "medium": "Wellenleistung", "absatz_ids": ["P9", "P33"]},
-      {"id": "S12", "von": "E17", "nach": "E3", "art": "mechanisch", "medium": "Hub- und Schubkräfte", "absatz_ids": ["P4", "P33"], "schnittstelle": "Triebwerks- und Rotoraufhängung"},
-      {"id": "S13", "von": "E11", "nach": "E3", "art": "mechanisch", "medium": "Flügelauftrieb", "absatz_ids": ["P4", "P6", "P33"], "schnittstelle": "Flügel-Rumpf-Anschluss"},
-      {"id": "S14", "von": "E23", "nach": "E43", "art": "pneumatisch", "medium": "Triebwerksluft", "absatz_ids": ["P12", "P33"], "schnittstelle": "Steuerluftleitung"},
-      {"id": "S15", "von": "E51", "nach": "E64", "art": "information", "medium": "Steuereingaben", "absatz_ids": ["P17", "P33"], "schnittstelle": "Steuereingabe-Schnittstelle"},
-      {"id": "S16", "von": "E64", "nach": "E42", "art": "information", "medium": "Stellbefehle", "absatz_ids": ["P13", "P33"], "schnittstelle": "Flugsteuerungsbus"},
-      {"id": "S17", "von": "E64", "nach": "E22", "art": "information", "medium": "Schub- und Drehzahlvorgaben", "absatz_ids": ["P23", "P33"], "schnittstelle": "Antriebssteuerschnittstelle"},
-      {"id": "S18", "von": "E64", "nach": "E14", "art": "information", "medium": "Kippwinkelvorgabe", "absatz_ids": ["P33"], "schnittstelle": "Kippsteuerung"},
-      {"id": "S19", "von": "E64", "nach": "E52", "art": "information", "medium": "Flug- und Systemzustand", "absatz_ids": ["P17", "P33"], "schnittstelle": "Anzeigebus"},
-      {"id": "S20", "von": "E65", "nach": "E64", "art": "information", "medium": "Position und Lage", "absatz_ids": ["P23", "P33"]},
-      {"id": "S21", "von": "E42", "nach": "E41", "art": "mechanisch", "medium": "Stellbewegung", "absatz_ids": ["P13"]},
-      {"id": "S22", "von": "E42", "nach": "E13", "art": "mechanisch", "medium": "Stellbewegung", "absatz_ids": ["P6", "P13"], "schnittstelle": "Klappenantrieb"},
-      {"id": "S23", "von": "E84", "nach": "E42", "art": "hydraulisch", "medium": "Hydraulikflüssigkeit", "absatz_ids": ["P30", "P33"], "schnittstelle": "Hydraulikanschluss Flugsteuerung"},
-      {"id": "S24", "von": "E84", "nach": "E6", "art": "hydraulisch", "medium": "Hydraulikflüssigkeit", "absatz_ids": ["P30", "P33"], "schnittstelle": "Hydraulikanschluss Fahrwerk"},
-      {"id": "S25", "von": "E84", "nach": "E45", "art": "hydraulisch", "medium": "Hydraulikflüssigkeit", "absatz_ids": ["P15", "P30", "P33"], "schnittstelle": "Bremshydraulik"},
-      {"id": "S26", "von": "E45", "nach": "E9", "art": "mechanisch", "medium": "Bremsmoment", "absatz_ids": ["P15"], "schnittstelle": "Radbremse"},
-      {"id": "S27", "von": "E39", "nach": "E59", "art": "elektrisch", "medium": "Niedervolt-Gleichstrom", "absatz_ids": ["P11", "P21", "P33"], "schnittstelle": "Bordnetzeinspeisung"},
-      {"id": "S28", "von": "E59", "nach": "E74", "art": "elektrisch", "medium": "Niedervolt-Gleichstrom", "absatz_ids": ["P27", "P33"], "schnittstelle": "Leuchtenversorgung"},
-      {"id": "S29", "von": "E59", "nach": "E75", "art": "elektrisch", "medium": "Niedervolt-Gleichstrom", "absatz_ids": ["P27", "P33"], "schnittstelle": "Leuchtenversorgung"},
-      {"id": "S30", "von": "E78", "nach": "E24", "art": "thermisch", "medium": "Kühlmittel", "absatz_ids": ["P28", "P33"], "schnittstelle": "Kühlmittelanschluss Antrieb"},
-      {"id": "S31", "von": "E81", "nach": "E35", "art": "thermisch", "medium": "Kühlmittel", "absatz_ids": ["P28", "P33"], "schnittstelle": "Batteriekühlanschluss"},
-      {"id": "S32", "von": "E82", "nach": "E54", "art": "thermisch", "medium": "Klimaluft", "absatz_ids": ["P28", "P33"], "schnittstelle": "Kabinenluftzufuhr"},
-      {"id": "S33", "von": "E85", "nach": "E23", "art": "pneumatisch", "medium": "Startluft", "absatz_ids": ["P9", "P33"], "schnittstelle": "Startluftleitung"},
-      {"id": "S34", "von": "E86", "nach": "E23", "art": "stoff", "medium": "Wasser", "absatz_ids": ["P29", "P30", "P33"], "schnittstelle": "Wassereinspritzanschluss"},
-      {"id": "S35", "von": "E38", "nach": "E35", "art": "elektrisch", "medium": "Ladestrom", "absatz_ids": ["P11", "P33"]},
-      {"id": "S36", "von": "E70", "nach": "E52", "art": "information", "medium": "Warnmeldungen", "absatz_ids": ["P25"], "schnittstelle": "Warnanzeige"},
-      {"id": "S37", "von": "E71", "nach": "E23", "art": "stoff", "medium": "Löschmittel", "absatz_ids": ["P25", "P33"], "schnittstelle": "Löschmittelleitung Triebwerksraum"},
-      {"id": "S38", "von": "E61", "nach": "E67", "art": "information", "medium": "Flug- und Systemdaten", "absatz_ids": ["P21", "P22"], "schnittstelle": "Datenbus Aufzeichnung"},
-      {"id": "S39", "von": "E6", "nach": "E3", "art": "mechanisch", "medium": "Landestoß", "absatz_ids": ["P4", "P33"]},
-      {"id": "S40", "von": "E56", "nach": "E3", "art": "mechanisch", "medium": "Nutzlastkräfte", "absatz_ids": ["P19"], "schnittstelle": "Außenlastanschluss"}
+      {
+        "id": "S1",
+        "von": "E32",
+        "nach": "E23",
+        "art": "stoff",
+        "medium": "Kraftstoff",
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ],
+        "schnittstelle": "Kraftstoffzuleitung Triebwerk"
+      },
+      {
+        "id": "S2",
+        "von": "E37",
+        "nach": "E36",
+        "art": "elektrisch",
+        "medium": "Hochvolt-Gleichstrom",
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ]
+      },
+      {
+        "id": "S3",
+        "von": "E35",
+        "nach": "E36",
+        "art": "elektrisch",
+        "medium": "Hochvolt-Gleichstrom",
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ]
+      },
+      {
+        "id": "S4",
+        "von": "E36",
+        "nach": "E25",
+        "art": "elektrisch",
+        "medium": "Hochvolt-Gleichstrom",
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ],
+        "schnittstelle": "Hochvolt-Schnittstelle Antrieb"
+      },
+      {
+        "id": "S5",
+        "von": "E25",
+        "nach": "E24",
+        "art": "elektrisch",
+        "medium": "Drehstrom",
+        "absatz_ids": [
+          "P9",
+          "P33"
+        ]
+      },
+      {
+        "id": "S6",
+        "von": "E23",
+        "nach": "E37",
+        "art": "mechanisch",
+        "medium": "Wellenleistung",
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ],
+        "schnittstelle": "Generatorantrieb"
+      },
+      {
+        "id": "S7",
+        "von": "E23",
+        "nach": "E26",
+        "art": "mechanisch",
+        "medium": "Wellenleistung",
+        "absatz_ids": [
+          "P7",
+          "P9",
+          "P33"
+        ]
+      },
+      {
+        "id": "S8",
+        "von": "E26",
+        "nach": "E19",
+        "art": "mechanisch",
+        "medium": "Wellenleistung",
+        "absatz_ids": [
+          "P7",
+          "P9",
+          "P33"
+        ]
+      },
+      {
+        "id": "S9",
+        "von": "E23",
+        "nach": "E18",
+        "art": "stoff",
+        "medium": "Nebenstrom- und Kernstromluft",
+        "absatz_ids": [
+          "P7",
+          "P33"
+        ]
+      },
+      {
+        "id": "S10",
+        "von": "E24",
+        "nach": "E20",
+        "art": "mechanisch",
+        "medium": "Wellenleistung",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P33"
+        ]
+      },
+      {
+        "id": "S11",
+        "von": "E24",
+        "nach": "E21",
+        "art": "mechanisch",
+        "medium": "Wellenleistung",
+        "absatz_ids": [
+          "P9",
+          "P33"
+        ]
+      },
+      {
+        "id": "S12",
+        "von": "E17",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Hub- und Schubkräfte",
+        "absatz_ids": [
+          "P4",
+          "P33"
+        ],
+        "schnittstelle": "Triebwerks- und Rotoraufhängung"
+      },
+      {
+        "id": "S13",
+        "von": "E11",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Flügelauftrieb",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P33"
+        ],
+        "schnittstelle": "Flügel-Rumpf-Anschluss"
+      },
+      {
+        "id": "S14",
+        "von": "E23",
+        "nach": "E43",
+        "art": "pneumatisch",
+        "medium": "Triebwerksluft",
+        "absatz_ids": [
+          "P12",
+          "P33"
+        ],
+        "schnittstelle": "Steuerluftleitung"
+      },
+      {
+        "id": "S15",
+        "von": "E51",
+        "nach": "E64",
+        "art": "information",
+        "medium": "Steuereingaben",
+        "absatz_ids": [
+          "P17",
+          "P33"
+        ],
+        "schnittstelle": "Steuereingabe-Schnittstelle"
+      },
+      {
+        "id": "S16",
+        "von": "E64",
+        "nach": "E42",
+        "art": "information",
+        "medium": "Stellbefehle",
+        "absatz_ids": [
+          "P13",
+          "P33"
+        ],
+        "schnittstelle": "Flugsteuerungsbus"
+      },
+      {
+        "id": "S17",
+        "von": "E64",
+        "nach": "E22",
+        "art": "information",
+        "medium": "Schub- und Drehzahlvorgaben",
+        "absatz_ids": [
+          "P23",
+          "P33"
+        ],
+        "schnittstelle": "Antriebssteuerschnittstelle"
+      },
+      {
+        "id": "S18",
+        "von": "E64",
+        "nach": "E14",
+        "art": "information",
+        "medium": "Kippwinkelvorgabe",
+        "absatz_ids": [
+          "P33"
+        ],
+        "schnittstelle": "Kippsteuerung"
+      },
+      {
+        "id": "S19",
+        "von": "E64",
+        "nach": "E52",
+        "art": "information",
+        "medium": "Flug- und Systemzustand",
+        "absatz_ids": [
+          "P17",
+          "P33"
+        ],
+        "schnittstelle": "Anzeigebus"
+      },
+      {
+        "id": "S20",
+        "von": "E65",
+        "nach": "E64",
+        "art": "information",
+        "medium": "Position und Lage",
+        "absatz_ids": [
+          "P23",
+          "P33"
+        ]
+      },
+      {
+        "id": "S21",
+        "von": "E42",
+        "nach": "E41",
+        "art": "mechanisch",
+        "medium": "Stellbewegung",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "S22",
+        "von": "E42",
+        "nach": "E13",
+        "art": "mechanisch",
+        "medium": "Stellbewegung",
+        "absatz_ids": [
+          "P6",
+          "P13"
+        ],
+        "schnittstelle": "Klappenantrieb"
+      },
+      {
+        "id": "S23",
+        "von": "E84",
+        "nach": "E42",
+        "art": "hydraulisch",
+        "medium": "Hydraulikflüssigkeit",
+        "absatz_ids": [
+          "P30",
+          "P33"
+        ],
+        "schnittstelle": "Hydraulikanschluss Flugsteuerung"
+      },
+      {
+        "id": "S24",
+        "von": "E84",
+        "nach": "E6",
+        "art": "hydraulisch",
+        "medium": "Hydraulikflüssigkeit",
+        "absatz_ids": [
+          "P30",
+          "P33"
+        ],
+        "schnittstelle": "Hydraulikanschluss Fahrwerk"
+      },
+      {
+        "id": "S25",
+        "von": "E84",
+        "nach": "E45",
+        "art": "hydraulisch",
+        "medium": "Hydraulikflüssigkeit",
+        "absatz_ids": [
+          "P15",
+          "P30",
+          "P33"
+        ],
+        "schnittstelle": "Bremshydraulik"
+      },
+      {
+        "id": "S26",
+        "von": "E45",
+        "nach": "E9",
+        "art": "mechanisch",
+        "medium": "Bremsmoment",
+        "absatz_ids": [
+          "P15"
+        ],
+        "schnittstelle": "Radbremse"
+      },
+      {
+        "id": "S27",
+        "von": "E39",
+        "nach": "E59",
+        "art": "elektrisch",
+        "medium": "Niedervolt-Gleichstrom",
+        "absatz_ids": [
+          "P11",
+          "P21",
+          "P33"
+        ],
+        "schnittstelle": "Bordnetzeinspeisung"
+      },
+      {
+        "id": "S28",
+        "von": "E59",
+        "nach": "E74",
+        "art": "elektrisch",
+        "medium": "Niedervolt-Gleichstrom",
+        "absatz_ids": [
+          "P27",
+          "P33"
+        ],
+        "schnittstelle": "Leuchtenversorgung"
+      },
+      {
+        "id": "S29",
+        "von": "E59",
+        "nach": "E75",
+        "art": "elektrisch",
+        "medium": "Niedervolt-Gleichstrom",
+        "absatz_ids": [
+          "P27",
+          "P33"
+        ],
+        "schnittstelle": "Leuchtenversorgung"
+      },
+      {
+        "id": "S30",
+        "von": "E78",
+        "nach": "E24",
+        "art": "thermisch",
+        "medium": "Kühlmittel",
+        "absatz_ids": [
+          "P28",
+          "P33"
+        ],
+        "schnittstelle": "Kühlmittelanschluss Antrieb"
+      },
+      {
+        "id": "S31",
+        "von": "E81",
+        "nach": "E35",
+        "art": "thermisch",
+        "medium": "Kühlmittel",
+        "absatz_ids": [
+          "P28",
+          "P33"
+        ],
+        "schnittstelle": "Batteriekühlanschluss"
+      },
+      {
+        "id": "S32",
+        "von": "E82",
+        "nach": "E54",
+        "art": "thermisch",
+        "medium": "Klimaluft",
+        "absatz_ids": [
+          "P28",
+          "P33"
+        ],
+        "schnittstelle": "Kabinenluftzufuhr"
+      },
+      {
+        "id": "S33",
+        "von": "E85",
+        "nach": "E23",
+        "art": "pneumatisch",
+        "medium": "Startluft",
+        "absatz_ids": [
+          "P9",
+          "P33"
+        ],
+        "schnittstelle": "Startluftleitung"
+      },
+      {
+        "id": "S34",
+        "von": "E86",
+        "nach": "E23",
+        "art": "stoff",
+        "medium": "Wasser",
+        "absatz_ids": [
+          "P29",
+          "P30",
+          "P33"
+        ],
+        "schnittstelle": "Wassereinspritzanschluss"
+      },
+      {
+        "id": "S35",
+        "von": "E38",
+        "nach": "E35",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ]
+      },
+      {
+        "id": "S36",
+        "von": "E70",
+        "nach": "E52",
+        "art": "information",
+        "medium": "Warnmeldungen",
+        "absatz_ids": [
+          "P25"
+        ],
+        "schnittstelle": "Warnanzeige"
+      },
+      {
+        "id": "S37",
+        "von": "E71",
+        "nach": "E23",
+        "art": "stoff",
+        "medium": "Löschmittel",
+        "absatz_ids": [
+          "P25",
+          "P33"
+        ],
+        "schnittstelle": "Löschmittelleitung Triebwerksraum"
+      },
+      {
+        "id": "S38",
+        "von": "E61",
+        "nach": "E67",
+        "art": "information",
+        "medium": "Flug- und Systemdaten",
+        "absatz_ids": [
+          "P21",
+          "P22"
+        ],
+        "schnittstelle": "Datenbus Aufzeichnung"
+      },
+      {
+        "id": "S39",
+        "von": "E6",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Landestoß",
+        "absatz_ids": [
+          "P4",
+          "P33"
+        ]
+      },
+      {
+        "id": "S40",
+        "von": "E56",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Nutzlastkräfte",
+        "absatz_ids": [
+          "P19"
+        ],
+        "schnittstelle": "Außenlastanschluss"
+      },
+      {
+        "id": "S41",
+        "von": "E64",
+        "nach": "E87",
+        "art": "information",
+        "medium": "Kippwinkelvorgabe",
+        "absatz_ids": [
+          "P9",
+          "P33"
+        ],
+        "schnittstelle": "Kippsteuerung"
+      },
+      {
+        "id": "S42",
+        "von": "E78",
+        "nach": "E25",
+        "art": "thermisch",
+        "medium": "Kühlmittel",
+        "absatz_ids": [
+          "P28",
+          "P33"
+        ],
+        "schnittstelle": "Kühlmittelanschluss Leistungselektronik"
+      }
     ],
     "entfallene_kategorien": [],
     "varianten": [
@@ -817,7 +2624,9 @@
           "Kombinierte Hub-/Schubanlage mit Schwenkdüsen eines Mantelstromtriebwerks",
           "Wellengetriebenes Hubgebläse mit schwenkbarer Heckdüse",
           "Getrennte Hubrotoren oder Hubtriebwerke und Reiseflugantrieb (Lift+Cruise)",
-          "Kippflügel mit daran befestigten Proprotoren"
+          "Kippflügel mit daran befestigten Proprotoren",
+          "Verteilte schwenkbare Propeller oder Mantelpropeller (Kippgondeln) an festem Flügel, ganz oder teilweise schwenkbar",
+          "Schwenkbare Strahltriebwerke an festem Flügel (Kippstrahl)"
         ],
         "auswahlkriterien": [
           "Geforderte Reisegeschwindigkeit",
@@ -827,13 +2636,38 @@
           "Ausfalltoleranz beim Verlust einer Hub-/Schubeinheit"
         ],
         "auswirkungen": [
-          {"element_id": "E40", "beschreibung": "Schwenkdüsen- und Hubgebläsebauweisen brauchen Reaktionssteuerdüsen oder Roll-Post-Düsen; verteilte Hubrotoren steuern über Schubunterschiede."},
-          {"element_id": "E14", "beschreibung": "Ein Flügelkippmechanismus entsteht nur bei der Kippflügelbauweise."},
-          {"element_id": "E3", "beschreibung": "Triebwerk mittig im Rumpf oder Ausleger und Gondeln für verteilte Rotoren verändern Lastpfade und Fahrwerksraum."},
-          {"element_id": "E30", "beschreibung": "Strahlbauweisen setzen Kraftstoff voraus, verteilte Rotoren erlauben elektrische Energieversorgung."},
-          {"element_id": "E64", "beschreibung": "Mit der Zahl der Hub-/Schubeinheiten wächst der Umfang der Stellgrößenverteilung im Flugsteuerungsrechner."}
+          {
+            "element_id": "E40",
+            "beschreibung": "Schwenkdüsen- und Hubgebläsebauweisen brauchen Reaktionssteuerdüsen oder Roll-Post-Düsen; verteilte Hubrotoren steuern über Schubunterschiede."
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Ein Flügelkippmechanismus entsteht nur bei der Kippflügelbauweise."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Triebwerk mittig im Rumpf oder Ausleger und Gondeln für verteilte Rotoren verändern Lastpfade und Fahrwerksraum."
+          },
+          {
+            "element_id": "E30",
+            "beschreibung": "Strahlbauweisen setzen Kraftstoff voraus, verteilte Rotoren erlauben elektrische Energieversorgung."
+          },
+          {
+            "element_id": "E64",
+            "beschreibung": "Mit der Zahl der Hub-/Schubeinheiten wächst der Umfang der Stellgrößenverteilung im Flugsteuerungsrechner."
+          },
+          {
+            "element_id": "E87",
+            "beschreibung": "Ein Gondelkippmechanismus entsteht nur bei Kippgondel- und Kippstrahlbauweisen; Steuermomente im Schwebeflug entstehen dort über Schubunterschiede zwischen den Gondeln."
+          }
         ],
-        "absatz_ids": ["P5", "P7", "P8", "P9"]
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P8",
+          "P9",
+          "P13"
+        ]
       },
       {
         "id": "V2",
@@ -852,12 +2686,28 @@
           "Weiterflugfähigkeit nach Ausfall eines Energiewandlers"
         ],
         "auswirkungen": [
-          {"element_id": "E22", "beschreibung": "Triebwerk oder Traktionsmaschinen mit Wechselrichtern bilden die Antriebsmaschinen; ein Hilfstriebwerk gibt es nur bei Gasturbinen."},
-          {"element_id": "E26", "beschreibung": "Bei verteiltem elektrischem Antrieb entfällt die mechanische Kraftübertragung zwischen den Hubrotoren."},
-          {"element_id": "E77", "beschreibung": "Elektrische Bauweisen brauchen Batterietemperierung und Kühlung der Leistungselektronik."},
-          {"element_id": "E83", "beschreibung": "Die Wassereinspritzanlage gibt es nur bei Gasturbinen."}
+          {
+            "element_id": "E22",
+            "beschreibung": "Triebwerk oder Traktionsmaschinen mit Wechselrichtern bilden die Antriebsmaschinen; für den Start einer Gasturbine dienen ein Hilfstriebwerk oder ein elektrischer Starter-Generator, turboelektrisch kann die Traktionsbatterie die Startenergie liefern."
+          },
+          {
+            "element_id": "E26",
+            "beschreibung": "Bei verteiltem elektrischem Antrieb entfällt die mechanische Kraftübertragung zwischen den Hubrotoren."
+          },
+          {
+            "element_id": "E77",
+            "beschreibung": "Elektrische Bauweisen brauchen Batterietemperierung und Kühlung der Leistungselektronik."
+          },
+          {
+            "element_id": "E83",
+            "beschreibung": "Die Wassereinspritzanlage gibt es nur bei Gasturbinen."
+          }
         ],
-        "absatz_ids": ["P10", "P11"]
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P35"
+        ]
       },
       {
         "id": "V3",
@@ -875,11 +2725,23 @@
           "Ausfalltoleranz"
         ],
         "auswirkungen": [
-          {"element_id": "E23", "beschreibung": "Reaktionssteuerdüsen und Roll-Post-Düsen entnehmen dem Triebwerk Luft und mindern den Hubschub."},
-          {"element_id": "E20", "beschreibung": "Drehzahlsteuerung verlangt Hubrotoren und Traktionsmaschinen mit hoher Regelbandbreite."},
-          {"element_id": "E64", "beschreibung": "Die Stellgrößenverteilung im Flugsteuerungsrechner ändert sich mit der Momentenerzeugung."}
+          {
+            "element_id": "E23",
+            "beschreibung": "Reaktionssteuerdüsen und Roll-Post-Düsen entnehmen dem Triebwerk Luft und mindern den Hubschub."
+          },
+          {
+            "element_id": "E20",
+            "beschreibung": "Drehzahlsteuerung verlangt Hubrotoren und Traktionsmaschinen mit hoher Regelbandbreite."
+          },
+          {
+            "element_id": "E64",
+            "beschreibung": "Die Stellgrößenverteilung im Flugsteuerungsrechner ändert sich mit der Momentenerzeugung."
+          }
         ],
-        "absatz_ids": ["P12", "P13"]
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ]
       },
       {
         "id": "V4",
@@ -897,12 +2759,28 @@
           "Beschaffenheit der Landeflächen"
         ],
         "auswirkungen": [
-          {"element_id": "E44", "beschreibung": "Bei Kufen entfällt die Betriebsbremse; bei Rollbetrieb steigen Anforderungen an Bremsenergieaufnahme."},
-          {"element_id": "E3", "beschreibung": "Fahrwerksschächte und Krafteinleitung in Rumpf und Flügel ändern sich."},
-          {"element_id": "E53", "beschreibung": "Nur mit Rollfähigkeit ist ein Kurzstart mit höherer Zuladung möglich."},
-          {"element_id": "E84", "beschreibung": "Ein einziehbares Fahrwerk braucht Hydraulik- oder elektrische Betätigung."}
+          {
+            "element_id": "E44",
+            "beschreibung": "Bei Kufen entfällt die Betriebsbremse; bei Rollbetrieb steigen Anforderungen an Bremsenergieaufnahme."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Fahrwerksschächte und Krafteinleitung in Rumpf und Flügel ändern sich."
+          },
+          {
+            "element_id": "E53",
+            "beschreibung": "Nur mit Rollfähigkeit ist ein Kurzstart mit höherer Zuladung möglich."
+          },
+          {
+            "element_id": "E84",
+            "beschreibung": "Ein einziehbares Fahrwerk braucht Hydraulik- oder elektrische Betätigung."
+          }
         ],
-        "absatz_ids": ["P3", "P4", "P15"]
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P15"
+        ]
       },
       {
         "id": "V5",
@@ -919,47 +2797,533 @@
           "Nachweisaufwand für Sicherheitsziele"
         ],
         "auswirkungen": [
-          {"element_id": "E57", "beschreibung": "Elektrische Flugsteuerung macht Bordnetz und Bussystem flugkritisch und mehrkanalig."},
-          {"element_id": "E51", "beschreibung": "Bedienelemente geben bei elektrischer Flugsteuerung Sollwerte statt direkter Stellwege vor."},
-          {"element_id": "E42", "beschreibung": "Stellantriebe werden elektrisch angesteuert statt über Gestänge."}
+          {
+            "element_id": "E57",
+            "beschreibung": "Elektrische Flugsteuerung macht Bordnetz und Bussystem flugkritisch und mehrkanalig."
+          },
+          {
+            "element_id": "E51",
+            "beschreibung": "Bedienelemente geben bei elektrischer Flugsteuerung Sollwerte statt direkter Stellwege vor."
+          },
+          {
+            "element_id": "E42",
+            "beschreibung": "Stellantriebe werden elektrisch angesteuert statt über Gestänge."
+          }
         ],
-        "absatz_ids": ["P21", "P22", "P23"]
+        "absatz_ids": [
+          "P21",
+          "P22",
+          "P23"
+        ]
       }
     ],
     "klaerungsfragen": [
-      {"id": "K1", "frage": "Soll das Flugzeug auch mit Rollstrecke starten und landen können, oder genügt reiner Senkrechtbetrieb ohne Rollfähigkeit?", "element_ids": ["E2", "E6"], "anlass": "betrieb", "relevanz": "Davon hängen Fahrwerksanordnung, Bremssystem und die beim Start zulässige Zuladung ab.", "variante_ids": ["V4"]},
-      {"id": "K2", "frage": "Soll der Tragflügel für den Übergang mitgekippt werden, oder bleibt er fest und nur die Hub- und Schuberzeuger lenken den Schub um?", "element_ids": ["E10", "E14"], "anlass": "architekturentscheidung", "relevanz": "Die Antwort entscheidet über Flügelkippmechanismus, Flügel-Rumpf-Anschluss und Übergangsverhalten.", "variante_ids": ["V1"]},
-      {"id": "K3", "frage": "Welche Hub-Schub-Anordnung wird vorgegeben: Schwenkdüsen, Hubgebläse mit Heckdüse, getrennte Hubrotoren mit Reiseflugantrieb oder Kippflügel?", "element_ids": ["E16", "E17"], "anlass": "architekturentscheidung", "relevanz": "Die Anordnung bestimmt Lenksystem, Energieversorgung, Zelle und Stellgrößenverteilung.", "variante_ids": ["V1"]},
-      {"id": "K4", "frage": "Welche Antriebsart ist vorgesehen: Gasturbine, batterieelektrisch oder turboelektrisch?", "element_ids": ["E30", "E22"], "anlass": "architekturentscheidung", "relevanz": "Davon hängen Energiespeicher, Antriebsmaschinen, Thermomanagement und Nebensysteme ab.", "variante_ids": ["V2"]},
-      {"id": "K5", "frage": "Welche Energiereserve muss nach Ausfall eines Energiespeichers für Weiterflug oder Notlandung verbleiben?", "element_ids": ["E30", "E35"], "anlass": "anforderung", "relevanz": "Die Antwort legt Anzahl und Größe unabhängiger Speicher und die Speicheraufteilung fest.", "variante_ids": ["V2"]},
-      {"id": "K6", "frage": "Wie sollen im Schwebeflug die Steuermomente erzeugt werden, über Reaktionssteuerdüsen mit Triebwerksluft oder über Schubänderung der Hubrotoren?", "element_ids": ["E40", "E43"], "anlass": "architekturentscheidung", "relevanz": "Davon hängen Luftentnahme am Triebwerk, Regelbandbreite der Antriebe und Flugsteuerungslogik ab.", "variante_ids": ["V3"]},
-      {"id": "K7", "frage": "Muss das Flugzeug auf geneigten oder bewegten Landeflächen wie Schiffsdecks sicher festgehalten werden?", "element_ids": ["E44", "E46"], "anlass": "betrieb", "relevanz": "Die Antwort bestimmt Auslegung von Feststellbremse und Fahrwerksverankerung.", "variante_ids": ["V4"]},
-      {"id": "K8", "frage": "Wird das Flugzeug von einem oder zwei Piloten geflogen, und wie soll der Übergang zwischen Schwebe- und Reiseflug bedient werden?", "element_ids": ["E47", "E51"], "anlass": "anforderung", "relevanz": "Davon hängen Arbeitsplatzzahl, Bedienelemente für Schubrichtung und Automatisierungsgrad ab.", "variante_ids": ["V5"]},
-      {"id": "K9", "frage": "Welche Nutzlast muss beim Senkrechtstart getragen werden, und welche darf nur bei Start mit Rollstrecke zugeladen werden?", "element_ids": ["E53", "E16"], "anlass": "anforderung", "relevanz": "Die Antwort bestimmt Schwebeschubbedarf, Antriebsauslegung und Schwerpunktbereich.", "variante_ids": ["V4"]},
-      {"id": "K10", "frage": "Wie viele voneinander unabhängige Versorgungskanäle braucht das Bordnetz für Flugsteuerung und Antriebsregelung?", "element_ids": ["E57", "E58"], "anlass": "anforderung", "relevanz": "Davon hängen Bordnetztopologie, Bussystem und Masse der Elektrik ab.", "variante_ids": ["V5"]},
-      {"id": "K11", "frage": "Soll die Flugsteuerung mechanisch mit Stabilitätserhöhung oder vollständig elektrisch mit Flugsteuerungsrechner ausgeführt werden?", "element_ids": ["E62", "E64"], "anlass": "architekturentscheidung", "relevanz": "Die Antwort entscheidet über Rechnerredundanz, Stellantriebe und Bedienkonzept.", "variante_ids": ["V5"]},
-      {"id": "K12", "frage": "Soll der Datenschreiber Daten nur an Bord speichern oder zusätzlich an eine Bodenstation übertragen?", "element_ids": ["E62", "E67"], "anlass": "schnittstelle", "relevanz": "Davon hängen Funkanlage, Datenschnittstellen und Bodeninfrastruktur ab."},
-      {"id": "K13", "frage": "Muss das Flugzeug nach einem Einzelausfall den Flug zum Ziel oder zu einem Ausweichlandeplatz fortsetzen können, oder genügt eine kontrollierte Notlandung?", "element_ids": ["E69", "E16", "E30"], "anlass": "anforderung", "relevanz": "Die Antwort legt Redundanz von Antrieb, Energieversorgung und Flugsteuerung und damit die Zulassungskategorie fest."},
-      {"id": "K14", "frage": "Welche Landeplätze müssen nachts angeflogen werden, und muss der Scheinwerfer im Schwebeflug den Landepunkt unter dem Flugzeug ausleuchten?", "element_ids": ["E73", "E75"], "anlass": "betrieb", "relevanz": "Davon hängen Lage und Schwenkbarkeit der Scheinwerfer und die Sicht aus dem Cockpit ab."},
-      {"id": "K15", "frage": "Bei welchen Umgebungstemperaturen und welcher Schwebedauer muss die Kühlung der Antriebskomponenten ausreichen?", "element_ids": ["E77", "E78"], "anlass": "anforderung", "relevanz": "Die Antwort bestimmt Kühlerfläche, Luftförderung und Batterietemperierung.", "variante_ids": ["V2"]},
-      {"id": "K16", "frage": "Soll eine Hydraulikanlage vorgesehen werden, oder werden alle Stellantriebe elektromechanisch ausgeführt?", "element_ids": ["E83", "E84", "E42"], "anlass": "architekturentscheidung", "relevanz": "Davon hängen Nebensysteme, Bordnetzleistung und Wartungskonzept ab.", "variante_ids": ["V2", "V5"]}
+      {
+        "id": "K1",
+        "frage": "Soll das Flugzeug auch mit Rollstrecke starten und landen können, oder genügt reiner Senkrechtbetrieb ohne Rollfähigkeit?",
+        "element_ids": [
+          "E2",
+          "E6"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Fahrwerksanordnung, Bremssystem und die beim Start zulässige Zuladung ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Soll der Übergang zwischen Schwebe- und Reiseflug automatisch ablaufen, oder steuert der Pilot Schubrichtung und Fahrt selbst?",
+        "element_ids": [
+          "E10",
+          "E64"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Bedienelemente, Überblendlogik und Übergangskorridor ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K17",
+        "frage": "Welches Missionsprofil soll das Flugzeug abdecken: welche Reisegeschwindigkeit, welche Reichweite, wie lange Schwebeflug je Flug und unter welcher Zulassung, zivil oder militärisch?",
+        "element_ids": [
+          "E1",
+          "E16",
+          "E30"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort entscheidet zwischen Strahl-, Lift+Cruise-, Kippflügel- und Kippgondelbauweise und über die Antriebsart.",
+        "variante_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welche Hub-Schub-Anordnung wird vorgegeben: Schwenkdüsen, Hubgebläse mit Heckdüse, getrennte Hubrotoren mit Reiseflugantrieb, Kippflügel, Kippgondeln oder Kippstrahl?",
+        "element_ids": [
+          "E16",
+          "E17"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Anordnung bestimmt Lenksystem, Energieversorgung, Zelle und Stellgrößenverteilung.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Welche Antriebsart ist vorgesehen: Gasturbine, batterieelektrisch oder turboelektrisch?",
+        "element_ids": [
+          "E30",
+          "E22"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Energiespeicher, Antriebsmaschinen, Thermomanagement und Nebensysteme ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Welche Energiereserve muss nach Ausfall eines Energiespeichers für Weiterflug oder Notlandung verbleiben?",
+        "element_ids": [
+          "E30",
+          "E35"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort legt Anzahl und Größe unabhängiger Speicher und die Speicheraufteilung fest.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Wie sollen im Schwebeflug die Steuermomente erzeugt werden, über Reaktionssteuerdüsen mit Triebwerksluft oder über Schubänderung der Hubrotoren?",
+        "element_ids": [
+          "E40",
+          "E43"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Luftentnahme am Triebwerk, Regelbandbreite der Antriebe und Flugsteuerungslogik ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Muss das Flugzeug auf geneigten oder bewegten Landeflächen wie Schiffsdecks sicher festgehalten werden?",
+        "element_ids": [
+          "E44",
+          "E46"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Die Antwort bestimmt Auslegung von Feststellbremse und Fahrwerksverankerung.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K8",
+        "frage": "Wird das Flugzeug von einem oder zwei Piloten geflogen, und wie soll der Übergang zwischen Schwebe- und Reiseflug bedient werden?",
+        "element_ids": [
+          "E47",
+          "E51"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Arbeitsplatzzahl, Bedienelemente für Schubrichtung und Automatisierungsgrad ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K9",
+        "frage": "Welche Nutzlast muss beim Senkrechtstart getragen werden, und welche darf nur bei Start mit Rollstrecke zugeladen werden?",
+        "element_ids": [
+          "E53",
+          "E16"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort bestimmt Schwebeschubbedarf, Antriebsauslegung und Schwerpunktbereich.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K10",
+        "frage": "Wie viele voneinander unabhängige Versorgungskanäle braucht das Bordnetz für Flugsteuerung und Antriebsregelung?",
+        "element_ids": [
+          "E57",
+          "E58"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Bordnetztopologie, Bussystem und Masse der Elektrik ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K11",
+        "frage": "Soll die Flugsteuerung mechanisch mit Stabilitätserhöhung oder vollständig elektrisch mit Flugsteuerungsrechner ausgeführt werden?",
+        "element_ids": [
+          "E62",
+          "E64"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet über Rechnerredundanz, Stellantriebe und Bedienkonzept.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K12",
+        "frage": "Soll der Datenschreiber Daten nur an Bord speichern oder zusätzlich an eine Bodenstation übertragen?",
+        "element_ids": [
+          "E62",
+          "E67"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Funkanlage, Datenschnittstellen und Bodeninfrastruktur ab."
+      },
+      {
+        "id": "K13",
+        "frage": "Muss das Flugzeug nach einem Einzelausfall den Flug zum Ziel oder zu einem Ausweichlandeplatz fortsetzen können, oder genügt eine kontrollierte Notlandung?",
+        "element_ids": [
+          "E69",
+          "E16",
+          "E30"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort legt Redundanz von Antrieb, Energieversorgung und Flugsteuerung und damit die Zulassungskategorie fest."
+      },
+      {
+        "id": "K14",
+        "frage": "Welche Landeplätze müssen nachts angeflogen werden, und muss der Scheinwerfer im Schwebeflug den Landepunkt unter dem Flugzeug ausleuchten?",
+        "element_ids": [
+          "E73",
+          "E75"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Lage und Schwenkbarkeit der Scheinwerfer und die Sicht aus dem Cockpit ab."
+      },
+      {
+        "id": "K15",
+        "frage": "Bei welchen Umgebungstemperaturen und welcher Schwebedauer muss die Kühlung der Antriebskomponenten ausreichen?",
+        "element_ids": [
+          "E77",
+          "E78"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort bestimmt Kühlerfläche, Luftförderung und Batterietemperierung.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K16",
+        "frage": "Soll eine Hydraulikanlage vorgesehen werden, oder werden alle Stellantriebe elektromechanisch ausgeführt?",
+        "element_ids": [
+          "E83",
+          "E84",
+          "E42"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Nebensysteme, Bordnetzleistung und Wartungskonzept ab.",
+        "variante_ids": [
+          "V2",
+          "V5"
+        ]
+      }
     ],
     "anforderungsthemen": [
-      {"id": "R1", "element_ids": ["E2", "E6"], "thema": "Bodenbetrieb und Landelasten", "kenngroessen": ["Sinkgeschwindigkeit beim Aufsetzen", "Zulässige Neigung der Landefläche", "Spurweite und Kippsicherheit", "Hitzebeständigkeit der Struktur im Strahlbereich"], "regelwerke": [{"bezeichnung": "EASA SC-VTOL-01, VTOL.2305 Landing gear systems (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)", "quellen_id": "Q6", "fundstelle": "VTOL.2305 (a) und (c)"}]},
-      {"id": "R2", "element_ids": ["E10", "E11"], "thema": "Übergang zwischen Schwebe- und Reiseflug", "kenngroessen": ["Übergangsgeschwindigkeit", "Mindestfahrt im Flügelflug", "Abstand zum Strömungsabriss im Übergang", "Übergangsdauer"]},
-      {"id": "R3", "element_ids": ["E16", "E17"], "thema": "Schwebeschub und Schubreserve", "kenngroessen": ["Schub-Gewichts-Verhältnis im Schwebeflug", "Schubreserve bei Ausfall einer Hub-/Schubeinheit", "Ansprechzeit der Schubänderung"], "regelwerke": [{"bezeichnung": "EASA SC-VTOL-01, VTOL.2400 und VTOL.2425 (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)", "quellen_id": "Q6", "fundstelle": "VTOL.2400 (c) und VTOL.2425 (a), (b)"}]},
-      {"id": "R4", "element_ids": ["E30", "E35", "E32"], "thema": "Energiereserve und Unabhängigkeit der Energiespeicher", "kenngroessen": ["Nutzbarer Energieinhalt", "Reserve für einen Standardflug", "Anzahl unabhängiger Speicher- und Versorgungsstränge", "Lade- oder Betankungsdauer"], "regelwerke": [{"bezeichnung": "EASA SC-VTOL-01, VTOL.2430 (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)", "quellen_id": "Q6", "fundstelle": "VTOL.2430 (a) bis (d)"}]},
-      {"id": "R5", "element_ids": ["E40", "E43"], "thema": "Steuerbarkeit im Schwebe- und Übergangsflug", "kenngroessen": ["Steuermomentreserve je Achse", "Stellgeschwindigkeit", "Steuerkräfte am Bedienelement"], "regelwerke": [{"bezeichnung": "EASA SC-VTOL-01, VTOL.2135 Controllability und VTOL.2300 Flight control systems (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)", "quellen_id": "Q6", "fundstelle": "VTOL.2135 (a); VTOL.2300 (a)"}]},
-      {"id": "R6", "element_ids": ["E44", "E45", "E46"], "thema": "Anhalten und Festhalten am Boden", "kenngroessen": ["Bremsenergieaufnahme", "Haltevermögen der Feststellbremse", "Bremsweg beim Rollbetrieb"], "regelwerke": [{"bezeichnung": "EASA SC-VTOL-01, VTOL.2305 (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)", "quellen_id": "Q6", "fundstelle": "VTOL.2305 (b)"}]},
-      {"id": "R7", "element_ids": ["E47", "E51", "E52"], "thema": "Arbeitsbelastung und Bedienbarkeit", "kenngroessen": ["Zahl der im Übergang zu bedienenden Stellgrößen", "Sichtwinkel nach unten", "Ablesbarkeit von Schubreserve und Energiezustand"]},
-      {"id": "R8", "element_ids": ["E53", "E54"], "thema": "Zuladung und Schwerpunktbereich", "kenngroessen": ["Nutzlast beim Senkrechtstart", "Nutzlast beim Kurzstart", "Anzahl der Sitzplätze", "Zulässiger Schwerpunktbereich"], "regelwerke": [{"bezeichnung": "EASA SC-VTOL-01, VTOL.2005 (EU; Kleinkategorie mit höchstens neun Passagiersitzen und begrenzter höchstzulässiger Startmasse)", "quellen_id": "Q6", "fundstelle": "VTOL.2005 (a)"}]},
-      {"id": "R9", "element_ids": ["E57", "E58"], "thema": "Versorgungssicherheit des Bordnetzes", "kenngroessen": ["Anzahl unabhängiger Versorgungskanäle", "Unterbrechungsfreie Versorgung flugkritischer Verbraucher", "Leistungsbedarf aller Verbraucher je Betriebszustand"], "regelwerke": [{"bezeichnung": "EASA SC-VTOL-01, VTOL.2525 (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)", "quellen_id": "Q6", "fundstelle": "VTOL.2525 (a)"}]},
-      {"id": "R10", "element_ids": ["E62", "E67"], "thema": "Aufzeichnung von Flug- und Systemdaten", "kenngroessen": ["Aufzeichnungsumfang", "Aufzeichnungsdauer", "Schutz des Speichermediums bei Absturz, Brand und Wasser", "Fernübertragung"], "regelwerke": [{"bezeichnung": "EASA SC-VTOL-01, VTOL.2555 Installation of recorders (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)", "quellen_id": "Q6", "fundstelle": "VTOL.2555 (a) bis (f)"}]},
-      {"id": "R11", "element_ids": ["E69", "E70", "E72"], "thema": "Ausfallverhalten und Insassenschutz", "kenngroessen": ["Sicherheitsziel je Ausfallzustand", "Weiterflugfähigkeit nach Einzelausfall", "Vogelschlagfestigkeit", "Wirksamkeit des Rettungssystems"], "regelwerke": [{"bezeichnung": "EASA SC-VTOL-01, VTOL.2005 Kategorien Enhanced und Basic (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)", "quellen_id": "Q6", "fundstelle": "VTOL.2005 (b); Preamble, Single failure criteria und Bird strike"}]},
-      {"id": "R12", "element_ids": ["E73", "E74"], "thema": "Sichtbarkeit und Kollisionswarnung", "kenngroessen": ["Lichtstärke", "Blinkfrequenz", "Farben und Abstrahlbereiche der Positionsleuchten"], "regelwerke": [{"bezeichnung": "EASA SC-VTOL-01, VTOL.2530 External and cockpit lighting (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)", "quellen_id": "Q6", "fundstelle": "VTOL.2530 (a) bis (c)"}]},
-      {"id": "R13", "element_ids": ["E77", "E78", "E81"], "thema": "Betriebstemperaturen der Antriebskomponenten", "kenngroessen": ["Zulässige Batteriezelltemperatur", "Kühlleistung im Schwebeflug", "Umgebungstemperaturbereich"]},
-      {"id": "R14", "element_ids": ["E83", "E84"], "thema": "Hilfsenergieversorgung", "kenngroessen": ["Hydraulikdruck und Volumenstrom", "Redundanz der Hydraulikversorgung"]},
-      {"id": "R15", "element_ids": ["E22", "E85"], "thema": "Triebwerksstart", "kenngroessen": ["Startluftmenge des Hilfstriebwerks", "Startdauer des Triebwerks"]}
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2",
+          "E6"
+        ],
+        "thema": "Bodenbetrieb und Landelasten",
+        "kenngroessen": [
+          "Sinkgeschwindigkeit beim Aufsetzen",
+          "Zulässige Neigung der Landefläche",
+          "Spurweite und Kippsicherheit",
+          "Hitzebeständigkeit der Struktur im Strahlbereich"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA SC-VTOL-01, VTOL.2305 Landing gear systems (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)",
+            "quellen_id": "Q6",
+            "fundstelle": "VTOL.2305 (a) und (c)"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E10",
+          "E11"
+        ],
+        "thema": "Übergang zwischen Schwebe- und Reiseflug",
+        "kenngroessen": [
+          "Übergangsgeschwindigkeit",
+          "Mindestfahrt im Flügelflug",
+          "Abstand zum Strömungsabriss im Übergang",
+          "Übergangsdauer"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E16",
+          "E17"
+        ],
+        "thema": "Schwebeschub und Schubreserve",
+        "kenngroessen": [
+          "Schub-Gewichts-Verhältnis im Schwebeflug",
+          "Schubreserve bei Ausfall einer Hub-/Schubeinheit",
+          "Ansprechzeit der Schubänderung"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA SC-VTOL-01, VTOL.2105 Performance data, VTOL.2120 Climb requirements und VTOL.2425 Lift/thrust system operational characteristics (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)",
+            "quellen_id": "Q6",
+            "fundstelle": "VTOL.2105 (d), VTOL.2120 (a), (b); VTOL.2425 (b)"
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E30",
+          "E35",
+          "E32"
+        ],
+        "thema": "Energiereserve und Unabhängigkeit der Energiespeicher",
+        "kenngroessen": [
+          "Nutzbarer Energieinhalt",
+          "Reserve für einen Standardflug",
+          "Anzahl unabhängiger Speicher- und Versorgungsstränge",
+          "Lade- oder Betankungsdauer"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA SC-VTOL-01, VTOL.2430 (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)",
+            "quellen_id": "Q6",
+            "fundstelle": "VTOL.2430 (a) bis (d)"
+          }
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E40",
+          "E43"
+        ],
+        "thema": "Steuerbarkeit im Schwebe- und Übergangsflug",
+        "kenngroessen": [
+          "Steuermomentreserve je Achse",
+          "Stellgeschwindigkeit",
+          "Steuerkräfte am Bedienelement"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA SC-VTOL-01, VTOL.2135 Controllability und VTOL.2300 Flight control systems (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)",
+            "quellen_id": "Q6",
+            "fundstelle": "VTOL.2135 (a); VTOL.2300 (a)"
+          }
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E44",
+          "E45",
+          "E46"
+        ],
+        "thema": "Anhalten und Festhalten am Boden",
+        "kenngroessen": [
+          "Bremsenergieaufnahme",
+          "Haltevermögen der Feststellbremse",
+          "Bremsweg beim Rollbetrieb"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA SC-VTOL-01, VTOL.2305 (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)",
+            "quellen_id": "Q6",
+            "fundstelle": "VTOL.2305 (b)"
+          }
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E47",
+          "E51",
+          "E52"
+        ],
+        "thema": "Arbeitsbelastung und Bedienbarkeit",
+        "kenngroessen": [
+          "Zahl der im Übergang zu bedienenden Stellgrößen",
+          "Sichtwinkel nach unten",
+          "Ablesbarkeit von Schubreserve und Energiezustand"
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E53",
+          "E54"
+        ],
+        "thema": "Zuladung und Schwerpunktbereich",
+        "kenngroessen": [
+          "Nutzlast beim Senkrechtstart",
+          "Nutzlast beim Kurzstart",
+          "Anzahl der Sitzplätze",
+          "Zulässiger Schwerpunktbereich"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA SC-VTOL-01, VTOL.2005 (EU; Kleinkategorie mit höchstens neun Passagiersitzen und begrenzter höchstzulässiger Startmasse)",
+            "quellen_id": "Q6",
+            "fundstelle": "VTOL.2005 (a)"
+          }
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E57",
+          "E58"
+        ],
+        "thema": "Versorgungssicherheit des Bordnetzes",
+        "kenngroessen": [
+          "Anzahl unabhängiger Versorgungskanäle",
+          "Unterbrechungsfreie Versorgung flugkritischer Verbraucher",
+          "Leistungsbedarf aller Verbraucher je Betriebszustand"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA SC-VTOL-01, VTOL.2525 (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)",
+            "quellen_id": "Q6",
+            "fundstelle": "VTOL.2525 (a)"
+          }
+        ]
+      },
+      {
+        "id": "R10",
+        "element_ids": [
+          "E62",
+          "E67"
+        ],
+        "thema": "Aufzeichnung von Flug- und Systemdaten",
+        "kenngroessen": [
+          "Aufzeichnungsumfang",
+          "Aufzeichnungsdauer",
+          "Schutz des Speichermediums bei Absturz, Brand und Wasser",
+          "Fernübertragung"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA SC-VTOL-01, VTOL.2555 Installation of recorders (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)",
+            "quellen_id": "Q6",
+            "fundstelle": "VTOL.2555 (a) bis (f)"
+          }
+        ]
+      },
+      {
+        "id": "R11",
+        "element_ids": [
+          "E69",
+          "E70",
+          "E72"
+        ],
+        "thema": "Ausfallverhalten und Insassenschutz",
+        "kenngroessen": [
+          "Sicherheitsziel je Ausfallzustand",
+          "Weiterflugfähigkeit nach Einzelausfall",
+          "Vogelschlagfestigkeit",
+          "Wirksamkeit des Rettungssystems"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA SC-VTOL-01, VTOL.2005 Kategorien Enhanced und Basic (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)",
+            "quellen_id": "Q6",
+            "fundstelle": "VTOL.2005 (b); Preamble, Single failure criteria und Bird strike"
+          }
+        ]
+      },
+      {
+        "id": "R12",
+        "element_ids": [
+          "E73",
+          "E74"
+        ],
+        "thema": "Sichtbarkeit und Kollisionswarnung",
+        "kenngroessen": [
+          "Lichtstärke",
+          "Blinkfrequenz",
+          "Farben und Abstrahlbereiche der Positionsleuchten"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "EASA SC-VTOL-01, VTOL.2530 External and cockpit lighting (EU; EASA-Musterzulassung personentragender VTOL-Luftfahrzeuge der Kleinkategorie mit mehr als zwei Hub-/Schubeinheiten)",
+            "quellen_id": "Q6",
+            "fundstelle": "VTOL.2530 (a) bis (c)"
+          }
+        ]
+      },
+      {
+        "id": "R13",
+        "element_ids": [
+          "E77",
+          "E78",
+          "E81"
+        ],
+        "thema": "Betriebstemperaturen der Antriebskomponenten",
+        "kenngroessen": [
+          "Zulässige Batteriezelltemperatur",
+          "Kühlleistung im Schwebeflug",
+          "Umgebungstemperaturbereich"
+        ]
+      },
+      {
+        "id": "R14",
+        "element_ids": [
+          "E83",
+          "E84"
+        ],
+        "thema": "Hilfsenergieversorgung",
+        "kenngroessen": [
+          "Hydraulikdruck und Volumenstrom",
+          "Redundanz der Hydraulikversorgung"
+        ]
+      },
+      {
+        "id": "R15",
+        "element_ids": [
+          "E22",
+          "E85"
+        ],
+        "thema": "Triebwerksstart",
+        "kenngroessen": [
+          "Startenergie und Startdauer des Triebwerks"
+        ]
+      },
+      {
+        "id": "R16",
+        "element_ids": [
+          "E16",
+          "E17"
+        ],
+        "thema": "Umgebungswirkung am Landeplatz",
+        "kenngroessen": [
+          "Schallpegel bei Start, Schwebeflug und Landung",
+          "Abwind- und Ausströmgeschwindigkeit am Boden",
+          "Strahltemperatur am Boden",
+          "Temperaturanstieg am Triebwerkseinlauf durch rückgesaugtes Heißgas"
+        ]
+      }
     ]
   },
   "offene_punkte": [
@@ -972,6 +3336,7 @@
     "Recherche: Stellantriebe und Hydraulik der F-35B und elektrischer VTOL-Flugzeuge, elektrohydrostatische und elektromechanische Aktuatoren (P30, K16); Suchbegriffe „F-35 electro-hydrostatic actuator“, „eVTOL electromechanical actuator flight control“.",
     "Recherche: Lage von Landescheinwerfern und Sicht nach unten bei VTOL-Flugzeugen (P27); Suchbegriffe „Harrier landing light“, „eVTOL vertiport lighting downward visibility“.",
     "Recherche: Rettungssysteme (Schleudersitz, Gesamtrettungsschirm) und Brandschutz von Traktionsbatterien in VTOL-Flugzeugen (P25); Suchbegriffe „eVTOL battery fire protection“, „ballistic parachute eVTOL certification“.",
+    "Recherche: Regelwerke zur Umgebungswirkung am Landeplatz (Lärm, Abwind und Ausströmung, Heißgas) für R16, etwa EASA-Vorgaben für Vertiports und Lärmzulassung von VTOL-Luftfahrzeugen; Suchbegriffe „EASA vertiport downwash outwash“, „VTOL aircraft noise certification“, „hot gas ingestion V/STOL“.",
     "Glossarvorschlag: „Schubrichtung schwenken“ (Schub von Schwenkdüsen, Kippflügel oder Kippgondeln zwischen Schwebeflug und Reiseflug von der Hub- in die Vortriebsrichtung drehen; fahrzeugartspezifisch für VTOL-Flugzeuge, gleichlautend in A-0097 vorgeschlagen, kein Synonym zu „Fahrzeug lenken“ oder „Fahrzeug fortbewegen“)."
   ]
 }
