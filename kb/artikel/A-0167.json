@@ -1,0 +1,1407 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0167",
+  "artikeltyp": "uebersicht",
+  "titel": "Drehflügler",
+  "betrachtungsumfang": "Übersicht über die Drehflügler, das heißt motorgetriebene Luftfahrzeuge schwerer als Luft, die im Flug hauptsächlich vom Auftrieb eines oder mehrerer Rotoren getragen werden, mit den Kindartikeln Hubschrauber (A-0095) und Tragschrauber (A-0096): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Die Antriebsarten im Umfang der Kindartikel (Verbrennungskraftmaschine als Kolbenmotor oder Wellenturbine mit Kraftstofftank beim Hubschrauber, Kolbenmotor mit Propeller und Kraftstofftank beim Tragschrauber) werden nur vergleichend behandelt; ihre Energiespeicher und Energiewandler sind in den Kindartikeln modelliert. Elektrische und hybride Antriebe sind ausgeschlossen. Begriffsabgrenzung nach US-Luftfahrtrecht (14 CFR § 1.1), nach dem deutschen Luftverkehrsgesetz (§ 1) und nach der von der deutschsprachigen Enzyklopädie zitierten ICAO-Definition; weitere Regelwerke stehen in den Kindartikeln. Flugschrauber (Gyrodyne), Verbundhubschrauber, Kombinationsflugschrauber, Rotordrachen, unbemannte Drehflügler und Multicopter deckt kein Kindartikel ab; Wandelflugzeuge mit Kipprotor erscheinen nur zur Abgrenzung.",
+  "status": "in_arbeit",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0095",
+    "A-0096"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Drehflügler",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://de.wikipedia.org/wiki/Drehfl%C3%BCgler",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Rotorcraft",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://en.wikipedia.org/wiki/Rotorcraft",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "14 CFR Part 1, § 1.1 General definitions",
+      "urheber": "Federal Aviation Administration, U.S. Department of Transportation; Electronic Code of Federal Regulations",
+      "stand": "eCFR, Ausgabe vom 2026-11-23",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-A/part-1/section-1.1",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "14 CFR Part 27, § 27.1 Applicability (Airworthiness Standards: Normal Category Rotorcraft)",
+      "urheber": "Federal Aviation Administration, U.S. Department of Transportation; Electronic Code of Federal Regulations",
+      "stand": "eCFR, Ausgabe vom 2026-11-23",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-27/section-27.1",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Luftverkehrsgesetz (LuftVG), § 1",
+      "urheber": "Bundesrepublik Deutschland; Bundesministerium der Justiz, gesetze-im-internet.de",
+      "stand": "Fassung vom Abrufdatum",
+      "url": "https://www.gesetze-im-internet.de/luftvg/__1.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "Rotorcraft Flying Handbook (FAA-H-8083-21)",
+      "urheber": "Federal Aviation Administration, Flight Standards Service",
+      "stand": "Ausgabe 2000",
+      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/faa-h-8083-21.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Drehflügler sind nach der deutschsprachigen Enzyklopädie Luftfahrzeuge, die ihren Auftrieb durch mindestens einen um eine vertikale Achse drehenden Rotor erhalten; die dort zitierte ICAO-Definition beschreibt sie als motorgetriebene Luftfahrzeuge schwerer als Luft, die durch die Reaktion der Luft auf einen oder mehrere Rotoren fliegen. Das US-Luftfahrtrecht (14 CFR § 1.1) definiert den Drehflügler als Luftfahrzeug schwerer als Luft, das im Flug hauptsächlich vom Auftrieb eines oder mehrerer Rotoren getragen wird, und nennt für die Pilotenberechtigung Hubschrauber und Tragschrauber als Klassen innerhalb der Kategorie Drehflügler. In Deutschland bilden Drehflügler nach § 1 Abs. 2 Luftverkehrsgesetz eine eigene Art der Luftfahrzeuge neben Flugzeugen, Luftschiffen und Segelflugzeugen. Lufttüchtigkeitsforderungen für Drehflügler der Normalkategorie mit höchstens 7.000 Pfund Höchstmasse und neun Fluggastsitzen enthält in den USA 14 CFR Part 27.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung; Abschnitt Definition und Abgrenzung (ICAO-Zitat)"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "§ 1.1, Begriffe Rotorcraft, Category (1) und Class (1)"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "§ 1 Abs. 2 Nr. 1 bis 4"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "§ 27.1 (a)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Nach US-Recht ist ein Hubschrauber ein Drehflügler, der für seine Horizontalbewegung hauptsächlich auf triebwerksgetriebene Rotoren angewiesen ist, ein Tragschrauber einer, dessen Rotoren außer beim Anlassen nicht vom Triebwerk, sondern bei Bewegung von der Luft gedreht werden und dessen Vortrieb, meist ein Propeller, vom Rotorsystem unabhängig ist. Die deutschsprachige Enzyklopädie nennt als weitere Formen den Flugschrauber mit angetriebenem Hauptrotor und eigenem Schub- oder Zugtriebwerk sowie Verbundhubschrauber und Kombinationsflugschrauber mit zusätzlichen Tragflächen. Wandelflugzeuge fliegen horizontal als Starrflügler und sind nach der englischsprachigen Enzyklopädie keine Drehflügler; das US-Recht fasst solche Bauarten unter den eigenen Begriff Powered-lift. Rotordrachen haben gar kein Triebwerk.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "§ 1.1, Begriffe Helicopter, Gyroplane und Powered-lift"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Typen: Flugschrauber, Verbundhubschrauber, Kombinationsflugschrauber, Wandelflugzeug"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung, zweiter Absatz; Abschnitt Classes of rotorcraft, Rotor kite"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "In dieser Wissensbasis umfasst das Taxon Drehflügler unter den Luftfahrzeugen schwerer als Luft zwei Kindartikel: den bemannten Hubschrauber mit triebwerksgetriebenem Hauptrotor, ein- oder mehrmotorig, in Einrotor- und Doppelrotorbauweise, und den bemannten motorgetriebenen Tragschrauber mit frei autorotierendem Rotor und Kolbenmotor mit Propeller. Flugschrauber, Verbund- und Kombinationsflugschrauber, Rotordrachen, unbemannte Drehflügler und elektrische Antriebe deckt keiner der beiden ab; Wandelflugzeuge dienen nur der Abgrenzung. Ein Drehflügler wird wie seine Kindartikel über Hauptsysteme zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Inventar A-0167: Recherchepfad Luftfahrzeuge → Schwerer als Luft → Drehflügler, Kindartikel A-0095 und A-0096",
+              "A-0095/P1",
+              "A-0096/P1",
+              "Betrachtungsumfang A-0095: bemannte Hubschrauber, Einrotor und Doppelrotor, Verbrennungskraftmaschine; elektrische und hybride Antriebe, unbemannte Hubschrauber und Multicopter, Tragschrauber, Verbundhubschrauber und Kipprotoren ausgeschlossen",
+              "Betrachtungsumfang A-0096: bemannte motorgetriebene Tragschrauber mit Kolbenmotor und Propeller; Turbinen- und elektrische Antriebe, Flugschrauber und Gyrodyne, unbemannte und geschleppte Tragschrauber ausgeschlossen"
+            ],
+            "schluss": "Das Taxon umfasst Drehflügler mit angetriebenem und mit frei autorotierendem Rotor; die Mischformen und unbemannten Bauarten deckt kein Kindartikel ab."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Hauptsysteme und Rotorkern",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Das FAA-Handbuch für Drehflüglerpiloten nennt als Hauptbestandteile der meisten Hubschrauber Kabine, Zelle, Fahrwerk, Triebwerk, Getriebe, Hauptrotor und ein Drehmomentausgleichssystem, als Mindestbestandteile eines Tragschraubers Zelle, Triebwerk, Rotorsystem, Leitwerk und Fahrwerk, bei manchen Mustern ergänzt um Tragflächen. Hubschrauber und Tragschrauber erzeugen Auftrieb mit Profilen, sodass die Grundlagen der Auftriebserzeugung für beide gelten. Bei Tragschraubern sind vollgelenkige und halbstarre Wipprotoren am häufigsten; Hubschrauberrotoren sind vollgelenkig, halbstarr oder starr.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Kapitel 1, S. 1-1 (einleitender Absatz, Figure 1-1, The Main Rotor System); Kapitel 15, S. 15-2 (Components, Figure 15-2, Rotor System); Kapitel 16, S. 16-1 (einleitender Absatz)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Beide Kindartikel zerlegen ihr Fahrzeug in dieselben vierzehn Hauptsysteme mit gleichen Namen und Kategorien und ohne entfallene Kategorie: Fahrzeugstruktur und Fahrwerk, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Lenksystem, Bremssystem, Cockpit, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Dieser Satz bildet das Grundmodell des Drehflüglers; die Unterschiede liegen unterhalb der Hauptsystemebene.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "A-0095/P33",
+              "A-0096/P27",
+              "A-0095 Modell: vierzehn Hauptsysteme, entfallene_kategorien leer",
+              "A-0096 Modell: vierzehn Hauptsysteme, entfallene_kategorien leer"
+            ],
+            "schluss": "Die vierzehn Hauptsysteme sind beiden Kindartikeln gemeinsam und bilden das Grundmodell."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Gemeinsamer Kern ist der Rotor im Auftriebs- und Trimmsystem mit Rotorblättern, Rotorkopf und Rotormast; halbstarre Wipprotoren und vollgelenkige Rotoren mit Schlaggelenk kommen in beiden vor. In beiden hängt die Zelle im Flug am Rotor, die Rotorkraft läuft über den Rotormast in die Zelle, und Rotorkraft und Schwerpunkt bestimmen die Längslage, bei vielen Mustern unterstützt von einer Höhenflosse. Beide besitzen im Bremssystem eine Rotorbremse, die den Rotor abbremst und beim Abstellen sichert, im Cockpit eine Rotordrehzahlanzeige und zwischen Antrieb und Rotor eine Kupplung, die sich löst, sobald der Rotor schneller dreht als der Antrieb. Ohne Triebwerksleistung landen beide in Autorotation.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "A-0095/P4",
+              "A-0095/P5",
+              "A-0095/P6",
+              "A-0095/P7",
+              "A-0095/P9",
+              "A-0095/P15",
+              "A-0095/P16",
+              "A-0095/P17",
+              "A-0096/P5",
+              "A-0096/P6",
+              "A-0096/P7",
+              "A-0096/P14",
+              "A-0096/P15",
+              "A-0096/P16",
+              "A-0096/P21",
+              "A-0096/P25"
+            ],
+            "schluss": "Rotor mit Rotorkopf und Rotormast, Lastpfad Rotor–Zelle, Rotorbremse, Rotordrehzahlanzeige, selbsttätig lösende Kupplung und Autorotationsfähigkeit gehören zum gemeinsamen Grundmodell."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Auch die übrigen Hauptsysteme teilen ihren Grundaufbau. Das Energieversorgungssystem umfasst die Kraftstoffanlage mit Kraftstofftank, Kraftstofffilter und Kraftstoffpumpe sowie Generator und Batterie; die Kraftstoffmasse wirkt auf den Schwerpunkt. Elektrik und Elektronik bilden ein Niedervolt-Bordnetz mit Stromverteiler, Sicherungen und Leitungssatz. Im Cockpit neigt der Pilot mit dem Steuerknüppel den Rotor und steuert mit Pedalen um die Hochachse; Sitze und Rückhaltesystem schützen die Insassen. Fahrzeugsteuerung und Information umfassen Navigation und Funk, Beleuchtung und Sicht Signalleuchten und Landescheinwerfer, beim Tragschrauber optional. Das Nutzlastsystem nimmt Fluggäste, Gepäck oder Missionsausrüstung auf, das Thermomanagement kühlt Triebwerk und Öl und heizt den Innenraum.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0095/P11",
+              "A-0095/P12",
+              "A-0095/P13",
+              "A-0095/P17",
+              "A-0095/P18",
+              "A-0095/P19",
+              "A-0095/P22",
+              "A-0095/P24",
+              "A-0095/P28",
+              "A-0095/P30",
+              "A-0096/P11",
+              "A-0096/P12",
+              "A-0096/P16",
+              "A-0096/P17",
+              "A-0096/P18",
+              "A-0096/P19",
+              "A-0096/P20",
+              "A-0096/P23",
+              "A-0096/P24"
+            ],
+            "schluss": "Kraftstoffanlage, Bordstromversorgung, Niedervolt-Bordnetz, Steuerknüppel und Pedale, Rückhaltung, Navigation und Funk, Signalleuchten, Nutzraum und Motorkühlung mit Heizung sind beiden Kindartikeln gemeinsam."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Uneinheitlich zugeordnet sind der Rotormast, beim Hubschrauber Teil des Hauptrotors, beim Tragschrauber Teil der Zelle, das Leitwerk, beim Hubschrauber im Auftriebs- und Trimmsystem, beim Tragschrauber im Lenksystem, und der Anlasser, beim Hubschrauber im Energieversorgungssystem, beim Tragschrauber im Triebwerk. Dem Rotorantrieb im Antriebssystem des Hubschraubers entspricht beim Tragschrauber der nur am Boden wirkende Rotorvorantrieb in den Neben- und Versorgungssystemen. Vor der Wiederverwendung des Grundmodells sind diese Zuordnungen anzugleichen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0095 Modell: Rotormast unter Hauptrotor, Leitwerk unter Auftriebs- und Trimmsystem, Anlasser unter Energieversorgungssystem, Rotorantrieb unter Antriebssystem",
+              "A-0096 Modell: Rotormast unter Zelle, Leitwerk unter Lenksystem, Anlasser unter Triebwerk, Rotorvorantrieb unter Neben- und Versorgungssysteme",
+              "A-0095/P7",
+              "A-0095/P10",
+              "A-0095/P12",
+              "A-0096/P5",
+              "A-0096/P10",
+              "A-0096/P13",
+              "A-0096/P26"
+            ],
+            "schluss": "Die Kindartikel ordnen Rotormast, Leitwerk und Anlasser verschiedenen Hauptsystemen zu; das Grundmodell muss diese Zuordnungen vereinheitlichen."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Rotorantrieb im Flug",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Ein grundlegender Unterschied ist nach dem FAA-Handbuch, dass der Rotor des Tragschraubers im Motorflug in Autorotation arbeitet: Er dreht frei, weil Luft von unten durch die Blätter strömt, statt mit Triebwerksleistung Luft von oben anzusaugen, und arbeitet aerodynamisch wie ein Hubschrauberrotor im Autorotationssinkflug nach Triebwerksausfall. Anders als beim Hubschrauber wirkt der Schub direkt an der Zelle statt über den Rotor, und die resultierende Rotorkraft zeigt im Motorflug nach hinten. Weil der frei drehende Rotor keinen Drehmomentausgleich braucht, herrscht beim Tragschrauber der Einzelrotor vor.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Kapitel 16, S. 16-1 (Autorotation, Figure 16-1); S. 16-4 (Figure 16-7); S. 16-5 (Absatz zur Pendelwirkung, thrust is applied directly to the airframe); Kapitel 15, S. 15-1 (Types of Gyroplanes)"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P10",
+          "text": "Das ist das am weitesten reichende Merkmal. Beim Hubschrauber führt das Antriebssystem die Wellenleistung über den Rotorantrieb mit Freilaufkupplung und Hauptgetriebe dauernd zum Rotor; das Rückdrehmoment verlangt beim Einrotorhubschrauber Heckrotor, Fenestron oder NOTAR mit eigenem Antriebsstrang, Doppelrotoren gleichen es durch Gegenlauf aus. Der Tragschrauber trennt Auftrieb und Vortrieb: Ein Propellerantrieb erzeugt den Schub, der Rotor erhält nur vor dem Start Leistung aus dem Rotorvorantrieb, der sich über das Fahrwerk am Boden abstützt, und ein Giermomentausgleich entfällt. Die Wahl ändert Antriebssystem, Auftriebs- und Trimmsystem, Lenksystem, Neben- und Versorgungssysteme sowie Fahrerassistenz und Sicherheit, denn beim Tragschrauber kann der dauernd autorotierende Rotor als Rettungsgerät gelten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "A-0095/P5",
+              "A-0095/P6",
+              "A-0095/P7",
+              "A-0095/P9",
+              "A-0095/P10",
+              "A-0096/P1",
+              "A-0096/P3",
+              "A-0096/P9",
+              "A-0096/P10",
+              "A-0096/P21",
+              "A-0096/P25",
+              "A-0096/P26"
+            ],
+            "schluss": "Angetriebener oder frei autorotierender Rotor unterscheidet die Kindartikel und ändert Antriebssystem, Auftriebs- und Trimmsystem, Lenksystem, Neben- und Versorgungssysteme sowie Fahrerassistenz und Sicherheit."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Vortrieb und Steuerprinzip",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Beim Hubschrauber liefert der geneigte Rotorschub Auftrieb und Vortrieb zugleich. Das Lenksystem verstellt deshalb über die Taumelscheibe die Hauptrotorblätter zyklisch und kollektiv und über die Heckrotorsteuerung den Heckrotor; meist verstärken hydraulische Servos aus der Hydraulikanlage die Steuerkräfte, bei manchen Mustern ersetzt Fly-by-wire das Gestänge. Der Tragschrauber kippt den Rotor über Steuergestänge, je nach Muster an einer kippbaren Nabe, einer Taumelscheibe oder mit Servoklappen; kollektive Verstellung haben nur manche Muster. Gier steuert ein Seitenruder im Propellerstrahl, das Fahrt braucht, und Propellerschublinie, Schwerpunkt und Höhenflosse werden zu Auslegungsgrößen. Mit dem Prinzip ändern sich Lenksystem, Cockpit, Auftriebs- und Trimmsystem sowie Neben- und Versorgungssysteme.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0095/P7",
+              "A-0095/P13",
+              "A-0095/P14",
+              "A-0095/P17",
+              "A-0095/P31",
+              "A-0096/P6",
+              "A-0096/P7",
+              "A-0096/P8",
+              "A-0096/P9",
+              "A-0096/P12",
+              "A-0096/P13",
+              "A-0096/P17"
+            ],
+            "schluss": "Taumelscheibe mit zyklischer und kollektiver Verstellung und Heckrotorsteuerung gegenüber Rotorkippung mit Seitenruder im Propellerstrahl unterscheidet die Kindartikel und ändert Lenksystem, Cockpit, Auftriebs- und Trimmsystem sowie Neben- und Versorgungssysteme."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Start, Landung und Fahrwerk",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Der Hubschrauber schwebt und startet und landet ohne Start- und Landebahn senkrecht; sein Fahrwerk nimmt vor allem den Landestoß auf, als Kufenlandegestell oder als festes oder einziehbares Radfahrwerk, eine Radbremse gibt es nur beim Radfahrwerk. Der Tragschrauber kann nicht schweben; er braucht einen Startlauf, bis der Rotor zum Abheben genügend dreht, und ein Radfahrwerk mit Bugrad oder Spornrad, bei Wasserbetrieb Schwimmer, mit Bugradlenkung und Radbremsen, die ihn am Boden verzögern und festhalten. Einen Sprungstart erlauben nur Muster mit kollektiver Blattverstellung und einem Vorantrieb über die Flugdrehzahl. Die Wahl ändert Fahrzeugstruktur und Fahrwerk, Bremssystem, Lenksystem und den Flächenbedarf am Einsatzort.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0095/P1",
+              "A-0095/P3",
+              "A-0095/P4",
+              "A-0095/P16",
+              "A-0096/P1",
+              "A-0096/P4",
+              "A-0096/P5",
+              "A-0096/P6",
+              "A-0096/P14",
+              "A-0096/P15",
+              "A-0096/P16",
+              "A-0096/P25"
+            ],
+            "schluss": "Senkrechtstart mit Kufen- oder Radfahrwerk gegenüber Startlauf mit Radfahrwerk, Bugradlenkung und Radbremsen unterscheidet die Kindartikel und ändert Fahrzeugstruktur und Fahrwerk, Bremssystem und Lenksystem."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Triebwerksart und Systemumfang",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Beim Hubschrauber herrscht die Wellenturbine vor, Kolbenmotoren treiben vor allem kleinere Muster. Mehrmotorigkeit, Hilfstriebwerk, Zapfluft für Heizung und Vereisungsschutz, die Hydraulikanlage mit Pumpe am Hauptgetriebe, Triebwerksregelung und Diagnose, ein automatisches Flugsteuerungssystem sowie Lasthaken und Rettungswinde erweitern dort das Grundmodell. Der Tragschrauber des Kindartikels nutzt einen Kolbenmotor, oft einen angepassten Auto-, Boots- oder Flugmotor mit Untersetzungsgetriebe, wird mechanisch gesteuert, kommt ohne zentrales Fahrzeugmanagement aus und hat neben dem Rotorvorantrieb allenfalls eine Druckluftanlage für Rotorbremse, Vorantriebskupplung und Trimmeinrichtung. Die Wahl verändert Neben- und Versorgungssysteme, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Thermomanagement und Nutzlastsystem.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0095/P8",
+              "A-0095/P10",
+              "A-0095/P20",
+              "A-0095/P24",
+              "A-0095/P26",
+              "A-0095/P29",
+              "A-0095/P31",
+              "A-0095/P32",
+              "A-0096/P9",
+              "A-0096/P10",
+              "A-0096/P19",
+              "A-0096/P20",
+              "A-0096/P22",
+              "A-0096/P26",
+              "Betrachtungsumfang A-0096: Turbinenantriebe ausgeschlossen"
+            ],
+            "schluss": "Triebwerksart und Umfang der Hilfssysteme unterscheiden die Kindartikel und verändern vor allem die Neben- und Versorgungssysteme sowie die elektronischen Hauptsysteme."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Drehflügler teilen damit ein Grundmodell aus vierzehn Hauptsystemen um den Rotor als Auftriebserzeuger, an dem die Zelle hängt. Hubschrauber und Tragschrauber unterscheiden sich darin, ob der Rotor im Flug angetrieben wird, wie Vortrieb und Steuerung entstehen, wie gestartet und gelandet wird und wie umfangreich Triebwerk und Hilfssysteme ausfallen. Schwebeflug, Senkrechtstart, Außenlasten, Seilbergung und Instrumentenflug führen zum Hubschrauber; einfacher, leichter Sichtflugbetrieb mit Startlauf, etwa in der Freizeit oder zur Luftbeobachtung, zum Tragschrauber.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P6",
+              "P10",
+              "P11",
+              "P12",
+              "P13",
+              "A-0095/P1",
+              "A-0095/P19",
+              "A-0095/P23",
+              "A-0096/P2",
+              "A-0096/P20"
+            ],
+            "schluss": "Ein gemeinsames Grundmodell mit vier strukturändernden Merkmalen deckt beide Kindartikel ab; Einsatzanforderungen bestimmen die Wahl der Fahrzeugart."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P15",
+          "text": "In SysML bildet ein abstrakter Block Drehflügler den Grundblock mit den vierzehn gemeinsamen Hauptsystemen als Teilen. Hubschrauber und Tragschrauber spezialisieren ihn, etwa Hubschrauber → Antriebssystem → Rotorantrieb → Hauptgetriebe, Hubschrauber → Auftriebs- und Trimmsystem → Heckrotor, Tragschrauber → Antriebssystem → Propellerantrieb → Propeller und Tragschrauber → Neben- und Versorgungssysteme → Rotorvorantrieb → Vorantriebskupplung. Der Rotorantrieb im Flug wird Variationspunkt des Auftriebs- und Trimmsystems, Steuerprinzip, Fahrwerksbauart und Systemumfang werden Variationspunkte von Lenksystem, Fahrzeugstruktur und Fahrwerk sowie Neben- und Versorgungssystemen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P10",
+              "P11",
+              "P12",
+              "P13",
+              "A-0095/P34",
+              "A-0096/P28"
+            ],
+            "schluss": "Generalisierung über einen abstrakten Grundblock mit Variationspunkten bildet Gemeinsamkeiten und Unterscheidungsmerkmale ab."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        },
+        {
+          "absatz_id": "P16",
+          "text": "Wiederverwendbare Teilmodelle sind der Rotor mit Rotorblättern, Rotorkopf und Rotormast und einem Port für die Rotorkraft zur Zelle, die Rotorbremse, die Kraftstoffanlage, das Niedervolt-Bordnetz und das Cockpit mit Steuerknüppel, Pedalen und Rotordrehzahlanzeige. Interne Blockdiagramme zeigen Wellenleistung, Kraftstoff, Steuerbewegung und Strom, Zustandsdiagramme die Phasen Anlassen oder Vorrotieren, Start, Flug und Autorotation. Zuvor sind die Zuordnungen von Rotormast, Leitwerk und Anlasser zu vereinheitlichen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P7",
+              "P8",
+              "A-0095/P34",
+              "A-0096/P28"
+            ],
+            "schluss": "Die gemeinsamen Teilbäume lassen sich einmal modellieren und in beiden Spezialisierungen wiederverwenden."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0095",
+            "A-0096"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Drehflügler",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P3",
+          "P5",
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur und Fahrwerk",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P12",
+          "P15"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P8",
+          "P10",
+          "P11",
+          "P15"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E4",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8",
+          "P10",
+          "P15"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E5",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P8"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E6",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8",
+          "P10",
+          "P11",
+          "P12",
+          "P15"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E7",
+        "name": "Bremssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P12"
+        ],
+        "kategorie": "bremse"
+      },
+      {
+        "id": "E8",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P7",
+          "P11",
+          "P16"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E9",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P13"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E10",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P13"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E11",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P13"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E12",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P10",
+          "P13"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E13",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E14",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P13"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E15",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8",
+          "P10",
+          "P11",
+          "P13",
+          "P15"
+        ],
+        "kategorie": "nebensysteme"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P12"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P9",
+          "P14"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E4"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P13"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Drehmoment übertragen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Giermoment ausgleichen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Rotor vorantreiben",
+        "ausgefuehrt_von": [
+          "E15"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P12"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Treibstoff fördern",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Rotor abbremsen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrzeug festhalten",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P11"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E8",
+          "E12"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P10"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P13"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E14"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Innenraum klimatisieren",
+        "ausgefuehrt_von": [
+          "E14"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P13"
+        ]
+      },
+      {
+        "id": "F25",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E15"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P13"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E5",
+        "nach": "E4",
+        "art": "stoff",
+        "medium": "Kraftstoff",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Kraftstoffanschluss des Triebwerks"
+      },
+      {
+        "id": "S2",
+        "von": "E4",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Wellenleistung zum Rotor im Flug (Hubschrauber)",
+        "absatz_ids": [
+          "P10"
+        ],
+        "schnittstelle": "Rotorantrieb am Rotormast"
+      },
+      {
+        "id": "S3",
+        "von": "E15",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Vorantriebsleistung vor dem Start (Tragschrauber)",
+        "absatz_ids": [
+          "P10"
+        ],
+        "schnittstelle": "Vorantriebskupplung an der Rotornabe"
+      },
+      {
+        "id": "S4",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Rotorkraft",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Rotormastanschluss an der Zelle"
+      },
+      {
+        "id": "S5",
+        "von": "E4",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Propellerschub (Tragschrauber)",
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ],
+        "schnittstelle": "Motorträger"
+      },
+      {
+        "id": "S6",
+        "von": "E8",
+        "nach": "E6",
+        "art": "mechanisch",
+        "medium": "Steuerbewegung von Steuerknüppel und Pedalen",
+        "absatz_ids": [
+          "P7",
+          "P11"
+        ],
+        "schnittstelle": "Anschluss der Bedienelemente an das Steuergestänge"
+      },
+      {
+        "id": "S7",
+        "von": "E6",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Blattverstellung oder Kippen des Rotors",
+        "absatz_ids": [
+          "P11"
+        ],
+        "schnittstelle": "Steuergestängeanschluss am Rotorkopf"
+      },
+      {
+        "id": "S8",
+        "von": "E15",
+        "nach": "E6",
+        "art": "hydraulisch",
+        "medium": "Hydraulikdruck für die Steuerkraftunterstützung (Hubschrauber)",
+        "absatz_ids": [
+          "P11",
+          "P13"
+        ],
+        "schnittstelle": "Hydraulikanschluss der Lenkunterstützung"
+      },
+      {
+        "id": "S9",
+        "von": "E5",
+        "nach": "E10",
+        "art": "elektrisch",
+        "medium": "Bordstrom aus Generator und Batterie",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Einspeisung in den Stromverteiler"
+      },
+      {
+        "id": "S10",
+        "von": "E10",
+        "nach": "E13",
+        "art": "elektrisch",
+        "medium": "Strom für Signalleuchten und Landescheinwerfer",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Verbraucherabgang des Stromverteilers"
+      },
+      {
+        "id": "S11",
+        "von": "E11",
+        "nach": "E8",
+        "art": "information",
+        "medium": "Navigations- und Zustandsdaten",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Anzeigeelemente im Cockpit"
+      },
+      {
+        "id": "S12",
+        "von": "E4",
+        "nach": "E14",
+        "art": "thermisch",
+        "medium": "Triebwerkswärme und Öl",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Kühler- und Ölkühleranschluss"
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E3",
+        "bezeichnung": "Rotorantrieb im Flug",
+        "alternativen": [
+          "triebwerksgetriebener Rotor mit Rotorantrieb und Giermomentausgleich (Hubschrauber)",
+          "frei autorotierender Rotor mit unabhängigem Propellerantrieb und Rotorvorantrieb nur am Boden (Tragschrauber)"
+        ],
+        "auswahlkriterien": [
+          "Forderung nach Schwebeflug und Senkrechtstart, die nur der Hubschrauber erfüllt",
+          "Einfachheit, Masse und Kosten von Antriebsstrang und Steuerung, die für den Tragschrauber sprechen",
+          "Verhalten bei Triebwerksausfall: Übergang in die Autorotation beim Hubschrauber, dauernde Autorotation beim Tragschrauber"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Rotorantrieb mit Freilaufkupplung und Hauptgetriebe beim Hubschrauber, Propellerantrieb beim Tragschrauber"
+          },
+          {
+            "element_id": "E15",
+            "beschreibung": "Rotorvorantrieb mit Vorantriebskupplung nur beim Tragschrauber"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Heckrotorsteuerung beim Einrotorhubschrauber, beim Tragschrauber entfällt sie"
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Der dauernd autorotierende Rotor kann beim Tragschrauber als Rettungsgerät gelten"
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E6",
+        "bezeichnung": "Vortrieb und Steuerprinzip",
+        "alternativen": [
+          "Neigen des Rotorschubs über Taumelscheibe mit zyklischer und kollektiver Blattverstellung und Heckrotorsteuerung (Hubschrauber)",
+          "Kippen des Rotors mit Seitenruder im Propellerstrahl und Propellerschub für den Vortrieb (Tragschrauber)"
+        ],
+        "auswahlkriterien": [
+          "Steuerbarkeit ohne Vorwärtsfahrt, die nur der Hubschrauber bietet",
+          "Steuerkräfte und Bedarf an Kraftunterstützung",
+          "Lage von Propellerschublinie, Schwerpunkt und Höhenflosse beim Tragschrauber"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Heckrotor beim Hubschrauber, Höhenflosse und Schublinienlage als Stabilitätsgrößen beim Tragschrauber"
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Kollektivhebel beim Hubschrauber, Leistungs- und Vorantriebshebel beim Tragschrauber"
+          },
+          {
+            "element_id": "E15",
+            "beschreibung": "Hydraulikanlage für die Lenkunterstützung bei den meisten Hubschraubern"
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E2",
+        "bezeichnung": "Start, Landung und Fahrwerk",
+        "alternativen": [
+          "Senkrechtstart mit Kufenlandegestell oder festem oder einziehbarem Radfahrwerk (Hubschrauber)",
+          "Startlauf mit Bugrad- oder Spornradfahrwerk oder Schwimmern (Tragschrauber)",
+          "Sprungstart mit kollektiver Blattverstellung und Vorantrieb über die Flugdrehzahl (manche Tragschrauber)"
+        ],
+        "auswahlkriterien": [
+          "verfügbare Start- und Landeflächen am Einsatzort",
+          "Rollfähigkeit am Boden",
+          "Land- oder Wasserbetrieb"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E7",
+            "beschreibung": "Radbremsen als Betriebs- und Feststellbremse beim Tragschrauber, beim Hubschrauber nur mit Radfahrwerk"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Bugradlenkung zum Rollen beim Tragschrauber"
+          },
+          {
+            "element_id": "E15",
+            "beschreibung": "Vorantrieb über die Flugdrehzahl für den Sprungstart"
+          }
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E15",
+        "bezeichnung": "Triebwerksart und Systemumfang",
+        "alternativen": [
+          "Wellenturbine, ein- oder mehrmotorig, mit Hydraulikanlage, Zapfluft und automatischem Flugsteuerungssystem (vorwiegend Hubschrauber)",
+          "Kolbenmotor mit mechanischer Steuerung, einfachem Bordnetz und optionaler Druckluftanlage (kleinere Hubschrauber, Tragschrauber)"
+        ],
+        "auswahlkriterien": [
+          "Leistungsbedarf und Mehrmotorigkeit",
+          "Instrumentenflug und Missionsausrüstung, wie sie beim Hubschrauber vorkommen",
+          "Einfachheit und Kosten, wie sie beim Tragschrauber im Vordergrund stehen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E10",
+            "beschreibung": "Umfang des Bordnetzes und der Bussysteme"
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Triebwerksregelung und Diagnose beim Turbinenhubschrauber, kein zentrales Fahrzeugmanagement beim Tragschrauber"
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "automatisches Flugsteuerungssystem beim Hubschrauber"
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Zapfluftheizung und Vereisungsschutz bei Turbinen, Motorwärme beim Kolbenmotor"
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Lasthaken und Rettungswinde beim Hubschrauber"
+          }
+        ],
+        "absatz_ids": [
+          "P13"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Muss das Luftfahrzeug schweben sowie ohne Startlauf senkrecht starten und landen können?",
+        "element_ids": [
+          "E1",
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob ein Hubschrauber mit angetriebenem Rotor oder ein Tragschrauber in Frage kommt.",
+        "variante_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Sollen Außenlasten am Lasthaken oder Personen mit einer Rettungswinde befördert werden?",
+        "element_ids": [
+          "E1",
+          "E9"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Außenlast- und Windenbetrieb setzt Schwebeflug voraus und führt zum Hubschrauber mit Außenlasteinrichtung.",
+        "variante_ids": [
+          "V1",
+          "V4"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Soll die Steuerung ohne hydraulische oder elektrische Kraftunterstützung beherrschbar bleiben?",
+        "element_ids": [
+          "E6",
+          "E15"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet über Hydraulikanlage, Druckspeicher und Rückfallebene im Lenksystem.",
+        "variante_ids": [
+          "V2",
+          "V4"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Welche Start- und Landeflächen stehen am Einsatzort zur Verfügung, eine Piste für einen Startlauf oder nur Landeplätze ohne Anlaufstrecke?",
+        "element_ids": [
+          "E2",
+          "E7"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Fahrwerksbauart, Radbremsen und die Eignung des Tragschraubers ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Welcher Zulassungsrahmen wird angestrebt, ein ultraleichtes Luftsportgerät für Sichtflug oder ein zugelassener Drehflügler mit Instrumentenflug?",
+        "element_ids": [
+          "E1",
+          "E11",
+          "E10"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Der Rahmen bestimmt Instrumentierung, Redundanz und Systemumfang und damit Triebwerksart und Bordnetz.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Soll der Pilot den Rotorschub im Flug über eine kollektive Blattverstellung steuern, oder genügt das Kippen des Rotors bei festem Blatteinstellwinkel?",
+        "element_ids": [
+          "E6",
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort bestimmt, ob Taumelscheibe und Kollektivhebel oder eine kippbare Nabe vorzusehen sind.",
+        "variante_ids": [
+          "V2"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E3",
+          "E4"
+        ],
+        "thema": "Autorotations- und Notlandeverhalten",
+        "kenngroessen": [
+          "Rotordrehzahlbereich",
+          "Sinkgeschwindigkeit in Autorotation",
+          "Rotordrehzahlverlust nach Triebwerksausfall"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E1",
+          "E9",
+          "E5"
+        ],
+        "thema": "Masse und Schwerpunkt",
+        "kenngroessen": [
+          "Höchstmasse",
+          "Schwerpunktbereich",
+          "Zuladung",
+          "Zahl der Fluggastsitze"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR Part 27 (USA, Lufttüchtigkeitsforderungen für Drehflügler der Normalkategorie)",
+            "quellen_id": "Q4",
+            "fundstelle": "§ 27.1 (a)"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E2",
+          "E7"
+        ],
+        "thema": "Start- und Landeeigenschaften",
+        "kenngroessen": [
+          "Startrollstrecke",
+          "Landestrecke",
+          "Schwebeflugfähigkeit"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Recherche Norm: ICAO Annex 7 (Aircraft Nationality and Registration Marks), Begriff Rotorcraft, im Wortlaut auf icao.int; der in Q1 verlinkte Primärtext ist nicht mehr erreichbar, die ICAO-Definition in P1 stützt sich nur auf das Zitat der Enzyklopädie.",
+    "Recherche Norm: EASA CS-27, CS-29 und CS-VLR sowie die Einordnung ultraleichter Tragschrauber im EU-Recht (Suchbegriffe: EASA rotorcraft certification specifications, Verordnung (EU) 2018/1139 Anhang I Tragschrauber), um den Zulassungsrahmen in P14 und K5 für die EU zu belegen.",
+    "Recherche Fachliteratur: Bittner, Flugmechanik der Hubschrauber (Springer), oder Leishman, Principles of Helicopter Aerodynamics, zum Vergleich von angetriebenem und autorotierendem Rotor, um die aus den Kindartikeln hergeleiteten Absätze P6 und P10 bis P13 zu belegen.",
+    "Taxonomie: Flugschrauber (Gyrodyne), Verbundhubschrauber, Kombinationsflugschrauber, Rotordrachen, unbemannte Drehflügler und Multicopter sowie elektrisch angetriebene Drehflügler deckt kein Kindartikel ab; im Inventar klären, ob Artikel unter Drehflügler vorgesehen sind.",
+    "Vereinheitlichung Kindartikel: Zuordnung von Rotormast (Hauptrotor in A-0095, Zelle in A-0096), Leitwerk (Auftriebs- und Trimmsystem in A-0095, Lenksystem in A-0096) und Anlasser (Energieversorgungssystem in A-0095, Triebwerk in A-0096), die Bezeichnungen Hauptrotor und Rotorsystem sowie Bordnetzbatterie und Starterbatterie angleichen, bevor das Grundmodell der Drehflügler zusammengeführt wird.",
+    "Glossarklärung: Die verwendeten Funktionsnamen Giermoment ausgleichen und Rotor vorantreiben stehen nur unter den bisher verwendeten Namen der Gruppe Luftfahrzeuge; Aufnahme in die Vorgaben prüfen."
+  ]
+}
