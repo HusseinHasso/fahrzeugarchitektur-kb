@@ -1,0 +1,1198 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0191",
+  "artikeltyp": "uebersicht",
+  "titel": "Raum-Luft-Fahrzeuge",
+  "betrachtungsumfang": "Übersicht über Raum-Luft-Fahrzeuge, das heißt Fahrzeuge, die im Weltraum als Raumfahrzeug operieren und in der Erdatmosphäre aerodynamisch gleiten oder fliegen (Raumflugzeuge im weiten Sinn), mit dem einzigen Kindartikel Raumgleiter (A-0109: wiederverwendbares orbitales Raumfahrzeug mit Tragflügel oder Auftriebskörper, Senkrechtstart mit Trägersystem, antriebslose Gleitrückkehr und Landung auf einer Landebahn, bemannt oder unbemannt): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Die Antriebsarten des Kindartikels (chemische Flüssigkeitsraketentriebwerke; Energiespeicher und Energiewandler sind im Blattartikel modelliert) werden nur vergleichend behandelt. Suborbitale Raketenflugzeuge mit Luftstart, horizontal startende Raumflugzeuge mit luftatmendem oder kombiniertem Antrieb, einstufige Konzepte und Raumgleiter mit Gleitschirmlandung werden nur als Unterscheidungsmerkmale beschrieben und nicht modelliert; Energiespeicher und Energiewandler luftatmender, kombinierter und hybrider Antriebe sind ausdrücklich ausgeschlossen. Raumkapseln ohne Gleitflug, Trägerraketen und Trägerflugzeuge erscheinen nur zur Abgrenzung oder als Schnittstelle. Regelwerksbezug über die Begriffsbestimmungen des US-Rechts der kommerziellen Raumfahrt (14 CFR Kapitel III, USA).",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0109"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Spaceplane",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Revision 1385820225 vom 2026-11-15, Textfassung über die MediaWiki-API abgerufen",
+      "url": "https://en.wikipedia.org/wiki/Spaceplane",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Raumflugzeug",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "Revision 272325893 vom 2026-11-20, Textfassung über die MediaWiki-API abgerufen",
+      "url": "https://de.wikipedia.org/wiki/Raumflugzeug",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Code of Federal Regulations, Title 14, Chapter III (Commercial Space Transportation, Federal Aviation Administration), § 401.7 Definitions",
+      "urheber": "Electronic Code of Federal Regulations (eCFR), Office of the Federal Register, USA",
+      "stand": "Fassung zum 2026-11-01, abgerufen über die eCFR-Versioner-API",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-III/subchapter-A/part-401/section-401.7",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "X-15 Hypersonic Research Program",
+      "urheber": "NASA Armstrong Flight Research Center",
+      "stand": "aktualisiert am 2025-08-15",
+      "url": "https://www.nasa.gov/reference/x-15/",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Nach der englischsprachigen Enzyklopädie ist ein Raumflugzeug (spaceplane) ein Fahrzeug, das in der Erdatmosphäre wie ein Luftfahrzeug fliegen und gleiten und im Weltraum als Raumfahrzeug arbeiten kann; dazu muss es Merkmale beider vereinen. Orbitale Raumflugzeuge ähneln eher herkömmlichen Raumfahrzeugen, suborbitale eher Starrflüglern. Bis 2024 stiegen alle mit Raketenantrieb auf und landeten als antriebslose Gleiter; in eine Umlaufbahn gelangt und wieder gelandet sind Space Shuttle, Buran, X-37 und Shenlong. Die deutschsprachige Enzyklopädie beschreibt Raumflugzeuge als Fluggeräte, die Eigenschaften von Flugzeugen und Raumfahrzeugen vereinen, und grenzt sie von Raumfähren dadurch ab, dass sie wie ein Flugzeug von einer normalen Startbahn in eine Umlaufbahn starten können.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung, Absätze 1 und 2"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung; Abschnitt Konzepte und Projekte, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Im US-Recht der kommerziellen Raumfahrt (14 CFR Kapitel III, zuständig der Associate Administrator for Commercial Space Transportation der Federal Aviation Administration) gelten nach § 401.7 für das ganze Kapitel folgende Begriffe: Ein Wiedereintrittsfahrzeug ist für die im Wesentlichen unversehrte Rückkehr aus Erdumlaufbahn oder Weltraum ausgelegt, und ein wiederverwendbares Startfahrzeug mit dieser Eigenschaft ist ein Wiedereintrittsfahrzeug. Eine suborbitale Rakete ist ganz oder teilweise raketengetrieben, für eine suborbitale Flugbahn bestimmt und hat während des größten Teils des angetriebenen Aufstiegs mehr Schub als Auftrieb; auf einer suborbitalen Flugbahn verlässt der momentane Vakuum-Auftreffpunkt die Erdoberfläche nicht. Ein Fernbediener steuert die Flugbahn eines Start- oder Wiedereintrittsfahrzeugs in Echtzeit, ohne an Bord zu sein.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "§ 401.7, Einleitungssatz und Begriffe Associate Administrator, Reentry vehicle, Reusable launch vehicle (RLV), Suborbital rocket, Suborbital trajectory, Remote operator"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Raum-Luft-Fahrzeuge sind in dieser Wissensbasis Fahrzeuge, die im Weltraum als Raumfahrzeug operieren und in der Atmosphäre aerodynamisch gleiten oder fliegen; das Taxon folgt dem weiten englischen Begriff, nicht der engen deutschen Abgrenzung gegenüber Raumfähren. Einziger Kindartikel ist der Raumgleiter: das wiederverwendbare orbitale Raumfahrzeug mit Tragflügel oder Auftriebskörper, das senkrecht mit einem Trägersystem startet, antriebslos gleitend zurückkehrt und auf einer Landebahn landet, bemannt oder unbemannt. Suborbitale Raketenflugzeuge, luftgestartete, einstufige und luftatmende Raumflugzeuge sowie Raumgleiter mit Gleitschirmlandung gehören zum Taxon, fehlen aber im Kindartikel und erscheinen hier nur als Unterscheidungsmerkmale. Raumkapseln ohne Gleitflug gehören zu den Raumfahrzeugen. Ein Raum-Luft-Fahrzeug wird über seine Hauptsysteme zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Inventar A-0191: einziger Kindartikel A-0109",
+              "A-0109 betrachtungsumfang: Definition und Ausschlüsse (suborbitale Raumflugzeuge, einstufige und luftgestartete Konzepte, Hybrid- und luftatmende Triebwerke, Gleitschirm- und Senkrechtlandung, Raumkapseln)",
+              "A-0109/P1",
+              "A-0109/P3"
+            ],
+            "schluss": "Das Taxon umfasst alle Fahrzeuge mit Weltraumbetrieb und aerodynamischem Flug; beschrieben ist davon nur der orbitale Raumgleiter mit Senkrechtstart und Landebahnlandung, die übrigen Bauarten sind Unterscheidungsmerkmale, Raumkapseln liegen außerhalb."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0109"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Grundmodell für zwei Flugbereiche",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Der Raumgleiter zerlegt sich in dreizehn Hauptsysteme: Fahrzeugstruktur und Fahrwerk, Antriebssystem, Energieversorgungssystem, Lenksystem, Bremssystem, Cockpit, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme; keine Kategorie entfällt. Für das Taxon gilt dieses Grundmodell, soweit ein Fahrzeug als Luftfahrzeug auf einer Bahn landet, denn Fahrwerk, Bremssystem und aerodynamische Steuerflächen folgen aus dieser Landung. Unbemannte Ausführungen ersetzen das Cockpit durch einen Leitstand am Boden und Fahrerassistenz und Sicherheit durch Assistenz und Sicherheit. Raumgleiter mit Gleitschirmlandung bräuchten statt Fahrwerk und Radbremsen ein Bergungs- und Landesystem.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0109/P31",
+              "A-0109 modell.entfallene_kategorien: keine",
+              "A-0109/P5",
+              "A-0109/P11",
+              "A-0109/P13",
+              "A-0109/P15",
+              "A-0109/P23",
+              "P5",
+              "Glossarvorgaben: Leitstand für ferngesteuerte und bodengeführte Fahrzeuge; Assistenz und Sicherheit ohne Fahrer an Bord; Bergungs- und Landesystem unter sonstig"
+            ],
+            "schluss": "Die dreizehn Hauptsysteme des Raumgleiters bilden das Grundmodell aller Raum-Luft-Fahrzeuge mit Bahnlandung; Besatzung und Landeverfahren tauschen einzelne Hauptsysteme aus."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0109"
+          ]
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Nach der englischsprachigen Enzyklopädie müssen Raumflugzeuge wie Raumfahrzeuge im Weltraum und wie Luftfahrzeuge in der Atmosphäre arbeiten; beim Abstieg gleiten sie oft antriebslos und manövrieren mit aerodynamischen Flächen, was Komplexität, Risiko, Leermasse und Kosten erhöht. Der Aufstieg belastet die Struktur mit Luftkräften, Schwingungen und Beschleunigungen. Im Orbit brauchen sie Strom aus Solarzellen und Batterien oder Brennstoffzellen, müssen manövriert, im Wärmegleichgewicht gehalten, ausgerichtet und angesprochen werden; beim Wiedereintritt wird die Bahnenergie als Wärme abgebaut. Steuerflächen müssen betätigt werden, ein Fahrwerk kostet Masse. Das X-15 steuerte in der Atmosphäre mit Seitenrudern und Höhenleitwerk, in dünner Luft mit Wasserstoffperoxid-Steuerdüsen an Nase und Flügeln.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Principles of operation, Absätze 1 und 2; Unterabschnitte Launch to space, Absatz 1; Space environment, Absatz 1; Atmospheric reentry, Absatz 1; Aerodynamic flight and horizontal landing; Einleitung, Absatz 2"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Design and Development, Absatz 3"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Taxonweiter Kern ist der doppelte Stellpfad für zwei Flugbereiche: Im Weltraum manövrieren Lageregelungstriebwerke des Antriebssystems das Fahrzeug, in dichterer Luft übernehmen die Steuerflächen des Lenksystems. Dazu kommen ein Wärmeschutz des Thermomanagements, der die Eintrittswärme von der Struktur abschirmt, und die Fahrzeugstruktur und Fahrwerk, die Aufstiegs-, Wiedereintritts- und Landelasten trägt. Das Energieversorgungssystem liefert Treibstoff an die Triebwerke und speist Bordstrom in die Elektrik und Elektronik ein; bei hydraulischer Betätigung stellen die Neben- und Versorgungssysteme hydraulische Leistung für die Stellantriebe bereit. Weitere Bestandteile beschreibt nur der Kindartikel für den orbitalen Raumgleiter: Dort führen Fahrzeugsteuerung und Information beide Flugbereiche mit einem gemeinsamen Bordrechner und Navigationssensorik, das Thermomanagement führt im Orbit Abwärme ab, und das Bremssystem verzögert über Radbremsen am Fahrwerk auf der Landebahn. Auf andere Bauarten, etwa suborbitale Raketenflugzeuge mit Kufenlandung auf Seebetten, sind diese Bestandteile nur übertragen und dort zu prüfen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P9",
+              "A-0109/P5",
+              "A-0109/P7",
+              "A-0109/P9",
+              "A-0109/P11",
+              "A-0109/P13",
+              "A-0109/P19",
+              "A-0109/P21",
+              "A-0109/P28",
+              "A-0109/P30",
+              "A-0109 modell.varianten V5",
+              "Funktionsprinzip: Ohne nennenswerte Luftdichte erzeugen Steuerflächen keine Momente, ohne Bodenkontakt wirken keine Radbremsen"
+            ],
+            "schluss": "Taxonweit braucht ein Raum-Luft-Fahrzeug je einen Stellpfad für Weltraum und Atmosphäre und einen Wärmeschutz für den Wiedereintritt; gemeinsamer Bordrechner, Abwärmeabfuhr im Orbit und Radbremsen am Fahrwerk sind nur für den orbitalen Raumgleiter beschrieben und auf andere Bauarten übertragen."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0109"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Bahnziel: orbital oder suborbital",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Orbitale Raumfahrt verläuft mit hohen Geschwindigkeiten und meist größerer Bewegungsenergie als suborbitale Flüge; diese Energie wird beim Wiedereintritt als Wärme abgebaut. Suborbitale Raumflugzeuge fliegen energieärmere Bahnen, die den Wärmeschutz weniger belasten. Die bemannten suborbitalen Raketenflugzeuge X-15, SpaceShipOne und SpaceShipTwo konnten keine Umlaufbahn erreichen und wurden alle zuerst von einem Trägerflugzeug in große Höhe gebracht. Die Außenhaut des X-15 bestand aus der Nickel-Chrom-Legierung Inconel X gegen die Hitze des Hyperschallflugs, die Kabine aus Aluminium war von ihr isoliert.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung, Absätze 2 und 3; Unterabschnitt Atmospheric reentry, Absatz 1; Abschnitt Flown suborbital rocket planes, United States, Absatz 1"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Design and Development, Absatz 3"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Das Bahnziel ändert vor allem Thermomanagement, Energieversorgung und Antrieb. Der orbitale Raumgleiter braucht ein Thermalschutzsystem für die volle Eintrittswärme, Bahnmanövertriebwerke für Einschuss, Rendezvous und Deorbit, und eine aktive Thermalkontrolle; bemannt kommt ein Lebenserhaltungssystem für den Aufenthalt hinzu, im Nutzlastsystem Manipulator und Andocksystem. Ein suborbitales Raketenflugzeug kommt mit kurzer Flugdauer ohne Bahnmanövertriebwerke und Andocksystem aus, seinen Wärmeschutz leichter auslegen, etwa als heiße Struktur; dafür liefert sein eigenes Raketentriebwerk nach der Trennung vom Trägerflugzeug den ganzen Aufstiegsschub. Die Bordstromerzeugung richtet sich dagegen nach der Missionsdauer, nicht nach dem Bahnziel: Lange orbitale Missionen nutzen Brennstoffzellen oder Solargenerator mit Batterie, kurze orbitale Missionen wie suborbitale Flüge können ihren Bordstrom aus Batterien decken.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "A-0109/P6",
+              "A-0109/P7",
+              "A-0109/P8",
+              "A-0109/P9",
+              "A-0109/P17",
+              "A-0109/P28",
+              "A-0109/P30",
+              "A-0109 modell.varianten V2 und V4",
+              "Q4 (Abschnitt Aircraft and Flights, Absatz 3: Raketenschub nach dem Abwurf, danach Gleitflug)",
+              "Funktionsprinzip: Ohne Umlaufbahn entfallen Bahnmanöver, Rendezvous und langer Aufenthalt"
+            ],
+            "schluss": "Das suborbitale Bahnziel vereinfacht Thermomanagement, Antrieb und Nutzlastsystem gegenüber dem orbitalen Raumgleiter, verlangt aber ein eigenes Aufstiegstriebwerk; die Bordstromerzeugung hängt von der Missionsdauer ab."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0109"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Start und Aufstiegsantrieb",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Das X-15 wurde wegen des hohen Treibstoffverbrauchs seines Raketentriebwerks in etwa 45.000 Fuß Höhe von einer B-52 abgeworfen; das Triebwerk schob 80 bis 120 Sekunden, danach glitt das Flugzeug zum Landeplatz zurück. Weil das Bugrad nicht lenkbar war und das Hauptfahrwerk Kufen hatte, landete es stets auf ausgetrockneten Seebetten. Alle orbitalen Raumflugzeuge starteten bis 2024 senkrecht, manche als Nutzlast unter einer Verkleidung, der Space Shuttle mit eigenen Triebwerken, Boostern und Außentank. Ein luftatmendes orbitales Raumflugzeug müsste lange im Hyperschallbereich fliegen, mit hohen Druck-, Temperatur- und Wärmestromlasten vor allem an den Vorderkanten. Da ein Staustrahltriebwerk nicht aus dem Stand zündet, braucht ein solches Raumflugzeug für Start und Manöver im All zusätzlich einen Raketenantrieb oder ein kombiniertes Triebwerk.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Aircraft and Flights, Absatz 3"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung, Absatz 2; Unterabschnitt Air-breathing orbital spaceplane concept"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Konzepte und Projekte, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P10",
+          "text": "Die Startart ändert Antriebssystem, Energieversorgungssystem, Struktur und Thermomanagement. Der Kindartikel deckt nur den Senkrechtstart mit Trägersystem ab, parallel am Außentank mit eigenen Haupttriebwerken, auf der Zentralstufe oder an der Spitze einer Trägerrakete; Trägeranbindung und Treibstoffzuleitung bilden dort die Schnittstellen. Beim Luftstart tritt an ihre Stelle die Aufhängung am Trägerflugzeug, und Raketentriebwerk und Treibstofftanks tragen den Aufstieg allein. Beim Horizontalstart von der Startbahn muss die Fahrzeugstruktur und Fahrwerk das voll betankte Fahrzeug tragen, das Antriebssystem braucht Lufteinlauf und kombiniertes oder zusätzliches Raketentriebwerk, das Energieversorgungssystem Tanks für den gesamten Aufstieg, und das Thermomanagement muss auch den langen Hyperschallaufstieg abdecken.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "A-0109/P5",
+              "A-0109/P7",
+              "A-0109/P40",
+              "A-0109 modell.varianten V1",
+              "Funktionsprinzip: Wer den Aufstieg ohne Trägersystem leistet, muss Schub und Treibstoff dafür selbst mitführen und die Startmasse auf eigenem Fahrwerk tragen"
+            ],
+            "schluss": "Die Startart verschiebt die Schnittstelle zum Träger und die Aufstiegsleistung zwischen Trägersystem und Raum-Luft-Fahrzeug und ändert damit Antrieb, Energieversorgung, Struktur und Wärmeschutz."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0109"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmale Besatzung, Grundform und Wärmeschutz",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Drei weitere Merkmale beschreibt der Kindartikel als Varianten des Raumgleiters. Für die Wärmeschutzbauart zeigt das suborbitale Forschungsraketenflugzeug der NASA, dass die heiße Struktur auch suborbital vorkommt; für Besatzung und Grundform ist die Übertragung auf andere Bauarten eine Annahme. Die Besatzung entscheidet über Cockpit mit Druckkabine, Lebenserhaltungssystem, Notausstieg und Fenster; unbemannt landet der Bordrechner autonom, Kameras ersetzen die Fenster, ein Leitstand führt. Die aerodynamische Grundform des Raumgleiters, Deltaflügler oder Auftriebskörper, gegebenenfalls mit klappbaren Flügeln für den Start unter einer Verkleidung, ändert Tragflügel, Steuerflächen und Nutzlastraum; das Forschungsraketenflugzeug der NASA war dagegen ein einsitziger Mitteldecker in Normalbauweise mit Seitenrudern und Höhenleitwerk. Die Wärmeschutzbauart, Keramikkacheln, heiße Struktur oder ablativer Schild, ändert Werkstoff der Rumpfstruktur und Ausführung der Steuerflächen; das Forschungsraketenflugzeug der NASA nutzte eine heiße Außenhaut aus Inconel X.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0109 modell.varianten V3, V4 und V9",
+              "A-0109/P15",
+              "A-0109/P21",
+              "A-0109/P23",
+              "A-0109/P25",
+              "A-0109/P26",
+              "A-0109/P27",
+              "A-0109/P40",
+              "P5",
+              "P7",
+              "Q4 (Abschnitt Design and Development, Absätze 2 und 3: einsitziger Mitteldecker, Seitenruder und Höhenleitwerk)"
+            ],
+            "schluss": "Besatzung, aerodynamische Grundform und Wärmeschutzbauart sind strukturändernde Merkmale des Raumgleiters; suborbital ist nur das Auftreten der heißen Struktur gestützt, die Übertragung von Besatzung und Grundform auf das Taxon ist eine Annahme, und als Grundform kommt suborbital zusätzlich die Normalbauweise vor."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0109"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Raum-Luft-Fahrzeuge teilen ein Grundmodell aus dreizehn Hauptsystemen, dessen taxonweiter Kern die doppelte Ausstattung für Weltraum und Atmosphäre ist: Lageregelungstriebwerke und Steuerflächen sowie ein Wärmeschutz für den Wiedereintritt. Aktive Thermalkontrolle, Radbremsen des Bremssystems und ein gemeinsamer Bordrechner für beide Flugbereiche sind Ausstattung des orbitalen Raumgleiters des Kindartikels. Für die Wahl der Fahrzeugart entscheidet zuerst das Bahnziel: Wer Besatzung oder Nutzlast in der Umlaufbahn betreiben und das Fahrzeug auf einer Landebahn zurückholen will, wählt den Raumgleiter des Kindartikels; Höhen- und Hyperschallflüge ohne Umlaufbahn führen zum suborbitalen Raketenflugzeug, das bisher kein Blattartikel beschreibt. Danach bestimmen verfügbare Träger die Startart, der Missionsauftrag die Besatzung, Wiederverwendung und Wartungsaufwand die Wärmeschutzbauart.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P6",
+              "P8",
+              "P10",
+              "P11",
+              "A-0109/P31",
+              "A-0109 modell.varianten V1, V3 und V4"
+            ],
+            "schluss": "Gemeinsames Grundmodell mit taxonweitem Kern aus doppeltem Stellpfad und Wärmeschutz, Raumgleiterausstattung darüber hinaus, und Wahlregel: zuerst Bahnziel, dann Startart, Besatzung und Wärmeschutzbauart."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0109"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Grundblock in SysML ist ein abstrakter Block Raum-Luft-Fahrzeug mit den dreizehn Hauptsystemen als Teilen und einem Zustandsautomaten mit den Phasen Aufstieg, Weltraumflug, Wiedereintritt, Gleitflug und Landung. Der Block Raumgleiter des Kindartikels spezialisiert ihn für den orbitalen Senkrechtstart und zerlegt ihn weiter, etwa Raumgleiter → Thermomanagement → Thermalschutzsystem → Hitzeschutzkacheln. Ein suborbitales Raketenflugzeug wäre eine weitere Spezialisierung: Sie redefiniert das Antriebssystem mit eigenem Aufstiegstriebwerk ohne Bahnmanövertriebwerke und die Fahrzeugstruktur und Fahrwerk mit der Aufhängung am Trägerflugzeug. Bahnziel, Startart, Besatzung, Grundform und Wärmeschutzbauart werden Variationspunkte; unbemannte Ausführungen redefinieren das Cockpit als Leitstand.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P8",
+              "P10",
+              "P11",
+              "A-0109/P32"
+            ],
+            "schluss": "Ein abstrakter Grundblock oberhalb des Raumgleiters mit Spezialisierungen je Bahnziel und Startart und mit Variationspunkten bildet das Taxon ab und hält es für suborbitale und horizontal startende Bauarten offen."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0109"
+          ]
+        },
+        {
+          "absatz_id": "P14",
+          "text": "Wiederverwendbare Teilmodelle sind die Übergabe der Lageregelung von den Lageregelungstriebwerken an die Steuerflächen als Aktivität mit gemeinsamem Bordrechner, ein Rückkehrpaket aus Thermalschutz, Steuerflächen, Fahrwerk und Bremssystem sowie die Bordstromversorgung mit Stromverteilern und Bussystem. Taxonweite Ports sind Treibstoffanschluss der Triebwerke, Schubeinleitung in die Struktur, Bordnetzeinspeisung, Stellbefehle an Steuerflächen und die Trennstelle zum Träger, die je nach Startart als Trägeranbindung oder als Aufhängung am Trägerflugzeug spezialisiert wird. Blockdefinitionsdiagramme zeigen die Spezialisierung, interne Blockdiagramme die Flüsse, Zustandsdiagramme die Flugphasen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P10",
+              "A-0109/P19",
+              "A-0109/P21",
+              "A-0109/P32",
+              "A-0109/P33"
+            ],
+            "schluss": "Teilmodelle und Ports, die beide Flugbereiche verbinden, werden einmal am Grundblock modelliert; nur die Trennstelle zum Träger wird je Startart spezialisiert."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0109"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Raum-Luft-Fahrzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P3",
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur und Fahrwerk",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P10",
+          "P13"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P10",
+          "P13"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E4",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P10"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E5",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E6",
+        "name": "Bremssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P12"
+        ],
+        "kategorie": "bremse"
+      },
+      {
+        "id": "E7",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P11",
+          "P13"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E8",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P8"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E9",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E10",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E11",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E12",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E13",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P8",
+          "P10",
+          "P13"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E14",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6"
+        ],
+        "kategorie": "nebensysteme"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P10"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P10"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P6"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P11"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P11"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P14"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Flugbahn automatisch halten",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E11",
+          "E7"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Eintrittswärme abschirmen",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8",
+          "P11"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E14"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Atemluft aufbereiten",
+        "ausgefuehrt_von": [
+          "E14"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P11"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E4",
+        "nach": "E3",
+        "art": "stoff",
+        "medium": "Treibstoff aus bordeigenen Tanks oder über die Treibstoffzuleitung vom Trägersystem",
+        "absatz_ids": [
+          "P6",
+          "P14"
+        ],
+        "schnittstelle": "Treibstoffanschluss der Triebwerke"
+      },
+      {
+        "id": "S2",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub",
+        "absatz_ids": [
+          "P6",
+          "P14"
+        ],
+        "schnittstelle": "Schubeinleitung in die Struktur"
+      },
+      {
+        "id": "S3",
+        "von": "E4",
+        "nach": "E9",
+        "art": "elektrisch",
+        "medium": "Bordstrom",
+        "absatz_ids": [
+          "P6",
+          "P14"
+        ],
+        "schnittstelle": "Bordnetzeinspeisung"
+      },
+      {
+        "id": "S4",
+        "von": "E10",
+        "nach": "E5",
+        "art": "information",
+        "medium": "Stellbefehle des Bordrechners",
+        "absatz_ids": [
+          "P6",
+          "P14"
+        ],
+        "schnittstelle": "Stellbefehle an Steuerflächen"
+      },
+      {
+        "id": "S5",
+        "von": "E10",
+        "nach": "E3",
+        "art": "information",
+        "medium": "Triebwerksbefehle für Lageregelung und Bahnmanöver",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "S6",
+        "von": "E14",
+        "nach": "E5",
+        "art": "hydraulisch",
+        "medium": "Hydraulikdruck für die Stellantriebe (bei hydraulischer Betätigung)",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Hydraulikanschluss der Stellantriebe"
+      },
+      {
+        "id": "S7",
+        "von": "E6",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Bremskräfte über das Fahrwerk",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Radbremsen am Hauptfahrwerk"
+      },
+      {
+        "id": "S8",
+        "von": "E13",
+        "nach": "E2",
+        "art": "thermisch",
+        "medium": "Restwärme aus dem Wiedereintritt, durch den Wärmeschutz begrenzt",
+        "absatz_ids": [
+          "P6",
+          "P11"
+        ],
+        "schnittstelle": "Befestigung des Thermalschutzes an der Struktur"
+      },
+      {
+        "id": "S9",
+        "von": "E7",
+        "nach": "E10",
+        "art": "information",
+        "medium": "Fahrereingaben; unbemannt Kommandos des Leitstands über die Kommunikationsanlage",
+        "absatz_ids": [
+          "P4",
+          "P11"
+        ]
+      }
+    ],
+    "entfallene_kategorien": [],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E1",
+        "bezeichnung": "Bahnziel",
+        "alternativen": [
+          "orbital mit Aufenthalt in der Erdumlaufbahn",
+          "suborbital ohne Umlaufbahn"
+        ],
+        "auswahlkriterien": [
+          "Missionsauftrag in der Umlaufbahn oder nur Höhen- und Hyperschallflug",
+          "Abdeckung: orbital im Kindartikel Raumgleiter; suborbitale Raketenflugzeuge durch keinen Blattartikel beschrieben",
+          "Wärmelast beim Wiedereintritt",
+          "Flugdauer"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E13",
+            "beschreibung": "Orbital: Thermalschutzsystem für die volle Eintrittswärme und aktive Thermalkontrolle; suborbital leichterer Wärmeschutz, etwa als heiße Struktur."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Orbital: Bahnmanövertriebwerke; suborbital eigenes Aufstiegstriebwerk ohne Bahnmanövertriebwerke."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Bordstromerzeugung nach Missionsdauer: lange orbitale Missionen Brennstoffzellen oder Solargenerator mit Batterie, kurze orbitale Missionen und suborbitale Flüge Batterien (Kindartikel Raumgleiter, Variante Bordstromerzeugung)."
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Lebenserhaltungssystem für längeren Aufenthalt nur orbital und bemannt."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Manipulator und Andocksystem nur orbital."
+          }
+        ],
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E3",
+        "bezeichnung": "Start und Aufstiegsantrieb",
+        "alternativen": [
+          "Senkrechtstart mit Trägersystem (parallel am Außentank, auf der Zentralstufe oder an der Spitze einer Trägerrakete)",
+          "Luftstart von einem Trägerflugzeug mit eigenem Raketentriebwerk",
+          "Horizontalstart von der Startbahn mit luftatmendem oder kombiniertem Antrieb und Raketenantrieb"
+        ],
+        "auswahlkriterien": [
+          "Abdeckung: Senkrechtstart im Kindartikel Raumgleiter; Luftstart und Horizontalstart durch keinen Blattartikel beschrieben",
+          "Verfügbarkeit von Trägerrakete oder Trägerflugzeug",
+          "Bahnziel und erforderliche Aufstiegsleistung",
+          "Reifegrad luftatmender Antriebe"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Trägeranbindung, Aufhängung am Trägerflugzeug oder Fahrwerk für das voll betankte Fahrzeug."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Treibstoffzuleitung vom Trägersystem oder Tanks für den gesamten Aufstieg."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Horizontalstart: Wärmeschutz auch für den langen Hyperschallaufstieg, besonders an den Vorderkanten."
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E7",
+        "bezeichnung": "Besatzung",
+        "alternativen": [
+          "bemannt mit Cockpit und Druckkabine",
+          "unbemannt mit autonomer Flugführung und Leitstand am Boden"
+        ],
+        "auswahlkriterien": [
+          "Missionsauftrag mit oder ohne Menschen an Bord",
+          "Sicherheits- und Zulassungsaufwand",
+          "Masse und Bauraum",
+          "Abdeckung: beide Alternativen im Kindartikel Raumgleiter"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E14",
+            "beschreibung": "Lebenserhaltungssystem entfällt ohne Besatzung."
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Notausstieg entfällt; das Hauptsystem wird zu Assistenz und Sicherheit."
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Kameras ersetzen die Fenster."
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Bordrechner landet autonom; Führung durch den Leitstand."
+          }
+        ],
+        "absatz_ids": [
+          "P4",
+          "P11"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E13",
+        "bezeichnung": "Wärmeschutzbauart",
+        "alternativen": [
+          "wiederverwendbare Keramikkacheln",
+          "heiße Struktur aus Hochtemperaturwerkstoffen",
+          "ablativer Hitzeschild"
+        ],
+        "auswahlkriterien": [
+          "Wärmelast je nach Bahnziel und Startart",
+          "Wiederverwendbarkeit und Wartungsaufwand",
+          "Masse",
+          "Abdeckung: alle drei im Kindartikel Raumgleiter; heiße Struktur auch bei suborbitalen Raketenflugzeugen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Werkstoff und zulässige Temperatur der Rumpfstruktur."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Steuerflächen mit aufgesetztem Wärmeschutz oder als heiße Struktur."
+          }
+        ],
+        "absatz_ids": [
+          "P8",
+          "P11"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E2",
+        "bezeichnung": "Aerodynamische Grundform",
+        "alternativen": [
+          "Deltaflügler mit Seitenleitwerk",
+          "Auftriebskörper",
+          "Auftriebskörper mit klappbaren Flügeln für den Start unter einer Verkleidung",
+          "Normalbauweise mit Mitteldecker, Seitenrudern und Höhenleitwerk (suborbitales Forschungsraketenflugzeug der NASA)"
+        ],
+        "auswahlkriterien": [
+          "Unterbringung auf oder in der Trägerrakete",
+          "Aufhängung am Trägerflugzeug",
+          "Querreichweite und Landegeschwindigkeit",
+          "Nutzlastraumvolumen",
+          "Abdeckung: Deltaflügler und beide Auftriebskörperformen im Kindartikel Raumgleiter",
+          "Abdeckung: Normalbauweise nur suborbital, durch keinen Blattartikel beschrieben"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E5",
+            "beschreibung": "Zahl und Anordnung der Steuerflächen."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Querschnitt des Nutzlastraums."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Lage der hochbelasteten Vorderkanten."
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E1",
+        "bezeichnung": "Landeverfahren",
+        "alternativen": [
+          "horizontale Landung auf einer Landebahn mit Fahrwerk und Radbremsen",
+          "Landung am Gleitschirm mit Bergungs- und Landesystem"
+        ],
+        "auswahlkriterien": [
+          "Abdeckung: Bahnlandung im Kindartikel Raumgleiter, Gleitschirmlandung durch keinen Blattartikel beschrieben",
+          "verfügbare Landeplätze",
+          "Masse"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Fahrwerk entfällt bei Gleitschirmlandung; an seine Stelle tritt ein Bergungs- und Landesystem der Kategorie sonstig."
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Radbremsen am Fahrwerk entfallen bei Gleitschirmlandung."
+          }
+        ],
+        "absatz_ids": [
+          "P4"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Fahrzeug eine Erdumlaufbahn erreichen und dort Besatzung oder Nutzlast betreiben, oder genügt ein Höhen- oder Hyperschallflug ohne Umlaufbahn?",
+        "element_ids": [
+          "E1",
+          "E13",
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort bestimmt die Fahrzeugart innerhalb des Taxons und damit, ob der Kindartikel Raumgleiter als Grundlage genügt oder ein suborbitales Raketenflugzeug ohne Blattartikel zu modellieren ist.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Steht für den Aufstieg eine Trägerrakete, ein Trägerflugzeug oder keines von beiden zur Verfügung?",
+        "element_ids": [
+          "E3",
+          "E2",
+          "E4"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen die Trennstelle zum Träger, das eigene Aufstiegstriebwerk, die Tankgröße und die Auslegung des Fahrwerks ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Sollen Menschen an Bord fliegen, oder wird das Fahrzeug von einem Leitstand am Boden geführt?",
+        "element_ids": [
+          "E7",
+          "E11",
+          "E14"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Cockpit, Lebenserhaltung, Notausstieg, Fenster und die Autonomie des Bordrechners ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Wie oft soll das Fahrzeug ohne Austausch des Wärmeschutzes fliegen, und welcher Wartungsaufwand zwischen zwei Flügen ist zulässig?",
+        "element_ids": [
+          "E13",
+          "E2"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Wahl der Wärmeschutzbauart und Werkstoff der Struktur ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Muss das Fahrzeug unter eine Nutzlastverkleidung passen, und welche Querreichweite muss es beim Wiedereintritt erreichen?",
+        "element_ids": [
+          "E2",
+          "E5"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Grundform, klappbare Flügel, Anordnung der Steuerflächen und Querschnitt des Nutzlastraums ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Soll das Fahrzeug auf einer Landebahn landen, oder genügt eine Landung am Gleitschirm auf einem Landegelände?",
+        "element_ids": [
+          "E1",
+          "E2",
+          "E6"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob das Grundmodell mit Fahrwerk und Bremssystem übernommen werden kann oder durch ein Bergungs- und Landesystem ergänzt werden muss.",
+        "variante_ids": [
+          "V6"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E1"
+        ],
+        "thema": "Einstufung für Genehmigung von Start und Wiedereintritt",
+        "kenngroessen": [
+          "Einstufung als Wiedereintrittsfahrzeug oder suborbitale Rakete",
+          "Verhältnis von Schub zu Auftrieb im angetriebenen Aufstieg",
+          "Lage des momentanen Vakuum-Auftreffpunkts",
+          "Wiederverwendbarkeit",
+          "Führung an Bord oder durch Fernbediener"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR § 401.7 (USA, Begriffsbestimmungen für 14 CFR Kapitel III, kommerzielle Raumfahrt unter Aufsicht der Federal Aviation Administration)",
+            "quellen_id": "Q3",
+            "fundstelle": "§ 401.7, Begriffe Reentry vehicle, Reusable launch vehicle (RLV), Suborbital rocket, Suborbital trajectory, Remote operator"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E13",
+          "E2"
+        ],
+        "thema": "Wärmeschutz über Aufstieg und Wiedereintritt",
+        "kenngroessen": [
+          "maximale Strukturtemperatur",
+          "Wärmestrom an Vorderkanten",
+          "Zahl der Wiederverwendungen"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E3",
+          "E5",
+          "E10"
+        ],
+        "thema": "Steuerbarkeit im Übergang zwischen Weltraum und Atmosphäre",
+        "kenngroessen": [
+          "Lageregelungsgenauigkeit",
+          "Stellgeschwindigkeit der Steuerflächen",
+          "Querreichweite"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Taxonomie: Das Taxon ist nur mit A-0109 (Raumgleiter, orbital, Senkrechtstart mit Trägersystem, Landebahnlandung) besetzt. Suborbitale Raketenflugzeuge mit Luftstart (X-15, SpaceShipOne, SpaceShipTwo), horizontal startende Raumflugzeuge mit luftatmendem oder kombiniertem Antrieb (Skylon, Sänger II), einstufige Konzepte und Raumgleiter mit Gleitschirmlandung erfüllen die Taxondefinition aus P3, sind aber durch keinen Blattartikel abgedeckt; im Inventar klären, ob sie als weitere Kindartikel vorgesehen sind.",
+    "Recherche Fachliteratur: Kuczera, Sacher: Reusable Space Transportation Systems (Springer) zur Systematik geflügelter wiederverwendbarer Raumtransportsysteme; Ziel: Beleg für P6 und die Einteilung nach Bahnziel und Startart in P8 und P10.",
+    "Recherche Behörde: NTSB-Unfallbericht zu SpaceShipTwo (Suchbegriffe: NTSB SpaceShipTwo accident report AAR-15-02) zu Hybridraketenantrieb, Federmechanismus und Systemaufbau eines suborbitalen Raumflugzeugs; Ziel: Beleg für P8, das bislang nur Sicherheit gering trägt.",
+    "Recherche Behörde: ESA-Unterlagen zu Space Rider und IXV (Suchbegriffe: ESA Space Rider parafoil landing system) als Beleg für Raumgleiter mit Gleitschirmlandung und deren Bergungs- und Landesystem (P4).",
+    "Recherche Norm: Regelwerke für suborbitale und orbitale Raumflugzeuge außerhalb der USA (Suchbegriffe: UK Space Industry Regulations spaceplane; EASA suborbital aeroplanes) zur Ergänzung des Anforderungsthemas R1."
+  ]
+}
