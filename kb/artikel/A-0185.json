@@ -1,0 +1,1339 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0185",
+  "artikeltyp": "uebersicht",
+  "titel": "Logistik",
+  "betrachtungsumfang": "Übersicht über die Logistikraumfahrzeuge, das heißt unbemannte Versorgungsraumfahrzeuge und Raumfahrzeugmodule, die Versorgungsgut in einer Umlaufbahn an ein anderes Raumfahrzeug übergeben, mit den Kindartikeln Raumfrachter (A-0119) und Tankmodul (A-0120): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Antriebsart wie in den Kindartikeln: chemischer Flüssigkeitsantrieb mit Treibstofftanks als Energiespeicher und Haupt- oder Bahnkorrekturtriebwerken und Lageregelungstriebwerken als Energiewandler, beim Tankmodul auch die Bauweise ohne eigenes Antriebssystem; elektrische Energie aus Solargenerator mit Batterie. Elektrische, solarthermische und nukleare Raumfahrtantriebe sind ausgeschlossen; Energiespeicher und Energiewandler der betrachteten Antriebsart sind in den Kindartikeln modelliert. Ausgeschlossen sind ferner Trägerrakete, Zielraumfahrzeug, bemannte Kapseln, Raumschlepper, Betankung durch Außenbordeinsatz und Frachter für Ziele jenseits des Erdorbits.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0119",
+    "A-0120"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Space logistics",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://en.wikipedia.org/wiki/Space_logistics",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Commercial Resupply Services Overview",
+      "urheber": "National Aeronautics and Space Administration (NASA)",
+      "stand": null,
+      "url": "https://www.nasa.gov/commercial-resupply-services-overview/",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Space Logistics Modeling and Optimization: Review of the State of the Art",
+      "urheber": "Koki Ho, Georgia Institute of Technology",
+      "stand": "arXiv:2306.01107v8 vom 12. September 2024 (Vorabfassung des Beitrags im Journal of Spacecraft and Rockets, Band 61, Heft 5)",
+      "url": "https://arxiv.org/abs/2306.01107",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "fachliteratur"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "ATV cargo capacity",
+      "urheber": "European Space Agency (ESA)",
+      "stand": null,
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/ATV/ATV_cargo_capacity",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Space Debris Mitigation Guidelines of the Committee on the Peaceful Uses of Outer Space",
+      "urheber": "Vereinte Nationen, Ausschuss für die friedliche Nutzung des Weltraums (COPUOS); Herausgabe United Nations Office for Outer Space Affairs",
+      "stand": "Wien 2010",
+      "url": "https://www.unoosa.org/pdf/publications/st_space_49E.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Raumfahrtlogistik ist nach der englischsprachigen Enzyklopädie die Disziplin, die Raumfahrtsysteme entwirft, betreibt und erhält, indem sie den Fluss von Material, Dienstleistungen und Information über den Lebenszyklus steuert; zu ihren Versorgungsklassen zählen Treibstoffe, Besatzungsbedarf, Wartung sowie Abfall und Entsorgung. Für die Versorgung der Internationalen Raumstation nennt sie Progress, ATV, HTV und Dragon, für die chinesische Raumstation Tianzhou. Rückfracht ist für Probenrückführung, Forschung, Aufarbeitung von Hardware und Abfallentsorgung wichtig und kann Missionen begrenzen. Nach der Übersichtsarbeit von Ho muss mit Treibstoffdepots der günstigste Weg zum Ziel nicht der treibstoffoptimale sein, ein Zwischenhalt zum Betanken kann vorzuziehen sein; Größe und Bestandsführung von Treibstoff- und Ersatzteildepots sind unter Berücksichtigung der Bahnmechanik auszulegen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung; Abschnitt Examples of supply classes (Liste der Versorgungsklassen und der Fahrzeuge für die ISS-Versorgung); Abschnitt Downmass, erster Absatz"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt I Introduction, zweiter Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Wie eng Fracht- und Treibstoffversorgung verbunden sind, zeigt das ATV der ESA: Es konnte mehr als 6,6 Tonnen nasse und trockene Fracht befördern, darunter bis zu 3,2 Tonnen Trockenfracht im integrierten Frachtträger, Trinkwasser, Gase für die Stationsatmosphäre, bis zu 860 Kilogramm an die Station umzufüllenden Treibstoff und bis zu 4,0 Tonnen Treibstoff, mit dem es die Station anhob, ihre Lage regelte und Trümmern auswich. Die NASA beauftragte nach Partnerschaften im Programm COTS SpaceX und Orbital ATK, heute Northrop Grumman, mit Frachtlieferungen zur Raumstation und nennt als Ergebnis die wiederhergestellte Fähigkeit, Fracht zur Station zu bringen und zurückzuholen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Absatz zur Gesamtkapazität; Abschnitte Propulsive support propellant, Refuelling propellant, Water, Gas und Dry cargo"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Absätze zu COTS und zu den Frachtaufträgen; Liste Key accomplishments, erster Punkt"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Logistik umfasst in dieser Wissensbasis unbemannte Raumfahrzeuge, deren Nutzlast Versorgungsgut für ein anderes Raumfahrzeug ist und die es in der Umlaufbahn übergeben. Zwei Kindartikel decken das Taxon ab: der Raumfrachter, der Druck-, Außen- und Flüssigfracht zu bemannten Raumstationen im niedrigen Erdorbit bringt und Abfall verglühen lässt oder Fracht zurückbringt, und das Tankmodul, das Treibstoff und Druckgas als frei fliegender Tanker oder als Depot an Raumstation, Satellit oder Transferstufe abgibt. Trägerrakete, Zielraumfahrzeug, bemannte Kapseln und elektrische Antriebe schließen beide aus, Raumschlepper der Raumfrachter ebenso wie den Schlepper das Tankmodul; Ziele jenseits des Erdorbits schließt nur der Raumfrachter aus. Ein Logistikraumfahrzeug wird über seine Hauptsysteme zerlegt; die Schnittstellen sind mechanisch, elektrisch, thermisch, informationstechnisch und stofflich.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Inventar A-0185: Kindartikel A-0119 und A-0120",
+              "A-0119/P1",
+              "A-0119/P2",
+              "A-0120/P1",
+              "A-0120/P2",
+              "Betrachtungsumfang A-0119: unbemannter Raumfrachter für Raumstationen im niedrigen Erdorbit; ausgeschlossen Trägerrakete, Zielstation, bemannte Kapseln, Raumschlepper ohne Frachtraum, Ziele jenseits des Erdorbits, elektrische Antriebe",
+              "Betrachtungsumfang A-0120: unbemannte Tankmodule als Tanker oder Depot für Raumstation, Satellit oder Transferstufe; ausgeschlossen elektrische, solarthermische und nukleare Antriebe, Schlepper, Raumfrachter für trockene Fracht, Betankung durch Außenbordeinsatz"
+            ],
+            "schluss": "Das Taxon umfasst unbemannte Versorgungsraumfahrzeuge mit Übergabe in der Umlaufbahn; Raumfrachter für Stückgut und Tankmodul für Treibstoff decken es ab, mit weitgehend gleichen Ausschlüssen."
+          },
+          "sicherheit": "mittel"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Hauptsysteme und Wirkkette",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Beide Grundmodelle teilen neun Hauptsysteme in Name und Kategorie: Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit sowie Thermomanagement. Bremssystem und Beleuchtung und Sicht fehlen in beiden, weil Triebwerke verzögern und keine führende Person an Bord ist; Neben- und Versorgungssysteme und ein Bergungs- und Landesystem besitzt nur der Raumfrachter, ein Lenksystem nur das Tankmodul. Das Antriebssystem hat der Raumfrachter immer, das Tankmodul nur in der frei fliegenden Bauweise.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "A-0119/P28",
+              "A-0120/P25",
+              "A-0119 modell.entfallene_kategorien: lenkung, bremse, beleuchtung_sicht",
+              "A-0120 modell.entfallene_kategorien: bremse, beleuchtung_sicht, nebensysteme",
+              "A-0120/P6"
+            ],
+            "schluss": "Neun Hauptsysteme bilden das gemeinsame Grundmodell; Neben- und Versorgungssysteme, Bergungs- und Landesystem und Lenksystem sind Spezialisierungen, das Antriebssystem ist beim Tankmodul optional."
+          },
+          "sicherheit": "hoch"
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Gemeinsam ist zunächst die Grundausstattung. Die Fahrzeugstruktur leitet Startlasten von der Schnittstelle zur Trägerrakete in die Tragstruktur und angekoppelt die Kopplungskräfte, ein Schutz gegen Mikrometeoroiden und Trümmer umgibt sie. Das Antriebssystem mit Haupt- oder Bahnkorrekturtriebwerken und Lageregelungstriebwerken, gespeist aus druckgasgeförderten Treibstofftanks, leistet Bahnänderung, Rendezvous und Feinannäherung, wirkt mit seinem Schub über die Tragstruktur und kann angekoppelt die Bahn des Ziels anheben. Das Energieversorgungssystem erzeugt Strom mit einem Solargenerator, puffert ihn in einer Batterie und speist über einen Leistungsregler die Stromverteiler der Elektrik und Elektronik; deren Bussystem verbindet Fahrzeugmanagement, Sensorik und Ventil- oder Triebwerksansteuerung, die Stromverteiler versorgen auch Ventile und Kopplungsantriebe des Nutzlastsystems.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "A-0119/P4",
+              "A-0119/P6",
+              "A-0119/P8",
+              "A-0119/P16",
+              "A-0120/P4",
+              "A-0120/P6",
+              "A-0120/P8",
+              "A-0120/P17"
+            ],
+            "schluss": "Tragstruktur mit Trümmerschutz, chemischer Antrieb mit Druckgasförderung, Solargenerator mit Pufferbatterie und ein Bordnetz mit Bussystem sind beiden Kindartikeln gemeinsam."
+          },
+          "sicherheit": "mittel"
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Gleich ist auch die Führungs- und Sicherheitskette. Der Leitstand mit Kontrollzentrum und Bodenstationsnetz plant Rendezvous und Übergabe, verfolgt die Telemetrie, gibt Schritte frei und stimmt Annäherung und Abbruch mit der Betriebsführung des Ziels ab. Die Fahrzeugsteuerung und Information verknüpft Bahn- und Relativnavigation, arbeitet Anflug- und Übergabeabläufe ab und kommandiert die Triebwerke; Assistenz und Sicherheit löst unabhängig vom Fahrzeugmanagement ein Ausweichmanöver aus. Am Missionsende bringen Antrieb und Fahrzeugmanagement das Fahrzeug aus der Bahn oder passivieren es. Das Thermomanagement verbindet Isolation, Heizer und Radiatoren; die Stromverteiler speisen Heizer, die Tanks und Leitungen beheizen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "A-0119/P10",
+              "A-0119/P18",
+              "A-0119/P20",
+              "A-0119/P21",
+              "A-0119/P23",
+              "A-0120/P12",
+              "A-0120/P19",
+              "A-0120/P22",
+              "A-0120/P24"
+            ],
+            "schluss": "Bodenführung mit Freigaben, autonome Rendezvous-Kette, ein unabhängiger Abbruch, Entsorgung am Missionsende und ein Thermomanagement aus Isolation, Heizern und Radiatoren sind beiden gemeinsam."
+          },
+          "sicherheit": "mittel"
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Die Leitlinien des UN-Weltraumausschusses zur Vermeidung von Weltraummüll, die Mitgliedstaaten und internationale Organisationen freiwillig umsetzen sollen, gelten für Missionsplanung und Betrieb neu ausgelegter Raumfahrzeuge und Oberstufen und sind völkerrechtlich nicht bindend. Sie empfehlen, bei erkannter Kollisionsgefahr ein Ausweichmanöver zu erwägen, am Missionsende alle gespeicherten Energien abzubauen, ausdrücklich Resttreibstoffe, Druckfluide und elektrische Speicher, und Raumfahrzeuge, deren Bahnen den niedrigen Erdorbit durchqueren, kontrolliert aus der Bahn zu entfernen, ohne dass überlebende Trümmer Menschen oder Eigentum unzumutbar gefährden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt 3 Application; Abschnitt 4, Guidelines 3, 5 und 6"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Einen Variationspunkt teilen beide Kindartikel ausdrücklich: Treibstoff für den eigenen Antrieb und abzugebender Treibstoff liegen in getrennten Tanks, wie beim ATV mit verschiedenen Sorten, oder in einem gemeinsamen Tanksystem, wie es ein Nachfolgeentwurf des Progress vorsah. Das gemeinsame Tanksystem spart Masse und macht mehr Treibstoff übertragbar, setzt aber dieselbe Sorte voraus und koppelt Energieversorgungssystem und Nutzlastsystem. Uneinheitlich sind Zuordnungen: Die Rendezvous-Sensorik steht beim Raumfrachter unter Fahrzeugsteuerung und Information, beim Tankmodul unter Assistenz und Sicherheit; das Druckgas zur Förderung gehört beim Raumfrachter zur Treibstoffversorgung im Energieversorgungssystem, beim Tankmodul zur Förder- und Messanlage im Nutzlastsystem. Bordnetzbatterie und Pufferbatterie, Leistungsregler und Leistungsregeleinheit bezeichnen jeweils dasselbe Element.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "A-0119/P7",
+              "A-0119/P8",
+              "A-0119/P18",
+              "A-0120/P7",
+              "A-0120/P8",
+              "A-0120/P16",
+              "A-0120/P22",
+              "A-0119 modell.varianten V5 Tankkonzept",
+              "A-0120 modell.varianten V4 Tankverbund",
+              "A-0120 offene_punkte: Zuordnungshinweis Pufferbatterie und Leistungsregeleinheit"
+            ],
+            "schluss": "Der Tankverbund ist ein gemeinsamer Variationspunkt; Rendezvous-Sensorik, Druckgas und einige Bezeichnungen sind vor der Wiederverwendung zu vereinheitlichen."
+          },
+          "sicherheit": "hoch"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Ladung und Übergabekette",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Das erste Merkmal ist die Ladung. Der Raumfrachter befördert vor allem Stückgut in einem Druckfrachtraum, den die Besatzung betritt, wahlweise dazu Außenfracht auf einer Palette und Flüssigfracht in Frachttanks, und nimmt Abfall auf. Dafür braucht er einen Druckkörper mit Frachtluke und Neben- und Versorgungssysteme mit Druckregelung, Kabinenlüftern, Innenbeleuchtung und Rauchmelder. Das Tankmodul befördert nur Treibstoff und Druckgas; ein Druckmodul entfällt, das Nutzlastsystem wird zur Übergabekette aus Tankanlage mit Flüssigkeitserfassungseinrichtung, Förder- und Messanlage mit Durchflussmesser und Übergabeschnittstelle, Assistenz und Sicherheit erhält eine Leckageüberwachung, und die Fahrzeugsteuerung und Information bilanziert die abgegebene Menge. Ein Frachter mit großem Treibstoffanteil wie das ATV steht zwischen beiden Fahrzeugarten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P2",
+              "A-0119/P3",
+              "A-0119/P11",
+              "A-0119/P12",
+              "A-0119/P24",
+              "A-0119/P25",
+              "A-0120/P4",
+              "A-0120/P16",
+              "A-0120/P19",
+              "A-0120/P22"
+            ],
+            "schluss": "Die Ladungsart unterscheidet die Kindartikel und ändert Fahrzeugstruktur, Nutzlastsystem, Neben- und Versorgungssysteme, Assistenz und Sicherheit sowie Fahrzeugsteuerung und Information; Mischformen sind möglich."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Zielraumfahrzeug und Kopplung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Das zweite Merkmal sind Ziel und Kopplung. Der Raumfrachter versorgt eine bemannte Raumstation und dockt mit einem aktiven Andocksystem an oder wird vom Roboterarm der Station eingefangen und am Anlegemechanismus angelegt; dann braucht er eine Greifvorrichtung und eine Triebwerkssperre, und über ein Stationsbedienpult kann die Besatzung Halten, Zurückziehen oder Abbruch befehlen. Das Tankmodul versorgt auch unbemannte Satelliten und Transferstufen; es kuppelt beim Andocken über integrierte Fluidkupplungen oder betankt robotisch mit eigenem Manipulator, Schlauchbaugruppe und Betankungswerkzeug, auch an Füll- und Ablassventilen für die Bodenbetankung. Robotische Betankung braucht zusätzlich eine Kamera- und Beleuchtungseinheit für die Schlauchstellung und eine enge Führung durch den Leitstand. Unabhängiger Abbruch und Sperren sind beim Raumfrachter stets gefordert, beim Tankmodul je nach Ziel und Treibstoff mehrfach.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "A-0119/P9",
+              "A-0119/P12",
+              "A-0119/P13",
+              "A-0119/P14",
+              "A-0119/P20",
+              "A-0120/P11",
+              "A-0120/P12",
+              "A-0120/P15",
+              "A-0120/P16",
+              "A-0120/P22"
+            ],
+            "schluss": "Art des Ziels und Kopplungsart unterscheiden die Kindartikel und ändern Nutzlastsystem, Leitstand, Fahrzeugsteuerung und Information sowie Assistenz und Sicherheit."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Missionsende und Rückführung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Das dritte Merkmal ist das Missionsende. Der Raumfrachter wird als verlorener Frachter mit Abfall beladen und gezielt zum zerstörenden Wiedereintritt gebracht, oder er bringt Fracht zurück: als Kapsel mit Hitzeschild und Fallschirmsystem zur Wasserung, als Auftriebskörper mit Steuerflächen und Landefahrwerk für die Landebahn oder mit einer kleinen Rückführkapsel. Die Rückkehr fügt das Bergungs- und Landesystem hinzu und verlangt Trennmechanismen, einen Hitzeschild in der Fahrzeugstruktur, eigene Batterien und nach der Trennung eine andere Wärmesenke. Eine Rückführung sieht das Grundmodell des Tankmoduls nicht vor; es baut am Missionsende Resttreibstoff und Druckgas ab und wird von eigenen Triebwerken oder vom Schlepper entsorgt, als Depot bleibt es lange in der Bahn und braucht einen sparsamen Ruhebetrieb.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "A-0119/P4",
+              "A-0119/P8",
+              "A-0119/P21",
+              "A-0119/P23",
+              "A-0119/P26",
+              "A-0119/P27",
+              "A-0120/P6",
+              "A-0120/P19",
+              "A-0120/P22",
+              "Betrachtungsumfang A-0120: unbemannte Tankmodule als Tanker oder Depot für Raumstation, Satellit oder Transferstufe; ausgeschlossen elektrische, solarthermische und nukleare Antriebe, Schlepper, Raumfrachter für trockene Fracht, Betankung durch Außenbordeinsatz"
+            ],
+            "schluss": "Verglühen, Rückführung oder Passivierung unterscheiden die Kindartikel und ändern Bergungs- und Landesystem, Fahrzeugstruktur, Energieversorgungssystem, Thermomanagement und Fahrzeugsteuerung und Information."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Eigenantrieb und Lageregelung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Das vierte Merkmal sind Eigenantrieb und Lageregelung. Der Raumfrachter fliegt stets mit eigenem Antrieb und regelt seine Lage mit den Lageregelungstriebwerken über die Lage- und Bahnregelung der Fahrzeugsteuerung und Information; ein Lenksystem hat er nicht. Die Bahn der Station hebt er mit dem eigenen Antrieb, mit einem Boost-Modul im Außenfrachtraum oder gar nicht an. Das Tankmodul gibt es mit oder ohne Antriebssystem; ohne übernehmen Schlepper, Depot oder Station Rendezvous, Bahnhaltung und Entsorgung. Sein Lenksystem mit Lagesensoren, Lageregelungsrechner und Reaktionsrädern spart Treibstoff, sammelt vor einer Abgabe die Flüssigkeit am Tankauslass und regelt angekoppelt wahlweise den Verbund. Statt sie zu übergeben, kann das Tankmodul seine Ladung auch selbst verbrauchen, um die Bahn des Ziels anzuheben.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "A-0119/P5",
+              "A-0119/P6",
+              "A-0119/P18",
+              "A-0119 modell.entfallene_kategorien: lenkung",
+              "A-0120/P6",
+              "A-0120/P9",
+              "A-0120/P10",
+              "A-0120 modell.varianten V7 Nutzung der Ladung"
+            ],
+            "schluss": "Eigenantrieb, Reboost und eigenes Lenksystem unterscheiden die Kindartikel und ändern Antriebssystem, Energieversorgungssystem, Fahrzeugsteuerung und Information und Leitstand."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Treibstoffart der Ladung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Ein fünftes Merkmal tritt nur beim Tankmodul auf, die Treibstoffart der Ladung. Lagerfähige Ladung genügt wie beim Raumfrachter mit Mehrlagenisolation und Heizern; kryogene Ladung verlangt Sonnenschild, Kryokühler mit mehr Leistung aus dem Energieversorgungssystem, wärmedämmende Tankaufhängungen in der Fahrzeugstruktur und vorgekühlte Leitungen, und der Sonnenschild schränkt die zulässigen Lagen ein.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "A-0119/P23",
+              "A-0120/P4",
+              "A-0120/P8",
+              "A-0120/P16",
+              "A-0120/P23",
+              "A-0120/P24"
+            ],
+            "schluss": "Kryogene Ladung ist eine Spezialisierung des Tankmoduls mit Folgen für Thermomanagement, Energieversorgungssystem, Fahrzeugstruktur und Lageregelung; die Thermalbauweise des Raumfrachters ist dort nur gering gesichert."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Raumfrachter und Tankmodul teilen ein Grundmodell aus neun Hauptsystemen um die autonome Rendezvous-Kette, die Kopplungsschnittstelle zum Ziel, den chemischen Antrieb mit Solarstromversorgung und die Entsorgung am Missionsende, mit dem Tankverbund als gemeinsamem Variationspunkt. Sie unterscheiden sich in Ladung, Ziel und Kopplung, Missionsende, Eigenantrieb und beim Tankmodul in der Treibstoffart. Stückgut, Abfall oder Rückfracht für eine bemannte Station führen zum Raumfrachter, die Abgabe oder Bevorratung von Treibstoff für Stationen, Satelliten oder Transferstufen zum Tankmodul; ein Frachter mit Druckfracht und großem Treibstoffanteil bleibt ein Raumfrachter mit Flüssigfrachtsystem.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P5",
+              "P6",
+              "P8",
+              "P9",
+              "P10",
+              "P11",
+              "P12",
+              "P13",
+              "A-0119/P1",
+              "A-0120/P1"
+            ],
+            "schluss": "Ein gemeinsames Grundmodell mit vier trennenden Merkmalen und einer Spezialisierung des Tankmoduls deckt beide Kindartikel ab; die Wahl folgt aus Ladung und Ziel."
+          },
+          "sicherheit": "mittel"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P15",
+          "text": "In SysML bildet ein abstrakter Block Logistikraumfahrzeug den Grundblock mit den neun gemeinsamen Hauptsystemen als Teilen; das Antriebssystem erhält eine Multiplizität, die das Tankmodul ohne Eigenantrieb zulässt. Raumfrachter und Tankmodul spezialisieren ihn und ergänzen eigene Hauptsysteme, etwa Raumfrachter → Bergungs- und Landesystem → Fallschirmsystem → Hauptfallschirme, Raumfrachter → Neben- und Versorgungssysteme → Druckregelung, Tankmodul → Lenksystem → Reaktionsräder und Tankmodul → Nutzlastsystem → Förder- und Messanlage → Durchflussmesser. Ladungsart, Kopplungsart, Missionsende, Tankverbund und Treibstoffart werden als Variationspunkte modelliert.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P9",
+              "P10",
+              "P11",
+              "P12",
+              "P13",
+              "A-0119/P29",
+              "A-0120/P26"
+            ],
+            "schluss": "Ein abstrakter Grundblock mit optionalem Antriebssystem und zwei Spezialisierungen bildet Gemeinsamkeiten und Unterscheidungsmerkmale ab."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme"
+        },
+        {
+          "absatz_id": "P16",
+          "text": "Wiederverwendbar sind die Kopplungsschnittstelle als Port mit Last-, Fluid-, Strom- und Datenanteil, die Rendezvous-Kette aus Navigation, Relativsensorik, Fahrzeugmanagement und unabhängigem Abbruch, die Stromversorgung aus Solargenerator, Pufferbatterie und Leistungsregler sowie der Antrieb mit Tankverbund und Druckgasförderung. Interne Blockdiagramme zeigen Stoff-, Strom- und Datenflüsse über die Kopplungsschnittstelle, ein Zustandsautomat die Phasen Annäherung, Kopplung, Übergabe, Ruhebetrieb, Abkoppeln und Entsorgung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [
+            "A-0119",
+            "A-0120"
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P6",
+              "P8",
+              "A-0119/P29",
+              "A-0120/P26"
+            ],
+            "schluss": "Die gemeinsamen Teilbäume, Ports und Betriebsphasen lassen sich einmal modellieren und in beiden Spezialisierungen wiederverwenden."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Logistikraumfahrzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P3",
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P9",
+          "P11",
+          "P13"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P12",
+          "P15"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E4",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P8",
+          "P13"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E5",
+        "name": "Leitstand",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P10"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E6",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P8",
+          "P9",
+          "P10"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E7",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P6"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E8",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P8",
+          "P9",
+          "P12"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E9",
+        "name": "Assistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P8",
+          "P9",
+          "P10"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E10",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P13"
+        ],
+        "kategorie": "thermomanagement"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Mikrometeoroiden abschirmen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P12"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Stationsbahn anheben",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P12"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug entsorgen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P11"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Treibstoff fördern",
+        "ausgefuehrt_von": [
+          "E4",
+          "E6"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E4",
+          "E7"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E7",
+          "E8"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Flugbetrieb leiten",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P10"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Ladung entladen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrzeuge kuppeln",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E8",
+          "E9"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P9"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Flug abbrechen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P10"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Ladung temperieren",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P13"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E4",
+        "nach": "E3",
+        "art": "stoff",
+        "medium": "Treibstoff aus den druckgasgeförderten Treibstofftanks",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Treibstoffanschluss der Triebwerksversorgung"
+      },
+      {
+        "id": "S2",
+        "von": "E4",
+        "nach": "E7",
+        "art": "elektrisch",
+        "medium": "Bordstrom vom Leistungsregler",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Einspeisung in die Stromverteiler"
+      },
+      {
+        "id": "S3",
+        "von": "E7",
+        "nach": "E6",
+        "art": "elektrisch",
+        "medium": "Strom für Ventile und Kopplungsantriebe",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Verbraucherabgang der Stromverteiler"
+      },
+      {
+        "id": "S4",
+        "von": "E7",
+        "nach": "E10",
+        "art": "elektrisch",
+        "medium": "Heizstrom für Tanks und Leitungen",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Heizkreisabgang der Stromverteiler"
+      },
+      {
+        "id": "S5",
+        "von": "E8",
+        "nach": "E3",
+        "art": "information",
+        "medium": "Ventil- und Triebwerkskommandos",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ],
+        "schnittstelle": "Triebwerksansteuerung über das Bussystem"
+      },
+      {
+        "id": "S6",
+        "von": "E5",
+        "nach": "E8",
+        "art": "information",
+        "medium": "Kommandos und Freigaben",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Funkstrecke zum Bodenstationsnetz"
+      },
+      {
+        "id": "S7",
+        "von": "E8",
+        "nach": "E5",
+        "art": "information",
+        "medium": "Telemetrie",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Funkstrecke zum Bodenstationsnetz"
+      },
+      {
+        "id": "S8",
+        "von": "E9",
+        "nach": "E3",
+        "art": "information",
+        "medium": "Unabhängig ausgelöstes Ausweichkommando",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Abbruchsignal an die Lageregelungstriebwerke"
+      },
+      {
+        "id": "S9",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Triebwerksbefestigung an der Tragstruktur"
+      },
+      {
+        "id": "S10",
+        "von": "E6",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Kopplungskräfte",
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ],
+        "schnittstelle": "Lastpfad vom Kopplungsmechanismus in die Tragstruktur"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "Fehlt in beiden Kindartikeln: Verzögerung leisten Triebwerke des Antriebssystems, beim Raumfrachter mit Rückkehr das Bergungs- und Landesystem, beim Tankmodul ohne Antrieb ein Schlepper (P4)."
+      },
+      {
+        "kategorie": "beleuchtung_sicht",
+        "grund": "Fehlt in beiden Kindartikeln, da keine führende Person an Bord ist; Kameras gehören zur Rendezvous-Sensorik oder zur Übergabeschnittstelle (P4)."
+      },
+      {
+        "kategorie": "lenkung",
+        "grund": "Nicht im gemeinsamen Grundmodell: Nur das Tankmodul führt ein Lenksystem, beim Raumfrachter regeln Lageregelungstriebwerke über die Fahrzeugsteuerung und Information die Lage; Spezialisierung (P4, P12)."
+      },
+      {
+        "kategorie": "nebensysteme",
+        "grund": "Nicht im gemeinsamen Grundmodell: Nur der Raumfrachter führt Neben- und Versorgungssysteme für den betretbaren Druckfrachtraum; Spezialisierung (P4, P9)."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E6",
+        "bezeichnung": "Ladungsart und Übergabekette",
+        "alternativen": [
+          "Stückgut im betretbaren Druckfrachtraum, wahlweise mit Außenfracht und Flüssigfracht",
+          "Nur Treibstoff und Druckgas über eine Übergabekette mit Förder- und Messanlage",
+          "Mischform mit Druckfracht und großem Treibstoffanteil"
+        ],
+        "auswahlkriterien": [
+          "Art des Versorgungsguts: Stückgut, Verbrauchsgüter und Abfall führen zum Raumfrachter, Treibstoff und Druckgas zum Tankmodul",
+          "Bedarf an Zugang der Besatzung zur Fracht",
+          "Anteil und Sorte von Flüssigkeiten und Gasen an der Ladung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Ein Druckkörper mit Frachtluke entfällt beim Tankmodul; Tankaufhängungen tragen die Treibstoffmasse."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Fluidübergabe verlangt eine Leckageüberwachung, die vor dem Öffnen der Transferventile die Dichtheit prüft."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Beim Tankmodul bilanziert das Fahrzeugmanagement die abgegebene Menge aus Füllstand und Durchfluss."
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P2"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E6",
+        "bezeichnung": "Zielraumfahrzeug und Kopplungsart",
+        "alternativen": [
+          "Automatisches Andocken mit aktivem Andocksystem",
+          "Einfangen durch den Roboterarm der Station und Anlegen am Anlegemechanismus",
+          "Andocken mit integrierten Fluidkupplungen",
+          "Robotische Betankung mit eigenem Manipulator, Schlauchbaugruppe und Betankungswerkzeug"
+        ],
+        "auswahlkriterien": [
+          "Bemanntes oder unbemanntes Ziel: Raumstation beim Raumfrachter, auch Satellit oder Transferstufe beim Tankmodul",
+          "Vorhandensein von Roboterarm, kooperativem Kopplungsanschluss oder Serviceventilen am Ziel",
+          "Größe der Frachtstücke und Art der Flüssigfracht"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E9",
+            "beschreibung": "Anlegen verlangt eine Triebwerkssperre vor dem Einfangen; bemannte Ziele verlangen unabhängigen Abbruch."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Beim Raumfrachter ergänzt ein Stationsbedienpult die Bodenführung, robotische Betankung verlangt eine enge Führung durch den Leitstand."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Die Rendezvous-Sensorik arbeitet bis zum Kontakt oder bis zum Haltepunkt."
+          }
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E1",
+        "bezeichnung": "Missionsende und Rückführung",
+        "alternativen": [
+          "Gezielter zerstörender Wiedereintritt mit Abfall",
+          "Rückführung als Kapsel, als Auftriebskörper oder mit kleiner Rückführkapsel",
+          "Passivierung und Entsorgung durch eigene Triebwerke oder Schlepper",
+          "Langer Verbleib in der Bahn als Depot"
+        ],
+        "auswahlkriterien": [
+          "Bedarf an Rückfracht, nur beim Raumfrachter vorgesehen",
+          "Wiederverwendung des Fahrzeugs",
+          "Betriebsdauer als Tanker oder Depot beim Tankmodul"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Rückführung verlangt Hitzeschild und Trennmechanismen."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Eine rückkehrende Kapsel braucht eigene Batterien; ein Depot braucht Energie für langen Ruhebetrieb."
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Nach der Trennung braucht die Kapsel eine andere Wärmesenke."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Gezielter Wiedereintritt und Entsorgung verlangen eine Treibstoffreserve, sofern ein eigener Antrieb vorhanden ist."
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E3",
+        "bezeichnung": "Eigenantrieb und Lageregelung",
+        "alternativen": [
+          "Eigenes Antriebssystem mit Lageregelung über Lageregelungstriebwerke",
+          "Eigenes Antriebssystem mit zusätzlichem Lenksystem mit Reaktionsrädern",
+          "Kein eigenes Antriebssystem, Beförderung durch Schlepper oder Anbau an Depot oder Station"
+        ],
+        "auswahlkriterien": [
+          "Der Raumfrachter fliegt stets mit eigenem Antrieb, das Tankmodul wahlweise",
+          "Bedarf an Bahnanhebung des Ziels",
+          "Treibstoffverbrauch der Lageregelung und Lagerdauer"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Ohne Eigenantrieb entfallen die Eigenbedarfstanks."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Ohne Eigenantrieb entfallen Bahnführung und Rendezvous an Bord; das andere Fahrzeug übernimmt sie."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Der Leitstand stimmt die Führung mit Schlepper, Depot oder Station ab."
+          }
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E4",
+        "bezeichnung": "Tankverbund von Eigen- und Ladungstreibstoff",
+        "alternativen": [
+          "Getrennte Tanks für eigenen Antrieb und abzugebenden Treibstoff",
+          "Gemeinsames Tanksystem für eigenen Antrieb und Abgabe"
+        ],
+        "auswahlkriterien": [
+          "Gleiche oder verschiedene Treibstoffsorten von Versorgungsfahrzeug und Ziel; gilt für Raumfrachter und Tankmodul",
+          "Masse und übertragbarer Treibstoffanteil"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E6",
+            "beschreibung": "Beim gemeinsamen Tanksystem werden Flüssigfrachtsystem oder Tankanlage mit dem Energieversorgungssystem verbunden."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Der Antrieb bezieht Treibstoff aus demselben Vorrat wie die Abgabe."
+          }
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E10",
+        "bezeichnung": "Treibstoffart der Ladung",
+        "alternativen": [
+          "Lagerfähige Treibstoffe",
+          "Kryogene Treibstoffe"
+        ],
+        "auswahlkriterien": [
+          "Treibstoffbedarf des Ziels; kryogene Ladung nur beim Tankmodul",
+          "Lagerdauer bis zur Abgabe"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Kryokühler verlangen mehr elektrische Leistung."
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Kryogene Tanks brauchen wärmedämmende Aufhängungen."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Der Sonnenschild schränkt zulässige Lagen ein."
+          }
+        ],
+        "absatz_ids": [
+          "P13"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Fahrzeug vor allem Stückgut und Verbrauchsgüter zu einer bemannten Raumstation bringen und Abfall oder Rückfracht übernehmen, oder soll es Treibstoff und Druckgas an Stationen, Satelliten oder Transferstufen abgeben oder in einem Depot bevorraten?",
+        "element_ids": [
+          "E1",
+          "E6"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob der Raumfrachter oder das Tankmodul den Grundblock spezialisiert und welche Hauptsysteme hinzukommen.",
+        "variante_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Muss die Besatzung des Ziels den Frachtraum betreten können, und welche Flüssigkeiten und Gase sollen zusätzlich übergeben werden?",
+        "element_ids": [
+          "E6",
+          "E2"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Druckkörper, Neben- und Versorgungssysteme und der Umfang der Übergabekette ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Ist das Ziel bemannt, und besitzt es einen Roboterarm, einen kooperativen Kopplungsanschluss oder nur Füll- und Ablassventile?",
+        "element_ids": [
+          "E6",
+          "E9"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Kopplungsart, eigener Manipulator, Triebwerkssperre und Zahl der Sperren ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Muss Fracht zur Erde zurückkehren, oder wird das Fahrzeug am Missionsende verglüht, passiviert oder als Depot weiterbetrieben?",
+        "element_ids": [
+          "E1",
+          "E2"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Bergungs- und Landesystem, Hitzeschild, Kapselbatterien und Treibstoffreserve ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Soll das Versorgungsfahrzeug selbst Rendezvous fliegen und die Bahn des Ziels anheben, oder übernehmen Schlepper, Depot oder Ziel diese Aufgaben?",
+        "element_ids": [
+          "E3",
+          "E5"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Antriebssystem, Eigenbedarfstanks und ein eigenes Lenksystem ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Verwenden eigener Antrieb und Ziel denselben Treibstoff, und darf die Ladung auch für eigene Manöver genutzt werden?",
+        "element_ids": [
+          "E4",
+          "E6"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob ein gemeinsames Tanksystem die getrennten Tanks ersetzen kann.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Sind kryogene Treibstoffe abzugeben, und wie lange müssen sie bis zur Abgabe gelagert werden?",
+        "element_ids": [
+          "E10",
+          "E4"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Sonnenschild, Kryokühler, Solarleistung und Tankaufhängungen ab.",
+        "variante_ids": [
+          "V6"
+        ]
+      },
+      {
+        "id": "K8",
+        "frage": "Welche Strom- und Datenleitungen sollen angekoppelt zwischen Versorgungsfahrzeug und Ziel geführt werden?",
+        "element_ids": [
+          "E7",
+          "E6"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Steckverbinder an der Kopplungsschnittstelle und der Ruhebetrieb angekoppelt ab."
+      },
+      {
+        "id": "K9",
+        "frage": "Wer hat in der Nahphase die Führungsverantwortung, der Leitstand am Boden oder Betriebsführung und Besatzung des Ziels?",
+        "element_ids": [
+          "E5",
+          "E8"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Befehlssatz eines Bedienpults am Ziel, Freigabepunkte und Funkstrecken ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E6",
+          "E2"
+        ],
+        "thema": "Kopplungsschnittstelle zum Ziel",
+        "kenngroessen": [
+          "Übertragbare Strukturlasten",
+          "Leckrate",
+          "Versorgungsanschlüsse",
+          "Fangbereich"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E6"
+        ],
+        "thema": "Lieferumfang",
+        "kenngroessen": [
+          "Druckfrachtmasse",
+          "Flüssigfrachtmasse",
+          "Übertragbare Treibstoffmasse",
+          "Rückfrachtmasse",
+          "Restmenge"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E9",
+          "E3",
+          "E8"
+        ],
+        "thema": "Kollisionsschutz und Entsorgung",
+        "kenngroessen": [
+          "Reaktionszeit des Abbruchs",
+          "Anzahl unabhängiger Sperren",
+          "Treibstoffreserve für die Entsorgung",
+          "Restenergie am Missionsende"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Space Debris Mitigation Guidelines des UN-Weltraumausschusses (COPUOS), Leitlinien 3, 5 und 6 (Geltung: freiwillige Umsetzung durch Mitgliedstaaten und internationale Organisationen; Missionsplanung und Betrieb neu ausgelegter Raumfahrzeuge und Oberstufen, möglichst auch bestehender; völkerrechtlich nicht bindend)",
+            "quellen_id": "Q5",
+            "fundstelle": "Abschnitt 3 Application; Abschnitt 4, Guidelines 3, 5 und 6"
+          }
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Vereinheitlichung Kindartikel: Rendezvous-Sensorik unter Fahrzeugsteuerung und Information (A-0119) gegenüber Assistenz und Sicherheit (A-0120); Druckgas zur Treibstoffförderung in der Treibstoffversorgung des Energieversorgungssystems (A-0119) gegenüber der Förder- und Messanlage des Nutzlastsystems (A-0120); Bezeichnungen Bordnetzbatterie/Pufferbatterie, Leistungsregler/Leistungsregeleinheit, Kontrollzentrum/Missionskontrollzentrum und Mikrometeoroidenschutz/Meteoriten- und Trümmerschutz angleichen, bevor das Grundmodell zusammengeführt wird.",
+    "Vereinheitlichung Kindartikel: Flüssigfrachtsystem mit Frachttanks und Umfüllleitungen (A-0119) und Tankanlage mit Transfertanks (A-0120) bilden dieselbe Übergabekette unterschiedlich fein ab; klären, ob das Flüssigfrachtsystem des Raumfrachters auf das Teilmodell des Tankmoduls zurückgreifen soll.",
+    "Glossarklärung: Lageregelung als eigenes Lenksystem (A-0120) gegenüber Lage- und Bahnregelung unter Fahrzeugsteuerung und Information mit entfallener Kategorie lenkung (A-0119); für das Grundmodell der Logistik und der Raumfahrzeuge eine einheitliche Regel festlegen.",
+    "Taxonomie: Mischformen mit Druckfracht und großem Treibstoffanteil (etwa ATV) ordnet diese Übersicht dem Raumfrachter zu (P14); in der Inventarpflege bestätigen. Logistikfahrzeuge für Ziele jenseits des Erdorbits, etwa für eine Mondstation, deckt der Raumfrachter nicht ab; prüfen, ob ein Artikel vorgesehen ist.",
+    "Recherche Fachliteratur: fahrzeugartübergreifende Systematik der Versorgungsraumfahrzeuge (Suchbegriffe: cargo and propellant resupply vehicle architecture comparison, logistics vehicle design space station resupply, Ley Wittmann Hallmann Handbuch der Raumfahrttechnik Versorgungsfahrzeuge), um die aus den Kindartikeln hergeleiteten Absätze P4 bis P6 und P9 bis P13 zu belegen.",
+    "Recherche Primärquelle: Baker und Eichstadt, Commercial cargo transport service for ISS, Acta Astronautica Band 57 (2005), in Q1 zitiert, in diesem Lauf nicht abgerufen; für die Gegenüberstellung von Fracht- und Rückfrachtfähigkeit."
+  ]
+}
