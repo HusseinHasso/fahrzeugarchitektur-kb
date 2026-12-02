@@ -1,0 +1,1620 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0166",
+  "artikeltyp": "uebersicht",
+  "titel": "Starrflügler",
+  "betrachtungsumfang": "Übersicht über bemannte Starrflügler, das heißt Luftfahrzeuge schwerer als Luft, die im Flug von nicht rotierenden, fest mit dem Rumpf verbundenen Tragflächen getragen werden, mit den Kindartikeln Segelflugzeug (A-0092), Propellerflugzeug (A-0093) und Jet (A-0094): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell. Antriebsarten wie in den Kindartikeln: ohne Dauerantrieb oder mit Klapptriebwerk mit Verbrennungsmotor oder Traktionsmaschine (A-0092), Hubkolbenmotor und Propellerturbine (A-0093) sowie Strahltriebwerk (A-0094); Energiespeicher sind Kraftstofftank und beim elektrischen Klapptriebwerk die Traktionsbatterie. Weitere elektrische, hybrid-elektrische und wasserstoffbetriebene Antriebe sind ausgeschlossen. Ausgeschlossen sind ferner Drehflügler, Wandelflugzeuge und Senkrechtstarter, Hängegleiter, Gleitschirme und Ultraleichtflugzeuge, Reisemotorsegler, Überschall- und Kampfflugzeuge, Flugzeuge der Transportkategorie mit Propellerantrieb sowie unbemannte Flugzeuge.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0092",
+    "A-0093",
+    "A-0094"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "14 CFR § 1.1 – General definitions",
+      "urheber": "U.S. Federal Aviation Administration, veröffentlicht im Electronic Code of Federal Regulations (eCFR)",
+      "stand": "Fassung zum 2026-10-01 (eCFR-Versionsdienst)",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-14.xml?part=1&section=1.1",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Flugzeug",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://de.wikipedia.org/wiki/Flugzeug",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Fixed-wing aircraft",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://en.wikipedia.org/wiki/Fixed-wing_aircraft",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Pilot's Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction",
+      "urheber": "U.S. Federal Aviation Administration",
+      "stand": "PDF-Kapitel, Dateistand 2016",
+      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/05_phak_ch3.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "14 CFR § 23.2005 – Certification of normal category airplanes",
+      "urheber": "U.S. Federal Aviation Administration, veröffentlicht im Electronic Code of Federal Regulations (eCFR)",
+      "stand": "Fassung zum 2026-10-01 (eCFR-Versionsdienst)",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-14.xml?part=23&section=23.2005",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "14 CFR § 25.1 – Applicability",
+      "urheber": "U.S. Federal Aviation Administration, veröffentlicht im Electronic Code of Federal Regulations (eCFR)",
+      "stand": "Fassung zum 2026-10-01 (eCFR-Versionsdienst)",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-14.xml?part=25&section=25.1",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Starrflügler",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P3",
+          "P18",
+          "P19"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur und Fahrwerk",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P11",
+          "P15",
+          "P17"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P21"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E4",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P10",
+          "P11"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E5",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8",
+          "P10"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E6",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P13"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E7",
+        "name": "Bremssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P17"
+        ],
+        "kategorie": "bremse"
+      },
+      {
+        "id": "E8",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P8",
+          "P13"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E9",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E10",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8",
+          "P13"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E11",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E12",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8",
+          "P15"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E13",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P10",
+          "P11"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E14",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8",
+          "P10",
+          "P15"
+        ],
+        "kategorie": "nebensysteme"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P21"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P10"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P10"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P13"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P17"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E6",
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E8",
+          "E11"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E10",
+          "E11"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Fahrzeugumfeld erfassen",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Flugbahn automatisch halten",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Innenraum klimatisieren",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P15"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E14"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P13"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Atemluft aufbereiten",
+        "ausgefuehrt_von": [
+          "E14"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P15"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E5",
+        "nach": "E4",
+        "art": "stoff",
+        "medium": "Kraftstoff aus der Kraftstoffanlage zum Triebwerk",
+        "absatz_ids": [
+          "P9",
+          "P20"
+        ],
+        "schnittstelle": "Kraftstoffzulauf"
+      },
+      {
+        "id": "S2",
+        "von": "E4",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub",
+        "absatz_ids": [
+          "P4",
+          "P20"
+        ],
+        "schnittstelle": "Triebwerksaufhängung"
+      },
+      {
+        "id": "S3",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Auftrieb über den Flügelholm",
+        "absatz_ids": [
+          "P6",
+          "P20"
+        ],
+        "schnittstelle": "Flügel-Rumpf-Anschluss"
+      },
+      {
+        "id": "S4",
+        "von": "E4",
+        "nach": "E5",
+        "art": "mechanisch",
+        "medium": "Wellenleistung zum Generator",
+        "absatz_ids": [
+          "P10"
+        ],
+        "schnittstelle": "Generatorantrieb am Triebwerk"
+      },
+      {
+        "id": "S5",
+        "von": "E5",
+        "nach": "E9",
+        "art": "elektrisch",
+        "medium": "Bordstrom aus Bordnetzbatterie und Generator",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Einspeisung in die Sammelschiene"
+      },
+      {
+        "id": "S6",
+        "von": "E9",
+        "nach": "E10",
+        "art": "elektrisch",
+        "medium": "Strom für die Avionik",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Verbraucherabgang des Bordnetzes"
+      },
+      {
+        "id": "S7",
+        "von": "E9",
+        "nach": "E12",
+        "art": "elektrisch",
+        "medium": "Strom für die Leuchten",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Verbraucherabgang des Bordnetzes"
+      },
+      {
+        "id": "S8",
+        "von": "E10",
+        "nach": "E8",
+        "art": "information",
+        "medium": "Luftdaten, Navigations- und Funkdaten",
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ],
+        "schnittstelle": "Anzeigeschnittstelle"
+      },
+      {
+        "id": "S9",
+        "von": "E4",
+        "nach": "E14",
+        "art": "pneumatisch",
+        "medium": "Zapfluft und Wellenleistung für Hydraulik- und Unterdruckpumpen",
+        "absatz_ids": [
+          "P10",
+          "P20"
+        ],
+        "schnittstelle": "Zapfluft- und Wellenleistungsentnahme"
+      },
+      {
+        "id": "S10",
+        "von": "E4",
+        "nach": "E13",
+        "art": "thermisch",
+        "medium": "Abwärme und Heizwärme des Triebwerks",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "S11",
+        "von": "E14",
+        "nach": "E6",
+        "art": "hydraulisch",
+        "medium": "Hydraulikdruck für die Stellantriebe",
+        "absatz_ids": [
+          "P13",
+          "P20"
+        ],
+        "schnittstelle": "Hydraulikanschluss der Stellantriebe"
+      },
+      {
+        "id": "S12",
+        "von": "E14",
+        "nach": "E7",
+        "art": "hydraulisch",
+        "medium": "Hydraulikdruck für die Servobremsen",
+        "absatz_ids": [
+          "P17"
+        ],
+        "schnittstelle": "Hydraulikanschluss der Betriebsbremse"
+      },
+      {
+        "id": "S13",
+        "von": "E14",
+        "nach": "E8",
+        "art": "stoff",
+        "medium": "Sauerstoff für die Insassen",
+        "absatz_ids": [
+          "P8",
+          "P15"
+        ],
+        "schnittstelle": "Sauerstoffabgabe im Cockpit"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "aufbau_nutzlast",
+        "grund": "Kein gemeinsames Hauptsystem: Das Nutzlastsystem führen nur Propellerflugzeug (A-0093) und Jet (A-0094); das Segelflugzeug (A-0092) trägt keine Nutzlast über die Besatzung hinaus. Es wird als Spezialisierung modelliert."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E4",
+        "bezeichnung": "Vortriebsart",
+        "alternativen": [
+          "Ohne Dauerantrieb mit Startvorrichtung, gegebenenfalls Klapptriebwerk mit Verbrennungsmotor oder Traktionsmaschine",
+          "Propellerantrieb mit Hubkolbenmotor oder Propellerturbine",
+          "Strahltriebwerk als Mantelstrom- oder Einstrom-Strahltriebwerk mit Hilfstriebwerk"
+        ],
+        "auswahlkriterien": [
+          "Flugaufgabe: Segelflug im Aufwind, Reise- und Zubringerflug oder schneller Transport",
+          "Reisegeschwindigkeit und Flughöhe",
+          "Größe und Nutzlast",
+          "Zuordnung: erste Lösung Segelflugzeug, zweite Propellerflugzeug, dritte Jet"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E5",
+            "beschreibung": "Ohne Dauerantrieb nur Bordnetzbatterie und Solarmodul; mit Dauertriebwerk Kraftstoffanlage und triebwerksgetriebener Generator, bei größeren Jets zusätzlich Staudruckturbine"
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Ohne Dauerantrieb Lüftung ohne Heizung; Kolbenmotor mit Heizmantel; Turbine mit zapfluftgespeister Klimaanlage"
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Ohne Dauerantrieb keine Hydraulik-, Druckluft- und Unterdruckversorgung; sonst Unterdruckpumpe, Hydraulikanlage und Zapfluftanlage nach Triebwerksbauart"
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Triebwerksaufhängung, Triebwerksgondeln oder Triebwerkspylon und Fahrwerkslänge folgen aus Triebwerksanzahl und -anordnung"
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Bei größeren Jets verzögert der Schubumkehrer beim Ausrollen mit"
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E6",
+        "bezeichnung": "Übertragungsart der Flugsteuerung",
+        "alternativen": [
+          "Rein mechanisch über Stoßstangen und Steuerseile",
+          "Mechanisch mit Kraftverstärkung einzelner Achsen",
+          "Hydraulische Stellantriebe mit mechanischer Ansteuerung",
+          "Fly-by-wire mit Flugsteuerungsrechner, mit oder ohne mechanisches Rückfallsystem"
+        ],
+        "auswahlkriterien": [
+          "Ruderkräfte und Geschwindigkeitsbereich",
+          "Geforderte Redundanz und Ausfallverhalten",
+          "Bedarf an Autopilot und Schutzfunktionen",
+          "Zuordnung: rein mechanisch Segelflugzeug, überwiegend mechanisch Propellerflugzeug, hydraulisch oder Fly-by-wire größere Jets, mechanisch auch kleine Geschäftsreisejets"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E14",
+            "beschreibung": "Kraftverstärkte Übertragung verlangt eine oder mehrere unabhängige Hydraulikanlagen"
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Fly-by-wire erhöht Leistungsbedarf und Redundanz des Bordnetzes und verlangt ein Bussystem der Rechner"
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Ein Autopilot setzt Stellantriebe voraus; ohne sie entfällt er"
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Steuerknüppel, Steuerhorn oder Sidestick prägen den Arbeitsplatz"
+          }
+        ],
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E2",
+        "bezeichnung": "Kabinenkonzept und Kabinendruck",
+        "alternativen": [
+          "Ungedrückter Rumpf ohne Nutzlastsystem mit Sauerstoffanlage für Höhenflüge",
+          "Ungedrückte Kabine mit Fluggastsitzen und Gepäckraum, optional Druckkabine oder Sauerstoffanlage",
+          "Druckrumpf mit Druckschott, Fluggastkabine und Laderaum"
+        ],
+        "auswahlkriterien": [
+          "Zahl der Insassen und Art der Nutzlast",
+          "Reiseflughöhe",
+          "Zulassungsrahmen",
+          "Zuordnung: erste Lösung Segelflugzeug, zweite Propellerflugzeug, dritte Jet"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E14",
+            "beschreibung": "Druckkabine verlangt eine Kabinendruckanlage mit Ausströmventil und Überdruckventilen sowie Sauerstoffanlage für den Druckverlust"
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Druckrumpf verlangt eine Klimaanlage, die zugleich die Druckluft liefert"
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Im Druckrumpf trägt die Windschutzscheibe den Kabinenüberdruck mit"
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Fluggäste oder Fracht verlangen ein zusätzliches Nutzlastsystem"
+          }
+        ],
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E7",
+        "bezeichnung": "Fahrwerk und Verzögerungsmittel",
+        "alternativen": [
+          "Hauptrad mit Sporn oder Bugrad, Luftbremse und Radbremse",
+          "Bug- oder Spornradfahrwerk, starr oder einziehbar, oder Schwimmer und Kufen, mit hydraulischer Radbremse",
+          "Einziehbares Bugradfahrwerk, auch mit Drehgestellen, mit Servobremse und Spoilern, bei größeren Mustern mit Antiblockiersystem, Bremsautomatik und Schubumkehrer"
+        ],
+        "auswahlkriterien": [
+          "Landeflächen und Pistenart",
+          "Landemasse und Landegeschwindigkeit",
+          "Reiseflugwiderstand",
+          "Zuordnung: erste Lösung Segelflugzeug, zweite Propellerflugzeug, dritte Jet"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Einziehfahrwerk verlangt Fahrwerksschacht und Fahrwerksantrieb; Drehgestelle vergrößern den Fahrwerksschacht"
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Servobremsen und hydraulisches Einfahren hängen an der Hydraulikanlage"
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Schubumkehrer am Triebwerk unterstützen bei größeren Jets die Radbremsen"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Spoiler und Bugradsteuerung ergänzen das Lenksystem"
+          }
+        ],
+        "absatz_ids": [
+          "P16",
+          "P17"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E3",
+        "bezeichnung": "Flügelauslegung und Auftriebshilfen",
+        "alternativen": [
+          "Hoch gestreckter Flügel mit Wölbklappen und Wasserballast",
+          "Hoch-, Mittel- oder Tiefdecker mit Landeklappen",
+          "Pfeilflügel mit Vorflügeln, Landeklappen, verstellbarer Höhenflosse und Machtrimmung"
+        ],
+        "auswahlkriterien": [
+          "Geschwindigkeitsbereich und Gleitleistung",
+          "Geforderte Start- und Landestrecken",
+          "Unterbringung des Kraftstoffs oder Ballasts im Flügel",
+          "Zuordnung: erste Lösung Segelflugzeug, zweite Propellerflugzeug, dritte Jet"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E5",
+            "beschreibung": "Kraftstoffförderung durch Schwerkraft oder Pumpen je nach Flügelanordnung; Integraltanks im Flügelkasten beim Jet"
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Hydraulischer Klappenantrieb für Vorflügel, Landeklappen und Höhenflossentrimmung beim Jet"
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Hebel für Wölbklappe und Ballast beim Segelflugzeug, Klappenhebel bei angetriebenen Mustern"
+          }
+        ],
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E4",
+        "bezeichnung": "Triebwerksanzahl und -anordnung",
+        "alternativen": [
+          "Einmotorig im Rumpfbug oder als Druckpropeller",
+          "Mehrmotorig in Gondeln oder an Pylonen unter dem Tragwerk",
+          "Hecktriebwerke am Rumpf"
+        ],
+        "auswahlkriterien": [
+          "Geforderte Leistung und Ausfallverhalten nach Triebwerksausfall",
+          "Bodenfreiheit und Fahrwerkslänge",
+          "Lärm, Kabinenlayout und Leitwerksform"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Triebwerksgondeln oder Pylone, Fahrwerkslänge und Leitwerksform, bei Hecktriebwerken meist T-Leitwerk"
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Querspeisung zwischen getrennten Kraftstoffversorgungen und Zahl der Generatoren"
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Feuermeldung je Brandzone"
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Zahl der Zapfluftquellen und Hydraulikpumpen"
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Luftfahrzeug ohne Dauerantrieb im Aufwind segeln, oder welche Reisegeschwindigkeit, Reiseflughöhe und Zahl der Insassen muss es mit eigenem Antrieb erreichen?",
+        "element_ids": [
+          "E1",
+          "E4"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Ohne Dauerantrieb führt die Antwort zum Segelflugzeug; bei angetriebenen Mustern trennen Reisegeschwindigkeit und Flughöhe zwischen Propellerflugzeug und Jet; ein großes Propellerflugzeug der Transportkategorie liegt außerhalb dieser Übersicht.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Muss das Luftfahrzeug Leistung für Bordsysteme aus dem Triebwerk entnehmen, und soll diese als Zapfluft oder rein elektrisch bereitgestellt werden?",
+        "element_ids": [
+          "E4",
+          "E14",
+          "E5"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Generatoren, Hydraulik- und Unterdruckpumpen, Zapfluftanlage und die Heizquelle der Kabine ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Soll die Flugsteuerung rein mechanisch, kraftverstärkt oder als Fly-by-wire übertragen werden, und ist ein mechanisches Rückfallsystem gefordert?",
+        "element_ids": [
+          "E6",
+          "E14",
+          "E9"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Hydraulikanlagen, Bordnetzredundanz, Flugsteuerungsrechner und die Möglichkeit eines Autopiloten ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Wie viele Insassen und welche Nutzlast soll das Luftfahrzeug befördern, und muss die Kabine druckbelüftet sein?",
+        "element_ids": [
+          "E2",
+          "E14",
+          "E13"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Druckrumpf, Kabinendruckanlage, Klimaanlage, Sauerstoffanlage und das zusätzliche Nutzlastsystem ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Von welchen Landeflächen soll das Luftfahrzeug betrieben werden: unvorbereitetes Gelände, Wasser oder befestigte Pisten?",
+        "element_ids": [
+          "E2",
+          "E7"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Fahrwerksbauart, Schwimmer oder Kufen, Radbremse und die zusätzlichen Verzögerungsmittel ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Welche Warn- und Rettungseinrichtungen sind gefordert, etwa Kollisionswarnung, Überziehwarnung, Brandschutz oder Rettungsfallschirm?",
+        "element_ids": [
+          "E11"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort legt fest, welche der uneinheitlich besetzten Elemente von Fahrerassistenz und Sicherheit das Grundmodell aufnimmt."
+      },
+      {
+        "id": "K7",
+        "frage": "Welcher Geschwindigkeitsbereich und welche Start- und Landestrecken sind gefordert, und sind dafür Vorflügel und Landeklappen oder Wölbklappen vorzusehen?",
+        "element_ids": [
+          "E3",
+          "E14"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Flügelauslegung, ein eigenes Hochauftriebssystem mit hydraulischem Klappenantrieb und die Bedienelemente im Cockpit ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K8",
+        "frage": "Wie viele Triebwerke soll das Luftfahrzeug haben und wo sollen sie angeordnet sein, und muss es nach Ausfall eines Triebwerks weiterfliegen können?",
+        "element_ids": [
+          "E4",
+          "E2",
+          "E5"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Triebwerksgondeln oder Pylone, Fahrwerkslänge, Leitwerksform, Querspeisung, Zahl der Generatoren und die Feuermeldung je Brandzone ab.",
+        "variante_ids": [
+          "V6"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E1"
+        ],
+        "thema": "Musterzulassung und Lufttüchtigkeit",
+        "kenngroessen": [
+          "Höchstzulässige Startmasse",
+          "Zahl der Fluggastsitze",
+          "Zulassungskategorie"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR Part 23 (USA, Flugzeuge der Normalkategorie)",
+            "quellen_id": "Q5",
+            "fundstelle": "§ 23.2005 (a) bis (c)"
+          },
+          {
+            "bezeichnung": "14 CFR Part 25 (USA, Flugzeuge der Transportkategorie)",
+            "quellen_id": "Q6",
+            "fundstelle": "§ 25.1 (a)"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E6"
+        ],
+        "thema": "Steuerbarkeit und Ausfallverhalten der Flugsteuerung",
+        "kenngroessen": [
+          "Steuerkräfte",
+          "Redundanzgrad der Übertragung",
+          "Verhalten nach Ausfall der Hilfsenergie"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E14",
+          "E2"
+        ],
+        "thema": "Kabinenumgebung in der Höhe",
+        "kenngroessen": [
+          "Kabinendruckhöhe",
+          "Sauerstoffvorrat",
+          "Zulässige Druckdifferenz"
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E2",
+          "E7"
+        ],
+        "thema": "Lande- und Bodenbetrieb",
+        "kenngroessen": [
+          "Landestoß",
+          "Tragfähigkeit der Landefläche",
+          "Landestrecke"
+        ]
+      }
+    ]
+  },
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Nach den US-Begriffsbestimmungen in 14 CFR § 1.1 ist ein Flugzeug (airplane) ein triebwerksgetriebenes Starrflügel-Luftfahrzeug schwerer als Luft, das im Flug von der dynamischen Reaktion der Luft an seinen Tragflächen getragen wird. Ein Segelflugzeug ist ein Luftfahrzeug schwerer als Luft, das von der dynamischen Reaktion der Luft an seinen Auftriebsflächen getragen wird und dessen freier Flug nicht hauptsächlich von einem Triebwerk abhängt. Drehflügler stützen sich dagegen hauptsächlich auf den Auftrieb eines oder mehrerer Rotoren; Luftfahrzeuge der Art Powered-lift starten und landen senkrecht mit triebwerksgetriebenen Auftriebsmitteln und fliegen horizontal mit nicht rotierenden Tragflächen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "§ 1.1, Begriffe Airplane, Glider, Rotorcraft und Powered-lift"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Nach der deutschsprachigen Enzyklopädie erzeugt ein Flugzeug als Luftfahrzeug schwerer als Luft seinen dynamischen Auftrieb mit nicht rotierenden Auftriebsflächen; die Definition der ICAO setzt zudem einen Motor voraus. Starrflügler, Starrflügelflugzeug oder Flächenflugzeug heißen die eigentlichen Flugzeuge bei Autoren, die auch Drehflügler zu den Flugzeugen rechnen. Nach der englischsprachigen Enzyklopädie unterscheiden sich Starrflügler von Drehflüglern und Schwingenflugzeugen; ihre Flügel müssen nicht starr sein, so dass auch Drachen, Hängegleiter und Schwenkflügelflugzeuge dazuzählen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung, erster Absatz; Abschnitt Definition, Absätze zur weiter gefassten Definition"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Einleitung, erster und zweiter Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Starrflügler sind hier bemannte Luftfahrzeuge schwerer als Luft, getragen von nicht rotierenden, fest mit dem Rumpf verbundenen Tragflächen und aerodynamisch um drei Achsen gesteuert. Verglichen werden das Segelflugzeug ohne Dauerantrieb oder mit Klapptriebwerk, das Propellerflugzeug mit Hubkolbenmotor oder Propellerturbine in der Normalkategorie und der Jet als Strahlflugzeug vom Geschäftsreisejet bis zum Großraum-Verkehrs- und Frachtflugzeug. Ausgeschlossen sind Drehflügler, Wandelflugzeuge, Hängegleiter, Gleitschirme, Ultraleichtflugzeuge, Überschall- und Kampfflugzeuge sowie unbemannte Flugzeuge. Die Hauptsysteme sind mechanisch, elektrisch, pneumatisch, thermisch, stofflich, informationstechnisch und bei angetriebenen Mustern hydraulisch gekoppelt; über sie wird ein Starrflügler zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "A-0092/P1",
+              "A-0092/P3",
+              "A-0093/P1",
+              "A-0093/P3",
+              "A-0094/P1",
+              "A-0094/P3",
+              "A-0092 Betrachtungsumfang: Reisemotorsegler, elektrische Frontantriebe, Hängegleiter, Gleitschirme, Ultraleicht-Segelflugzeuge und unbemannte Segelflugzeuge ausgeschlossen",
+              "A-0093 Betrachtungsumfang: Normalkategorie; elektrische Antriebe, Ultraleichtflugzeuge, Wandel- und Kipprotorflugzeuge, unbemannte Flugzeuge ausgeschlossen",
+              "A-0094 Betrachtungsumfang: Unterschall-Strahlflugzeuge vom Geschäftsreisejet bis zum Großraumflugzeug; Überschall- und Kampfflugzeuge, Senkrechtstarter, unbemannte Flugzeuge ausgeschlossen"
+            ],
+            "schluss": "Das Taxon umfasst bemannte Luftfahrzeuge mit festen, nicht rotierenden Tragflächen; die drei Kindartikel decken Segelflugzeug, Propellerflugzeug und Strahlflugzeug ab, die übrigen Bauarten bleiben ausgeschlossen."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Nach dem Handbuch der FAA wirken im unbeschleunigten Geradeausflug Schub, Auftrieb, Gewicht und Widerstand; den Auftrieb erzeugt die Luft an der Tragfläche. Die meisten Flugzeuge haben unabhängig von ihrem Zweck dieselben Hauptbauteile: Rumpf, Tragflächen, Leitwerk, Fahrwerk und Triebwerksanlage; der Rumpf nimmt Besatzung, Fluggäste und Fracht auf und verbindet Tragflächen und Leitwerk. Die deutschsprachige Enzyklopädie gliedert das Flugzeug traditionell in Flugwerk, Triebwerksanlage und Betriebsausrüstung; das Flugwerk umfasst Rumpfwerk, Tragwerk, Leitwerk, Steuerwerk und Fahrwerk oder Schwimmer, die Betriebsausrüstung unter anderem Navigation, Kommunikation, Versorgungs- und Warnsysteme.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "S. 3-2 bis 3-3, Abschnitte Lift and Basic Aerodynamics, Major Components und Fuselage"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Genereller Aufbau, Einleitungssatz, Unterabschnitte Flugwerk und Betriebsausrüstung"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Alle drei Kindartikel zerlegen ihr Fahrzeug mit denselben Glossarnamen und Kategorien. Dreizehn Hauptsysteme sind allen gemeinsam: Fahrzeugstruktur und Fahrwerk, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Lenksystem, Bremssystem, Cockpit, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Das Nutzlastsystem führen nur Propellerflugzeug und Jet; das Segelflugzeug trägt keine Nutzlast über die Besatzung hinaus und ordnet den Wasserballast dem Auftriebs- und Trimmsystem zu.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "A-0092/P33",
+              "A-0093/P3",
+              "A-0093/P35",
+              "A-0094/P36",
+              "A-0092 Modell: entfallene Kategorie aufbau_nutzlast, Wasserballast im Auftriebs- und Trimmsystem",
+              "A-0093 und A-0094 Modell: Nutzlastsystem in der Kategorie aufbau_nutzlast"
+            ],
+            "schluss": "Dreizehn Hauptsysteme bilden das gemeinsame Grundmodell; das Nutzlastsystem ist eine Spezialisierung der angetriebenen Kindartikel."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Gemeinsamer Kern ist der Lastpfad: Der Flügelholm leitet den Auftrieb der Tragfläche in den Rumpf, der Cockpit, Leitwerk und Fahrwerk trägt; das Leitwerk mit Höhenflosse und Seitenflosse stabilisiert, das Fahrwerk nimmt die Landestöße auf. Das Lenksystem gliedert sich in allen Kindartikeln in Steuerorgane mit Seitenruderpedalen, Steuerungsübertragung und die Steuerflächen Querruder, Höhenruder und Seitenruder. Die Trimmanlage gleicht Steuerkräfte und Schwerpunktverschiebungen aus, beim Segelflugzeug mit Trimmeinrichtung und Ballast, beim Propellerflugzeug und Jet infolge von Kraftstoffverbrauch, Zuladung oder Klappenstellung. Eine Radbremse verzögert am Boden, das Cockpit bündelt Sitze, Rückhaltesystem, Bedienelemente und Anzeigeelemente.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0092/P6",
+              "A-0092/P9",
+              "A-0092/P16",
+              "A-0092/P18",
+              "A-0092/P20",
+              "A-0093/P6",
+              "A-0093/P8",
+              "A-0093/P15",
+              "A-0093/P17",
+              "A-0093/P19",
+              "A-0094/P5",
+              "A-0094/P8",
+              "A-0094/P17",
+              "A-0094/P19",
+              "A-0094/P21"
+            ],
+            "schluss": "Lastpfad Tragwerk–Rumpf, Leitwerk, Dreiachs-Steuerkette, Trimmanlage, Radbremse und Cockpitgliederung sind allen drei Kindartikeln gemeinsam; die Prämisse A-0094/P5 ist dort nur gering gesichert."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Nach der englischsprachigen Enzyklopädie steuert der Pilot Segelflugzeuge und Flugzeuge mit Steuerhorn oder Steuerknüppel um Quer- und Längsachse und mit Seitenruderpedalen um die Hochachse; angetriebene Muster haben zusätzlich meist einen Leistungs- oder Schubhebel. Instrumente informieren über Flug, Triebwerke, Navigation und Kommunikation; die Steuerung kann teilweise oder ganz automatisiert sein, etwa durch einen Autopiloten.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Characteristics, Unterabschnitte Free-flying aircraft controls und Cockpit instrumentation"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Fahrzeugsteuerung und Information erfassen Luftdaten, beim Segelflugzeug und Propellerflugzeug über das Staudruck-Statik-System, beim Jet über mehrfach vorhandene Luftdatenrechner, und umfassen Navigation, Funkanlage und Transponder; ihre Daten zeigen die Anzeigeelemente des Cockpits. Elektrik und Elektronik verteilen Strom über ein Bordnetz mit Sicherungen und Leitungssatz an Avionik und Leuchten, gespeist aus Bordnetzbatterie und, bei Dauertriebwerk, Generator des Energieversorgungssystems. Beleuchtung und Sicht sichern über Kabinenhaube oder Windschutzscheibe die Sicht, die Neben- und Versorgungssysteme stellen eine Sauerstoffanlage. Uneinheitlich sind Fahrerassistenz und Sicherheit: Kollisionswarnsystem bei Segelflugzeug und Jet, Überziehwarnanlage und Brandschutzanlage bei Propellerflugzeug und Jet, Rettungsfallschirm nur beim Segelflugzeug.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0092/P14",
+              "A-0092/P22",
+              "A-0092/P24",
+              "A-0092/P26",
+              "A-0092/P28",
+              "A-0092/P32",
+              "A-0093/P13",
+              "A-0093/P23",
+              "A-0093/P25",
+              "A-0093/P27",
+              "A-0093/P29",
+              "A-0093/P34",
+              "A-0094/P14",
+              "A-0094/P24",
+              "A-0094/P26",
+              "A-0094/P28",
+              "A-0094/P30",
+              "A-0094/P35",
+              "A-0094/P40"
+            ],
+            "schluss": "Luftdatenerfassung, Navigation, Funk, Transponder, Bordnetz mit Batterie, Sichtschutz und Sauerstoffanlage sind gemeinsam; die Warn- und Rettungseinrichtungen unterscheiden sich. Die Umfeldsensorik des Jets (A-0094/P40) ist dort nur gering gesichert."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Vortriebsart und Energiequelle",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Nach der deutschsprachigen Enzyklopädie fliegen Segelflugzeuge ohne Eigenantrieb, indem sie Höhe verlustarm in Geschwindigkeit umwandeln; Höhe gewinnen sie durch Windenschlepp, Schleppflugzeuge oder Aufwinde. Propeller mit Kolbenmotoren sind heute bei kleineren ein- bis zweimotorigen Flugzeugen üblich, Propellerturbinen dienen unter anderem Kurz- und Regionalverkehrsflugzeugen sowie Geschäftsreiseflugzeugen im Unterschallbereich, Turbinen-Strahltriebwerke schnellen Flugzeugen bis nahe zur Schallgeschwindigkeit. Zum Zubehör der Triebwerksanlage gehören Kraftstoffsystem, gegebenenfalls Schmieranlage, Motorkühlung, Triebwerksträger und Triebwerksverkleidung.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Grundlagen: Auftrieb und Vortrieb, Unterabschnitt Arten des Vortriebs (ohne Eigenantrieb, Kolbenmotoren, Propellerturbinentriebwerke, Turbinenstrahltriebwerk); Abschnitt Genereller Aufbau, Unterabschnitt Triebwerk"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P10",
+          "text": "Erstes Merkmal ist die Vortriebsart. Das Segelflugzeug hat keinen Dauerantrieb; sein Antriebssystem besteht aus der Startvorrichtung mit Schleppkupplungen, als Variante mit Klapptriebwerk mit Verbrennungsmotor oder Traktionsmaschine. Das Propellerflugzeug gliedert sein Antriebssystem in Triebwerk und Propelleranlage, der Jet in Triebwerk, Schubumkehrer, Triebwerksgondel und Hilfstriebwerk. Ein Dauertriebwerk wird zur zentralen Energiequelle: Es treibt Generator und Unterdruckpumpe oder Hydraulikpumpen und liefert Heizwärme oder Zapfluft. Das Segelflugzeug bleibt auf ein Batteriebordnetz, gegebenenfalls mit Solarmodul, und Lüftung ohne Heizung beschränkt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "A-0092/P12",
+              "A-0092/P14",
+              "A-0092/P30",
+              "A-0092/P32",
+              "A-0093/P11",
+              "A-0093/P13",
+              "A-0093/P31",
+              "A-0093/P34",
+              "A-0093/P35",
+              "A-0094/P11",
+              "A-0094/P14",
+              "A-0094/P32",
+              "A-0094/P35",
+              "A-0094/P36",
+              "A-0094/P41"
+            ],
+            "schluss": "Die Vortriebsart unterscheidet die Kindartikel und ändert Antriebssystem, Energieversorgungssystem, Thermomanagement sowie Neben- und Versorgungssysteme. Die Prämissen A-0094/P11 und A-0092/P14 sind dort nur gering gesichert."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Die Triebwerksbauart bestimmt Kraftstoffart, Heizquelle und Druckluftquelle: Kolbenmotoren heizen über einen Heizmantel am Schalldämpfer und speisen eine Druckkabine aus dem Turbolader, Turbinen nutzen Zapfluft. Mehrere Triebwerke verlangen beim Propellerflugzeug Triebwerksgondeln am Tragwerk, Querspeisung, Feuermeldung je Brandzone und Segelstellung; beim Jet bestimmt ihre Anzahl die Zahl der Generatoren, Zapfluftquellen und Hydraulikpumpen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0093/P11",
+              "A-0093/P30",
+              "A-0093/P31",
+              "A-0093/P32",
+              "A-0093/P39",
+              "A-0094/P11"
+            ],
+            "schluss": "Triebwerksbauart, -anzahl und -anordnung wirken auf Energieversorgung, Thermomanagement, Neben- und Versorgungssysteme sowie Fahrzeugstruktur und Fahrwerk; die Prämisse A-0094/P11 ist dort nur gering gesichert."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0093",
+            "A-0094"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Übertragungsart der Flugsteuerung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Das Steuerwerk des Starrflügelflugzeugs besteht nach der deutschsprachigen Enzyklopädie aus Steuerknüppel oder Steuersäule mit Steuerhorn oder Handrad und den Seitensteuerpedalen; Steuerkräfte oder -signale werden über Gestänge, Seilzüge, Hydraulik, elektrisch als Fly-by-wire oder optisch als Fly-by-light übertragen, bei einigen modernen Flugzeugen ersetzt ein Sidestick die Steuersäule. Viele Fachautoren zählen die Steuerung inzwischen zur Betriebsausrüstung, weil Sensoren und Bordrechner sie wesentlich beeinflussen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Genereller Aufbau, Unterabschnitte Steuerwerk und Betriebsausrüstung, letzter Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Zweites Merkmal ist die Übertragungsart. Das Segelflugzeug wird rein mechanisch über Stoßstangen und Steuerseile gesteuert und hat mangels Stellantrieben keinen Autopiloten. Das Propellerflugzeug überträgt überwiegend mechanisch, größere Muster verstärken einzelne Achsen, Fly-by-wire ist die Ausnahme; ein Dreiachsautopilot bewegt die Ruder über Stellantriebe. Größere Jets, insbesondere der Transportkategorie, steuern über hydraulische Stellantriebe aus mehreren unabhängigen Hydrauliksystemen, mechanisch angesteuert oder als Fly-by-wire mit Flugsteuerungsrechner, und ergänzen Autopilot und Schubautomatik; kleine Geschäftsreisejets können mechanisch übertragen. Mit der Kraftverstärkung wachsen Hydraulikanlage, Bordnetzredundanz und Rechnerausstattung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P12",
+              "A-0092/P15",
+              "A-0092/P16",
+              "A-0092/P24",
+              "A-0093/P14",
+              "A-0093/P15",
+              "A-0093/P24",
+              "A-0093/P25",
+              "A-0094/P15",
+              "A-0094/P17",
+              "A-0094/P21",
+              "A-0094/P24",
+              "A-0094/P26",
+              "A-0094/P1",
+              "A-0094/P2"
+            ],
+            "schluss": "Die Übertragungsart der Flugsteuerung unterscheidet die Kindartikel und ändert Lenksystem, Neben- und Versorgungssysteme, Elektrik und Elektronik, Fahrzeugsteuerung und Information sowie Cockpit. Die mechanische Übertragung kleiner Geschäftsreisejets ist durch keinen Kindabsatz belegt und als Recherchepunkt vermerkt."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Größe, Kabine und Zulassungsrahmen",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "In den USA gelten für die Musterzulassung 14 CFR Part 23 für Flugzeuge der Normalkategorie mit höchstens 19 Fluggastsitzen und höchstens 19.000 Pfund höchstzulässiger Startmasse, gestuft nach Sitzplätzen und Geschwindigkeit, und Part 25 für Flugzeuge der Transportkategorie. Segelflugzeuge gehören nach dem Handbuch der FAA zu den besonderen Klassen ohne eigene Lufttüchtigkeitsforderungen; für sie vereinbaren FAA und Konstrukteur eine Kombination von Forderungen aus den Teilen 23, 25, 27 und 29.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "§ 23.2005 (a) bis (c)"
+            },
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "§ 25.1 (a)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "S. 3-2, Abschnitt Aircraft Design, Certification, and Airworthiness (besondere Klassen, Segelflugzeuge)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Drittes Merkmal ist das Kabinenkonzept. Das Segelflugzeug folgt in Europa einer eigenen Bauvorschrift, in den USA einer zwischen Behörde und Konstrukteur vereinbarten Kombination von Forderungen; es hat weder Druckkabine noch Nutzlastsystem und nutzt für Höhenflüge eine Sauerstoffanlage. Das Propellerflugzeug der Normalkategorie nimmt Fluggäste und Gepäck auf, optional mit Druckkabine. Der Jet, vom Geschäftsreisejet der Normalkategorie bis zum Verkehrsflugzeug der Transportkategorie, hat einen Druckrumpf mit Druckschott, Fluggastkabine und Laderaum, dazu Kabinendruckanlage, Klimaanlage und Sauerstoffanlage; die Windschutzscheibe trägt den Überdruck mit.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P14",
+              "A-0092/P2",
+              "A-0092/P32",
+              "A-0093/P2",
+              "A-0093/P20",
+              "A-0093/P21",
+              "A-0093/P34",
+              "A-0094/P2",
+              "A-0094/P5",
+              "A-0094/P22",
+              "A-0094/P30",
+              "A-0094/P32",
+              "A-0094/P35"
+            ],
+            "schluss": "Zulassungsrahmen, Kabinendruck und Nutzlast unterscheiden die Kindartikel und ändern Fahrzeugstruktur und Fahrwerk, Thermomanagement, Neben- und Versorgungssysteme sowie Beleuchtung und Sicht; die Prämissen A-0093/P21 und A-0094/P22 sind dort nur gering gesichert."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Fahrwerk und Verzögerung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "Fahrwerke werden nach der deutschsprachigen Enzyklopädie in starre, halbstarre und Einziehfahrwerke eingeteilt; Flugzeuge mit hoher Endgeschwindigkeit haben stets Einziehfahrwerke. Weit verbreitet ist das Bugradfahrwerk mit dem Hauptfahrwerk hinter dem Schwerpunkt, das beim Rollen bessere Sicht bietet als das heute nur noch selten eingesetzte Spornfahrwerk. Wasserflugzeuge haben meist unter jeder Tragfläche einen Schwimmer. Störklappen dienen der Begrenzung der Geschwindigkeit im Sinkflug und der Verminderung des Auftriebs.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Genereller Aufbau, Unterabschnitt Fahrwerk; Abschnitt Klassifizierung nach Struktur des Flugzeugs, Absatz Wasserflugzeug; Abschnitt Flugsteuerung, Unterabschnitt Steuerelemente"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P17",
+          "text": "Viertes Merkmal sind Fahrwerk und Verzögerung. Das Segelflugzeug landet auf einem Hauptrad mit Sporn oder Bugrad, auch auf unvorbereitetem Boden, steuert den Anflug mit Luftbremsen und bremst mit der Radbremse. Das Propellerflugzeug hat ein starres oder einziehbares Bug- oder Spornradfahrwerk, alternativ Schwimmer oder Kufen, und bremst hydraulisch an den Haupträdern. Der Jet hat ein hydraulisch eingefahrenes Bugradfahrwerk, bei schweren Mustern mit Drehgestellen, Servobremsen und Spoiler; größere Muster ergänzen Antiblockiersystem, Bremsautomatik und Schubumkehrer.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P16",
+              "A-0092/P5",
+              "A-0092/P17",
+              "A-0092/P18",
+              "A-0093/P5",
+              "A-0093/P6",
+              "A-0093/P16",
+              "A-0093/P17",
+              "A-0094/P4",
+              "A-0094/P5",
+              "A-0094/P10",
+              "A-0094/P16",
+              "A-0094/P18",
+              "A-0094/P19",
+              "A-0094/P2"
+            ],
+            "schluss": "Fahrwerksbauart und Verzögerungsmittel unterscheiden die Kindartikel und ändern Fahrzeugstruktur und Fahrwerk, Bremssystem, Antriebssystem, Lenksystem sowie Neben- und Versorgungssysteme."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Tragwerk und Hochauftrieb",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P21",
+          "text": "Fünftes Merkmal ist die Flügelauslegung. Das Segelflugzeug hat einen hoch gestreckten Flügel mit Winglets, teils mit Wölbklappen, und eine Trimm- und Ballastanlage mit Wasserballast, deren Hebel im Cockpit liegen. Das Propellerflugzeug trägt ein abgestrebtes oder freitragendes Tragwerk als Hoch-, Mittel- oder Tiefdecker mit Landeklappen; die Flügelanordnung bestimmt Schwerkraft- oder Pumpenförderung des Kraftstoffs. Der Jet hat einen Pfeilflügel mit Integraltanks im Flügelkasten, ein eigenes Hochauftriebssystem aus Vorflügeln, Landeklappen und hydraulischem Klappenantrieb sowie eine verstellbare Höhenflosse mit Machtrimmung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0092/P7",
+              "A-0092/P8",
+              "A-0092/P9",
+              "A-0093/P7",
+              "A-0093/P8",
+              "A-0094/P6",
+              "A-0094/P7",
+              "A-0094/P8"
+            ],
+            "schluss": "Flügelauslegung und Auftriebshilfen unterscheiden die Kindartikel strukturell: Nur der Jet hat ein eigenes Hochauftriebssystem an der Hydraulikanlage, beim Propellerflugzeug wirkt die Flügelanordnung auf die Kraftstoffförderung; betroffen sind Auftriebs- und Trimmsystem, Energieversorgungssystem, Neben- und Versorgungssysteme sowie Cockpit."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P18",
+          "text": "Die Kindartikel teilen ein Grundmodell aus dreizehn Hauptsystemen und unterscheiden sich in Vortriebsart, Übertragungsart der Flugsteuerung, Kabinenkonzept, Fahrwerk und Flügelauslegung; das Nutzlastsystem spezialisiert die angetriebenen Muster. Segelflug im Aufwind ohne Dauerantrieb führt zum Segelflugzeug. Bei angetriebenen Mustern entscheiden vor allem Reisegeschwindigkeit, Reiseflughöhe und Größe: Propellerflugzeuge bis zur Größe der Normalkategorie für langsameren Reise-, Geschäfts- und Zubringerflug, Jets für schnellen Flug nahe der Schallgeschwindigkeit vom kleinen Geschäftsreisejet, auch in der Normalkategorie, bis zum Großraumflugzeug.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P6",
+              "P8",
+              "P9",
+              "P10",
+              "P13",
+              "P15",
+              "P17",
+              "A-0092/P1",
+              "A-0093/P2",
+              "A-0094/P1",
+              "P21",
+              "A-0094/P2"
+            ],
+            "schluss": "Ein gemeinsames Grundmodell mit fünf strukturändernden Merkmalen deckt alle drei Kindartikel ab; ohne Dauerantrieb führt die Flugaufgabe zum Segelflugzeug, bei angetriebenen Mustern trennen Reisegeschwindigkeit, Reiseflughöhe und Größe Propellerflugzeug und Jet, die Zulassungskategorie allein trennt sie nicht."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P19",
+          "text": "In SysML bildet ein abstrakter Block Starrflügler den Grundblock mit den dreizehn gemeinsamen Hauptsystemen als Teilen. Segelflugzeug, Propellerflugzeug und Strahlflugzeug spezialisieren ihn, etwa Segelflugzeug → Antriebssystem → Startvorrichtung → Schwerpunktkupplung, Propellerflugzeug → Antriebssystem → Propelleranlage → Propellerregler und Strahlflugzeug → Neben- und Versorgungssysteme → Zapfluftanlage → Druckregelventil; Propellerflugzeug und Strahlflugzeug ergänzen das Nutzlastsystem. Vortriebsart, Übertragungsart der Flugsteuerung, Kabinenkonzept und Fahrwerk werden als Variationspunkte des Grundblocks modelliert.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P10",
+              "P13",
+              "P15",
+              "P17",
+              "A-0092/P12",
+              "A-0092/P34",
+              "A-0093/P11",
+              "A-0093/P36",
+              "A-0094/P35",
+              "A-0094/P37"
+            ],
+            "schluss": "Generalisierung über einen abstrakten Grundblock bildet Gemeinsamkeiten und Unterscheidungsmerkmale der drei Kindartikel ab."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        },
+        {
+          "absatz_id": "P20",
+          "text": "Wiederverwendbare Teilmodelle sind das Tragwerk mit dem Flügel-Rumpf-Anschluss als Lastport, die Steuerkette aus Steuerorganen, Steuerungsübertragung und Steuerflächen mit austauschbarer Übertragung, die Luftdatenerfassung, das Bordnetz mit Sammelschiene und die Sauerstoffanlage. Ports bilden Kraftstoffzulauf, Triebwerksaufhängung, Wellen- und Zapfluftentnahme, Hydraulikanschlüsse und Datenbus ab; Internal Block Diagrams zeigen Last-, Energie- und Datenflüsse, Zustandsdiagramme Startphase, Fahrwerk und Triebwerk. Zuvor sind die Zuordnung von Luftbremse und Spoilern und die Bezeichnung der Bugradsteuerung zu vereinheitlichen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P8",
+              "P13",
+              "A-0092/P34",
+              "A-0093/P36",
+              "A-0094/P37",
+              "A-0092/P18",
+              "A-0094/P17",
+              "A-0093/P15"
+            ],
+            "schluss": "Die gemeinsamen Teilbäume und Ports lassen sich einmal modellieren und in allen drei Spezialisierungen wiederverwenden, sofern die abweichenden Zuordnungen bereinigt sind."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0092",
+            "A-0093",
+            "A-0094"
+          ]
+        }
+      ]
+    }
+  ],
+  "offene_punkte": [
+    "Abweichende Zuordnung: Luftbremse mit Bremsklappen im Bremssystem (A-0092) gegenüber Spoilern im Lenksystem (A-0094); A-0093 nennt keine Störklappen. Vereinheitlichung bei der nächsten Revision der Kindartikel.",
+    "Abweichende Bezeichnung: Bugradlenkung (A-0093) gegenüber Bugradsteuerung (A-0094) für dasselbe Element des Lenksystems; Abgleich in den Kindartikeln.",
+    "Abweichende Bezeichnung des Gesamtsystems: A-0094 trägt den Titel Jet, nennt den Block im Modell aber Strahlflugzeug; Abgleich in A-0094.",
+    "Uneinheitliche Ausstattung: A-0093 lässt offen, ob Kollisions- oder Geländewarnung zum Umfang gehören, A-0092 und A-0094 führen ein Kollisionswarnsystem; klären, ob die Funktion Fahrzeugumfeld erfassen ins Grundmodell gehört.",
+    "Recherche Norm: europäische Bauvorschriften für Flugzeuge der Normal- und der Transportkategorie (Suchbegriffe: EASA CS-23 Easy Access Rules, EASA CS-25 Easy Access Rules), um den Zulassungsrahmen in P15 auch für die EU zu belegen; in diesem Lauf wurden nur US-Vorschriften gelesen.",
+    "Recherche Norm: Primärquelle der ICAO-Definition des Flugzeugs und der Luftfahrzeugklassen (Suchbegriffe: ICAO Annex 7 Aircraft Nationality and Registration Marks classification of aircraft, ICAO Annex 2 definitions aeroplane), die Q2 nur zitiert.",
+    "Recherche Fachliteratur: Vergleich der Bordsystemarchitektur nach Flugzeuggröße und Antriebsart (Suchbegriffe: Moir Seabridge Aircraft Systems secondary power, more electric aircraft bleedless architecture), um P10, P11 und P13 zu belegen.",
+    "Recherche Fachliteratur/Hersteller: Flugsteuerung und Verzögerungsmittel leichter Geschäftsreisejets der Normalkategorie (Suchbegriffe: light business jet manual flight controls, Part 23 jet thrust reverser), um die Einschränkungen in P13 und P17 sowie unter V1, V2 und V4 zu belegen; Abgleich in A-0094 vormerken, das Schubumkehrer, Staudruckturbine und hydraulische Stellantriebe ohne Größeneinschränkung führt."
+  ]
+}
