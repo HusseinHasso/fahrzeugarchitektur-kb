@@ -1,0 +1,2945 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0092",
+  "artikeltyp": "blatt",
+  "titel": "Segelflugzeug",
+  "betrachtungsumfang": "Generische Referenzarchitektur des bemannten Segelflugzeugs als Einsitzer oder Doppelsitzer in Faserverbund-, Holz- oder Gemischtbauweise für Leistungs-, Wettbewerbs- und Schulungsflug, gestartet durch Flugzeugschlepp, Windenstart oder eigenes Klapptriebwerk. Grundform ist das Segelflugzeug ohne eigenen Antrieb. Betrachtete Antriebsarten sind das Klapptriebwerk mit Verbrennungsmotor (Energiespeicher Kraftstofftank, Energiewandler Verbrennungsmotor) und das elektrische Klapptriebwerk (Energiespeicher Traktionsbatterie, Energiewandler Traktionsmaschine), jeweils als Heimkehrhilfe oder eigenstartfähig. Ausgeschlossen sind Reisemotorsegler mit festem Bugtriebwerk, elektrische Frontantriebe, einziehbare Strahltriebwerke als Heimkehrhilfe, Ultraleicht-Segelflugzeuge, Hängegleiter und Gleitschirme, unbemannte Segelflugzeuge und Flugmodelle sowie Lastensegler.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Ein Segelflugzeug ist ein bemanntes Starrflügel-Luftfahrzeug schwerer als Luft, das ohne eigenen Dauerantrieb fliegt. Im Gleitflug wandelt es Höhe in Strecke und Fahrt um; Höhe gewinnt es, wenn es in aufsteigenden Luftmassen kreist oder an Hängen und in Leewellen entlangfliegt, deren Steigen sein Eigensinken übertrifft. Auf Ausgangshöhe gelangt es durch Flugzeugschlepp, Windenstart oder ein eigenes Klapptriebwerk. Daraus folgen die Auslegungsziele geringes Eigensinken und flacher Gleitwinkel, also schlanke Tragflächen, glatte Oberflächen und geringe Masse.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "Energieerhaltung: Ohne Vortrieb liefert allein die Lageenergie die Leistung zur Überwindung des Luftwiderstands",
+              "Ein Luftfahrzeug steigt, wenn das Steigen der umgebenden Luftmasse sein Eigensinken übersteigt",
+              "Taxonomie der Wissensbasis: Segelflugzeug als Starrflügler ohne Dauerantrieb"
+            ],
+            "schluss": "Das Segelflugzeug ist auf minimale Widerstands- und Sinkleistung ausgelegt und braucht eine Starthilfe oder ein zuschaltbares Triebwerk."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Architekturell ist das Segelflugzeug ein Gesamtsystem aus dreizehn Hauptsystemen, die über mechanische, pneumatische, elektrische, stoffliche, thermische und informationstechnische Schnittstellen gekoppelt sind. Mechanische Kopplungen überwiegen: Steuerung, Bremsklappen, Fahrwerk und Ausklinkvorrichtung betätigt der Pilot über Gestänge und Seilzüge, das Bordnetz versorgt nur Instrumente, Funk und gegebenenfalls das Triebwerk. Die Dekomposition folgt den Kategorien der Wissensbasis und zerlegt jedes Hauptsystem in Subsysteme und Komponenten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "Ohne Dauertriebwerk fehlt eine Quelle für Hydraulik, Druckluft oder Generatorstrom",
+              "Kategorienraster der Wissensbasis mit einem Hauptsystem je zutreffender Kategorie"
+            ],
+            "schluss": "Die Hauptsysteme sind überwiegend mechanisch gekoppelt; elektrische Kopplungen beschränken sich auf ein kleines Bordnetz."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur und Fahrwerk",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E2",
+      "absaetze": [
+        {
+          "absatz_id": "P3",
+          "text": "Fahrzeugstruktur und Fahrwerk tragen alle Lasten und geben dem Flugzeug seine aerodynamische Form. Der Rumpf besteht aus einer schlanken Rumpfschale mit dem Cockpit im Bug, die nach hinten in einen dünnen Leitwerksträger übergeht. An den Flügelanschlussbeschlägen werden die Tragflächen mit Bolzen angeschlossen, damit sich das Flugzeug für den Transport im Anhänger zerlegen lässt. Das Leitwerk aus Höhenflosse und Seitenflosse sitzt am Ende des Leitwerksträgers, als Kreuz- oder T-Leitwerk. Neuere Muster sind in Faserverbundbauweise gebaut, ältere in Holz- oder Gemischtbauweise mit Stahlrohrrumpf.",
+          "begruendung": "modellwissen",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "sicherheit": "gering",
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P4",
+          "text": "Das Fahrwerk besteht meist aus einem einzelnen Hauptrad mit Federung nahe dem Schwerpunkt, ergänzt durch ein Spornrad oder einen Sporn am Heck; Doppelsitzer haben oft zusätzlich ein Bugrad. Das Hauptrad ist fest oder einziehbar. Auftrieb, Landestoß und Schleppkraft gelangen über Flügelholm, Federung und Kupplung in die Rumpfschale, die zugleich als Sicherheitszelle das Cockpit umschließt. Ein Einziehfahrwerk senkt den Widerstand, verlangt aber einen Fahrwerkshebel im Cockpit und einen Fahrwerksschacht im Rumpf.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "Ein schlanker Rumpf mit kleinem Querschnitt lässt nur ein einspuriges Fahrwerk unter dem Schwerpunkt zu",
+              "Kräftegleichgewicht: Jede äußere Last braucht einen Lastpfad in die tragende Struktur",
+              "Ein einziehbares Rad braucht Betätigung und Bauraum"
+            ],
+            "schluss": "Das Fahrwerk ist einspurig; die Rumpfschale nimmt alle Lasten auf, ein Einziehfahrwerk wirkt auf Cockpit und Rumpf."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Auftriebs- und Trimmsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E14",
+      "absaetze": [
+        {
+          "absatz_id": "P5",
+          "text": "Das Auftriebs- und Trimmsystem erzeugt den Auftrieb und hält das Flugzeug im Gleichgewicht. Kern ist das Tragwerk aus zwei Tragflächen großer Streckung, deren Flügelholm mit Gurten und Steg den Auftrieb zum Rumpf leitet. In Wettbewerbsklassen mit Wölbklappen verändert eine Wölbklappe an der Hinterkante die Profilwölbung: positiv beim langsamen Kreisen im Aufwind, negativ beim schnellen Vorflug. In Klassen ohne Wölbklappen bleiben Querruder und Bremsklappen die einzigen beweglichen Flügelflächen. Die angestrebte Wettbewerbsklasse bestimmt Spannweite, Wölbklappen und Wasserballast gemeinsam. Zweiteilige Tragwerke haben nur die Trennstelle am Rumpf, mehrteilige zusätzlich Ansteckaußenflügel oder Winglets, mit denen sich die Spannweite umrüsten lässt; das erfordert weitere Steueranschlüsse für die Querruder und eine geteilte Holmverbindung.",
+          "begruendung": "modellwissen",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "sicherheit": "gering",
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Die Trimm- und Ballastanlage passt das Flugzeug an Pilotenmasse und Wetter an. Eine Trimmeinrichtung, häufig eine Federtrimmung am Höhenruderstrang, hält die eingestellte Fahrt ohne Handkraft. Trimmgewichte im Bug oder Heck stellen den Schwerpunkt für leichte oder schwere Piloten ein. Ein Wasserballasttank in den Tragflächen erhöht die Flächenbelastung für schnellen Vorflug bei starken Aufwinden; vor der Landung oder bei schwachen Aufwinden leert das Ballastablassventil die Tanks. Ballast verschiebt den Schwerpunkt und erhöht die Lasten an Flügelholm und Fahrwerk.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "Flugmechanik: Höhere Masse verschiebt die Geschwindigkeitspolare zu höherer Fahrt bei gleichem Gleitverhältnis",
+              "Die Landemasse muss zur Schonung von Struktur und Fahrwerk gesenkt werden können",
+              "Unterschiedliche Pilotenmassen verschieben den Schwerpunkt"
+            ],
+            "schluss": "Trimmung, Trimmgewichte und ablassbarer Wasserballast bilden eine eigene Anlage mit Wirkung auf Struktur und Fahrwerk."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Antriebssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E24",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Das Antriebssystem umfasst die Startvorrichtung und als Variante ein Klapptriebwerk. Die Startvorrichtung besteht aus der Bugkupplung für den Flugzeugschlepp und der Schwerpunktkupplung vor dem Hauptrad für den Windenstart; viele Muster haben beide, manche nur eine. Der Pilot öffnet sie mit dem Ausklinkgriff, die Schwerpunktkupplung klinkt bei rückwärtigem Seilzug zusätzlich selbsttätig aus. Über die Kupplung leitet das Schleppseil die Zugkraft von Schleppflugzeug oder Winde in den Rumpf. Eine weit vorn liegende Kupplung hält das Flugzeug im Schlepp stabil, eine Kupplung nahe am Schwerpunkt erlaubt im Windenstart einen steilen Steigflug.",
+          "begruendung": "modellwissen",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "sicherheit": "gering",
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Ein Klapptriebwerk ist hinter dem Cockpit im Rumpf untergebracht und wird über die Ausfahrmechanik mit dem Propeller in den Luftstrom geschwenkt. Als Heimkehrhilfe vermeidet es Außenlandungen, als eigenstartfähiger Antrieb ersetzt es Schleppflugzeug oder Winde. Angetrieben wird es von einem Verbrennungsmotor aus dem Kraftstofftank oder von einer Traktionsmaschine, die eine Leistungselektronik aus der Traktionsbatterie speist. Ausgefahren, aber stillstehend erhöht es den Widerstand stark und wird deshalb nach dem Motorlauf wieder eingefahren; die Laufzeit begrenzt der Kraftstoff- oder Batterievorrat. Es verschiebt den Schwerpunkt nach hinten, belastet den Rumpf über die Triebwerksaufhängung und verlangt eine Triebwerksbedieneinheit mit Ausfahrschalter und Triebwerksanzeigen sowie die Versorgung der Ausfahrmechanik aus dem Niedervolt-Bordnetz.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "Ein Antrieb braucht Energiespeicher und Energiewandler",
+              "Ein im Rumpf versenkter Antrieb vermeidet Widerstand im Segelflug, muss aber zum Betrieb ausgefahren werden",
+              "Zusätzliche Masse hinter dem Cockpit verschiebt den Schwerpunkt",
+              "Die Laufzeit eines Antriebs ist durch den mitgeführten Kraftstoff- oder Batterievorrat begrenzt",
+              "Eine Traktionsmaschine braucht eine Leistungselektronik, die den Batteriestrom stellt"
+            ],
+            "schluss": "Das Klapptriebwerk ist eine strukturändernde Variante mit Folgen für Energieversorgung, Cockpit, Struktur und Bordnetz."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Energieversorgungssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E33",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Das Energieversorgungssystem besteht aus der Bordstromversorgung und, bei Motorisierung, dem Antriebsenergiespeicher. Für die Bordstromversorgung genügt eine Bordnetzbatterie, die am Boden geladen wird; ein Solarmodul auf dem Rumpfrücken kann sie im Flug nachladen. Beim Segelflugzeug ohne Antrieb fehlt ein Generator, sodass die Batteriekapazität die Betriebsdauer der Avionik begrenzt; ein Klapptriebwerk mit Verbrennungsmotor kann einen Generator antreiben, der im Motorlauf die Batterien lädt. Der Antriebsenergiespeicher ist je nach Antrieb ein Kraftstofftank oder eine Traktionsbatterie im Rumpf. Die Traktionsbatterie erhöht die Masse dauerhaft und braucht ein Batteriemanagementsystem, das Ladezustand und Temperatur überwacht; der Kraftstofftank verlangt Entlüftung und Brandschutz.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P2",
+              "P8",
+              "Ohne Antrieb gibt es keinen Generator; elektrische Energie stammt aus Speichern oder Solarzellen, ein Verbrennungsmotor kann einen Generator antreiben",
+              "Energiespeicher hoher Energiedichte brauchen Schutz gegen Überhitzung oder Brand"
+            ],
+            "schluss": "Die Energieversorgung beruht auf Batterien, ergänzt um den Speicher des jeweiligen Klapptriebwerks und beim Verbrennungsmotor um einen Generator."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Lenksystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E40",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Das Lenksystem steuert das Flugzeug um alle drei Achsen. Steuerorgane sind Steuerknüppel und Seitenruderpedale, beim Doppelsitzer an beiden Sitzen. Die Steuerungsübertragung führt die Eingaben über Stoßstangen und Steuerseile zu den Steuerflächen Querruder, Höhenruder und Seitenruder. Weil Tragflächen und Höhenleitwerk zur Montage abgenommen werden, verbinden Steueranschlüsse die Gestänge an den Trennstellen; selbsttätig kuppelnde Anschlüsse verringern das Risiko unverbundener Ruder. Ansteckaußenflügel bringen weitere Steueranschlüsse für die Querruder mit. Bei Wölbklappenflugzeugen schlagen die Querruder mit der Wölbklappe mit. Eine Hilfskraft ist nicht nötig, weil die Ruderkräfte bei den geringen Fluggeschwindigkeiten von Hand beherrschbar sind.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P5",
+              "Ein Flugzeug braucht Steuermomente um Längs-, Quer- und Hochachse",
+              "Zerlegbare Flugzeuge brauchen trennbare Steuerverbindungen",
+              "Geringe Fluggeschwindigkeit und Masse halten die Ruderkräfte klein"
+            ],
+            "schluss": "Das Lenksystem ist eine rein mechanische Steuerung mit Trennstellen an den Montagefugen."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Bremssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E52",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Das Bremssystem steuert vor allem den Gleitwinkel im Landeanflug. Die Luftbremse besteht aus Bremsklappen, die aus der Oberseite oder aus Ober- und Unterseite der Tragflächen ausfahren, und dem Bremsklappengestänge zum Bremsklappenhebel im Cockpit. Ausgefahren vermindern sie den Auftrieb und erhöhen den Widerstand, sodass der Pilot den Aufsetzpunkt trifft; je nach Auslegung halten sie im steilen Sinkflug die Fahrt unter der zulässigen Höchstgeschwindigkeit. Die Radbremse am Hauptrad verkürzt den Ausrollweg und wird häufig am Ende des Hebelwegs der Bremsklappen betätigt. Die Radbremse wird mechanisch über Seilzug oder hydraulisch betätigt. Einige Hochleistungsmuster haben zusätzlich einen Bremsschirm im Heck.",
+          "begruendung": "modellwissen",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "sicherheit": "gering",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Cockpit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E58",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Das Cockpit nimmt den Piloten halbliegend unter der Kabinenhaube auf; beim Doppelsitzer sitzen Schüler und Lehrer hintereinander. Zum Arbeitsplatz gehören die Sitze als Schalen mit verstellbarer Rückenlehne und Pedalen sowie das Rückhaltesystem mit Mehrpunktgurt, das Platz für den Rettungsfallschirm lässt. Bedienelemente sind Ausklinkgriff, Bremsklappenhebel, Fahrwerkshebel sowie Trimm- und Wölbklappenhebel; die Anzeigeelemente bilden Fahrtmesser, Höhenmesser und Variometer als pneumatische Grundinstrumente. Die halbliegende Sitzposition hält den Rumpfquerschnitt klein, erschwert aber den Notausstieg.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P4",
+              "P7",
+              "P11",
+              "Jede manuell betätigte Funktion braucht ein Bedienelement am Arbeitsplatz",
+              "Ein kleiner Rumpfquerschnitt verlangt eine flache Sitzposition"
+            ],
+            "schluss": "Das Cockpit bündelt Arbeitsplatz, mechanische Bedienelemente und pneumatische Anzeigen."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Elektrik und Elektronik",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E70",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Elektrik und Elektronik verteilen die Batterieenergie an die Verbraucher. Das Niedervolt-Bordnetz besteht aus Hauptschalter, Sicherungen und Leitungssatz zu Funkanlage, Transponder, Segelflugrechner, Kollisionswarnsystem und Antikollisionsleuchte. Ein Bussystem verbindet Segelflugrechner, elektronisches Variometer, Kollisionswarnsystem und Navigation, sodass Positions-, Luft- und Verkehrsdaten ausgetauscht werden. Mit elektrischem Klapptriebwerk kommt ein getrennter Leistungskreis zwischen Traktionsbatterie, Leistungselektronik und Traktionsmaschine hinzu, der eigene Schutz- und Abschalteinrichtungen braucht.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "Jeder elektrische Verbraucher braucht Zuleitung, Absicherung und Schaltmöglichkeit",
+              "Geräte, die Daten teilen, brauchen eine gemeinsame Datenverbindung",
+              "Antriebsleistung und Bordnetzleistung unterscheiden sich in der Größenordnung"
+            ],
+            "schluss": "Ein kleines Niedervolt-Bordnetz mit Datenbus genügt; ein elektrisches Klapptriebwerk erfordert einen eigenen Leistungskreis."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E76",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Fahrzeugsteuerung und Information liefern Luftdaten, Position und Kommunikation. Das Staudruck-Statik-System nimmt den Gesamtdruck am Pitotrohr im Bug oder in der Seitenflosse und den statischen Druck am Statikdruckanschluss ab; eine Kompensationsdüse liefert den Bezugsdruck, mit dem das Variometer das Steigen der Luftmasse statt der Steuerbewegungen anzeigt. Die Avionik umfasst den Segelflugrechner mit Sollfahrt- und Endanflugberechnung, die Navigation über Satellitenempfang, Funkanlage und Transponder für den Verkehr mit der Flugsicherung sowie den Flugdatenschreiber, der den Flugweg für Wettbewerbe und Leistungsnachweise aufzeichnet. Einen Autopiloten gibt es nicht.",
+          "begruendung": "modellwissen",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "sicherheit": "gering",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrerassistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E87",
+      "absaetze": [
+        {
+          "absatz_id": "P15",
+          "text": "Fahrerassistenz und Sicherheit schützen vor Zusammenstößen und Unfallfolgen. Weil Segelflugzeuge oft dicht beieinander im selben Aufwind kreisen, warnt ein Kollisionswarnsystem vor anderen Luftfahrzeugen; es sendet die eigene Position und Flugbahn und wertet die Signale anderer Teilnehmer aus. Das Rettungssystem besteht aus dem Rettungsfallschirm, den der Pilot am Körper trägt, und dem Haubennotabwurf, der den Ausstieg freigibt; einzelne Muster haben zusätzlich ein Gesamtrettungssystem. Ein Notsender meldet nach einem Unfall die Position. Die Sicherheitszelle der Rumpfschale ergänzt diese Einrichtungen passiv.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P12",
+              "Kreisen mehrerer Flugzeuge im selben Aufwind erhöht das Zusammenstoßrisiko",
+              "Ein Ausstieg mit Fallschirm setzt eine abwerfbare Haube voraus",
+              "Nach einer Außenlandung oder einem Unfall muss der Ort gefunden werden"
+            ],
+            "schluss": "Kollisionswarnung, persönliches Rettungsgerät mit Haubennotabwurf und Notsender bilden die aktive Sicherheit."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Beleuchtung und Sicht",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E93",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "Beleuchtung und Sicht beruhen auf der großen Kabinenhaube, die freie Rundumsicht für das Kreisen mit anderen Flugzeugen gibt. Die Haubenlüftung führt Frischluft an der Innenseite entlang und hält die Haube beschlagfrei. Weil der Betrieb in der Regel auf Sichtflug bei Tag beschränkt ist, entfallen Scheinwerfer und Positionsleuchten weitgehend; eine Antikollisionsleuchte, oft als Blitzleuchte, verbessert die Erkennbarkeit für andere Luftfahrzeuge. Die Haube ist zugleich Teil der Rumpfhülle und wird über den Haubennotabwurf abgeworfen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P15",
+              "Kollisionsvermeidung nach Sicht verlangt freie Sicht in alle Richtungen",
+              "Ohne Nachtflug sind Scheinwerfer verzichtbar",
+              "Feuchte Atemluft schlägt sich an kalten Scheiben nieder"
+            ],
+            "schluss": "Sicht und Erkennbarkeit beruhen auf Haube, Haubenlüftung und optionaler Antikollisionsleuchte."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Thermomanagement",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E97",
+      "absaetze": [
+        {
+          "absatz_id": "P17",
+          "text": "Das Thermomanagement beschränkt sich auf die Belüftung und, bei Motorisierung, die Triebwerkskühlung. Eine Lüftungsdüse im Bug führt Stauluft ins Cockpit; sie kühlt den Piloten unter der sonnenbeschienenen Haube und speist die Haubenlüftung. Eine Heizung fehlt meist, gegen Kälte in großer Höhe schützt Kleidung. Die Triebwerkskühlung führt die Abwärme des Verbrennungsmotors über Kühlluft oder einen Flüssigkeitskreislauf ab; beim elektrischen Klapptriebwerk müssen Traktionsbatterie und Traktionsmaschine vor Überhitzung geschützt werden.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P8",
+              "P16",
+              "Ohne Dauertriebwerk steht keine Abwärme zum Heizen zur Verfügung",
+              "Jeder Energiewandler erzeugt Verlustwärme, die abgeführt werden muss",
+              "Sonneneinstrahlung durch die Haube erwärmt das Cockpit"
+            ],
+            "schluss": "Das Thermomanagement besteht aus Stauluftbelüftung und der Kühlung des jeweiligen Klapptriebwerks."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Neben- und Versorgungssysteme",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E100",
+      "absaetze": [
+        {
+          "absatz_id": "P18",
+          "text": "Neben- und Versorgungssysteme umfassen vor allem die Sauerstoffanlage für Höhenflüge in Leewellen. Sie besteht aus einer Sauerstoffflasche hinter dem Sitz und einem Atemregler, der den Sauerstoff je nach Höhe dosiert und über Maske oder Nasenbrille an den Piloten gibt. Eine Hydraulik-, Druckluft- oder Unterdruckversorgung gibt es nicht, weil alle Stellfunktionen von Hand betätigt werden; die Radbremse kann über einen handbetätigten Hydraulikkreis wirken. Montage- und Transporthilfen wie Flügelstützen und Anhänger gehören zur Bodenausrüstung außerhalb der Systemgrenze.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "In großer Höhe reicht der Sauerstoffpartialdruck der Umgebungsluft für den Piloten nicht aus",
+              "Ohne Triebwerk fehlt der Antrieb für Hydraulik- oder Druckluftpumpen"
+            ],
+            "schluss": "Einziges Versorgungssystem ist die Sauerstoffanlage; weitere Nebensysteme entfallen."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P19",
+          "text": "Das Segelflugzeug lässt sich damit als Gesamtsystem mit den Hauptsystemen Fahrzeugstruktur und Fahrwerk, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Lenksystem, Bremssystem, Cockpit, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme auffassen. Kennzeichnend sind die aerodynamisch optimierte Struktur, die rein mechanische Ansteuerung durch den Piloten und ein kleines batteriegespeistes Bordnetz. Das Klapptriebwerk ist die Variante, die Energieversorgung, Thermomanagement und Schwerpunktlage am stärksten verändert.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P2",
+              "P8",
+              "P9",
+              "P10",
+              "P17"
+            ],
+            "schluss": "Die dreizehn Hauptsysteme decken alle zutreffenden Kategorien ab; das Klapptriebwerk ist die einflussreichste Variante."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P20",
+          "text": "In SysML bildet der Block Segelflugzeug das Gesamtsystem. Dekompositionspfade sind etwa Auftriebs- und Trimmsystem → Trimm- und Ballastanlage → Wasserballasttank, Antriebssystem → Klapptriebwerk → Traktionsmaschine, Lenksystem → Steuerungsübertragung → Stoßstangen sowie Fahrzeugsteuerung und Information → Avionik → Segelflugrechner. Ports und Konnektoren bilden Flügel-Rumpf-Anschluss, Kupplungsaufnahme, Steueranschlüsse, Druckschlauchanschlüsse und Bussystem ab. Blockdefinitions- und interne Blockdiagramme zeigen Struktur und Flüsse, Zustandsautomaten Startphase, Klapptriebwerk und Ballastzustand, Parameterdiagramme die Flugleistung abhängig von Masse und Wölbklappenstellung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P8",
+              "P10",
+              "P14",
+              "Strukturelle Dekomposition in SysML über Blöcke, Ports und Konnektoren"
+            ],
+            "schluss": "Das Modell lässt sich über mehrere Ebenen zerlegen und an benannten Schnittstellen verbinden."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P21",
+          "text": "Auftrieb fließt vom Tragwerk über den Flügel-Rumpf-Anschluss in den Rumpf, Schleppkraft über die Startvorrichtung. Kraftstoff fließt zum Verbrennungsmotor, Strom von der Traktionsbatterie über die Leistungselektronik zur Traktionsmaschine, Wellenleistung zum Propeller, Schub in den Rumpf. Das Solarmodul lädt die Bordnetzbatterie, das Niedervolt-Bordnetz versorgt Avionik, Kollisionswarnsystem und Antikollisionsleuchte. Steuerbewegungen laufen von den Steuerorganen über die Steuerungsübertragung zu den Steuerflächen, Hebelwege zu Luftbremse, Radbremse, Fahrwerk und Startvorrichtung. Drücke gelangen vom Staudruck-Statik-System zu Anzeigen und Rechner, Verkehrsdaten über das Bussystem, Frischluft zur Haube, Abwärme zur Triebwerkskühlung, Sauerstoff zum Piloten, Ballastwasser zum Ablassventil.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P6",
+              "P7",
+              "P8",
+              "P9",
+              "P10",
+              "P11",
+              "P13",
+              "P14",
+              "P16",
+              "P17",
+              "P18"
+            ],
+            "schluss": "Jeder Fluss hat Ursprung und Ziel in den beschriebenen Elementen."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P22",
+          "text": "Physisch gliedert sich das Segelflugzeug in Hauptsysteme, Subsysteme und Komponenten, funktional in die folgenden Funktionen mit ihren ausführenden Elementen: Fahrzeuglasten tragen: Rumpf, Fahrwerk und Flügelholm; Fahrzeug stabilisieren: Leitwerk; Auftrieb bereitstellen: Tragwerk; Fahrzeug trimmen: Trimm- und Ballastanlage; Fahrzeuge kuppeln: Startvorrichtung; Antriebsleistung erzeugen: Verbrennungsmotor und Traktionsmaschine; Fahrzeug fortbewegen: Propeller; Energie speichern: Bordnetzbatterie, Kraftstofftank und Traktionsbatterie; Elektrische Energie erzeugen: Solarmodul; Elektrische Energie verteilen: Niedervolt-Bordnetz; Fahrzeug lenken: Steuerungsübertragung und Steuerflächen; Fahrereingaben erfassen: Steuerorgane und Bedienelemente; Fahrzeug verzögern: Luftbremse, Radbremse und Bremsschirm; Höchstgeschwindigkeit begrenzen: Bremsklappen; Fahrerinformationen anzeigen: Anzeigeelemente und Segelflugrechner; Insassen schützen: Arbeitsplatz und Rumpf; Flug abbrechen: Rettungssystem; Fahrzeugzustand überwachen: Staudruck-Statik-System; Fahrzeugposition bestimmen: Navigation; Daten übertragen: Funkanlage, Transponder und Bussystem; Betriebsdaten aufzeichnen: Flugdatenschreiber; Fahrzeugumfeld erfassen: Kollisionswarnsystem; Notruf absetzen: Notsender; Fahrersicht sicherstellen: Kabinenhaube und Haubenlüftung; Lichtsignale abgeben: Antikollisionsleuchte; Innenraum klimatisieren: Lüftungsdüse; Betriebstemperatur regeln: Triebwerkskühlung; Atemluft aufbereiten: Sauerstoffanlage.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herangezogene_artikel_ids": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P5",
+              "P6",
+              "P7",
+              "P8",
+              "P9",
+              "P10",
+              "P11",
+              "P12",
+              "P13",
+              "P14",
+              "P15",
+              "P16",
+              "P17",
+              "P18"
+            ],
+            "schluss": "Jede Funktion des Modellblocks hat mindestens ein ausführendes Element."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion"
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Segelflugzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P2",
+          "P19"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur und Fahrwerk",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Rumpf",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Rumpfschale",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Leitwerksträger",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P3"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Flügelanschlussbeschläge",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P3"
+        ]
+      },
+      {
+        "id": "E7",
+        "name": "Leitwerk",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P3"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Höhenflosse",
+        "typ": "komponente",
+        "eltern_id": "E7",
+        "absatz_ids": [
+          "P3"
+        ]
+      },
+      {
+        "id": "E9",
+        "name": "Seitenflosse",
+        "typ": "komponente",
+        "eltern_id": "E7",
+        "absatz_ids": [
+          "P3"
+        ]
+      },
+      {
+        "id": "E10",
+        "name": "Fahrwerk",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "E11",
+        "name": "Hauptrad",
+        "typ": "komponente",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "E12",
+        "name": "Spornrad",
+        "typ": "komponente",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "E13",
+        "name": "Federung",
+        "typ": "komponente",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "E14",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E15",
+        "name": "Tragwerk",
+        "typ": "subsystem",
+        "eltern_id": "E14",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "E16",
+        "name": "Tragfläche",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "E17",
+        "name": "Flügelholm",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "E18",
+        "name": "Wölbklappe",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "E104",
+        "name": "Ansteckaußenflügel",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ]
+      },
+      {
+        "id": "E19",
+        "name": "Trimm- und Ballastanlage",
+        "typ": "subsystem",
+        "eltern_id": "E14",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "Trimmeinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E19",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E21",
+        "name": "Wasserballasttank",
+        "typ": "komponente",
+        "eltern_id": "E19",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E22",
+        "name": "Ballastablassventil",
+        "typ": "komponente",
+        "eltern_id": "E19",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Trimmgewichte",
+        "typ": "komponente",
+        "eltern_id": "E19",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E24",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E25",
+        "name": "Startvorrichtung",
+        "typ": "subsystem",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Bugkupplung",
+        "typ": "komponente",
+        "eltern_id": "E25",
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Schwerpunktkupplung",
+        "typ": "komponente",
+        "eltern_id": "E25",
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "E28",
+        "name": "Klapptriebwerk",
+        "typ": "subsystem",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E29",
+        "name": "Verbrennungsmotor",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E30",
+        "name": "Traktionsmaschine",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E31",
+        "name": "Propeller",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E32",
+        "name": "Ausfahrmechanik",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E106",
+        "name": "Leistungselektronik",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P8",
+          "P13"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P9"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E34",
+        "name": "Bordstromversorgung",
+        "typ": "subsystem",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E35",
+        "name": "Bordnetzbatterie",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E36",
+        "name": "Solarmodul",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E105",
+        "name": "Generator",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E37",
+        "name": "Antriebsenergiespeicher",
+        "typ": "subsystem",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Kraftstofftank",
+        "typ": "komponente",
+        "eltern_id": "E37",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E39",
+        "name": "Traktionsbatterie",
+        "typ": "komponente",
+        "eltern_id": "E37",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E107",
+        "name": "Batteriemanagementsystem",
+        "typ": "komponente",
+        "eltern_id": "E37",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E40",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P10"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E41",
+        "name": "Steuerorgane",
+        "typ": "subsystem",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E42",
+        "name": "Steuerknüppel",
+        "typ": "komponente",
+        "eltern_id": "E41",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E43",
+        "name": "Seitenruderpedale",
+        "typ": "komponente",
+        "eltern_id": "E41",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E44",
+        "name": "Steuerungsübertragung",
+        "typ": "subsystem",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E45",
+        "name": "Stoßstangen",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "Steuerseile",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E47",
+        "name": "Steueranschlüsse",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E48",
+        "name": "Steuerflächen",
+        "typ": "subsystem",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E49",
+        "name": "Querruder",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E50",
+        "name": "Höhenruder",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E51",
+        "name": "Seitenruder",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E52",
+        "name": "Bremssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P11"
+        ],
+        "kategorie": "bremse"
+      },
+      {
+        "id": "E53",
+        "name": "Luftbremse",
+        "typ": "subsystem",
+        "eltern_id": "E52",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E54",
+        "name": "Bremsklappen",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E55",
+        "name": "Bremsklappengestänge",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E56",
+        "name": "Radbremse",
+        "typ": "komponente",
+        "eltern_id": "E52",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E57",
+        "name": "Bremsschirm",
+        "typ": "komponente",
+        "eltern_id": "E52",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E58",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P12"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E59",
+        "name": "Arbeitsplatz",
+        "typ": "subsystem",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "E60",
+        "name": "Sitze",
+        "typ": "komponente",
+        "eltern_id": "E59",
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "E61",
+        "name": "Rückhaltesystem",
+        "typ": "komponente",
+        "eltern_id": "E59",
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "E62",
+        "name": "Bedienelemente",
+        "typ": "subsystem",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "E63",
+        "name": "Ausklinkgriff",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P7",
+          "P12"
+        ]
+      },
+      {
+        "id": "E64",
+        "name": "Bremsklappenhebel",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ]
+      },
+      {
+        "id": "E65",
+        "name": "Fahrwerkshebel",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P4",
+          "P12"
+        ]
+      },
+      {
+        "id": "E108",
+        "name": "Triebwerksbedieneinheit",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E66",
+        "name": "Anzeigeelemente",
+        "typ": "subsystem",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "E67",
+        "name": "Fahrtmesser",
+        "typ": "komponente",
+        "eltern_id": "E66",
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "E68",
+        "name": "Höhenmesser",
+        "typ": "komponente",
+        "eltern_id": "E66",
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "E69",
+        "name": "Variometer",
+        "typ": "komponente",
+        "eltern_id": "E66",
+        "absatz_ids": [
+          "P12",
+          "P14"
+        ]
+      },
+      {
+        "id": "E70",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P13"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E71",
+        "name": "Niedervolt-Bordnetz",
+        "typ": "subsystem",
+        "eltern_id": "E70",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E72",
+        "name": "Leitungssatz",
+        "typ": "komponente",
+        "eltern_id": "E71",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E73",
+        "name": "Sicherungen",
+        "typ": "komponente",
+        "eltern_id": "E71",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E74",
+        "name": "Hauptschalter",
+        "typ": "komponente",
+        "eltern_id": "E71",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E75",
+        "name": "Bussystem",
+        "typ": "komponente",
+        "eltern_id": "E70",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E76",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P14"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E77",
+        "name": "Staudruck-Statik-System",
+        "typ": "subsystem",
+        "eltern_id": "E76",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E78",
+        "name": "Pitotrohr",
+        "typ": "komponente",
+        "eltern_id": "E77",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E79",
+        "name": "Statikdruckanschluss",
+        "typ": "komponente",
+        "eltern_id": "E77",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E80",
+        "name": "Kompensationsdüse",
+        "typ": "komponente",
+        "eltern_id": "E77",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E81",
+        "name": "Avionik",
+        "typ": "subsystem",
+        "eltern_id": "E76",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E82",
+        "name": "Segelflugrechner",
+        "typ": "komponente",
+        "eltern_id": "E81",
+        "absatz_ids": [
+          "P13",
+          "P14"
+        ]
+      },
+      {
+        "id": "E83",
+        "name": "Navigation",
+        "typ": "komponente",
+        "eltern_id": "E81",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E84",
+        "name": "Funkanlage",
+        "typ": "komponente",
+        "eltern_id": "E81",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E85",
+        "name": "Transponder",
+        "typ": "komponente",
+        "eltern_id": "E81",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E86",
+        "name": "Flugdatenschreiber",
+        "typ": "komponente",
+        "eltern_id": "E81",
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "E87",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P15"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E88",
+        "name": "Kollisionswarnsystem",
+        "typ": "komponente",
+        "eltern_id": "E87",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E89",
+        "name": "Notsender",
+        "typ": "komponente",
+        "eltern_id": "E87",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E90",
+        "name": "Rettungssystem",
+        "typ": "subsystem",
+        "eltern_id": "E87",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E91",
+        "name": "Rettungsfallschirm",
+        "typ": "komponente",
+        "eltern_id": "E90",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E92",
+        "name": "Haubennotabwurf",
+        "typ": "komponente",
+        "eltern_id": "E90",
+        "absatz_ids": [
+          "P15",
+          "P16"
+        ]
+      },
+      {
+        "id": "E93",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P16"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E94",
+        "name": "Kabinenhaube",
+        "typ": "komponente",
+        "eltern_id": "E93",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E95",
+        "name": "Haubenlüftung",
+        "typ": "komponente",
+        "eltern_id": "E93",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E96",
+        "name": "Antikollisionsleuchte",
+        "typ": "komponente",
+        "eltern_id": "E93",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E97",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P17"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E98",
+        "name": "Lüftungsdüse",
+        "typ": "komponente",
+        "eltern_id": "E97",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E99",
+        "name": "Triebwerkskühlung",
+        "typ": "komponente",
+        "eltern_id": "E97",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E100",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P18"
+        ],
+        "kategorie": "nebensysteme"
+      },
+      {
+        "id": "E101",
+        "name": "Sauerstoffanlage",
+        "typ": "subsystem",
+        "eltern_id": "E100",
+        "absatz_ids": [
+          "P18"
+        ]
+      },
+      {
+        "id": "E102",
+        "name": "Sauerstoffflasche",
+        "typ": "komponente",
+        "eltern_id": "E101",
+        "absatz_ids": [
+          "P18"
+        ]
+      },
+      {
+        "id": "E103",
+        "name": "Atemregler",
+        "typ": "komponente",
+        "eltern_id": "E101",
+        "absatz_ids": [
+          "P18"
+        ]
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E10",
+          "E17"
+        ],
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P22"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P3",
+          "P22"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E15"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P22"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E19"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P22"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeuge kuppeln",
+        "ausgefuehrt_von": [
+          "E25"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P22"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E29",
+          "E30"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P22"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E31"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P22"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E35",
+          "E38",
+          "E39"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P22"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E36"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P22"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E71"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P22"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E44",
+          "E48"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P22"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E41",
+          "E62"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P12",
+          "P22"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E53",
+          "E56",
+          "E57"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P22"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Höchstgeschwindigkeit begrenzen",
+        "ausgefuehrt_von": [
+          "E54"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P22"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E66",
+          "E82"
+        ],
+        "absatz_ids": [
+          "P12",
+          "P14",
+          "P22"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E59",
+          "E3"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P12",
+          "P15",
+          "P22"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Flug abbrechen",
+        "ausgefuehrt_von": [
+          "E90"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P22"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E77"
+        ],
+        "absatz_ids": [
+          "P14",
+          "P22"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E83"
+        ],
+        "absatz_ids": [
+          "P14",
+          "P22"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E84",
+          "E85",
+          "E75"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P14",
+          "P22"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Betriebsdaten aufzeichnen",
+        "ausgefuehrt_von": [
+          "E86"
+        ],
+        "absatz_ids": [
+          "P14",
+          "P22"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Fahrzeugumfeld erfassen",
+        "ausgefuehrt_von": [
+          "E88"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P22"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Notruf absetzen",
+        "ausgefuehrt_von": [
+          "E89"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P22"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E94",
+          "E95"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P22"
+        ]
+      },
+      {
+        "id": "F25",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E96"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P22"
+        ]
+      },
+      {
+        "id": "F26",
+        "name": "Innenraum klimatisieren",
+        "ausgefuehrt_von": [
+          "E98"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P22"
+        ]
+      },
+      {
+        "id": "F27",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E99"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P22"
+        ]
+      },
+      {
+        "id": "F28",
+        "name": "Atemluft aufbereiten",
+        "ausgefuehrt_von": [
+          "E101"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P22"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E15",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Auftrieb",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P21"
+        ],
+        "schnittstelle": "Flügel-Rumpf-Anschluss"
+      },
+      {
+        "id": "S2",
+        "von": "E25",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Schleppkraft",
+        "absatz_ids": [
+          "P7",
+          "P21"
+        ],
+        "schnittstelle": "Kupplungsaufnahme"
+      },
+      {
+        "id": "S3",
+        "von": "E38",
+        "nach": "E29",
+        "art": "stoff",
+        "medium": "Kraftstoff",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P21"
+        ],
+        "schnittstelle": "Kraftstoffleitung"
+      },
+      {
+        "id": "S4",
+        "von": "E39",
+        "nach": "E106",
+        "art": "elektrisch",
+        "medium": "Antriebsstrom",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P13",
+          "P21"
+        ],
+        "schnittstelle": "Leistungskreis des Klapptriebwerks"
+      },
+      {
+        "id": "S5",
+        "von": "E29",
+        "nach": "E31",
+        "art": "mechanisch",
+        "medium": "Wellenleistung",
+        "absatz_ids": [
+          "P8",
+          "P21"
+        ]
+      },
+      {
+        "id": "S6",
+        "von": "E30",
+        "nach": "E31",
+        "art": "mechanisch",
+        "medium": "Wellenleistung",
+        "absatz_ids": [
+          "P8",
+          "P21"
+        ]
+      },
+      {
+        "id": "S7",
+        "von": "E31",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Propellerschub",
+        "absatz_ids": [
+          "P8",
+          "P21"
+        ],
+        "schnittstelle": "Triebwerksaufhängung"
+      },
+      {
+        "id": "S8",
+        "von": "E36",
+        "nach": "E35",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P9",
+          "P21"
+        ]
+      },
+      {
+        "id": "S9",
+        "von": "E35",
+        "nach": "E71",
+        "art": "elektrisch",
+        "medium": "Bordnetzstrom",
+        "absatz_ids": [
+          "P9",
+          "P13",
+          "P21"
+        ],
+        "schnittstelle": "Batterieanschluss am Hauptschalter"
+      },
+      {
+        "id": "S10",
+        "von": "E71",
+        "nach": "E81",
+        "art": "elektrisch",
+        "medium": "Bordnetzstrom",
+        "absatz_ids": [
+          "P13",
+          "P21"
+        ],
+        "schnittstelle": "Gerätesteckverbinder"
+      },
+      {
+        "id": "S11",
+        "von": "E71",
+        "nach": "E88",
+        "art": "elektrisch",
+        "medium": "Bordnetzstrom",
+        "absatz_ids": [
+          "P13",
+          "P21"
+        ],
+        "schnittstelle": "Gerätesteckverbinder"
+      },
+      {
+        "id": "S12",
+        "von": "E71",
+        "nach": "E96",
+        "art": "elektrisch",
+        "medium": "Bordnetzstrom",
+        "absatz_ids": [
+          "P13",
+          "P21"
+        ],
+        "schnittstelle": "Gerätesteckverbinder"
+      },
+      {
+        "id": "S13",
+        "von": "E41",
+        "nach": "E44",
+        "art": "mechanisch",
+        "medium": "Steuerbewegung",
+        "absatz_ids": [
+          "P10",
+          "P21"
+        ]
+      },
+      {
+        "id": "S14",
+        "von": "E44",
+        "nach": "E48",
+        "art": "mechanisch",
+        "medium": "Steuerbewegung",
+        "absatz_ids": [
+          "P10",
+          "P21"
+        ],
+        "schnittstelle": "Steueranschlüsse an den Trennstellen"
+      },
+      {
+        "id": "S15",
+        "von": "E64",
+        "nach": "E53",
+        "art": "mechanisch",
+        "medium": "Hebelweg",
+        "absatz_ids": [
+          "P11",
+          "P21"
+        ],
+        "schnittstelle": "Bremsklappenantrieb"
+      },
+      {
+        "id": "S16",
+        "von": "E64",
+        "nach": "E56",
+        "art": "mechanisch",
+        "medium": "Hebelweg oder Bremsflüssigkeit",
+        "absatz_ids": [
+          "P11",
+          "P21"
+        ],
+        "schnittstelle": "Radbremsbetätigung"
+      },
+      {
+        "id": "S17",
+        "von": "E63",
+        "nach": "E25",
+        "art": "mechanisch",
+        "medium": "Ausklinkbewegung",
+        "absatz_ids": [
+          "P7",
+          "P21"
+        ],
+        "schnittstelle": "Ausklinkseilzug"
+      },
+      {
+        "id": "S18",
+        "von": "E65",
+        "nach": "E10",
+        "art": "mechanisch",
+        "medium": "Fahrwerksbetätigung",
+        "absatz_ids": [
+          "P4",
+          "P21"
+        ],
+        "schnittstelle": "Fahrwerksgestänge"
+      },
+      {
+        "id": "S19",
+        "von": "E77",
+        "nach": "E66",
+        "art": "pneumatisch",
+        "medium": "Gesamtdruck und statischer Druck",
+        "absatz_ids": [
+          "P12",
+          "P14",
+          "P21"
+        ],
+        "schnittstelle": "Druckschlauchanschlüsse"
+      },
+      {
+        "id": "S20",
+        "von": "E77",
+        "nach": "E82",
+        "art": "pneumatisch",
+        "medium": "Gesamtdruck und statischer Druck",
+        "absatz_ids": [
+          "P14",
+          "P21"
+        ]
+      },
+      {
+        "id": "S21",
+        "von": "E88",
+        "nach": "E82",
+        "art": "information",
+        "medium": "Verkehrsdaten",
+        "absatz_ids": [
+          "P13",
+          "P15",
+          "P21"
+        ],
+        "schnittstelle": "Bussystem"
+      },
+      {
+        "id": "S22",
+        "von": "E83",
+        "nach": "E86",
+        "art": "information",
+        "medium": "Positionsdaten",
+        "absatz_ids": [
+          "P14",
+          "P21"
+        ]
+      },
+      {
+        "id": "S23",
+        "von": "E21",
+        "nach": "E22",
+        "art": "stoff",
+        "medium": "Ballastwasser",
+        "absatz_ids": [
+          "P6",
+          "P21"
+        ]
+      },
+      {
+        "id": "S24",
+        "von": "E98",
+        "nach": "E95",
+        "art": "stoff",
+        "medium": "Frischluft",
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P21"
+        ],
+        "schnittstelle": "Lüftungskanal zur Haube"
+      },
+      {
+        "id": "S25",
+        "von": "E29",
+        "nach": "E99",
+        "art": "thermisch",
+        "medium": "Abwärme",
+        "absatz_ids": [
+          "P17",
+          "P21"
+        ],
+        "schnittstelle": "Kühlluftführung oder Kühlkreislauf"
+      },
+      {
+        "id": "S26",
+        "von": "E101",
+        "nach": "E59",
+        "art": "stoff",
+        "medium": "Sauerstoff",
+        "absatz_ids": [
+          "P18",
+          "P21"
+        ],
+        "schnittstelle": "Atemmaske oder Nasenbrille"
+      },
+      {
+        "id": "S27",
+        "von": "E106",
+        "nach": "E30",
+        "art": "elektrisch",
+        "medium": "Antriebsstrom",
+        "absatz_ids": [
+          "P8",
+          "P13",
+          "P21"
+        ]
+      },
+      {
+        "id": "S28",
+        "von": "E29",
+        "nach": "E105",
+        "art": "mechanisch",
+        "medium": "Wellenleistung",
+        "absatz_ids": [
+          "P9"
+        ],
+        "schnittstelle": "Generatorantrieb am Verbrennungsmotor"
+      },
+      {
+        "id": "S29",
+        "von": "E105",
+        "nach": "E35",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "S30",
+        "von": "E71",
+        "nach": "E32",
+        "art": "elektrisch",
+        "medium": "Bordnetzstrom",
+        "absatz_ids": [
+          "P8",
+          "P13"
+        ],
+        "schnittstelle": "Versorgung der Ausfahrmechanik"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "aufbau_nutzlast",
+        "grund": "Keine Nutzlast über die Besatzung hinaus: Pilot und gegebenenfalls Fluglehrer sind im Cockpit modelliert, Wasserballast gehört zum Auftriebs- und Trimmsystem, ein kleines Gepäckfach hinter dem Sitz ist Teil des Cockpits und wird nicht eigens modelliert."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E24",
+        "bezeichnung": "Antriebsart",
+        "alternativen": [
+          "ohne eigenen Antrieb mit Flugzeugschlepp oder Windenstart",
+          "Klapptriebwerk mit Verbrennungsmotor als Heimkehrhilfe oder Eigenstarter",
+          "elektrisches Klapptriebwerk mit Traktionsmaschine"
+        ],
+        "auswahlkriterien": [
+          "Unabhängigkeit vom Schlepp- und Windenbetrieb",
+          "Masse und Schwerpunktlage",
+          "Lärm und Wartungsaufwand",
+          "Lademöglichkeit oder Kraftstoffverfügbarkeit am Einsatzort"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E37",
+            "beschreibung": "Kraftstofftank, Traktionsbatterie oder kein Antriebsenergiespeicher"
+          },
+          {
+            "element_id": "E99",
+            "beschreibung": "Triebwerkskühlung für Motor oder für Batterie und Maschine, ohne Antrieb entfällt sie"
+          },
+          {
+            "element_id": "E71",
+            "beschreibung": "eigener Leistungskreis mit Schutzeinrichtungen beim elektrischen Klapptriebwerk"
+          },
+          {
+            "element_id": "E62",
+            "beschreibung": "zusätzliche Bedienteile für Ausfahren und Leistung"
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Triebwerksschacht und Triebwerksaufhängung im Rumpf"
+          },
+          {
+            "element_id": "E34",
+            "beschreibung": "Generator am Verbrennungsmotor lädt im Motorlauf die Bordnetzbatterie"
+          }
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P17"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E10",
+        "bezeichnung": "Fahrwerksbauart",
+        "alternativen": [
+          "festes Hauptrad mit Spornrad",
+          "einziehbares Hauptrad mit Spornrad",
+          "Hauptrad mit zusätzlichem Bugrad"
+        ],
+        "auswahlkriterien": [
+          "Widerstand im Vorflug",
+          "Masse und Komplexität",
+          "Bodenhandhabung im Schulbetrieb",
+          "Gefahr von Landungen mit eingefahrenem Fahrwerk"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E65",
+            "beschreibung": "Fahrwerkshebel nur beim Einziehfahrwerk"
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Fahrwerksschacht mit Klappen in der Rumpfschale"
+          },
+          {
+            "element_id": "E56",
+            "beschreibung": "Lage und Betätigung der Radbremse"
+          }
+        ],
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E15",
+        "bezeichnung": "Wölbklappen am Tragwerk",
+        "alternativen": [
+          "Tragwerk ohne Wölbklappe",
+          "Tragwerk mit Wölbklappe und mitschlagenden Querrudern"
+        ],
+        "auswahlkriterien": [
+          "angestrebte Wettbewerbsklasse",
+          "Flugleistung über einen weiten Geschwindigkeitsbereich",
+          "Bedienaufwand für den Piloten"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E44",
+            "beschreibung": "Mischgestänge zur Kopplung von Querruder und Wölbklappe"
+          },
+          {
+            "element_id": "E62",
+            "beschreibung": "zusätzlicher Wölbklappenhebel"
+          },
+          {
+            "element_id": "E82",
+            "beschreibung": "Empfehlung der Wölbklappenstellung im Segelflugrechner"
+          }
+        ],
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E25",
+        "bezeichnung": "Kupplungsanordnung der Startvorrichtung",
+        "alternativen": [
+          "nur Bugkupplung",
+          "nur Schwerpunktkupplung",
+          "Bugkupplung und Schwerpunktkupplung"
+        ],
+        "auswahlkriterien": [
+          "vorgesehene Startarten am Einsatzort",
+          "Stabilität im Flugzeugschlepp",
+          "Steigleistung im Windenstart"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Lasteinleitung der Schleppkraft in die Rumpfschale"
+          },
+          {
+            "element_id": "E63",
+            "beschreibung": "Ausklinkgriff wirkt auf eine oder beide Kupplungen"
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Lage der Schwerpunktkupplung vor dem Hauptrad"
+          }
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E19",
+        "bezeichnung": "Wasserballast",
+        "alternativen": [
+          "ohne Wasserballast",
+          "Wasserballasttank in den Tragflächen",
+          "Wasserballasttank in den Tragflächen mit zusätzlichem Hecktank"
+        ],
+        "auswahlkriterien": [
+          "Wetterbedingungen im Einsatzgebiet",
+          "Flugleistung bei starken Aufwinden",
+          "Struktur- und Fahrwerkslasten"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E17",
+            "beschreibung": "höhere Biegelasten im Flügelholm"
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "höhere Landemasse für die Federung"
+          },
+          {
+            "element_id": "E62",
+            "beschreibung": "Bedienteil für das Ballastablassventil"
+          }
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E58",
+        "bezeichnung": "Sitzanordnung",
+        "alternativen": [
+          "Einsitzer",
+          "Doppelsitzer mit Sitzen hintereinander"
+        ],
+        "auswahlkriterien": [
+          "Schulungs- oder Leistungsbetrieb",
+          "Masse und Rumpflänge",
+          "Flugleistung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E41",
+            "beschreibung": "zweiter Satz Steuerorgane"
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "längerer Rumpf mit verschobenem Schwerpunkt"
+          },
+          {
+            "element_id": "E94",
+            "beschreibung": "längere oder zweiteilige Kabinenhaube"
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "häufig zusätzliches Bugrad"
+          }
+        ],
+        "absatz_ids": [
+          "P4",
+          "P10",
+          "P12"
+        ]
+      },
+      {
+        "id": "V7",
+        "element_id": "E15",
+        "bezeichnung": "Spannweite und Flügelteilung",
+        "alternativen": [
+          "zweiteiliges Tragwerk mit fester Spannweite",
+          "mehrteiliges Tragwerk mit Ansteckaußenflügeln für zwei Spannweiten"
+        ],
+        "auswahlkriterien": [
+          "angestrebte Wettbewerbsklasse",
+          "Flugleistung",
+          "Handhabung bei Montage und Transport"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E47",
+            "beschreibung": "zusätzliche Steueranschlüsse für die Querruder an den Außenflügeln"
+          },
+          {
+            "element_id": "E17",
+            "beschreibung": "geteilter Flügelholm mit zusätzlicher Holmverbindung"
+          },
+          {
+            "element_id": "E21",
+            "beschreibung": "Ballastvolumen abhängig von Spannweite und Flügelteilung"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Beschläge für Trennstelle am Rumpf und Außenflügelanschluss"
+          }
+        ],
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ]
+      },
+      {
+        "id": "V8",
+        "element_id": "E7",
+        "bezeichnung": "Leitwerksbauform",
+        "alternativen": [
+          "Kreuzleitwerk",
+          "T-Leitwerk"
+        ],
+        "auswahlkriterien": [
+          "Wirksamkeit des Höhenleitwerks",
+          "Bodenfreiheit des Höhenleitwerks bei Außenlandungen",
+          "Masse und Steifigkeit der Seitenflosse",
+          "Montageaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E44",
+            "beschreibung": "Höhenruderanschluss an der Seitenflosse beim T-Leitwerk"
+          },
+          {
+            "element_id": "E78",
+            "beschreibung": "Lage des Pitotrohrs in der Seitenflosse"
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Lasteinleitung des Leitwerks in den Leitwerksträger"
+          }
+        ],
+        "absatz_ids": [
+          "P3"
+        ]
+      },
+      {
+        "id": "V9",
+        "element_id": "E3",
+        "bezeichnung": "Bauweise",
+        "alternativen": [
+          "Faserverbundbauweise",
+          "Holz- oder Gemischtbauweise mit Stahlrohrrumpf"
+        ],
+        "auswahlkriterien": [
+          "Flugleistung und Oberflächengüte",
+          "Strukturmasse",
+          "Herstell- und Reparaturaufwand",
+          "Lebensdauer"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Rumpfschale aus Faserverbund oder bespannter Stahlrohrrumpf, mit anderer Lebensdauer"
+          },
+          {
+            "element_id": "E17",
+            "beschreibung": "Flügelholm aus Faserverbund oder Holz"
+          }
+        ],
+        "absatz_ids": [
+          "P3"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Hauptrad fest oder einziehbar ausgeführt werden, und ist ein zusätzliches Bugrad vorgesehen?",
+        "element_ids": [
+          "E10"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Fahrwerksschacht, Fahrwerkshebel und Radbremse ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Soll das Flugzeug von wenigen Personen ohne Werkzeug aufgerüstet werden können, und welche Bauteilmassen sind dafür zulässig?",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Flügelteilung, Flügelanschlussbeschläge, Steueranschlüsse und Strukturmasse ab."
+      },
+      {
+        "id": "K3",
+        "frage": "Soll das Flugzeug in einer Wettbewerbsklasse mit oder ohne Wölbklappen eingesetzt werden?",
+        "element_ids": [
+          "E15",
+          "E18"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Tragwerk, Steuerungsübertragung und Bedienelemente ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Soll Wasserballast mitgeführt werden, und wenn ja nur in den Tragflächen oder auch im Heck?",
+        "element_ids": [
+          "E19",
+          "E21"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Holmauslegung, Fahrwerkslasten und Ablassvorrichtung ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Soll das Flugzeug ohne Antrieb, mit Heimkehrhilfe oder eigenstartfähig ausgelegt werden?",
+        "element_ids": [
+          "E24",
+          "E28"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Antriebsenergiespeicher, Triebwerkskühlung, Bordnetz und Rumpfaufbau ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Welche Startarten müssen am vorgesehenen Einsatzort unterstützt werden?",
+        "element_ids": [
+          "E25"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängt ab, ob Bugkupplung, Schwerpunktkupplung oder beide eingebaut werden.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Wird für das Klapptriebwerk ein Kraftstofftank oder eine Traktionsbatterie bevorzugt, und wo kann am Einsatzort geladen oder getankt werden?",
+        "element_ids": [
+          "E33",
+          "E37"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Energiespeicher, Masse, Brandschutz und Bodeninfrastruktur ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K8",
+        "frage": "Wie lange muss die Avionik ohne Nachladen aus der Bordnetzbatterie betrieben werden können?",
+        "element_ids": [
+          "E34",
+          "E35"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Batteriekapazität und der Bedarf an einem Solarmodul ab."
+      },
+      {
+        "id": "K9",
+        "frage": "Sollen die Steueranschlüsse an den Trennstellen selbsttätig kuppeln?",
+        "element_ids": [
+          "E40",
+          "E47"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Montageaufwand und das Risiko unverbundener Ruder ab."
+      },
+      {
+        "id": "K10",
+        "frage": "Soll die Radbremse über den Bremsklappenhebel oder getrennt betätigt werden, soll sie mechanisch über Seilzug oder hydraulisch wirken, und ist ein Bremsschirm vorgesehen?",
+        "element_ids": [
+          "E52",
+          "E56",
+          "E57"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Bremsklappengestänge, Radbremsbetätigung, Bedienelemente und Heckaufbau ab."
+      },
+      {
+        "id": "K11",
+        "frage": "Wird das Flugzeug als Einsitzer oder als Doppelsitzer für die Schulung ausgelegt?",
+        "element_ids": [
+          "E58"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Rumpflänge, Steuerorgane, Kabinenhaube und Fahrwerk ab.",
+        "variante_ids": [
+          "V6"
+        ]
+      },
+      {
+        "id": "K12",
+        "frage": "Welche Geräte sollen über ein gemeinsames Bussystem Daten austauschen?",
+        "element_ids": [
+          "E70",
+          "E75"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Leitungssatz, Gerätesteckverbinder und Geräteauswahl ab."
+      },
+      {
+        "id": "K13",
+        "frage": "Soll das Flugzeug in Lufträumen betrieben werden, die Funkanlage und Transponder verlangen?",
+        "element_ids": [
+          "E76",
+          "E84",
+          "E85"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Avionikumfang und Strombedarf ab."
+      },
+      {
+        "id": "K14",
+        "frage": "Wird zusätzlich zum Rettungsfallschirm ein Gesamtrettungssystem gefordert?",
+        "element_ids": [
+          "E87",
+          "E90"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Rumpfstruktur, Masse und Cockpitgestaltung ab."
+      },
+      {
+        "id": "K15",
+        "frage": "Soll das Flugzeug zusätzlich zum Kollisionswarnsystem eine Antikollisionsleuchte für die Erkennbarkeit gegenüber Luftfahrzeugen ohne kompatibles Warngerät erhalten?",
+        "element_ids": [
+          "E93",
+          "E96"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Bordnetzlast, Leuchtenanordnung und Verkabelung zum Seitenleitwerk oder Rumpfrücken ab."
+      },
+      {
+        "id": "K16",
+        "frage": "Welche ununterbrochene Laufzeit des Klapptriebwerks muss die Triebwerkskühlung ermöglichen?",
+        "element_ids": [
+          "E97",
+          "E99"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Kühlbauart und Temperaturüberwachung ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K17",
+        "frage": "Sind Höhenflüge in Leewellen vorgesehen, die eine Sauerstoffanlage erfordern?",
+        "element_ids": [
+          "E100",
+          "E101"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Einbau, Masse und Bauraum der Sauerstoffanlage ab."
+      },
+      {
+        "id": "K18",
+        "frage": "In welcher Wettbewerbsklasse und mit welcher Spannweite soll das Flugzeug eingesetzt werden, und muss es zwischen zwei Spannweiten umrüstbar sein?",
+        "element_ids": [
+          "E15",
+          "E104"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Flügelteilung, Holmverbindung, Steueranschlüsse der Querruder und Ballastvolumen ab.",
+        "variante_ids": [
+          "V7"
+        ]
+      },
+      {
+        "id": "K19",
+        "frage": "Soll das Leitwerk als Kreuzleitwerk oder als T-Leitwerk ausgeführt werden?",
+        "element_ids": [
+          "E7"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Höhenruderanschluss, Lage des Pitotrohrs und Lasteinleitung in den Leitwerksträger ab.",
+        "variante_ids": [
+          "V8"
+        ]
+      },
+      {
+        "id": "K20",
+        "frage": "Soll das Flugzeug in Faserverbundbauweise oder in Holz- oder Gemischtbauweise mit Stahlrohrrumpf gebaut werden?",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Rumpfschale, Flügelholm, Strukturmasse und Lebensdauer ab.",
+        "variante_ids": [
+          "V9"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2"
+        ],
+        "thema": "Strukturfestigkeit und Landestoßaufnahme",
+        "kenngroessen": [
+          "Lastvielfache",
+          "höchstzulässige Masse",
+          "Sinkgeschwindigkeit beim Aufsetzen",
+          "Lebensdauer der Faserverbundstruktur",
+          "Aufrüstzeit",
+          "Bauteilmasse"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E14"
+        ],
+        "thema": "Flugleistung",
+        "kenngroessen": [
+          "bestes Gleitverhältnis",
+          "geringstes Sinken",
+          "Flächenbelastung",
+          "Schwerpunktbereich",
+          "Ballastvolumen"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E24"
+        ],
+        "thema": "Start und Eigenstartfähigkeit",
+        "kenngroessen": [
+          "Steigrate mit Triebwerk",
+          "Startstrecke",
+          "Ausfahrzeit des Triebwerks",
+          "zulässige Seilzugkraft"
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E33"
+        ],
+        "thema": "Energievorrat",
+        "kenngroessen": [
+          "Kapazität der Bordnetzbatterie",
+          "Betriebsdauer der Avionik",
+          "Kraftstoffvorrat",
+          "Energieinhalt der Traktionsbatterie"
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E40"
+        ],
+        "thema": "Steuerbarkeit",
+        "kenngroessen": [
+          "Steuerkräfte",
+          "Rollwendezeit",
+          "Ruderausschläge"
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E52"
+        ],
+        "thema": "Landeanflug und Ausrollen",
+        "kenngroessen": [
+          "Gleitwinkel mit ausgefahrenen Bremsklappen",
+          "Ausrollstrecke",
+          "zulässige Fahrt mit ausgefahrenen Bremsklappen"
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E58"
+        ],
+        "thema": "Ergonomie und Insassenschutz",
+        "kenngroessen": [
+          "Bereich von Pilotengröße und Pilotenmasse",
+          "Dauer des Notausstiegs",
+          "Bedienkräfte"
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E70"
+        ],
+        "thema": "Bordnetzauslegung",
+        "kenngroessen": [
+          "Nennspannung",
+          "Absicherung",
+          "Verbraucherleistung"
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E76"
+        ],
+        "thema": "Luftdaten und Flugaufzeichnung",
+        "kenngroessen": [
+          "Fehler der Fahrtmessung",
+          "Ansprechverzögerung des Variometers",
+          "Aufzeichnungsintervall des Flugdatenschreibers"
+        ]
+      },
+      {
+        "id": "R10",
+        "element_ids": [
+          "E87"
+        ],
+        "thema": "Kollisionsvermeidung und Rettung",
+        "kenngroessen": [
+          "Warnreichweite",
+          "Zeit bis zum Ausstieg",
+          "Ortungsgenauigkeit des Notsenders"
+        ]
+      },
+      {
+        "id": "R11",
+        "element_ids": [
+          "E93"
+        ],
+        "thema": "Sicht und Erkennbarkeit",
+        "kenngroessen": [
+          "Sichtfeld",
+          "Beschlagfreiheit der Haube",
+          "Lichtstärke der Antikollisionsleuchte"
+        ]
+      },
+      {
+        "id": "R12",
+        "element_ids": [
+          "E97"
+        ],
+        "thema": "Temperaturgrenzen",
+        "kenngroessen": [
+          "Cockpittemperatur",
+          "Triebwerkstemperatur",
+          "Batterietemperatur"
+        ]
+      },
+      {
+        "id": "R13",
+        "element_ids": [
+          "E100"
+        ],
+        "thema": "Sauerstoffversorgung",
+        "kenngroessen": [
+          "Sauerstoffvorrat",
+          "Einsatzhöhe",
+          "Versorgungsdauer"
+        ]
+      },
+      {
+        "id": "R14",
+        "element_ids": [
+          "E40",
+          "E14"
+        ],
+        "thema": "Flugeigenschaften im Langsamflug und Trudeln",
+        "kenngroessen": [
+          "Mindestgeschwindigkeit",
+          "Überziehverhalten",
+          "Trudelverhalten und Ausleitverhalten",
+          "Schwerpunktbereich für Trudelflug"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Der Artikel enthält bisher keine Quellenbelege; Grundaufbau, Varianten und Ausrüstung sind hergeleitet oder Modellwissen. Recherche Bauvorschriften für Segelflugzeuge und Motorsegler (Suchbegriff EASA CS-22, Book 1 und AMC) für Lastannahmen, Bremsklappenwirkung, Schleppkupplungen, Rettungsausrüstung und Geltungsbereich.",
+    "Recherche Grundaufbau und Bauweisen (Suchbegriffe Segelflugzeug Aufbau Faserverbund, Glider Flying Handbook der FAA, Kapitel Components and Systems) zur Absicherung von Rumpf, Tragwerk, Fahrwerk und Steuerung.",
+    "Recherche Wettbewerbsklassen und ihre Unterscheidungsmerkmale wie Spannweite, Wölbklappen und Wasserballast (Suchbegriff FAI Sporting Code Section 3 Gliding Klassen).",
+    "Recherche Klapptriebwerke und Heimkehrhilfen mit Verbrennungsmotor und elektrischem Antrieb (Suchbegriffe Klapptriebwerk Segelflugzeug, Turbo, eigenstartfähig) sowie elektrische Frontantriebe für eine spätere Erweiterung des Betrachtungsumfangs.",
+    "Recherche Ausrüstungspflichten für Funk, Transponder, Kollisionswarnung und Sauerstoff im Segelflugbetrieb (Suchbegriffe SERA, Part-SAO, Durchführungsverordnung (EU) 2018/1976).",
+    "Recherche Gesamtrettungssysteme in Segelflugzeugen und Haubennotabwurf (Suchbegriff Gesamtrettungssystem Segelflugzeug, Notausstiegshilfe)."
+  ]
+}
