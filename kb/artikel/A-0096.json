@@ -4,7 +4,7 @@
   "artikeltyp": "blatt",
   "titel": "Tragschrauber",
   "betrachtungsumfang": "Bemannte, motorgetriebene Tragschrauber (Autogyros) mit frei autorotierendem Rotor als ein- oder zweisitzige ultraleichte und leichte Muster sowie größere zugelassene Muster, in Druck- oder Zugpropelleranordnung, mit offenem Cockpit oder geschlossener Kabine, mit Rad- oder Schwimmerfahrwerk, mit oder ohne Zusatztragflächen und mit oder ohne Sprungstartfähigkeit. Betrachtete Antriebsart: Kolbenmotor mit Propeller (Energiespeicher Kraftstofftank, Wandler Verbrennungsmotor). Ausgeschlossen sind Turbinen- und elektrische Antriebe, Flugschrauber und Gyrodyne mit im Flug angetriebenem Rotor oder Blattspitzenantrieb, unbemannte und geschleppte Tragschrauber sowie Ausrüstung für Instrumenten- und Nachtflug; Flugplatz, Tankanlage und Flugsicherung erscheinen nur als Schnittstelle.",
-  "status": "in_arbeit",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -95,7 +95,7 @@
             },
             {
               "quellen_id": "Q7",
-              "fundstelle": "§ 1 Abs. 2 Nr. 2 (Drehflügler als Luftfahrzeugklasse)"
+              "fundstelle": "§ 1 Abs. 2 Satz 1 Nr. 2 (Luftfahrzeuge sind ... Drehflügler)"
             },
             {
               "quellen_id": "Q4",
@@ -227,18 +227,20 @@
         },
         {
           "absatz_id": "P8",
-          "text": "Das Auftriebs- und Trimmsystem umfasst das Rotorsystem (Rotorblätter, Rotornabe, Schlaggelenk, Rotorkopf), eine Trimmeinrichtung, die etwa über Federkraft den Steuerknüppel entlastet, und bei manchen Mustern Zusatztragflächen, die den Rotor im schnellen Flug entlasten und Stauraum bieten. Weil Rotorkraft, Schublinie, Höhenflosse und Schwerpunkt gemeinsam das Nickgleichgewicht bilden, sind Rotorsystem, Antriebssystem, Leitwerk und Beladung bei der Auslegung gekoppelt.",
+          "text": "Das Auftriebs- und Trimmsystem umfasst das Rotorsystem (Rotorblätter, Rotornabe, Schlaggelenk, Rotorkopf), eine Trimmeinrichtung, die den Steuerknüppel entlastet, und bei manchen Mustern Zusatztragflächen, die den Rotor im schnellen Flug entlasten und Stauraum bieten. Die Trimmeinrichtung arbeitet je nach Muster mechanisch über Federkraft oder pneumatisch über die Druckluftanlage der Neben- und Versorgungssysteme. Weil Rotorkraft, Schublinie, Höhenflosse und Schwerpunkt gemeinsam das Nickgleichgewicht bilden, sind Rotorsystem, Antriebssystem, Leitwerk und Beladung bei der Auslegung gekoppelt.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P6",
               "P7",
+              "P26",
               "Q3: Tragflächen erhöhen Leistung, Stauraum und Stabilität und können den Rotor entlasten (Kapitel 15, Wings).",
               "Q5: Trimmsteuerungen müssen gegen unrichtige Betätigung gesichert sein (BUT 677).",
-              "Modellwissen: Trimmungen leichter Luftfahrzeuge arbeiten oft mit verstellbarer Federvorspannung."
+              "Modellwissen: Trimmungen leichter Luftfahrzeuge arbeiten oft mit verstellbarer Federvorspannung.",
+              "Modellwissen: Bei manchen Serientragschraubern wird die Trimmung pneumatisch über eine Druckluftanlage betätigt."
             ],
-            "schluss": "Das Hauptsystem umfasst Rotorsystem, Trimmeinrichtung und optional Zusatztragflächen; das Nickgleichgewicht koppelt es an Antrieb, Leitwerk und Beladung."
+            "schluss": "Das Hauptsystem umfasst Rotorsystem, mechanisch oder pneumatisch betätigte Trimmeinrichtung und optional Zusatztragflächen; das Nickgleichgewicht koppelt es an Antrieb, Leitwerk und Beladung."
           },
           "sicherheit": "gering",
           "herangezogene_artikel_ids": [],
@@ -269,17 +271,21 @@
         },
         {
           "absatz_id": "P10",
-          "text": "Das Antriebssystem gliedert sich in das Triebwerk (Verbrennungsmotor, Luftansauganlage, Abgasanlage, Zündanlage) und den Propellerantrieb (Untersetzungsgetriebe, Propeller). Der Propellerschub wird über den Motorträger direkt in die Zelle eingeleitet, nicht über den Rotor; auch das Rückdrehmoment stützt sich an der Zelle ab. Die Propellernabe dient zugleich als Abtrieb für den mechanischen Rotorvorantrieb.",
+          "text": "Das Antriebssystem gliedert sich in das Triebwerk (Verbrennungsmotor, Luftansauganlage, Abgasanlage, Zündanlage, Anlasser, Schmierstoffanlage) und den Propellerantrieb (Untersetzungsgetriebe, Propeller, Vorantriebswelle). Der Anlasser, gespeist aus der Starterbatterie, dreht den Motor zum Anlassen durch; die Schmierstoffanlage mit Ölbehälter versorgt ihn mit Öl, muss für die Höchstflugdauer reichen und ihren Vorrat ohne Werkzeug prüfbar machen. Der Propellerschub wird über den Motorträger direkt in die Zelle eingeleitet, nicht über den Rotor; auch das Rückdrehmoment stützt sich an der Zelle ab. Bei vielen Mustern mit mechanischem Vorantrieb dient die Propellernabe als Abtrieb, mit Reibantrieb und biegsamer Welle; andere Bauarten nutzen Riemen oder ein Getriebe am Triebwerk. Die Vorantriebswelle führt die Vorantriebsleistung zum Rotormast, wo sie an die Vorantriebskupplung übergeht.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P9",
+              "P11",
+              "P25",
               "Q3: Der Schub wirkt direkt auf die Zelle, das Motordrehmoment rollt den Rumpf leicht (Kapitel 16, Thrust).",
-              "Q3: Mechanische Vorantriebe nutzen einen Reibantrieb an der Propellernabe (Kapitel 18, Figure 18-3).",
-              "Q5: Zur Triebwerksanlage gehören Motor, Abgasanlage, Propeller, Luftansaug- und Zündeinrichtungen (BUT 901, 902, 1091, 1145)."
+              "Q3: Mechanische Vorantriebe haben Kupplungen oder Riemen, einen Antriebsstrang und gegebenenfalls ein Getriebe; viele Tragschrauber nutzen einen Reibantrieb an der Propellernabe und eine biegsame Welle zum Mast (Kapitel 18, Mechanical Prerotator mit Figure 18-3).",
+              "Q5: Zur Triebwerksanlage gehören Motor, Abgasanlage, Propeller, Luftansaug- und Zündeinrichtungen (BUT 901, 902, 1091, 1145).",
+              "Q5: Der Standlauf der Triebwerksanlage umfasst wiederholtes Anlassen und Abschalten (BUT 903).",
+              "Q5: Eine Schmierstoffanlage muss ausreichend Öl liefern und für die Höchstflugdauer reichen; der Schmierstoffvorrat muss ohne Werkzeug prüfbar sein (BUT 1011, 1013)."
             ],
-            "schluss": "Der Leistungsfluss führt vom Motor über das Untersetzungsgetriebe zum Propeller und von dort in die Zelle; die Propellernabe ist Schnittstelle zum Rotorvorantrieb."
+            "schluss": "Das Triebwerk umfasst neben dem Motor Anlasser und Schmierstoffanlage; der Leistungsfluss führt vom Motor über das Untersetzungsgetriebe zum Propeller und von dort in die Zelle; der Abtrieb für die Vorantriebswelle liegt bei vielen Mustern an der Propellernabe, bei anderen am Triebwerk."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -565,17 +571,17 @@
       "absaetze": [
         {
           "absatz_id": "P23",
-          "text": "Beleuchtung und Sicht beschränken sich bei Tragschraubern für Sichtflug bei Tag auf die Zusammenstoßwarnleuchte, die die Besatzung nicht beeinträchtigen darf, und optional einen Landescheinwerfer. Die Sicht ergibt sich aus der Anordnung von Sitz, Propeller und Kabinenhaube; die Druckanordnung hält die Sicht nach vorn frei. Nachtflug würde weitere Leuchten und ein größeres Bordnetz verlangen.",
+          "text": "Beleuchtung und Sicht beschränken sich bei Tragschraubern für Sichtflug bei Tag auf eine optionale Zusammenstoßwarnleuchte, die nach den deutschen Bauvorschriften, falls eingebaut, von genehmigter Bauart sein muss und die Besatzung nicht beeinträchtigen darf, und optional einen Landescheinwerfer. Die Sicht ergibt sich aus der Anordnung von Sitz, Propeller und Kabinenhaube; die Druckanordnung hält die Sicht nach vorn frei. Nachtflug würde weitere Leuchten und ein größeres Bordnetz verlangen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P2",
               "P9",
-              "Q5: Eine Zusammenstoßwarnleuchte muss von genehmigter Bauart sein und darf die Besatzung nicht beeinträchtigen (BUT 1401).",
+              "Q5: Wenn der ULT mit einer Zusammenstoßwarnleuchte ausgestattet werden soll, muss sie von genehmigter Bauart sein und darf die Besatzung nicht beeinträchtigen (BUT 1401); eine Pflicht zur Ausstattung folgt daraus nicht.",
               "Funktionsprinzip: Betrieb bei Nacht verlangt Positions- und Instrumentenbeleuchtung."
             ],
-            "schluss": "Die Beleuchtung ist auf Erkennbarkeit am Tag ausgelegt; die Sicht folgt aus der Gesamtanordnung."
+            "schluss": "Die Beleuchtung ist auf Erkennbarkeit am Tag ausgelegt, die Zusammenstoßwarnleuchte ist optional; die Sicht folgt aus der Gesamtanordnung."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
@@ -632,18 +638,21 @@
         },
         {
           "absatz_id": "P26",
-          "text": "Die Neben- und Versorgungssysteme bestehen im Kern aus dem Rotorvorantrieb mit Vorantriebskupplung, Vorantriebswelle, Ritzel und Zahnkranz sowie bei hydraulischer oder elektrischer Bauart einem Vorantriebsmotor. Weil ein Drehmomentausgleich fehlt, stützt sich das Antriebsmoment über das Fahrwerk am Boden ab; der Vorantrieb arbeitet deshalb nur am Boden.",
+          "text": "Die Neben- und Versorgungssysteme bestehen im Kern aus dem Rotorvorantrieb mit Vorantriebskupplung, Ritzel und Zahnkranz sowie bei hydraulischer oder elektrischer Bauart einem Vorantriebsmotor. Beim mechanischen Vorantrieb erhält die Vorantriebskupplung die Leistung über die Vorantriebswelle, bei vielen Mustern von der Propellernabe, bei anderen über Riemen oder ein Getriebe am Triebwerk. Weil ein Drehmomentausgleich fehlt, stützt sich das Antriebsmoment über das Fahrwerk am Boden ab; der Vorantrieb arbeitet deshalb nur am Boden. Bei manchen Mustern kommt eine Druckluftanlage mit elektrisch angetriebenem Kompressor hinzu, die Rotorbremse, Vorantriebskupplung und Trimmeinrichtung betätigt; ohne sie werden diese mechanisch über Hebel, Seilzüge und Federn betätigt.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P25",
+              "P10",
               "Q3: Tragschrauber haben keine Drehmomentausgleichseinrichtung; Bodenkontakt nimmt das Moment des Vorantriebs auf (Kapitel 18, Mechanical Prerotator).",
-              "Q6: Der Vorantrieb darf im Flug nicht einrücken (T 917)."
+              "Q6: Der Vorantrieb darf im Flug nicht einrücken (T 917).",
+              "Q3: Die meisten Tragschrauber haben keine komplexen elektrischen, hydraulischen oder pneumatischen Anlagen (Kapitel 21, Emergency Approach and Landing); pneumatische Anlagen kommen also nur bei einzelnen Mustern vor.",
+              "Modellwissen: Verbreitete Serientragschrauber betätigen Rotorbremse, Vorantriebskupplung und Trimmung pneumatisch über einen elektrisch angetriebenen Kompressor."
             ],
-            "schluss": "Der Rotorvorantrieb ist ein bodengebundener Nebenantrieb zwischen Antriebssystem und Rotornabe."
+            "schluss": "Der Rotorvorantrieb ist ein bodengebundener Nebenantrieb zwischen Antriebssystem und Rotornabe, dessen Abtrieb je nach Bauart an der Propellernabe oder am Triebwerk liegt; eine Druckluftanlage zur Betätigung von Rotorbremse, Vorantriebskupplung und Trimmung ist optional."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "gering",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "loesung"
         }
@@ -655,7 +664,7 @@
       "absaetze": [
         {
           "absatz_id": "P27",
-          "text": "Auf oberster Ebene umfasst der Tragschrauber Fahrzeugstruktur und Fahrwerk, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Lenksystem, Bremssystem, Cockpit, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Kennzeichnend ist die Trennung von Auftrieb und Vortrieb; Rotorkraft, Schublinie und Schwerpunkt koppeln Auftriebs-, Antriebs- und Lenksystem enger als jede elektrische Verbindung.",
+          "text": "Auf oberster Ebene umfasst der Tragschrauber Fahrzeugstruktur und Fahrwerk, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Lenksystem, Bremssystem, Cockpit, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Kennzeichnend ist die Trennung von Auftrieb und Vortrieb; Rotorkraft, Schublinie und Schwerpunkt koppeln Auftriebs-, Antriebs- und Lenksystem; diese Kopplung bestimmt die Gesamtanordnung stärker als die elektrischen Schnittstellen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -668,7 +677,7 @@
             ],
             "schluss": "Die vierzehn Hauptsysteme bilden die oberste Ebene; die mechanisch-aerodynamische Kopplung prägt die Architektur."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "modellannahme"
         }
@@ -705,7 +714,7 @@
       "absaetze": [
         {
           "absatz_id": "P29",
-          "text": "Kraftstoff fließt vom Kraftstofftank über Kraftstofffilter und Kraftstoffpumpe zum Verbrennungsmotor, Luft aus der Luftansauganlage hinein, Abgas in die Abgasanlage; die Zündanlage liefert Zündstrom. Drehmoment fließt über das Untersetzungsgetriebe zum Propeller, Schub über den Motorträger ins Rumpfgerüst, Vorantriebsleistung über Vorantriebskupplung, Vorantriebswelle sowie Ritzel und Zahnkranz zur Rotornabe. Rotorkraft fließt vom Rotorkopf in den Rotormast, Landestöße vom Hauptfahrwerk ins Rumpfgerüst. Steuerbewegungen laufen vom Steuerknüppel über das Steuergestänge zum Rotorkopf und von den Seitenruderpedalen zum Seitenruder. Der Generator lädt die Starterbatterie, die über den Leitungssatz Verbraucher speist. Rotor- und Motordrehzahl gehen an die Instrumentierung, Motorwärme an Motorkühlung und Innenraumheizung.",
+          "text": "Kraftstoff fließt vom Kraftstofftank über Kraftstofffilter und Kraftstoffpumpe zum Verbrennungsmotor, Luft aus der Luftansauganlage hinein, Abgas in die Abgasanlage; die Zündanlage liefert Zündstrom, die Schmierstoffanlage Motoröl, und die Starterbatterie speist den Anlasser, der den Motor andreht. Drehmoment fließt über das Untersetzungsgetriebe zum Propeller, Schub über den Motorträger ins Rumpfgerüst, Vorantriebsleistung über Vorantriebswelle, Vorantriebskupplung sowie Ritzel und Zahnkranz zur Rotornabe. Rotorkraft fließt vom Rotorkopf in den Rotormast, Landestöße vom Hauptfahrwerk ins Rumpfgerüst. Steuerbewegungen laufen vom Steuerknüppel über das Steuergestänge zum Rotorkopf und von den Seitenruderpedalen zum Seitenruder. Der Generator lädt die Starterbatterie, die über den Leitungssatz Verbraucher speist; wo vorhanden, betätigt die Druckluftanlage Rotorbremse, Vorantriebskupplung und Trimmeinrichtung. Rotor- und Motordrehzahl gehen an die Instrumentierung, Motorwärme an Motorkühlung und Innenraumheizung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -734,7 +743,7 @@
       "absaetze": [
         {
           "absatz_id": "P30",
-          "text": "Funktionszuordnung: Fahrzeuglasten tragen Zelle und Fahrwerk; Auftrieb bereitstellen Rotorsystem und Zusatztragflächen; Fahrzeug stabilisieren Höhenflosse und Seitenflosse; Fahrzeug trimmen die Trimmeinrichtung; Antriebsleistung erzeugen der Verbrennungsmotor; Drehmoment übertragen das Untersetzungsgetriebe; Fahrzeug fortbewegen der Propeller; Energie speichern Kraftstofftank und Starterbatterie; Treibstoff fördern die Kraftstoffpumpe; Elektrische Energie erzeugen der Generator; Elektrische Energie verteilen das Niedervolt-Bordnetz; Fahrzeug lenken Steuerwerk, Leitwerk und Bugradlenkung; Fahrzeug verzögern die Betriebsbremse; Fahrzeug festhalten die Feststellbremse; Rotor abbremsen die Rotorbremse; Rotor vorantreiben der Rotorvorantrieb; Fahrereingaben erfassen Steuerwerk und Bedienelemente; Fahrerinformationen anzeigen die Instrumentierung; Fahrzeugzustand überwachen Rotordrehzahlmesser und Triebwerksüberwachungsgeräte; Fahrersicht sicherstellen die Kabinenhaube; Insassen schützen Sitz- und Rückhalteeinrichtung, Brandschott und Gesamtrettungssystem; Ladung aufnehmen der Gepäckraum; Messdaten erfassen die Missionsausrüstung; Daten übertragen das Funkgerät; Fahrzeugposition bestimmen die Navigation; Lichtsignale abgeben die Zusammenstoßwarnleuchte; Fahrzeugumgebung ausleuchten der Landescheinwerfer; Betriebstemperatur regeln die Motorkühlung; Innenraum klimatisieren die Innenraumheizung.",
+          "text": "Funktionszuordnung: Fahrzeuglasten tragen Zelle und Fahrwerk; Auftrieb bereitstellen Rotorsystem und Zusatztragflächen; Fahrzeug stabilisieren Höhenflosse und Seitenflosse; Fahrzeug trimmen die Trimmeinrichtung; Antriebsleistung erzeugen der Verbrennungsmotor; Motor starten der Anlasser; Drehmoment übertragen das Untersetzungsgetriebe; Fahrzeug fortbewegen der Propeller; Energie speichern Kraftstofftank und Starterbatterie; Treibstoff fördern die Kraftstoffpumpe; Elektrische Energie erzeugen der Generator; Elektrische Energie verteilen das Niedervolt-Bordnetz; Fahrzeug lenken Steuerwerk, Leitwerk und Bugradlenkung; Fahrzeug verzögern die Betriebsbremse; Fahrzeug festhalten die Feststellbremse; Rotor abbremsen die Rotorbremse; Rotor vorantreiben der Rotorvorantrieb; Druckluft bereitstellen die Druckluftanlage; Fahrereingaben erfassen Steuerwerk und Bedienelemente; Fahrerinformationen anzeigen die Instrumentierung; Fahrzeugzustand überwachen Rotordrehzahlmesser und Triebwerksüberwachungsgeräte; Fahrersicht sicherstellen die Kabinenhaube; Insassen schützen Sitz- und Rückhalteeinrichtung, Brandschott und Gesamtrettungssystem; Ladung aufnehmen der Gepäckraum; Messdaten erfassen die Missionsausrüstung; Daten übertragen das Funkgerät; Fahrzeugposition bestimmen die Navigation; Lichtsignale abgeben die Zusammenstoßwarnleuchte; Fahrzeugumgebung ausleuchten der Landescheinwerfer; Betriebstemperatur regeln die Motorkühlung; Innenraum klimatisieren die Innenraumheizung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -1611,8 +1620,9 @@
         "id": "E89",
         "name": "Vorantriebswelle",
         "typ": "komponente",
-        "eltern_id": "E87",
+        "eltern_id": "E26",
         "absatz_ids": [
+          "P10",
           "P26"
         ]
       },
@@ -1641,6 +1651,37 @@
         "eltern_id": "E68",
         "absatz_ids": [
           "P19"
+        ]
+      },
+      {
+        "id": "E93",
+        "name": "Druckluftanlage",
+        "typ": "komponente",
+        "eltern_id": "E86",
+        "absatz_ids": [
+          "P8",
+          "P26",
+          "P29"
+        ]
+      },
+      {
+        "id": "E94",
+        "name": "Anlasser",
+        "typ": "komponente",
+        "eltern_id": "E21",
+        "absatz_ids": [
+          "P10",
+          "P29"
+        ]
+      },
+      {
+        "id": "E95",
+        "name": "Schmierstoffanlage",
+        "typ": "komponente",
+        "eltern_id": "E21",
+        "absatz_ids": [
+          "P10",
+          "P29"
         ]
       }
     ],
@@ -1983,6 +2024,28 @@
           "P24",
           "P30"
         ]
+      },
+      {
+        "id": "F30",
+        "name": "Motor starten",
+        "ausgefuehrt_von": [
+          "E94"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P30"
+        ]
+      },
+      {
+        "id": "F31",
+        "name": "Druckluft bereitstellen",
+        "ausgefuehrt_von": [
+          "E93"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P30"
+        ]
       }
     ],
     "fluesse": [
@@ -2090,7 +2153,7 @@
       {
         "id": "S10",
         "von": "E28",
-        "nach": "E88",
+        "nach": "E89",
         "art": "mechanisch",
         "medium": "Vorantriebsleistung",
         "absatz_ids": [
@@ -2098,22 +2161,24 @@
           "P25",
           "P29"
         ],
-        "schnittstelle": "Vorantriebsabtrieb an der Propellernabe"
+        "schnittstelle": "Vorantriebsabtrieb am Triebwerk oder an der Propellernabe"
       },
       {
         "id": "S11",
-        "von": "E88",
-        "nach": "E89",
+        "von": "E89",
+        "nach": "E88",
         "art": "mechanisch",
         "medium": "Vorantriebsleistung",
         "absatz_ids": [
+          "P10",
           "P26",
           "P29"
-        ]
+        ],
+        "schnittstelle": "Wellenanschluss der Vorantriebskupplung am Rotormast"
       },
       {
         "id": "S12",
-        "von": "E89",
+        "von": "E88",
         "nach": "E90",
         "art": "mechanisch",
         "medium": "Vorantriebsleistung",
@@ -2513,6 +2578,87 @@
           "P22"
         ],
         "schnittstelle": "Brandschott zum Cockpit"
+      },
+      {
+        "id": "S47",
+        "von": "E36",
+        "nach": "E94",
+        "art": "elektrisch",
+        "medium": "Anlasserstrom",
+        "absatz_ids": [
+          "P10",
+          "P29"
+        ],
+        "schnittstelle": "Anlasseranschluss an der Starterbatterie"
+      },
+      {
+        "id": "S48",
+        "von": "E94",
+        "nach": "E22",
+        "art": "mechanisch",
+        "medium": "Anlassdrehmoment",
+        "absatz_ids": [
+          "P10",
+          "P29"
+        ]
+      },
+      {
+        "id": "S49",
+        "von": "E95",
+        "nach": "E22",
+        "art": "stoff",
+        "medium": "Motoröl",
+        "absatz_ids": [
+          "P10",
+          "P29"
+        ]
+      },
+      {
+        "id": "S50",
+        "von": "E69",
+        "nach": "E93",
+        "art": "elektrisch",
+        "medium": "Bordstrom",
+        "absatz_ids": [
+          "P26"
+        ],
+        "schnittstelle": "Kompressorversorgung"
+      },
+      {
+        "id": "S51",
+        "von": "E93",
+        "nach": "E50",
+        "art": "pneumatisch",
+        "medium": "Druckluft",
+        "absatz_ids": [
+          "P26",
+          "P29"
+        ],
+        "schnittstelle": "Druckluftanschluss der Rotorbremse"
+      },
+      {
+        "id": "S52",
+        "von": "E93",
+        "nach": "E88",
+        "art": "pneumatisch",
+        "medium": "Druckluft",
+        "absatz_ids": [
+          "P26",
+          "P29"
+        ]
+      },
+      {
+        "id": "S53",
+        "von": "E93",
+        "nach": "E18",
+        "art": "pneumatisch",
+        "medium": "Druckluft",
+        "absatz_ids": [
+          "P8",
+          "P26",
+          "P29"
+        ],
+        "schnittstelle": "Druckluftanschluss der Trimmeinrichtung"
       }
     ],
     "entfallene_kategorien": [],
@@ -2562,13 +2708,14 @@
       {
         "id": "V2",
         "element_id": "E13",
-        "bezeichnung": "Rotorbauart",
+        "bezeichnung": "Rotorbauart und Blattverstellung",
         "alternativen": [
           "Zweiblatt-Wipprotor mit festem Blatteinstellwinkel",
-          "vollgelenkiger Rotor mit kollektiver Blattverstellung für den Sprungstart"
+          "Wipprotor mit kollektiver Blattverstellung",
+          "vollgelenkiger Rotor mit kollektiver Blattverstellung"
         ],
         "auswahlkriterien": [
-          "geforderte Start- und Landestrecke",
+          "Sprungstartfähigkeit und geforderte Start- und Landestrecke",
           "Bau-, Wartungs- und Masseaufwand",
           "angestrebte Zulassungsklasse",
           "Bodenresonanzverhalten"
@@ -2576,22 +2723,31 @@
         "auswirkungen": [
           {
             "element_id": "E87",
-            "beschreibung": "Der Sprungstart verlangt einen Vorantrieb, der den Rotor über die Flugdrehzahl beschleunigt, mit Getriebe und Kupplung."
+            "beschreibung": "Ein Sprungstart folgt nicht aus der Gelenkbauart, sondern verlangt kollektive Blattverstellung, Blätter mit ausreichender Trägheit und einen Vorantrieb, der den Rotor über die Flugdrehzahl beschleunigt, mit Getriebe und Kupplung."
           },
           {
             "element_id": "E38",
-            "beschreibung": "Die kollektive Verstellung braucht einen zusätzlichen Blattverstellhebel im Steuerwerk."
+            "beschreibung": "Jede kollektive Verstellung, ob am Wipprotor oder am vollgelenkigen Rotor, braucht einen zusätzlichen Blattverstellhebel im Steuerwerk; für den Sprungstart wird sie zusammen mit dem Vorantrieb bedient."
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Für den Sprungstart müssen die Rotorblätter genügend Trägheit haben, um die gespeicherte Drehenergie in Auftrieb umzusetzen."
           },
           {
             "element_id": "E7",
-            "beschreibung": "Gelenkige Rotoren sind bodenresonanzgefährdet; Federung und Reifen werden auf die Rotorschwingung abgestimmt."
+            "beschreibung": "Der vollgelenkige Rotor ist bodenresonanzgefährdet; Federung und Reifen werden auf die Rotorschwingung abgestimmt."
           },
           {
             "element_id": "E50",
             "beschreibung": "Eine wirksame Rotorbremse wird zum Abbruch bei Bodenresonanz benötigt."
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Eine kollektive Blattverstellung schließt die Einstufung als ultraleichter Tragschrauber nach den deutschen Bauvorschriften aus."
           }
         ],
         "absatz_ids": [
+          "P2",
           "P6",
           "P8",
           "P13"
@@ -2802,6 +2958,83 @@
           "P21",
           "P22"
         ]
+      },
+      {
+        "id": "V9",
+        "element_id": "E20",
+        "bezeichnung": "Motorbauart und Kühlungsart",
+        "alternativen": [
+          "zugelassener Flugmotor",
+          "angepasster Fahrzeug- oder Bootsmotor mit Untersetzungsgetriebe",
+          "luftgekühlter Motor",
+          "flüssigkeitsgekühlter Motor"
+        ],
+        "auswahlkriterien": [
+          "Kosten",
+          "Zulassungsweg",
+          "Masse",
+          "Leistung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E27",
+            "beschreibung": "Ein hochdrehender Fahrzeug- oder Bootsmotor braucht ein Untersetzungsgetriebe, bei direkt antreibenden Flugmotoren kann es entfallen."
+          },
+          {
+            "element_id": "E81",
+            "beschreibung": "Die Flüssigkeitskühlung bringt Kühler und Kühlmittelpumpe in die Motorkühlung, die Luftkühlung verlangt eine Kühlluftführung am Motor."
+          },
+          {
+            "element_id": "E61",
+            "beschreibung": "Die Triebwerksüberwachungsgeräte richten sich nach Motorbauart und Kühlungsart, etwa Kühlmittel- oder Zylinderkopftemperatur."
+          },
+          {
+            "element_id": "E29",
+            "beschreibung": "Die Motorbauart legt die Kraftstoffsorte und damit Kraftstoffanlage und Versorgung an den Einsatzorten fest."
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10",
+          "P24"
+        ]
+      },
+      {
+        "id": "V10",
+        "element_id": "E86",
+        "bezeichnung": "Betätigungsart von Rotorbremse, Vorantriebskupplung und Trimmung",
+        "alternativen": [
+          "mechanisch über Hebel, Seilzüge und Federn",
+          "pneumatisch über eine Druckluftanlage mit Kompressor"
+        ],
+        "auswahlkriterien": [
+          "Bedienaufwand und Bedienkomfort",
+          "Masse und Einbauraum",
+          "Abhängigkeit vom Bordnetz",
+          "Wartungsaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E62",
+            "beschreibung": "Mechanisch betätigte Funktionen brauchen Hebel mit Seilzügen, pneumatische Schalter oder Ventile im Cockpit."
+          },
+          {
+            "element_id": "E68",
+            "beschreibung": "Der elektrisch angetriebene Kompressor belastet das Bordnetz und braucht einen eigenen abgesicherten Stromkreis."
+          },
+          {
+            "element_id": "E18",
+            "beschreibung": "Die Trimmeinrichtung arbeitet mit verstellbarer Federvorspannung oder mit einem pneumatischen Stellglied."
+          },
+          {
+            "element_id": "E50",
+            "beschreibung": "Die Rotorbremse wird über Seilzug oder über einen Druckluftzylinder betätigt."
+          }
+        ],
+        "absatz_ids": [
+          "P8",
+          "P26"
+        ]
       }
     ],
     "klaerungsfragen": [
@@ -2820,13 +3053,14 @@
       },
       {
         "id": "K2",
-        "frage": "Wird ein Sprungstart gefordert, der einen vollgelenkigen Rotor mit kollektiver Blattverstellung verlangt?",
+        "frage": "Wird ein Sprungstart gefordert, der eine kollektive Blattverstellung, Blätter mit hoher Trägheit und einen Vorantrieb über die Flugdrehzahl verlangt, und welche Rotorbauart soll ihn tragen?",
         "element_ids": [
           "E12",
-          "E13"
+          "E13",
+          "E87"
         ],
         "anlass": "anforderung",
-        "relevanz": "Davon hängen Rotorkopf, Vorantrieb, Steuerwerk und der Zulassungsweg ab.",
+        "relevanz": "Davon hängen Rotorkopf, Blattauslegung, Vorantrieb, Steuerwerk und der Zulassungsweg ab, denn eine kollektive Blattverstellung schließt die Einstufung als ultraleichter Tragschrauber nach den deutschen Bauvorschriften aus.",
         "variante_ids": [
           "V2"
         ]
@@ -3005,14 +3239,41 @@
       },
       {
         "id": "K18",
-        "frage": "Soll ein zugelassener Flugmotor oder ein angepasster Fahrzeugmotor mit Untersetzungsgetriebe verwendet werden?",
+        "frage": "Soll ein zugelassener Flugmotor oder ein angepasster Fahrzeugmotor mit Untersetzungsgetriebe verwendet werden, und soll er luft- oder flüssigkeitsgekühlt sein?",
         "element_ids": [
           "E20",
           "E22",
           "E27"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Davon hängen Kosten, Zulassungsweg, Propellerantrieb und Kühlung ab."
+        "relevanz": "Davon hängen Kosten, Zulassungsweg, Propellerantrieb und Kühlung ab.",
+        "variante_ids": [
+          "V9"
+        ]
+      },
+      {
+        "id": "K19",
+        "frage": "Sollen Rotorbremse, Vorantriebskupplung und Trimmung mechanisch oder pneumatisch über eine Druckluftanlage betätigt werden?",
+        "element_ids": [
+          "E86",
+          "E93"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Bedienelemente, Bordnetzbelastung, Masse und Wartungsaufwand ab.",
+        "variante_ids": [
+          "V10"
+        ]
+      },
+      {
+        "id": "K20",
+        "frage": "Soll der Tragschrauber ein- oder zweisitzig ausgelegt werden, und wird für den zweiten Sitz eine Doppelsteuerung benötigt?",
+        "element_ids": [
+          "E51",
+          "E52",
+          "E38"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Insassenmasse, Höchstmasse, Schwerpunktbereich, Rückhaltesysteme und Steuerwerk ab."
       }
     ],
     "anforderungsthemen": [
@@ -3095,6 +3356,31 @@
             "bezeichnung": "BCAR Section T (CAP 643, Issue 5), UK Civil Aviation Authority (Vereinigtes Königreich; leichte Tragschrauber mit höchstens zwei Insassen, bis 600 kg Startmasse, nur Sichtflug bei Tag), T 925 Propeller clearance und T 1149 Propeller speed",
             "quellen_id": "Q6",
             "fundstelle": "Part 1, Sub-Section E, T 925 und T 1149"
+          }
+        ]
+      },
+      {
+        "id": "R15",
+        "element_ids": [
+          "E1",
+          "E12",
+          "E20"
+        ],
+        "thema": "Flugleistungen",
+        "kenngroessen": [
+          "Startrollstrecke",
+          "Landestrecke",
+          "Steigrate",
+          "geringste Fluggeschwindigkeit",
+          "Höchstgeschwindigkeit",
+          "Reisegeschwindigkeit",
+          "Höhen-Geschwindigkeits-Diagramm"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Bauvorschriften für Ultraleichte Tragschrauber (BUT) vom 15.01.2019, Luftsportgeräte-Büro des DAeC (Deutschland; einmotorige ultraleichte Tragschrauber bis 600 kg Abflugmasse, bis 650 kg bei Wasserbetrieb, Sichtflug, kein Kunstflug), BUT 2 (b), BUT 51, BUT 65, BUT 73, BUT 75 und BUT 79",
+            "quellen_id": "Q5",
+            "fundstelle": "BUT 2 (b) minimale Fluggeschwindigkeit; BUT 51 Start; BUT 65 Steigflug; BUT 73 Leistung bei geringster Fluggeschwindigkeit; BUT 75 Landung; BUT 79 Höhen-Geschwindigkeitsdiagramm"
           }
         ]
       },
@@ -3292,7 +3578,7 @@
         ],
         "thema": "Erkennbarkeit und Betriebsbedingungen",
         "kenngroessen": [
-          "Ausstattung mit Zusammenstoßwarnleuchte",
+          "Ausstattung mit Zusammenstoßwarnleuchte (optional)",
           "Blendfreiheit für die Besatzung",
           "zulässige Sichtbedingungen"
         ],
@@ -3363,6 +3649,7 @@
     "Recherche Norm: Verordnung (EU) 2018/1139, Anhang I, zur Abgrenzung leichter Tragschrauber von der EU-Zuständigkeit (EUR-Lex lieferte in diesem Lauf nur eine Prüfseite ohne Inhalt), um den Geltungsbereich in P2 für die EU zu belegen.",
     "Recherche Norm: 14 CFR Part 27 als Zulassungsgrundlage zugelassener Tragschrauber in den USA (Hinweis in Q2, Abschnitt United States certification), um R1 bis R3 für zugelassene Muster zu ergänzen.",
     "Recherche Hersteller oder Fachliteratur: Trimmeinrichtung moderner Serientragschrauber (Suchbegriff „gyroplane rotor head trim pneumatic spring“), um die Trimmeinrichtung in P8 zu belegen.",
+    "Recherche Hersteller oder Behörde: pneumatische Betätigung von Rotorbremse, Vorantriebskupplung und Trimmung bei Serientragschraubern (Suchbegriff „gyroplane pneumatic system rotor brake prerotator compressor“, Flughandbuch oder Musterzulassungsdatenblatt), um P26, P8 und V10 zu belegen.",
     "Recherche Fachliteratur: Gesamtrettungssysteme für Tragschrauber (Suchbegriff „Tragschrauber Rettungssystem Fallschirm Einbau“), um P22 und V8 zu belegen.",
     "Recherche Hersteller: Kühlung und Kühleranordnung von Flugmotoren in Druckpropeller-Tragschraubern (Einbauhandbuch des Motorherstellers), um P24 zu belegen.",
     "Recherche Fachliteratur: Funk-, Transponder- und Navigationsausrüstung von Tragschraubern im Behördeneinsatz (Suchbegriff „Tragschrauber Polizei Ausrüstung Abschlussbericht“), um P20 und R10 zu belegen.",
