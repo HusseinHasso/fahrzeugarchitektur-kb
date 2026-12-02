@@ -1,0 +1,1069 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0176",
+  "artikeltyp": "uebersicht",
+  "titel": "Trägerfahrzeuge",
+  "betrachtungsumfang": "Übersicht über die Trägerfahrzeuge der Raumfahrt, das heißt Fahrzeuge, die mit chemischem Raketenantrieb Nutzlasten von der Erdoberfläche oder aus der unteren Atmosphäre auf suborbitale Flugbahnen, in Erdumlaufbahnen oder in Fluchtbahnen bringen, einschließlich wiederverwendbarer Raumfahrzeuge, die selbst Teil ihres Startsystems sind. Einziger Kindartikel ist die Übersicht Einweg- oder wiederverwendbar (A-0177) mit Rakete, Trägerrakete und Raumgleiter. Beschrieben werden gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Antriebsarten werden nur vergleichend behandelt; ihre Energiespeicher und Energiewandler sind in den Blattartikeln unter A-0177 modelliert (Flüssigkeitsantrieb mit Brennstofftank und Oxidatortank und Flüssigkeitstriebwerk, beim Raumgleiter mit Treibstoff aus dem Außentank des Trägersystems und bordeigenen Treibstofftanks; Feststoffantrieb mit Treibstoffblock oder Feststofftreibsatz und Feststoffmotor oder Feststoffbooster). Ausdrücklich ausgeschlossen sind Hybrid-, luftatmende, elektrische und nukleare Antriebe. Begriffe nach Titel 14 des US-amerikanischen Code of Federal Regulations, § 401.7 (USA, kommerzielle Raumfahrt im Zuständigkeitsbereich der Federal Aviation Administration). Nicht Gegenstand sind die Nutzlasten selbst (Satelliten, Raumsonden, Raumkapseln und weitere Raumfahrzeuge der Schwestertaxa), Startanlage, Flugleitung, Bergungseinrichtungen und das Trägerflugzeug beim Luftstart über ihre Schnittstellen hinaus; Luftstartsysteme als eigene Bauweise und Höhenforschungsraketen nur zur Abgrenzung.",
+  "status": "in_arbeit",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0177"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Title 14 Code of Federal Regulations, Chapter III, § 401.7 Definitions",
+      "urheber": "Federal Aviation Administration; Electronic Code of Federal Regulations (eCFR)",
+      "stand": "aktuelle eCFR-Fassung am Abrufdatum",
+      "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-14?part=401&section=401.7",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Launch vehicle",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://en.wikipedia.org/wiki/Launch_vehicle",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Rocket Parts (Beginner's Guide to Aeronautics)",
+      "urheber": "NASA Glenn Research Center",
+      "stand": "Fassung vom Abrufdatum",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-parts/",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Air-launch-to-orbit",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://en.wikipedia.org/wiki/Air-launch-to-orbit",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Für das US-Recht der kommerziellen Raumfahrt, Kapitel III von Titel 14 des Code of Federal Regulations im Zuständigkeitsbereich der Federal Aviation Administration, ist ein Startfahrzeug nach § 401.7 ein Fahrzeug, das gebaut ist, um im Weltraum zu operieren oder eine Nutzlast in den Weltraum zu bringen, oder eine suborbitale Rakete. Diese ist ganz oder teilweise raketengetrieben, für eine suborbitale Flugbahn bestimmt, und ihr Schub übersteigt während des größten Teils des angetriebenen Aufstiegs ihren Auftrieb; auf einer suborbitalen Flugbahn verlässt der Vakuum-Momentanaufschlagpunkt die Erdoberfläche nicht. Zur Nutzlast zählen auch eigens für sie ausgelegte oder angepasste Fahrzeugbauteile. Ein Flugsicherheitssystem dient dem Flugabbruch und umfasst Bordteile, bodengestützte Kommandosysteme sowie Telemetrie und Bahnverfolgung.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "§ 401.7 Definitions: Einleitungssatz (for the purposes of this chapter), Begriffe Launch vehicle, Suborbital rocket, Suborbital trajectory, Payload und Flight safety system"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Nach der englischsprachigen Enzyklopädie ist ein Trägerfahrzeug meist raketengetrieben und befördert eine Nutzlast, ein bemanntes Raumfahrzeug oder Satelliten, von der Erdoberfläche oder aus der unteren Atmosphäre in den Weltraum. Häufigste Form ist die mehrstufige Rakete, der Begriff umfasst aber auch Fahrzeuge wie das Space Shuttle. Die meisten starten von einer Startrampe, unterstützt von einem Startkontrollzentrum und Einrichtungen für Montage und Betankung. Praktisch genutzte orbitale Trägerfahrzeuge verwenden chemische Treibstoffe, feste wie flüssige. Höhenforschungsraketen ähneln kleinen Trägerfahrzeugen, sind aber meist noch kleiner und bringen ihre Nutzlast nicht in eine Umlaufbahn.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung, erster und dritter Absatz; Abschnitt Mass to orbit, Absatz zu Sounding rockets"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "In dieser Wissensbasis umfasst das Taxon Trägerfahrzeuge die Fahrzeuge, die mit chemischem Raketenantrieb Nutzlasten auf suborbitale Flugbahnen, in Erdumlaufbahnen oder in Fluchtbahnen bringen, einschließlich solcher, die wie der Raumgleiter selbst Teil ihres Startsystems sind. Einziger Kindartikel ist die Übersicht Einweg- oder wiederverwendbar mit Rakete, Trägerrakete und Raumgleiter. Nicht zum Taxon gehören die Nutzlasten selbst, etwa Satellit, Raumsonde und Raumkapsel aus den Schwestertaxa, ferner Startanlage, Flugleitung und beim Luftstart das Trägerflugzeug, die nur über Schnittstellen eingehen. Hybrid-, luftatmende, elektrische und nukleare Antriebe schließt der Kindartikel aus. Jedes Trägerfahrzeug des Taxons wird über seine Hauptsysteme zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "A-0177/P3",
+              "A-0177/P14",
+              "A-0177 Betrachtungsumfang: chemischer Raketenantrieb; Hybrid-, luftatmende, elektrische und nukleare Antriebe, Raumkapseln, die Nutzlast selbst sowie Startanlage, Bergungseinrichtungen und Flugleitung über ihre Schnittstellen hinaus ausgeschlossen",
+              "Inventar A-0176: einziger Kindartikel A-0177",
+              "Inventar A-0175: Schwestertaxa Bemannte Raumfahrzeuge (A-0178), Unbemannte Raumfahrzeuge (A-0180), Landefahrzeuge (A-0182), Versorgungsfahrzeuge (A-0184); Raumkapsel A-0110 unter A-0179, Satellit A-0113 und Raumsonde A-0114 unter A-0181"
+            ],
+            "schluss": "Das Taxon ist über die Aufgabe des Transports in den Weltraum und den chemischen Raketenantrieb abgegrenzt und derzeit allein durch die Übersicht A-0177 mit drei Fahrzeugarten besetzt."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0177"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Die NASA gliedert eine Großrakete für Entwurf und Analyse nach Funktionen in vier Hauptsysteme: Struktursystem, Nutzlastsystem, Führungssystem und Antriebssystem. Die Struktur aus festen, leichten Werkstoffen besteht meist aus Längsstringern und Ringen mit aufgesetzter Haut, die mit einem Thermalschutz gegen Reibungswärme und zum Halten kalter Treibstoffe beschichtet sein kann; manche Raketen tragen Flossen zur Stabilisierung. Das Führungssystem umfasst Sensoren, Bordrechner, Radar und Kommunikationsausrüstung, moderne Raketen schwenken zum Manövrieren die Düse. Den größten Teil nimmt das Antriebssystem ein, mit Flüssigkeits- oder Feststofftriebwerken; ein Flüssigkeitsantrieb besteht aus Brennstoff- und Oxidatortanks, Pumpen, Brennkammer mit Düse und Leitungen. Andere Gruppierungen sind ausdrücklich möglich.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt The Systems of Rockets mit Unterabschnitten Structural System, Guidance System und Propulsion System sowie Schlussabsatz (other possible groupings)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Auf diese Vierteilung lässt sich das Grundmodell des Kindartikels abbilden, das alle drei Fahrzeugarten mit neun gleich benannten Hauptsystemen teilen. Struktur und Flossen entsprechen der Fahrzeugstruktur, das Nutzlastsystem trägt denselben Namen. Das Führungssystem teilt sich in Fahrzeugsteuerung und Information mit Navigation und Bordrechner und in das Lenksystem mit Schwenk- und Steuerflächenantrieben, der Antrieb in das Antriebssystem mit den Triebwerken und das Energieversorgungssystem mit den Tanks. Elektrik und Elektronik, Thermomanagement sowie Neben- und Versorgungssysteme, etwa die Hydraulikversorgung hydraulischer Stellantriebe, treten in der Vierteilung nicht eigens auf. Bedienraum und Sicherheitssystem besetzen die Fahrzeugarten mit verschiedenen Glossarnamen, Stufentrennung, Bergung, Bremse und Sicht nur einzelne von ihnen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "A-0177/P4",
+              "A-0177/P5",
+              "A-0177/P14",
+              "A-0177 Modell: neun Hauptsysteme E2 bis E10 mit Flüssen S6 (Stellbefehle für Schwenk- und Steuerflächenantriebe) und S7 (Hydraulikdruck für hydraulische Stellantriebe)"
+            ],
+            "schluss": "Die funktionale Vierteilung der NASA und das Grundmodell des Kindartikels sind verträglich; das Grundmodell verfeinert Führung und Antrieb und ergänzt die Bordversorgung."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [
+            "A-0177"
+          ]
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Kennzeichnend für das ganze Taxon ist, dass der Antrieb den größten Teil des Fahrzeugs ausmacht und sich die Konfiguration im Flug ändert. Weil im Vakuum Schub nur durch ausgestoßene Masse entsteht, verlangt eine Umlaufbahn in der Regel mehrere Stufen, die nacheinander abgeworfen werden; der Raumgleiter löst stattdessen seine Trägeranbindung. Jede Fahrzeugart durchläuft daher Flugphasen mit wechselnder Masse und Schubquelle, und die Fahrzeugsteuerung und Information kommandiert Triebwerke und Trennungen und hält die Flugbahn automatisch. Vor dem Start hängt das Trägerfahrzeug an der Startanlage, im Flug an Leitstand oder Flugleitung; bei den unbemannten Raketen kommt ein Flugsicherheitssystem hinzu, das nach den US-Begriffen Bord- und Bodenteile umfasst.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "P4",
+              "Q2 (Abschnitt General information, erster Absatz: Raketengleichung, Stufen in der Regel erforderlich)",
+              "A-0177/P5",
+              "A-0177/P7",
+              "A-0177/P12",
+              "A-0177/P13"
+            ],
+            "schluss": "Massendominanz des Antriebs, Stufen- oder Trägertrennung im Flug und die Abhängigkeit von Startanlage und Bodenführung sind allen Fahrzeugarten des Taxons gemeinsam."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0177"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Wiederverwendungsgrad und Rückkehrverfahren",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Die US-Begriffsbestimmungen unterscheiden Einweg-Startfahrzeuge, deren Antriebsstufen nur einmal fliegen, von wiederverwendbaren, die im Wesentlichen unversehrt zurückkehren oder deren Stufen der Betreiber für ein im Wesentlichen gleichartiges Fahrzeug bergen kann. Nach der englischsprachigen Enzyklopädie waren bis 2023 alle je betriebenen wiederverwendbaren Trägerfahrzeuge nur teilweise wiederverwendbar, meist mit geborgener erster Stufe. Das Space Shuttle verwendete Feststoffbooster, Orbiter und dessen Haupttriebwerke erneut, nicht aber den Außentank; die erste Stufe der Falcon 9 landet seit 2017 regelmäßig auf einer Landefläche nahe dem Startort oder auf einer Landeplattform auf See.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "§ 401.7 Definitions: Begriffe Expendable launch vehicle und Reusable launch vehicle (RLV)"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt General information, zweiter Absatz; Abschnitt Return to launch site, zweiter Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Der Wiederverwendungsgrad gliedert den einzigen Kindartikel und ist damit das erste Unterscheidungsmerkmal des Taxons. Einwegstufen und eine geborgene Erststufe sind bei Rakete und Trägerrakete möglich, die Wiederverwendung aller Stufen nur bei der Trägerrakete; der Raumgleiter ist stets selbst wiederverwendbar. Mit jeder rückkehrenden Stufe kommen ein Bergungs- und Landesystem, eine eigene Steuerung der Stufe und Wärmeschutz hinzu. Den Umfang bestimmt das Rückkehrverfahren: Die senkrechte Landung verlangt wiederzündbare, regelbare Flüssigkeitstriebwerke und Resttreibstoff im Energieversorgungssystem, die Fallschirmbergung ein Fallschirmsystem, die horizontale Gleitlandung des Raumgleiters Tragflügel oder Auftriebskörper, Fahrwerk, Bremssystem und ein großflächiges Thermalschutzsystem. Einweg-Oberstufen werden stattdessen passiviert.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "A-0177/P7",
+              "A-0177/P9",
+              "A-0177/P11",
+              "A-0177 Varianten V1 (Wiederverwendungsgrad) und V2 (Rückkehr- und Landeverfahren)"
+            ],
+            "schluss": "Wiederverwendungsgrad und Rückkehrverfahren unterscheiden die Fahrzeugarten des Taxons und ändern Antriebssystem, Energieversorgungssystem, Fahrzeugsteuerung und Information, Thermomanagement, Fahrzeugstruktur und das Vorhandensein von Bergungs- und Landesystem oder Bremssystem."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0177"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Rolle im Startsystem und Missionsdauer",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Nach der englischsprachigen Enzyklopädie kann ein Satellit für die geostationäre Bahn von der Oberstufe des Trägerfahrzeugs direkt eingeschossen oder in eine geostationäre Transferbahn gebracht werden; der direkte Einschuss beansprucht das Trägerfahrzeug stärker, die Transferbahn das Raumfahrzeug. In der Umlaufbahn überschneiden sich die Fähigkeiten von Oberstufen und Satelliten, Oberstufen haben jedoch meist eine Lebensdauer im Orbit von Stunden oder Tagen, Raumfahrzeuge dagegen von Jahrzehnten.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt General information, Unterabschnitt Flight regimes, zweiter Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P10",
+          "text": "Das zweite Merkmal ist die Rolle im Startsystem mit der zugehörigen Missionsdauer. Rakete und Trägerrakete sind eigenständige, unbemannte Träger: Sie fliegen nur bis zum Aussetzen der Nutzlast oder zur Landung, werden vom Leitstand am Boden überwacht, beziehen Bordstrom aus Bordnetzbatterien und werfen bei mehrstufiger Bauweise Stufen über ein Stufentrennsystem ab. Der Raumgleiter wird selbst gestartet, am Außentank, auf der Zentralstufe oder an der Spitze einer Trägerrakete, und arbeitet danach in der Erdumlaufbahn, bemannt mit Cockpit und Lebenserhaltung oder unbemannt mit Leitstand. Die längere Verweildauer verlangt Bordstrom aus Brennstoffzellen oder Solargenerator und eine aktive Thermalkontrolle mit Radiatoren; sein Nutzlastsystem wird zum Nutzlastraum mit Manipulator und Andocksystem. Die Raumfähre im Schwestertaxon beschreibt eine ähnliche Bauart.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "A-0177/P12",
+              "A-0177/P13",
+              "A-0177 Varianten V3 (Rolle im Startsystem), V4 (Besatzung und Missionsdauer) und V5 (Bordstromversorgung)",
+              "A-0111 Betrachtungsumfang: wiederverwendbares geflügeltes Raumfahrzeug, startet senkrecht mit einem Startsystem und landet im Gleitflug auf einer Piste (Referenz Orbiter des Space Shuttle)"
+            ],
+            "schluss": "Eigenständiger Träger mit kurzer Mission oder gestartetes Raumfahrzeug mit Betrieb in der Umlaufbahn unterscheidet die Fahrzeugarten und ändert Nutzlastsystem, Energieversorgungssystem, Thermomanagement, Fahrzeugstruktur sowie Bedienraum, Sicherheits- und Stufentrennsystem."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0177"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Flugbereich, Nutzlastklasse und Startort",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Nach der englischsprachigen Enzyklopädie muss ein orbitales Trägerfahrzeug seine Nutzlast mindestens bis an die Grenze des Weltraums heben und auf orbitale Horizontalgeschwindigkeit beschleunigen; suborbitale Fahrzeuge bringen sie auf geringere Geschwindigkeit oder starten steiler. Die NASA teilt Trägerfahrzeuge nach ihrer Nutzlast in eine niedrige Erdumlaufbahn in kleine, mittlere, schwere und superschwere ein. Startplätze liegen an Land, auf festen oder beweglichen Plattformen im Meer oder auf U-Booten, Träger können auch aus der Luft starten. Beim Luftstart trägt ein horizontal startendes Flugzeug eine kleinere Rakete in die Höhe; sie muss die dichte untere Atmosphäre nicht durchfliegen, ihre Düse kann für niedrigen Umgebungsdruck ausgelegt werden, und eine Startrampe entfällt. Begrenzt wird das Verfahren durch die Flugzeuggröße, zudem können große Querkräfte die Nutzlast beschädigen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung, zweiter und vierter Absatz; Abschnitt Mass to orbit, Einleitungssatz; Abschnitt General information, Unterabschnitt Launch platform locations"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Einleitung, erster Absatz; Abschnitt Advantages, erster und dritter Absatz; Abschnitt Disadvantages"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P12",
+          "text": "Flugbereich, Nutzlastklasse und Startort bilden das dritte Merkmal. Im Kindartikel deckt die Rakete suborbitale und orbitale Starts ab, die Trägerrakete nur Umlauf- und Fluchtbahnen, der Raumgleiter den Betrieb in der Erdumlaufbahn. Zielbahn und Nutzlastmasse bestimmen über die Raketengleichung den Geschwindigkeitsbedarf und damit Stufenzahl, seitliche Booster und Tankvolumen in Antriebssystem, Energieversorgungssystem und Fahrzeugstruktur; ein direkter Einschuss verlangt eine länger betriebsfähige, wiederzündbare Oberstufe. Der Startort ändert vor allem die Schnittstellen: Beim Luftstart treten Aufhängepunkte an der Fahrzeugstruktur an die Stelle der Startrampe, und das Trägerflugzeug versorgt das Fahrzeug bis zum Abwurf. Der Kindartikel hebt Nutzlastklasse und Startort nicht als eigene Merkmale hervor; die Rakete führt den Luftstart nur als Startart.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P2",
+              "P9",
+              "P11",
+              "A-0177/P3",
+              "A-0177/P12",
+              "A-0177/P14",
+              "A-0107 Variante V13 Startart (Startrampe am Boden, schwimmende Plattform, Abwurf von einem Trägerflugzeug) mit den Auswirkungen Aufhängepunkte und Versorgung durch das Trägerflugzeug statt der Startanlage",
+              "Funktionsprinzip: Nach der Raketengleichung wächst die nötige Treibstoffmasse mit Geschwindigkeitsbedarf und Nutzlastmasse; ein direkter Einschuss in eine hohe Bahn braucht eine antriebslose Freiflugphase und eine weitere Zündung"
+            ],
+            "schluss": "Zielbahn, Nutzlastklasse und Startort unterscheiden die Fahrzeugarten oder ihre Ausführungen und ändern Antriebssystem, Energieversorgungssystem und Fahrzeugstruktur sowie die Startschnittstelle."
+          },
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": [
+            "A-0177"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Trägerfahrzeuge teilen damit ein Grundmodell aus neun Hauptsystemen um einen massebestimmenden chemischen Raketenantrieb mit Konfigurationswechseln im Flug. Sie unterscheiden sich in Wiederverwendungsgrad und Rückkehrverfahren, in ihrer Rolle im Startsystem mit der Missionsdauer und in Flugbereich, Nutzlastklasse und Startort. Für die Wahl der Fahrzeugart entscheidet zuerst die Rolle: Soll das Fahrzeug Nutzlasten nur aussetzen, führt das zu Rakete oder Trägerrakete; soll es selbst in der Umlaufbahn arbeiten und auf einer Landebahn zurückkehren, zum Raumgleiter. Unter den Trägern entscheidet der Flugbereich, suborbitale Starts sprechen für die Rakete; danach legt der Wiederverwendungsgrad fest, welche Stufen ein Bergungs- und Landesystem erhalten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P6",
+              "P8",
+              "P10",
+              "P12",
+              "A-0177/P14"
+            ],
+            "schluss": "Ein gemeinsames Grundmodell mit drei strukturändernden Merkmalen deckt das Taxon ab; die Rolle im Startsystem, der Flugbereich und der Wiederverwendungsgrad führen in dieser Reihenfolge zur Fahrzeugart und Ausführung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0177"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "In SysML wird ein abstrakter Block Trägerfahrzeug mit den neun gemeinsamen Hauptsystemen als Teilen angelegt. Solange das Taxon nur den Kindartikel umfasst, fällt er mit dessen Grundblock zusammen; er bleibt eigene Ebene, damit später aufgenommene Bauweisen wie Luftstartsysteme ihn spezialisieren können. Rakete, Trägerrakete und Raumgleiter spezialisieren ihn über die Ebene des Kindartikels, etwa Trägerfahrzeug → Trägerrakete → Bergungs- und Landesystem → Landebeine oder Trägerfahrzeug → Raumgleiter → Fahrzeugstruktur und Fahrwerk → Hauptfahrwerk. Die drei Merkmale werden Variationspunkte: Wiederverwendung je Stufe, Rolle im Startsystem als Wahl zwischen Stufentrennsystem und Trägeranbindung, Startort als austauschbare Startschnittstelle.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P8",
+              "P10",
+              "P12",
+              "A-0177/P15"
+            ],
+            "schluss": "Ein abstrakter Grundblock oberhalb der Ebene des Kindartikels mit drei Variationspunkten bildet das Taxon ab und bleibt für weitere Bauweisen erweiterbar."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0177"
+          ]
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Taxonweit wiederverwendbare Teilmodelle sind das Flüssigkeitstriebwerk mit Treibstoffzulauf und Schubanschluss als Ports, die Treibstoffanlage mit Tankbedrückung, die Navigation aus Trägheitsmesseinheit und Satellitennavigationsempfänger, die Stromverteilung mit Bussystem und das Rückkehrpaket aus Wärmeschutz, Steuerflächen und Landeeinrichtung. Am Grundblock liegen außerdem die Startschnittstelle zu Startanlage oder Trägerflugzeug mit Halte-, Versorgungs- und Datenanschlüssen und die Nutzlastschnittstelle für Lasten und Trennbefehle. Internal Block Diagrams zeigen Treibstoff-, Schub-, Strom- und Datenflüsse, ein Zustandsdiagramm die Flugphasen von der Startvorbereitung über Stufen- oder Trägertrennung bis zum Aussetzen der Nutzlast oder zur Landung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P11",
+              "P12",
+              "A-0177/P16",
+              "A-0177 Modell: Flüsse S1 bis S9 (Treibstoff, Schub, Bordstrom, Befehle, Hydraulik, Trennbefehle, Nutzlastlasten)"
+            ],
+            "schluss": "Die Teilmodelle des Kindartikels sowie Start- und Nutzlastschnittstelle lassen sich einmal am Grundblock modellieren und in allen Spezialisierungen wiederverwenden."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0177"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Trägerfahrzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P3",
+          "P6",
+          "P13",
+          "P14"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P12"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P12"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E4",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8",
+          "P12"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E5",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E6",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E7",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E8",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E9",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E10",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5"
+        ],
+        "kategorie": "nebensysteme"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Treibstoff fördern",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P15"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Nutzlast aussetzen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P13"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P15"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Flugbahn automatisch halten",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Eintrittswärme abschirmen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E4",
+        "nach": "E3",
+        "art": "stoff",
+        "medium": "Brennstoff und Oxidator",
+        "absatz_ids": [
+          "P5",
+          "P15"
+        ],
+        "schnittstelle": "Treibstoffzulauf des Triebwerks"
+      },
+      {
+        "id": "S2",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub",
+        "absatz_ids": [
+          "P15"
+        ],
+        "schnittstelle": "Schubanschluss (Schubgerüst oder Trägeranbindung)"
+      },
+      {
+        "id": "S3",
+        "von": "E4",
+        "nach": "E7",
+        "art": "elektrisch",
+        "medium": "Bordstrom aus Bordnetzbatterien, Brennstoffzellen oder Solargenerator",
+        "absatz_ids": [
+          "P10",
+          "P15"
+        ],
+        "schnittstelle": "Einspeisung in die Stromverteilung"
+      },
+      {
+        "id": "S4",
+        "von": "E7",
+        "nach": "E8",
+        "art": "elektrisch",
+        "medium": "Strom für Bordrechner und Navigation",
+        "absatz_ids": [
+          "P15"
+        ],
+        "schnittstelle": "Verbraucherabgang der Stromverteilung"
+      },
+      {
+        "id": "S5",
+        "von": "E8",
+        "nach": "E3",
+        "art": "information",
+        "medium": "Triebwerksbefehle",
+        "absatz_ids": [
+          "P6",
+          "P15"
+        ],
+        "schnittstelle": "Bussystem"
+      },
+      {
+        "id": "S6",
+        "von": "E8",
+        "nach": "E5",
+        "art": "information",
+        "medium": "Stellbefehle für Schwenk- und Steuerflächenantriebe",
+        "absatz_ids": [
+          "P5",
+          "P15"
+        ],
+        "schnittstelle": "Bussystem"
+      },
+      {
+        "id": "S7",
+        "von": "E10",
+        "nach": "E5",
+        "art": "hydraulisch",
+        "medium": "Hydraulikdruck für hydraulische Stellantriebe (entfällt bei elektromechanischen)",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Hydraulikanschluss der Stellantriebe"
+      },
+      {
+        "id": "S8",
+        "von": "E8",
+        "nach": "E6",
+        "art": "information",
+        "medium": "Trennbefehle",
+        "absatz_ids": [
+          "P6",
+          "P15"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle (Bussystem oder Zündkreise der Trennvorrichtungen)"
+      },
+      {
+        "id": "S9",
+        "von": "E6",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Nutzlastlasten",
+        "absatz_ids": [
+          "P15"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle (Nutzlastadapter oder Nutzlasthalterungen)"
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E1",
+        "bezeichnung": "Wiederverwendungsgrad und Rückkehrverfahren",
+        "alternativen": [
+          "Einwegfahrzeug mit abgeworfenen Stufen und passivierter Oberstufe",
+          "Teilweise wiederverwendbar mit geborgener Erststufe oder geborgenen Boostern (senkrechte Landung oder Fallschirmbergung)",
+          "Vollständig wiederverwendbar mit allen Stufen",
+          "Selbst wiederverwendbares Raumfahrzeug mit horizontaler Gleitlandung"
+        ],
+        "auswahlkriterien": [
+          "Startkosten einschließlich Bergung und Aufarbeitung",
+          "Nutzlasteinbuße durch Treibstoffreserve, Landeeinrichtungen und Wärmeschutz",
+          "Landeort an Land, auf See oder auf einer Landebahn",
+          "Zuordnung nach A-0177: Einweg und geborgene Erststufe bei Rakete und Trägerrakete, alle Stufen nur bei der Trägerrakete, Gleitlandung beim Raumgleiter"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Senkrechte Landung: wiederzündbare und regelbare Flüssigkeitstriebwerke"
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Senkrechte Landung: Resttreibstoff für Bremszündung und Landung"
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Rückkehrende Stufe: eigene Steuerung nach der Trennung"
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Rückkehr: Wärmeschutz, beim Raumgleiter großflächiges Thermalschutzsystem"
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Senkrecht: Landebeine an der Stufenstruktur; horizontal: Tragflügel oder Auftriebskörper und Fahrwerk"
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Rückkehr: zusätzliches Bergungs- und Landesystem bei den Raketen, Bremssystem beim Raumgleiter"
+          }
+        ],
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E1",
+        "bezeichnung": "Rolle im Startsystem und Missionsdauer",
+        "alternativen": [
+          "Eigenständiger unbemannter Träger mit Flug bis zum Aussetzen der Nutzlast oder zur Landung",
+          "Gestartetes bemanntes Raumfahrzeug mit Betrieb in der Erdumlaufbahn",
+          "Gestartetes unbemanntes Raumfahrzeug mit Betrieb in der Erdumlaufbahn"
+        ],
+        "auswahlkriterien": [
+          "Aufgabe in der Umlaufbahn oder nur Transport",
+          "Besatzung an Bord",
+          "Verweildauer in der Umlaufbahn",
+          "Zuordnung nach A-0177: eigenständiger Träger bei Rakete und Trägerrakete, gestartetes Raumfahrzeug beim Raumgleiter"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E6",
+            "beschreibung": "Träger: Nutzlastverkleidung und Nutzlastadapter; Raumgleiter: Nutzlastraum mit Manipulator und Andocksystem"
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Träger: Bordnetzbatterien; Betrieb in der Umlaufbahn: Brennstoffzellen oder Solargenerator"
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Betrieb in der Umlaufbahn: aktive Thermalkontrolle mit Radiatoren"
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Träger: Trennstellen zwischen Stufen; Raumgleiter: Trägeranbindung"
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Träger: Leitstand, Flugsicherheitssystem und bei Mehrstufigkeit Stufentrennsystem; bemannter Raumgleiter: Cockpit und Lebenserhaltung"
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E1",
+        "bezeichnung": "Flugbereich und Nutzlastklasse",
+        "alternativen": [
+          "Suborbitale Flugbahn",
+          "Erdumlaufbahn mit Einschuss in eine Transferbahn",
+          "Erdumlaufbahn oder Fluchtbahn mit direktem Einschuss"
+        ],
+        "auswahlkriterien": [
+          "Zielbahn",
+          "Nutzlastmasse und Nutzlastklasse",
+          "Aufteilung des Bahnanhebens zwischen Oberstufe und Raumfahrzeug",
+          "Zuordnung nach A-0177: suborbital nur Rakete, Umlauf- und Fluchtbahnen Rakete und Trägerrakete, Betrieb in der Erdumlaufbahn Raumgleiter"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Stufenzahl, seitliche Booster und bei direktem Einschuss eine wiederzündbare Oberstufe"
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Tankvolumen und Betriebsdauer der Oberstufenversorgung"
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Anzahl der Stufen, Zwischenstufen und Boosteranbindungen"
+          }
+        ],
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E2",
+        "bezeichnung": "Startort",
+        "alternativen": [
+          "Startrampe an Land",
+          "Feste oder bewegliche Plattform auf See",
+          "Luftstart von einem Trägerflugzeug"
+        ],
+        "auswahlkriterien": [
+          "Fahrzeuggröße im Verhältnis zur Tragfähigkeit eines Trägerflugzeugs",
+          "Flexibilität bei Startrichtung und Wetter",
+          "Zulässige Querlasten auf die Nutzlast",
+          "Zuordnung: Luftstart nur als Startart der Rakete, Trägerrakete nach A-0177 ohne Luftstart als eigene Bauweise, Raumgleiter senkrecht mit Trägersystem"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Luftstart: Aufhängepunkte statt Startrampenanbindung"
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Luftstart: Versorgung durch das Trägerflugzeug bis zum Abwurf statt durch die Startanlage"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Luftstart: Auslegung der Nutzlastanbindung auf Querkräfte"
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Luftstart: Düse für niedrigen Umgebungsdruck"
+          }
+        ],
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Fahrzeug als eigenständiger Träger Nutzlasten nur aussetzen, oder soll es selbst Besatzung oder Fracht in der Erdumlaufbahn betreiben und danach auf einer Landebahn landen?",
+        "element_ids": [
+          "E1"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet zwischen Rakete oder Trägerrakete und Raumgleiter und damit über Stufentrennsystem, Nutzlastsystem und Landeeinrichtungen.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Muss das Trägerfahrzeug auch suborbitale Starts abdecken, oder nur Starts in Erdumlaufbahnen und Fluchtbahnen?",
+        "element_ids": [
+          "E1"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängt ab, ob die Rakete oder die Trägerrakete als Ausgangsmodell dient.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welche Nutzlastmasse soll in welche Zielbahn gebracht werden, und soll die Oberstufe direkt in die Zielbahn einschießen oder nur in eine Transferbahn?",
+        "element_ids": [
+          "E3",
+          "E4",
+          "E6"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Stufenzahl, Booster, Tankvolumen und die Wiederzündbarkeit der Oberstufe ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Welche Teile sollen geborgen und erneut geflogen werden, und sollen sie senkrecht, am Fallschirm oder horizontal auf einer Landebahn landen?",
+        "element_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E9"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Bergungs- und Landesystem oder Fahrwerk und Bremssystem, Wiederzündbarkeit der Triebwerke, Resttreibstoff und Wärmeschutz ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Soll das Fahrzeug eine Besatzung befördern, und wie lange soll es in der Umlaufbahn bleiben?",
+        "element_ids": [
+          "E1",
+          "E4",
+          "E9"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Cockpit oder Leitstand, Lebenserhaltung, Bordstromerzeugung und aktive Thermalkontrolle ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Soll das Fahrzeug von einer Startrampe an Land, von einer Plattform auf See oder aus der Luft von einem Trägerflugzeug starten?",
+        "element_ids": [
+          "E2",
+          "E4",
+          "E6"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Startschnittstelle, Aufhängepunkte, Versorgung bis zum Start und die Querlasten auf die Nutzlast ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E1",
+          "E3",
+          "E6"
+        ],
+        "thema": "Nutzlastleistung",
+        "kenngroessen": [
+          "Nutzlastmasse je Zielbahn",
+          "Nutzlastklasse",
+          "Einschussgenauigkeit"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E1",
+          "E3"
+        ],
+        "thema": "Wiederverwendung",
+        "kenngroessen": [
+          "Zahl der Flüge je Stufe",
+          "Aufarbeitungsdauer zwischen zwei Flügen",
+          "Nutzlasteinbuße gegenüber der Einwegkonfiguration"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR § 401.7, Begriffe Einweg-Startfahrzeug und wiederverwendbares Startfahrzeug (USA, kommerzielle Raumfahrt im Zuständigkeitsbereich der Federal Aviation Administration)",
+            "quellen_id": "Q1",
+            "fundstelle": "§ 401.7 Definitions: Expendable launch vehicle, Reusable launch vehicle (RLV)"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E1",
+          "E8"
+        ],
+        "thema": "Flugsicherheit und Flugabbruch",
+        "kenngroessen": [
+          "Zuverlässigkeit des Flugabbruchs",
+          "Verfügbarkeit von Telemetrie und Bahnverfolgung"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR § 401.7, Begriffe Flugabbruch und Flugsicherheitssystem (USA, kommerzielle Raumfahrt im Zuständigkeitsbereich der Federal Aviation Administration)",
+            "quellen_id": "Q1",
+            "fundstelle": "§ 401.7 Definitions: Flight abort, Flight safety system"
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E2",
+          "E4"
+        ],
+        "thema": "Startschnittstelle",
+        "kenngroessen": [
+          "Halte- und Abwurflasten",
+          "Versorgungsanschlüsse bis zum Start",
+          "Querlasten beim Luftstart"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Taxonomie: Das Taxon ist nur mit A-0177 besetzt. Luftstartsysteme (Q4, etwa Pegasus) erfüllen die Taxondefinition aus P3; A-0108 schließt luftgestützte Starts als eigene Bauweise aus, A-0107 führt den Abwurf vom Trägerflugzeug nur als Variante Startart. Im Inventar klären, ob unter A-0176 ein weiterer Kindartikel für Luftstartsysteme vorgesehen ist.",
+    "Taxonomie: Überschneidung von Raumgleiter (A-0109, unter A-0177) und Raumfähre (A-0111, unter Bemannte Raumfahrzeuge A-0178/A-0179); beide nehmen den Orbiter des Space Shuttle als Referenz. Abgrenzung oder Zusammenführung im Inventar klären.",
+    "Taxonomie: Höhenforschungsraketen und suborbitale wiederverwendbare Träger mit senkrechter Landung (Q2, Abschnitt Return to launch site, New Shepard) erfüllen die Taxondefinition; A-0108 schließt Höhenforschungsraketen aus, A-0177 suborbitale Raumflugzeuge. Prüfen, ob A-0107 sie abdeckt oder ein eigener Artikel nötig ist.",
+    "Recherche Behörde: NASA Space Technology Roadmaps, TA01 Launch Propulsion Systems (Entwurf November 2010, archivierte Fassung), Primärquelle der in Q2 genannten Nutzlastklassen; Ziel: Primärbeleg für P11 und das Anforderungsthema Nutzlastleistung.",
+    "Recherche Fachliteratur: Stufung, Konfigurationswechsel im Flug und Einfluss von Zielbahn und Nutzlastmasse auf Stufenzahl und Booster (Quelle: W. Ley, K. Wittmann, W. Hallmann: Handbuch der Raumfahrttechnik, Kapitel Raumtransportsysteme; Suchbegriffe: launch vehicle staging optimization, direct injection versus transfer orbit upper stage restart), um P6 und P12 zu belegen.",
+    "Recherche Regelwerk: europäische Regelungen für Start- und Wiedereintrittsfahrzeuge (französisches Weltraumgesetz Loi relative aux opérations spatiales mit technischen Vorschriften des CNES) als Ergänzung zu den US-Begriffen aus Q1."
+  ]
+}
