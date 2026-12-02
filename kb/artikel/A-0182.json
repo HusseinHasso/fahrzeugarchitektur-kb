@@ -4,7 +4,7 @@
   "artikeltyp": "uebersicht",
   "titel": "Landefahrzeuge",
   "betrachtungsumfang": "Übersicht über Raumfahrzeuge, die auf einem anderen Himmelskörper als der Erde aufsetzen, mit dem einzigen Kindartikel Planetare Erkundung (A-0183: Lander, Mondrover und Marsrover, jeweils einschließlich des Leitstands auf der Erde): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Antriebsarten werden nur vergleichend behandelt; die Energiespeicher und Energiewandler des chemischen Abstiegsantriebs und des elektrischen Radantriebs sind in den Blattartikeln unter A-0183 modelliert. Bemannte Landefähren, Aufstiegsstufen für die Rückkehr in eine Umlaufbahn und Penetratoren gehören nach der Definition zum Taxon, deckt aber kein Kindartikel ab; sie werden nur als Unterscheidungsmerkmale beschrieben, ihre Energiespeicher und Energiewandler (etwa Treibstofftanks und Aufstiegstriebwerk) sind ausdrücklich nicht modelliert. Nicht abgedeckt sind Impaktoren, reine Atmosphärensonden und Ballone sowie Kapseln, die auf der Erde landen; Trägerrakete, Orbiter und Mutterfahrzeug kommen nur als Schnittstellenpartner vor. Regelwerke werden nicht behandelt; sie stehen in den Kindartikeln.",
-  "status": "in_arbeit",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [
     "A-0183"
@@ -69,6 +69,16 @@
       "abgerufen": true,
       "abrufdatum": "2026-12-02",
       "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q7",
+      "titel": "Starship HLS",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "oldid 1382739513",
+      "url": "https://en.wikipedia.org/w/index.php?title=Starship_HLS&oldid=1382739513",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
     }
   ],
   "abschnitte": [
@@ -132,7 +142,7 @@
             ],
             "schluss": "Die zehn geteilten Hauptsysteme und die Bordkette des Kindartikels bilden den Ausgangspunkt des Grundmodells; das Bergungs- und Landesystem ist dort nur beim Lander Teil des Fahrzeugs."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "herangezogene_artikel_ids": [
             "A-0183"
           ]
@@ -151,18 +161,20 @@
         },
         {
           "absatz_id": "P5",
-          "text": "Das Grundmodell trägt damit über die Planetare Erkundung hinaus. Jedes Landefahrzeug braucht eine Fahrzeugstruktur, die Start- und Aufsetzlasten trägt, ein Energieversorgungssystem, Elektrik und Elektronik, einen Bordrechner mit Funkstrecke zum Leitstand und ein Thermomanagement; jedes, das selbst aufsetzt, zudem ein Antriebssystem für Abstieg und Lage und Navigationssensorik für Höhe und Lage. Die Apollo-Landefähre lässt sich so gliedern: Landetriebwerk und Lageregelung als Antriebssystem, Tanks im Energieversorgungssystem, Radar und Inertialmesseinheit im Lenksystem wie beim Lander des Kindartikels, Landebeine im Bergungs- und Landesystem. Neu sind der Besatzungsraum mit Druckkabine und die Umweltkontrolle, die das unbemannte Grundmodell nicht kennt.",
+          "text": "Das Grundmodell trägt damit über die Planetare Erkundung hinaus. Jedes Landefahrzeug braucht eine Fahrzeugstruktur, die Start- und Aufsetzlasten trägt, ein Energieversorgungssystem, Elektrik und Elektronik, einen Bordrechner mit Funkstrecke zum Leitstand und ein Thermomanagement; jedes, das selbst aufsetzt, zudem Mittel zum Abbau der Annäherungsgeschwindigkeit: ohne Atmosphäre bei nennenswerter Schwerkraft ein Antriebssystem für Abstieg und Lage mit Navigationssensorik, in dichter Atmosphäre gegebenenfalls nur Fallschirm und Landevorrichtung, auf Kleinkörpern Dämpfung und Verankerung nach ballistischem Abstieg. Die Apollo-Landefähre lässt sich so gliedern: Landetriebwerk und Lageregelung als Antriebssystem, Tanks im Energieversorgungssystem, Radar und Inertialmesseinheit im Lenksystem wie beim Lander des Kindartikels, Landebeine im Bergungs- und Landesystem. Neu sind der Besatzungsraum mit Druckkabine und die Umweltkontrolle, die das unbemannte Grundmodell nicht kennt.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P4",
+              "P6",
               "A-0183/P3",
               "A-0183/P4",
               "A-0183/P8",
-              "Funktionsprinzip: Ein Fahrzeug, das selbst weich aufsetzt, muss Geschwindigkeit und Lage über eigenen Schub regeln und dafür Höhe und Lage messen"
+              "A-0116/P25",
+              "Funktionsprinzip: Ein Fahrzeug, das selbst weich aufsetzt, muss seine Annäherungsgeschwindigkeit abbauen; ohne Atmosphäre bei nennenswerter Schwerkraft geht das nur über eigenen Schub, für dessen Regelung Höhe und Lage gemessen werden müssen, während dichte Atmosphäre oder sehr geringe Schwerkraft den Schub entbehrlich machen können"
             ],
-            "schluss": "Die Hauptsystemgliederung des Kindartikels lässt sich auf die bemannte Landefähre übertragen; diese ergänzt Besatzungsraum und Umweltkontrolle."
+            "schluss": "Die Hauptsystemgliederung des Kindartikels lässt sich auf die bemannte Landefähre übertragen, die Besatzungsraum und Umweltkontrolle ergänzt; ein Abstiegsantrieb ist nur ohne Atmosphäre bei nennenswerter Schwerkraft zwingend."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [
@@ -189,17 +201,20 @@
         },
         {
           "absatz_id": "P7",
-          "text": "Eintritt, Abstieg und Aufsetzen sind damit die gemeinsame Kernfunktion des Taxons. Jedes Landefahrzeug muss seine Annäherungsgeschwindigkeit abbauen, ohne Atmosphäre allein mit Schub, mit Atmosphäre zuerst mit Hitzeschild und Fallschirm, und die Restenergie beim Aufsetzen über Landebeine, Airbags oder eine Verankerung aufnehmen; Landebeine stützen das Fahrzeug danach ab. Diese Elemente bilden das Bergungs- und Landesystem. Es gehört in den Grundblock, bleibt aber optional, weil Rover nach dem Kindartikel von einem anderen Fahrzeug abgesetzt werden: gefaltet an Seilzügen, über Rampen, per Kran oder vom Abstiegsmodul. Aus dem Abstieg folgen taxonweite Anforderungen an Navigation, Bordautonomie und die Aufsetzlasten der Fahrzeugstruktur.",
+          "text": "Eintritt, Abstieg und Aufsetzen sind damit die gemeinsame Kernfunktion des Taxons. Jedes Landefahrzeug muss seine Annäherungsgeschwindigkeit abbauen, ohne Atmosphäre bei nennenswerter Schwerkraft mit Schub, auf Kleinkörpern gegebenenfalls ballistisch mit Verankerung, mit Atmosphäre zuerst mit Hitzeschild und Fallschirm, und die Restenergie beim Aufsetzen über Landebeine, Airbags oder eine Verankerung aufnehmen, beim Penetrator über Struktur und Bordgeräte; Landebeine stützen das Fahrzeug danach ab. Diese Elemente bilden das Bergungs- und Landesystem, das im Grundblock optional bleibt, weil Rover nach dem Kindartikel von einem anderen Fahrzeug abgesetzt werden. Aus dem Abstieg folgen taxonweite Anforderungen an Navigation, Bordautonomie und die Aufsetzlasten der Fahrzeugstruktur.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
+              "P1",
               "P6",
               "A-0183/P11",
               "A-0183/P8",
-              "Funktionsprinzip: Die Annäherungsgeschwindigkeit muss vor dem Aufsetzen durch Luftwiderstand oder Schub abgebaut und die Restenergie beim Aufsetzen aufgenommen werden"
+              "A-0116/P24",
+              "A-0116/P25",
+              "Funktionsprinzip: Die Annäherungsgeschwindigkeit muss vor dem Aufsetzen durch Luftwiderstand, Schub oder, bei sehr geringer Schwerkraft, schon durch die geringe Fallgeschwindigkeit begrenzt und die Restenergie beim Aufsetzen aufgenommen werden, durch Dämpfung oder, beim harten Aufprall, durch Struktur und Bordgeräte"
             ],
-            "schluss": "Eintritt, Abstieg und Aufsetzen sind allen Landefahrzeugen gemeinsam; das ausführende Bergungs- und Landesystem ist optionaler Teil des Grundblocks, weil abgesetzte Rover es nicht selbst besitzen."
+            "schluss": "Eintritt, Abstieg und Aufsetzen sind allen Landefahrzeugen gemeinsam, das Verfahren richtet sich nach Atmosphäre und Schwerkraft; das ausführende Bergungs- und Landesystem ist optionaler Teil des Grundblocks, weil abgesetzte Rover es nicht selbst besitzen."
           },
           "sicherheit": "mittel",
           "herangezogene_artikel_ids": [
@@ -214,7 +229,7 @@
       "absaetze": [
         {
           "absatz_id": "P8",
-          "text": "Nach der NASA besteigen Besatzungen das Human Landing System des Artemis-Programms in der Mondumlaufbahn, steigen zur Oberfläche ab, sammeln Proben, führen Experimente aus und kehren mit ihm in die Umlaufbahn zurück; die Fähre muss mit mehreren Systemen koppeln, in verschiedenen Regionen landen und auf frühen Expeditionen als Habitat dienen. Die Mars Ascent Vehicle ist eine leichte Rakete, die im Sample Retrieval Lander zum Mars reisen, dort mit Probenröhrchen beladen werden und als erste Rakete von der Oberfläche eines anderen Planeten in eine Umlaufbahn starten soll. Im Programm Commercial Lunar Payload Services kauft die NASA bei Unternehmen die Lieferung von Nutzlasten zur Mondoberfläche einschließlich Nutzlastintegration, Missionsbetrieb, Start und Landung. Bei Chang'e 6 trennte sich nach der englischsprachigen Enzyklopädie die Kombination aus Lander, Aufstiegsstufe und Rover vor der Landung vom Orbiter, und die Aufstiegsstufe brachte die Proben in die Mondumlaufbahn zurück.",
+          "text": "Nach der NASA besteigen Besatzungen das Human Landing System des Artemis-Programms in der Mondumlaufbahn, steigen zur Oberfläche ab, sammeln Proben, führen Experimente aus und kehren mit ihm zurück; die Fähre muss mit mehreren Systemen koppeln, in verschiedenen Regionen landen und auf frühen Expeditionen als Habitat dienen. Die Mars Ascent Vehicle ist eine leichte Rakete, die im Sample Retrieval Lander zum Mars reisen, dort mit Probenröhrchen beladen werden und als erste Rakete von der Oberfläche eines anderen Planeten in eine Umlaufbahn starten soll. Im Programm Commercial Lunar Payload Services kauft die NASA bei Unternehmen die Lieferung von Nutzlasten zur Mondoberfläche einschließlich Nutzlastintegration, Missionsbetrieb, Start und Landung. Bei Chang'e 6 trennte sich nach der englischsprachigen Enzyklopädie die Kombination aus Lander, Aufstiegsstufe und Rover vor der Landung vom Orbiter, und die Aufstiegsstufe brachte die Proben in die Mondumlaufbahn zurück; das Starship HLS, dort als Mondlandevariante des Raumschiffs Starship beschrieben, wird in der Erdumlaufbahn betankt, nutzt seine Raptor-Triebwerke für den größten Teil von Landung und Aufstieg und startet selbst vom Mond in die Mondumlaufbahn zurück.",
           "begruendung": "belegt",
           "belege": [
             {
@@ -232,13 +247,17 @@
             {
               "quellen_id": "Q2",
               "fundstelle": "Abschnitt Landers, Unterabschnitt Lunar, Absatz zu Chang'e 6"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Einleitung, Absätze 1 und 2; Abschnitt Description, Unterabschnitt Starship Human Landing System, Absatz 2 (Raptor engines used during launch and the majority of the landing and ascent phases); Abschnitt Mission profiles, Unterabschnitt Lunar missions, Absatz zum Ablauf ab der Halo-Umlaufbahn (lift off from the Moon and return to lunar orbit)"
             }
           ],
           "herangezogene_artikel_ids": []
         },
         {
           "absatz_id": "P9",
-          "text": "Daraus folgt das erste Unterscheidungsmerkmal, die Aufgabe nach dem Aufsetzen. Der Kindartikel deckt nur die Untersuchung vor Ort ab, ortsfest beim Lander, fahrend bei den Rovern. Liefert ein Lander Nutzlasten Dritter ab, bleibt das Grundmodell erhalten; das Nutzlastsystem wird zur Schnittstelle für Halterung, Strom und Daten, und die Nutzlast wird ausgesetzt oder bleibt auf dem Lander. Soll das Fahrzeug Besatzung oder Proben in eine Umlaufbahn zurückbringen, kommt eine Aufstiegsstufe hinzu: ein zweites Antriebssystem mit eigenen Tanks, ein Stufentrennsystem, wenn die Abstiegsstufe als Startplattform zurückbleibt, und die Übergabe an einen Orbiter, bei Besatzung als Rendezvous mit Kopplung, in Fahrzeugsteuerung und Information. Die Aufstiegsstufe gehört entweder zum Fahrzeug wie bei der Apollo-Fähre oder ist Nutzlast des Landers wie die Mars Ascent Vehicle.",
+          "text": "Das erste Unterscheidungsmerkmal ist die Aufgabe nach dem Aufsetzen. Der Kindartikel deckt nur die Untersuchung vor Ort ab, ortsfest beim Lander, fahrend bei den Rovern. Liefert ein Lander Nutzlasten Dritter ab, bleibt das Grundmodell erhalten; das Nutzlastsystem wird zur Schnittstelle für Halterung, Strom und Daten, und die Nutzlast wird ausgesetzt oder bleibt auf dem Lander. Soll das Fahrzeug Besatzung oder Proben in eine Umlaufbahn zurückbringen, kommt entweder eine Aufstiegsstufe mit eigenem Antriebssystem, eigenen Tanks und, wenn die Abstiegsstufe als Startplattform zurückbleibt, einem Stufentrennsystem hinzu, oder das ganze Fahrzeug startet wie das Starship HLS mit demselben Antriebssystem wieder, mit Tanks für beide Phasen. Fahrzeugsteuerung und Information übergibt an einen Orbiter, bei Besatzung als Rendezvous mit Kopplung. Die Aufstiegsstufe gehört zum Fahrzeug wie bei der Apollo-Fähre oder ist Nutzlast des Landers wie die Mars Ascent Vehicle.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -249,7 +268,7 @@
               "A-0183/P8",
               "A-0183/P15"
             ],
-            "schluss": "Untersuchung vor Ort, Nutzlastlieferung und Rückstart von Besatzung oder Proben sind die Lösungen des Merkmals; der Rückstart ergänzt Aufstiegsantrieb, Tanks, Stufentrennung und Übergabe an einen Orbiter."
+            "schluss": "Untersuchung vor Ort, Nutzlastlieferung und Rückstart von Besatzung oder Proben sind die Lösungen des Merkmals; der Rückstart ergänzt entweder eine Aufstiegsstufe mit eigenem Antrieb, Tanks und Stufentrennung oder nutzt Antriebssystem und Tanks des ganzen Fahrzeugs für Abstieg und Aufstieg, jeweils mit Übergabe an einen Orbiter."
           },
           "sicherheit": "mittel",
           "aussagetyp": "variante",
@@ -265,7 +284,7 @@
       "absaetze": [
         {
           "absatz_id": "P10",
-          "text": "Das zweite Merkmal ist die Besatzung. Im Kindartikel kann nur der Mondrover Menschen tragen, drucklos, vom Fahrerplatz geführt und mit Bremssystem sowie Beleuchtung und Sicht; Lander und Marsrover sind unbemannt. Eine bemannte Landefähre ergänzt einen Besatzungsraum mit Druckkabine, Luken, Fenstern und Bedienpulten, eine Lebenserhaltung, die Atemluft aufbereitet und die Kabine temperiert, und Sicherheitsfunktionen für die Besatzung, die Assistenz und Sicherheit zur Fahrerassistenz und Sicherheit erweitern. Weil die Besatzung zurückkehren soll, ist sie an eine Aufstiegsstufe gebunden; dient die Fähre als Habitat, wachsen mit der Aufenthaltsdauer Energieversorgungssystem und Thermomanagement. Der Leitstand verliert die alleinige Führung, bleibt aber für Überwachung und Funk zuständig.",
+          "text": "Das zweite Merkmal ist die Besatzung. Im Kindartikel kann nur der Mondrover Menschen tragen, drucklos, vom Fahrerplatz geführt und mit Bremssystem sowie Beleuchtung und Sicht; Lander und Marsrover sind unbemannt. Eine bemannte Landefähre ergänzt einen Besatzungsraum mit Druckkabine, Luken, Fenstern und Bedienpulten, eine Lebenserhaltung, die Atemluft aufbereitet und die Kabine temperiert, und Sicherheitsfunktionen für die Besatzung, die Assistenz und Sicherheit zur Fahrerassistenz und Sicherheit erweitern. Weil die Besatzung zurückkehren soll, braucht sie eine Aufstiegsstufe oder ein einstufiges, wieder startfähiges Fahrzeug; dient die Fähre als Habitat, wachsen mit der Aufenthaltsdauer Energieversorgungssystem und Thermomanagement. Der Leitstand verliert die alleinige Führung, bleibt aber für Überwachung und Funk zuständig.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -278,7 +297,7 @@
               "A-0183/P3",
               "Glossarvorgaben: Besatzungsraum für bemannte Raumfahrzeuge mit Druckkabine; Fahrerassistenz und Sicherheit mit Fahrer an Bord"
             ],
-            "schluss": "Unbemannter Betrieb, Besatzung ohne Druckkabine und Besatzung in einer Landefähre mit Druckkabine sind die Lösungen; Besatzung bindet an eine Aufstiegsstufe und vergrößert Lebenserhaltung, Energie- und Wärmehaushalt."
+            "schluss": "Unbemannter Betrieb, Besatzung ohne Druckkabine und Besatzung in einer Landefähre mit Druckkabine sind die Lösungen; Besatzung verlangt eine Aufstiegsstufe oder ein wieder startfähiges Fahrzeug und vergrößert Lebenserhaltung, Energie- und Wärmehaushalt."
           },
           "sicherheit": "mittel",
           "aussagetyp": "variante",
@@ -294,7 +313,7 @@
       "absaetze": [
         {
           "absatz_id": "P11",
-          "text": "Das dritte Merkmal ist das Aufsetzverfahren. Der Kindartikel nennt für den Lander Landebeine, Airbags und Verankerung, für die Rover das Absetzen von einem Landefahrzeug. Landebeine verlangen einen geregelten Schubabstieg bis zum Aufsetzen; Airbags dämpfen den Aufprall nach kurzem Fall, das Fahrzeug muss danach aus ihnen freikommen; eine Verankerung ist auf Kleinkörpern mit sehr geringer Schwerkraft nötig. Der Penetrator setzt hart auf und dringt in den Boden ein: Fahrzeugstruktur, Elektronik und Energieversorgungssystem müssen eine sehr hohe Verzögerung überstehen, ein geregelter Abstiegsantrieb entfällt, und die Daten laufen meist über einen Orbiter. Das Verfahren ändert Bergungs- und Landesystem, Antriebssystem, Fahrzeugstruktur und die Navigationssensorik im Lenksystem.",
+          "text": "Das dritte Merkmal ist das Aufsetzverfahren. Der Kindartikel nennt für den Lander Landebeine, Airbags und Verankerung, für die Rover das Absetzen von einem Landefahrzeug. Landebeine verlangen ohne dichte Atmosphäre einen geregelten Schubabstieg; in dichter Atmosphäre kann der Fallschirm bis zum Boden verzögern, und die Beine dämpfen eine höhere Aufsetzgeschwindigkeit; Airbags dämpfen den Aufprall nach kurzem Fall, das Fahrzeug muss danach aus ihnen freikommen; eine Verankerung ist auf Kleinkörpern mit sehr geringer Schwerkraft nötig. Der Penetrator setzt hart auf und dringt in den Boden ein: Fahrzeugstruktur, Elektronik und Energieversorgungssystem müssen eine sehr hohe Verzögerung überstehen, und ein geregelter Abstiegsantrieb entfällt. Das Verfahren ändert Bergungs- und Landesystem, Antriebssystem, Fahrzeugstruktur und die Navigationssensorik im Lenksystem.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -304,10 +323,11 @@
               "P7",
               "A-0183/P11",
               "A-0183/P8",
+              "A-0116/P25",
               "Q1, Abschnitt Penetrator Spacecraft",
               "Funktionsprinzip: Ein harter Aufprall ersetzt den geregelten Abstieg, verlagert die Last aber auf Struktur und Bordgeräte"
             ],
-            "schluss": "Landebeine mit Schubabstieg, Airbags, Verankerung, Absetzen und harter Aufprall sind die Lösungen; sie ändern Bergungs- und Landesystem, Antriebssystem, Fahrzeugstruktur und Lenksystem."
+            "schluss": "Landebeine mit Schubabstieg, Landebeine nach Fallschirmabstieg, Airbags, Verankerung, Absetzen und harter Aufprall sind die Lösungen; sie ändern Bergungs- und Landesystem, Antriebssystem, Fahrzeugstruktur und Lenksystem."
           },
           "sicherheit": "gering",
           "aussagetyp": "variante",
@@ -351,7 +371,7 @@
       "absaetze": [
         {
           "absatz_id": "P13",
-          "text": "In SysML bildet ein abstrakter Block Landefahrzeug den Grundblock. Pflichtteile sind Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Lenksystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit sowie Thermomanagement; Antriebssystem und Lenksystem bleiben wie im Kindartikel abstrakt. Das Bergungs- und Landesystem ist ein optionales Teil. Der Block Planetares Erkundungsfahrzeug aus dem Kindartikel spezialisiert den Grundblock unverändert. Ein späterer Block Bemannte Landefähre ergänzt Besatzungsraum und Stufentrennsystem, eine Aufstiegsstufe wird als eigener Block geführt, den die Landefähre als Teil und der Lander als Nutzlast einbindet, und ein Block Penetrator müsste die Pflicht zum Antriebssystem lockern. Pfade sind etwa Landefahrzeug → Planetares Erkundungsfahrzeug → Lander → Bergungs- und Landesystem → Landevorrichtung → Landebeine, Landefahrzeug → Bemannte Landefähre → Aufstiegsstufe → Antriebssystem → Aufstiegstriebwerk und Landefahrzeug → Bergungs- und Landesystem → Eintrittskapsel → Hitzeschild.",
+          "text": "In SysML bildet ein abstrakter Block Landefahrzeug den Grundblock. Pflichtteile sind Fahrzeugstruktur, Energieversorgungssystem, Lenksystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit sowie Thermomanagement; das Lenksystem bleibt wie im Kindartikel abstrakt. Optional sind das Bergungs- und Landesystem und das ebenfalls abstrakte Antriebssystem, das Penetratoren, Fallschirm- und ballistische Landungen nicht brauchen. Der Block Planetares Erkundungsfahrzeug aus dem Kindartikel spezialisiert den Grundblock unverändert. Ein späterer Block Bemannte Landefähre ergänzt den Besatzungsraum und optional Stufentrennsystem und Aufstiegsstufe, einen eigenen Block, den auch der Lander als Nutzlast einbinden kann; die einstufige Landefähre nutzt ihr Antriebssystem für Abstieg und Aufstieg. Pfade sind etwa Landefahrzeug → Planetares Erkundungsfahrzeug → Lander → Bergungs- und Landesystem → Landevorrichtung → Landebeine, Landefahrzeug → Bemannte Landefähre → Aufstiegsstufe → Antriebssystem → Aufstiegstriebwerk und Landefahrzeug → Bergungs- und Landesystem → Eintrittskapsel → Hitzeschild.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -362,9 +382,10 @@
               "P9",
               "P10",
               "P11",
-              "A-0183/P14"
+              "A-0183/P14",
+              "A-0116/P25"
             ],
-            "schluss": "Ein Grundblock mit den zehn geteilten Hauptsystemen und optionalem Bergungs- und Landesystem trägt den Block des Kindartikels unverändert und lässt Spezialisierungen für Landefähre, Aufstiegsstufe und Penetrator zu."
+            "schluss": "Ein Grundblock mit den geteilten Hauptsystemen, in dem Antriebssystem und Bergungs- und Landesystem optional sind, trägt den Block des Kindartikels unverändert und lässt Spezialisierungen für ein- und zweistufige Landefähren, Aufstiegsstufe und Penetrator zu."
           },
           "sicherheit": "gering",
           "aussagetyp": "modellannahme",
@@ -913,7 +934,8 @@
           "Untersuchung vor Ort ohne Rückstart, ortsfest oder fahrend",
           "Lieferung von Nutzlasten Dritter zur Oberfläche",
           "Rückstart von Proben mit einer Aufstiegsstufe in eine Umlaufbahn",
-          "Absetzen und Rückführen einer Besatzung mit einer Aufstiegsstufe"
+          "Absetzen und Rückführen einer Besatzung mit einer Aufstiegsstufe",
+          "Rückstart von Besatzung oder Proben mit derselben Stufe (einstufiges Landefahrzeug, gegebenenfalls in der Umlaufbahn betankt)"
         ],
         "auswahlkriterien": [
           "Ob Proben oder Besatzung die Oberfläche wieder verlassen müssen",
@@ -922,8 +944,12 @@
         ],
         "auswirkungen": [
           {
+            "element_id": "E3",
+            "beschreibung": "Zweites Antriebssystem in der Aufstiegsstufe oder ein Antriebssystem für Abstieg und Aufstieg beim einstufigen Landefahrzeug."
+          },
+          {
             "element_id": "E4",
-            "beschreibung": "Zusätzliche Tanks für den Aufstiegsantrieb beim Rückstart."
+            "beschreibung": "Zusätzliche Tanks für den Aufstiegsantrieb einer Aufstiegsstufe, beim einstufigen Landefahrzeug Tanks für Abstieg und Aufstieg mit gegebenenfalls einer Betankungsschnittstelle."
           },
           {
             "element_id": "E7",
@@ -935,7 +961,7 @@
           },
           {
             "element_id": "E2",
-            "beschreibung": "Abstiegsstufe als Startplattform mit Stufentrennsystem beim Rückstart."
+            "beschreibung": "Abstiegsstufe als Startplattform mit Stufentrennsystem beim Rückstart mit Aufstiegsstufe; entfällt beim einstufigen Landefahrzeug."
           }
         ],
         "absatz_ids": [
@@ -985,6 +1011,7 @@
         "bezeichnung": "Aufsetzverfahren",
         "alternativen": [
           "Landebeine mit geregeltem Schubabstieg",
+          "Landebeine nach Fallschirmabstieg ohne Abstiegsantrieb (dichte Atmosphäre)",
           "Airbags nach Fallschirm- und Raketenbremsung",
           "Verankerung auf Kleinkörpern mit sehr geringer Schwerkraft",
           "Absetzen durch ein anderes Landefahrzeug",
@@ -999,7 +1026,7 @@
         "auswirkungen": [
           {
             "element_id": "E3",
-            "beschreibung": "Geregelter Abstiegsantrieb bei Landebeinen, entfällt beim Penetrator."
+            "beschreibung": "Geregelter Abstiegsantrieb bei Landebeinen ohne dichte Atmosphäre, entfällt bei Fallschirmlandung und beim Penetrator."
           },
           {
             "element_id": "E2",
@@ -1038,14 +1065,15 @@
       },
       {
         "id": "K2",
-        "frage": "Wird eine Aufstiegsstufe als Teil des Landefahrzeugs oder als eigene Nutzlast des Landers ausgelegt, und bleibt die Abstiegsstufe als Startplattform zurück?",
+        "frage": "Startet das Fahrzeug als Ganzes wieder, wird eine Aufstiegsstufe als Teil des Landefahrzeugs ausgelegt oder als Nutzlast des Landers, und bleibt eine Abstiegsstufe als Startplattform zurück?",
         "element_ids": [
           "E3",
+          "E4",
           "E7",
           "E2"
         ],
         "anlass": "architekturentscheidung",
-        "relevanz": "Die Antwort bestimmt, ob ein Stufentrennsystem und ein zweites Antriebssystem zum Fahrzeug gehören oder über die Landerhalterung angebunden werden.",
+        "relevanz": "Die Antwort bestimmt, ob ein Antriebssystem mit Tanks für Abstieg und Aufstieg genügt oder ein Stufentrennsystem und ein zweites Antriebssystem zum Fahrzeug gehören oder über die Landerhalterung angebunden werden.",
         "variante_ids": [
           "V1"
         ]
