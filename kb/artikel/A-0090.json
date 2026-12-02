@@ -3,7 +3,7 @@
   "artikel_id": "A-0090",
   "artikeltyp": "blatt",
   "titel": "Fesselballon",
-  "betrachtungsumfang": "Generische Referenzarchitektur des unmotorisierten, über ein Halteseil mit einer Bodenstation verbundenen Ballons (leichter als Luft), vom kleinen unbemannten Werbe- und Leuchtballon über den bemannten Passagier-Fesselballon bis zum großen aerodynamisch geformten Aerostat mit Radar-, Kamera- oder Funknutzlast, einschließlich Halteseil, Winde, Ankerstation, Leitstand und Gasversorgung am Boden. Auftriebsprinzipien: Gasballon (Helium, historisch Wasserstoff) und Heißluft-Fesselballon. Antriebsarten: keine (kein Vortrieb; Höhenänderung über die Winde). Betrachtete Energieversorgung an Bord: keine, Bordnetzbatterie, Bordstromaggregat (Energiespeicher Kraftstofftank, Energiewandler Verbrennungsmotor mit Generator), Bodenstromversorgung über Leiter im Halteseil; beim Heißluft-Fesselballon Flüssiggasflaschen als Speicher und Brenner als Wandler. Ausgeschlossen sind Freiballone, Luftschiffe, Drachen ohne Traggas, gefesselte Drehflügler und unbemannte Fesselfluggeräte, Solarballone, Hebeballone und Bojen.",
+  "betrachtungsumfang": "Generische Referenzarchitektur des unmotorisierten, über ein Halteseil mit einer Bodenstation verbundenen Ballons (leichter als Luft), vom kleinen unbemannten Werbe- und Leuchtballon über den bemannten Passagier-Fesselballon bis zum großen aerodynamisch geformten Aerostat mit Radar-, Kamera- oder Funknutzlast, einschließlich Halteseil, Winde, Ankerstation, Leitstand und Gasversorgung am Boden. Auftriebsprinzipien: Gasballon (Helium, historisch Wasserstoff) und Heißluft-Fesselballon. Vortrieb: keiner (Höhenänderung beim Gasballon über die Winde, beim Heißluft-Fesselballon über den Brenner); das Antriebssystem treibt nur den Generator des Bordstromaggregats. Betrachtete Energieversorgung an Bord: keine, Bordnetzbatterie, Bordstromaggregat (Energiespeicher Kraftstofftank, Energiewandler Verbrennungsmotor mit Generator), Bodenstromversorgung über Leiter im Halteseil; beim Heißluft-Fesselballon Flüssiggasflaschen als Speicher und Brenner als Wandler. Ausgeschlossen sind Freiballone, Luftschiffe, Drachen ohne Traggas, gefesselte Drehflügler und unbemannte Fesselfluggeräte, Solarballone, Hebeballone und Bojen.",
   "status": "in_arbeit",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
@@ -150,15 +150,17 @@
         },
         {
           "absatz_id": "P2",
-          "text": "Dieser Artikel beschreibt den Fesselballon als Gesamtsystem aus Ballon, Halteseil und Bodenstation, vom unbemannten Werbeballon über den Passagierballon bis zum Aerostat mit Radar- oder Funknutzlast. Die Bodenstation gehört zur Systemgrenze, weil der Ballon ohne Antrieb Höhe und Lage nur über Seil und Winde ändert. Mechanische, pneumatische, elektrische, stoffliche und informationstechnische Schnittstellen koppeln die Systeme; das Halteseil bündelt Kraft-, Energie- und Datenpfad. Die Dekomposition führt von den Hauptsystemen über Subsysteme zu Komponenten.",
+          "text": "Dieser Artikel beschreibt den Fesselballon als Gesamtsystem aus Ballon, Halteseil und Bodenstation. Die Bodenstation gehört zur Systemgrenze, weil der Gasballon ohne Vortrieb seine Höhe nur über Halteseil und Winde ändert. Mechanische, pneumatische, elektrische, stoffliche und informationstechnische Schnittstellen koppeln die Systeme; das Halteseil bündelt Kraft-, Energie- und Datenpfad. Die Dekomposition führt über Subsysteme zu Komponenten.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P1",
-              "Ohne Antrieb ist das Halteseil mit der Winde die einzige Stelleinrichtung für Höhe und Lage"
+              "P7",
+              "Ohne Antrieb sind beim Gasballon Halteseil und Winde die einzige Stelleinrichtung für die Höhe",
+              "Beim Heißluftballon ändert die Wärmezufuhr über den Brenner den Auftrieb und damit die Höhe; die Halteleinen begrenzen sie nur"
             ],
-            "schluss": "Die Systemgrenze umfasst Ballon, Halteseil und Bodenstation; das Halteseil ist die zentrale Schnittstelle."
+            "schluss": "Die Systemgrenze umfasst Ballon, Halteseil und Bodenstation; das Halteseil ist die zentrale Schnittstelle, beim Gasballon als Stelleinrichtung der Höhe, beim Heißluft-Fesselballon als Begrenzung."
           },
           "sicherheit": "mittel",
           "aussagetyp": "modellannahme",
@@ -197,7 +199,7 @@
         },
         {
           "absatz_id": "P4",
-          "text": "Die Fahrzeugstruktur gliedert sich in die Hüllenstruktur mit Hülle und Leitwerk und die Lastaufnahme mit Lastgeschirr und Bugstruktur. Die Hülle ist ein druckgetragenes Membrantragwerk und trägt die Fahrzeuglasten nur, solange ihr Innendruck sie prall hält. Der Auftrieb greift verteilt an der Hülle an; das Lastgeschirr sammelt ihn mit Gewicht und Windkraft im Seilanschlusspunkt, wo das Halteseil die Gegenkraft aufbringt. Das Leitwerk stabilisiert den Drachenballon, indem es ihn in den Wind dreht. Beim Kugelballon entfallen Leitwerk und Bugstruktur. Schnittstellen bestehen zur Nutzlastaufhängung, zum Halteseil und zum Ankermast.",
+          "text": "Die Fahrzeugstruktur gliedert sich in die Hüllenstruktur mit Hülle und Leitwerk und die Lastaufnahme mit Lastgeschirr und Bugstruktur. Die Hülle ist ein druckgetragenes Membrantragwerk und trägt die Fahrzeuglasten nur, solange ihr Innendruck sie prall hält. Das Lastgeschirr sammelt den verteilt angreifenden Auftrieb mit Gewicht und Windkraft im Seilanschlusspunkt, wo das Halteseil gegenhält. Das Leitwerk dreht den Drachenballon stabilisierend in den Wind. Beim Kugelballon entfallen Leitwerk und Bugstruktur. Schnittstellen bestehen zur Nutzlastaufhängung, zum Halteseil und zum Ankermast.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -242,16 +244,17 @@
         },
         {
           "absatz_id": "P6",
-          "text": "Das Auftriebs- und Trimmsystem besteht aus Traggaszelle, Ballonett und der Druckregelung mit Gebläse, Druckventilen und Drucksensor. Die Traggaszelle stellt den Auftrieb bereit. Steigt der Ballon oder erwärmt die Sonne das Gas, dehnt es sich aus und drückt Luft aus dem Ballonett über die Druckventile; sinkt er oder kühlt das Gas ab, bläst das Gebläse Luft nach. So bleibt die Hülle prall und hält den Hüllendruck, den sie gegen den Wind braucht. Kleine Werbeballone ohne Ballonett halten ihre Form allein durch Überdruck. Schnittstellen bestehen zur Energieversorgung der Gebläse und zur Traggasversorgung.",
+          "text": "Das Auftriebs- und Trimmsystem besteht aus Traggaszelle, Ballonett und der Druckregelung mit Gebläse, Druckventilen und Drucksensor. Die Traggaszelle stellt den Auftrieb bereit. Steigt der Ballon oder erwärmt die Sonne das Gas, dehnt es sich aus und drückt Luft aus dem Ballonett über die Druckventile; sinkt er oder kühlt das Gas ab, bläst das Gebläse Luft nach. So bleibt die Hülle gegen den Wind prall. Ist das Ballonett leer, begrenzt ein Traggasventil den Überdruck in der Traggaszelle. Kleine Werbeballone ohne Ballonett halten ihre Form allein durch Überdruck. Schnittstellen bestehen zur Energieversorgung der Gebläse und zur Traggasversorgung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P5",
               "Gasgesetz: Gasvolumen wächst mit sinkendem Außendruck und steigender Temperatur",
-              "Eine Membranhülle verliert ohne Überdruck ihre Form"
+              "Eine Membranhülle verliert ohne Überdruck ihre Form",
+              "Q11 Abschnitt Pressure Control System: Drucksensoren, Kammerventile und Gebläse je Kammer"
             ],
-            "schluss": "Ballonett und Druckregelung gleichen Volumenänderungen des Traggases aus und halten den Hüllendruck."
+            "schluss": "Ballonett und Druckregelung gleichen Volumenänderungen des Traggases aus und halten den Hüllendruck; bei leerem Ballonett begrenzt ein Traggasventil den Überdruck."
           },
           "sicherheit": "mittel",
           "aussagetyp": "funktion",
@@ -259,14 +262,15 @@
         },
         {
           "absatz_id": "P7",
-          "text": "Das Auftriebsprinzip ändert die Struktur grundlegend. Der Heißluft-Fesselballon ersetzt geschlossene Traggaszelle und Ballonett durch eine unten offene Hülle und einen Brenner, den Flüssiggasflaschen speisen; er stellt Auftrieb nur bereit, solange Wärme zugeführt wird, und braucht Brennstoffvorrat und Brennerbedienung. Wasserstoff, das Traggas früher Sperr- und Beobachtungsballone, verlangt Zündschutz an Bordaggregat, Leitungssatz und Blitzschutz.",
+          "text": "Das Auftriebsprinzip ändert die Struktur grundlegend. Der Heißluft-Fesselballon ersetzt geschlossene Traggaszelle und Ballonett durch eine unten offene Hülle und einen Brenner, den Flüssiggasflaschen speisen; die Wärmezufuhr stellt Auftrieb und Höhe ein, das Halteseil begrenzt sie nur, und er braucht Brennstoffvorrat und Brennerbedienung. Wasserstoff, das Traggas früher Sperr- und Beobachtungsballone, verlangt Zündschutz an Bordaggregat, Leitungssatz und Blitzschutz.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P5",
               "Q2 Abschnitt History: frühe Fesselballone nutzten Wasserstoff",
-              "Annahme ohne Quelle: Aufbau des Heißluft-Fesselballons mit Brenner und Flüssiggasflaschen"
+              "Annahme ohne Quelle: Aufbau des Heißluft-Fesselballons mit Brenner und Flüssiggasflaschen",
+              "Annahme ohne Quelle: Höhensteuerung des Heißluft-Fesselballons über die Wärmezufuhr, Begrenzung durch das Halteseil"
             ],
             "schluss": "Heißluft verlangt Brenner und Brennstoff, Wasserstoff verlangt Zündschutz."
           },
@@ -299,7 +303,7 @@
         },
         {
           "absatz_id": "P9",
-          "text": "Das Energieversorgungssystem umfasst je nach Variante das Bordstromaggregat mit Verbrennungsmotor, Generator und Kraftstofftank, die Bodenstromversorgung über Leiter im Halteseil, die Bordnetzbatterie und beim Heißluftballon die Flüssiggasflaschen. Das Aggregat hält das Seil leicht, begrenzt aber die Standzeit durch den Kraftstoffvorrat. Die Bodenstromversorgung erlaubt Dauerbetrieb, macht das Halteseil aber schwerer und verlangt Isolation. Ein unbeleuchteter Werbeballon kommt ohne Bordenergie aus, ein kleiner Kameraballon mit der Batterie.",
+          "text": "Das Energieversorgungssystem umfasst je nach Variante das Bordstromaggregat mit Generator und Kraftstofftank, angetrieben vom Verbrennungsmotor des Antriebssystems, die Bodenstromversorgung über Leiter im Halteseil, die Bordnetzbatterie und beim Heißluftballon die Flüssiggasflaschen. Das Aggregat hält das Seil leicht, seine Standzeit begrenzt der Kraftstoffvorrat. Die Bodenstromversorgung erlaubt Dauerbetrieb, macht das Halteseil aber schwerer und verlangt Isolation. Ein unbeleuchteter Werbeballon kommt ohne Bordenergie aus, ein kleiner Kameraballon mit der Batterie.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -314,6 +318,31 @@
           "sicherheit": "mittel",
           "aussagetyp": "variante",
           "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Antriebssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E69",
+      "absaetze": [
+        {
+          "absatz_id": "P31",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P8",
+              "P9",
+              "Ein Verbrennungsmotor braucht Kraftstoffzufuhr und Abgasabfuhr",
+              "Ohne Vortrieb dient der Motor nur dem Antrieb des Generators"
+            ],
+            "schluss": "Das Antriebssystem besteht aus Verbrennungsmotor und Abgasanlage und liefert nur Wellenleistung an den Generator."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": [],
+          "text": "Das Antriebssystem erzeugt keinen Vortrieb, nur Wellenleistung für den Generator des Bordstromaggregats. Es besteht aus dem Verbrennungsmotor, der Kraftstoff aus dem Kraftstofftank verbrennt, und der Abgasanlage, die Abgase von Hülle und Nutzlast wegführt. Ohne Bordstromaggregat entfällt das Hauptsystem. Schnittstellen bestehen zu Generator, Kraftstofftank und Fahrzeugmanagement."
         }
       ]
     },
@@ -340,7 +369,7 @@
         },
         {
           "absatz_id": "P11",
-          "text": "Der Leitstand liegt an der Bodenstation und umfasst die Bedienerkabine mit Bedienelementen für Winde, Druckregelung und Nutzlast sowie Anzeigeelementen für Seillänge, Seilkraft, Hüllendruck und Wind. Fährt ein Ballonführer mit, teilt sich die Führung zwischen Bord und Winde, und eine Sprechverbindung koppelt beide. Schnittstellen bestehen zum Windenantrieb, zur Telemetrieeinheit und zur Umfeldsensorik.",
+          "text": "Der Leitstand an der Bodenstation umfasst die Bedienerkabine mit Bedienelementen für Winde, Druckregelung und Nutzlast sowie Anzeigeelementen für Seillänge, Seilkraft, Hüllendruck und Wind. Fährt ein Ballonführer mit, teilt sich die Führung zwischen Bord und Winde, und eine Sprechverbindung koppelt beide. Schnittstellen bestehen zum Windenantrieb, zur Telemetrieeinheit und zur Umfeldsensorik.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -388,12 +417,13 @@
         },
         {
           "absatz_id": "P13",
-          "text": "Das Nutzlastsystem umfasst je nach Aufgabe die Passagiergondel, die Missionsnutzlast mit Sensor- und Funknutzlast, Nutzlastaufhängung und Windschutzhaube oder den Werbeträger. Die Passagiergondel nimmt Fahrgäste auf und schützt sie; sie verlangt Ballonführer, Rettungsmittel und eine Einstiegsplattform. Die Missionsnutzlast erfasst Messdaten und sendet sie über Telemetrieeinheit und Halteseil; sie braucht Bordenergie und eine ruhige Lage. Der Werbeträger ist passiv. Die Nutzlastmasse bestimmt über die Auftriebsreserve die erreichbare Höhe.",
+          "text": "Das Nutzlastsystem umfasst je nach Aufgabe Passagiergondel, Missionsnutzlast (Sensor- und Funknutzlast, Nutzlastaufhängung, Windschutzhaube) oder Werbeträger. Die Passagiergondel nimmt Fahrgäste auf und schützt sie; beim Berliner Passagierballon fährt ein Ballonführer mit, Einstiegsplattform und Rettungsmittel sind anzunehmen. Die Missionsnutzlast erfasst Messdaten, sendet sie über Telemetrieeinheit und Halteseil und braucht Bordenergie und ruhige Lage. Der Werbeträger ist passiv. Die Nutzlastmasse bestimmt über die Auftriebsreserve die erreichbare Höhe.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P12",
+              "P10",
               "P5",
               "P8",
               "Auftrieb abzüglich Eigen- und Seilgewicht begrenzt die Nutzlast"
@@ -453,7 +483,7 @@
         },
         {
           "absatz_id": "P16",
-          "text": "Die Fahrzeugsteuerung und Information besteht aus Fahrzeugmanagement, Telemetrieeinheit und Diagnose. Das Fahrzeugmanagement liest den Drucksensor, steuert Gebläse und Druckventile und überwacht Aggregat und Nutzlast. Die Telemetrieeinheit überträgt Zustands- und Nutzlastdaten über Glasfaser im Halteseil oder Funk zum Leitstand und empfängt Befehle. Die Diagnose sammelt Fehler für die Wartung am eingeholten Ballon.",
+          "text": "Die Fahrzeugsteuerung und Information besteht aus Fahrzeugmanagement, Telemetrieeinheit und Diagnose. Das Fahrzeugmanagement liest den Drucksensor, steuert Gebläse und Druckventile und überwacht Aggregat und Nutzlast. Die Telemetrieeinheit überträgt Zustands- und Nutzlastdaten über Glasfaser im Halteseil oder Funk zum Leitstand und empfängt Befehle. Die Diagnose sammelt Fehler für die Wartung.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -498,7 +528,7 @@
         },
         {
           "absatz_id": "P18",
-          "text": "Assistenz und Sicherheit umfasst Schnellentleerungsvorrichtung, Umfeldsensorik und Blitzschutz. Die Schnellentleerungsvorrichtung öffnet bei Seilriss eine Reißbahn, damit der Ballon den Flug abbricht statt abzutreiben; auslösen kann sie die Entlastung am Seilanschluss. Die Umfeldsensorik erfasst Wind, Böen und Gewitternähe und warnt den Leitstand vor dem Einholen. Der Blitzschutz leitet Ströme an Hülle und Nutzlast vorbei über das Halteseil ab.",
+          "text": "Assistenz und Sicherheit umfasst Schnellentleerungsvorrichtung, Umfeldsensorik und Blitzschutz. Die Schnellentleerungsvorrichtung öffnet bei Seilriss eine Reißbahn, damit der Ballon den Flug abbricht statt abzutreiben; auslösen kann sie die Entlastung am Seilanschluss. Die Umfeldsensorik erfasst Wind, Böen und Gewitternähe und warnt den Leitstand. Der Blitzschutz leitet Ströme an Hülle und Nutzlast vorbei über das Halteseil ab.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -542,7 +572,7 @@
         },
         {
           "absatz_id": "P20",
-          "text": "Beleuchtung und Sicht umfasst die Hindernisbefeuerung an Ballon und Halteseil, die Seilmarkierung und beim Leucht- oder Werbeballon die Hülleninnenbeleuchtung. Befeuerung und Markierung machen das Fahrzeug für den Luftverkehr kenntlich; die Befeuerung gibt Lichtsignale ab und braucht Bordenergie, die Markierung ist passiv, muss aber über Umlenkrolle und Windentrommel laufen. Die Hülleninnenbeleuchtung leuchtet die Fahrzeugumgebung aus.",
+          "text": "Beleuchtung und Sicht umfasst die Hindernisbefeuerung an Ballon und Halteseil, die Seilmarkierung und beim Leucht- oder Werbeballon die Hülleninnenbeleuchtung. Befeuerung und Markierung machen das Fahrzeug für den Luftverkehr kenntlich; die Befeuerung braucht Bordenergie, die passive Markierung muss über Umlenkrolle und Windentrommel laufen. Die Hülleninnenbeleuchtung leuchtet die Fahrzeugumgebung aus.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -582,7 +612,7 @@
         },
         {
           "absatz_id": "P22",
-          "text": "Die Neben- und Versorgungssysteme umfassen die Traggasversorgung mit Gasvorrat und Füllleitung, das Hilfsaggregat und das Hydraulikaggregat der Bodenstation. Die Traggasversorgung füllt den Ballon beim Aufrüsten und gleicht Gasverluste aus. Das Hydraulikaggregat stellt hydraulische Leistung für Windenantrieb und Hilfswinden bereit, das Hilfsaggregat erzeugt elektrische Energie für die Bodenstation.",
+          "text": "Die Neben- und Versorgungssysteme umfassen Traggasversorgung mit Gasvorrat und Füllleitung, Hilfsaggregat und Hydraulikaggregat der Bodenstation. Die Traggasversorgung füllt den Ballon beim Aufrüsten und gleicht Gasverluste aus. Das Hydraulikaggregat stellt hydraulische Leistung für Windenantrieb und Hilfswinden bereit, das Hilfsaggregat erzeugt elektrische Energie für die Bodenstation.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -605,7 +635,7 @@
       "absaetze": [
         {
           "absatz_id": "P23",
-          "text": "Die Hauptwinde des beschriebenen Ankersystems führt und speichert das Halteseil im Flug; eine Seilrolle am Auslegerende lenkt es um. Beim Drachenballon unterstützt ein Joch am Halteseil die Stabilität, und eine motorgetriebene Winde holt ihn schnell ein. Die größte Höhe hängt von den Luftkräften auf Aerostat und Halteseil, dem Heliumvolumen, dem Gesamtgewicht und der Umgebung ab.",
+          "text": "Fesselballone hängen an einem oder mehreren Halteseilen. Die Hauptwinde des beschriebenen Ankersystems führt und speichert das Halteseil im Flug; eine Seilrolle am Auslegerende lenkt es um. Beim Drachenballon unterstützt ein Joch am Halteseil die Stabilität, und eine motorgetriebene Winde holt ihn schnell ein. Die größte Höhe hängt von den Luftkräften auf Aerostat und Halteseil, dem Heliumvolumen, dem Gesamtgewicht und der Umgebung ab.",
           "begruendung": "belegt",
           "belege": [
             {
@@ -615,26 +645,31 @@
             {
               "quellen_id": "Q5",
               "fundstelle": "Abschnitt Design and development (yoke or harness; engine-driven winch to lower quickly)"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung (restrained by one or more tethers attached to the ground)"
             }
           ],
           "herangezogene_artikel_ids": []
         },
         {
           "absatz_id": "P24",
-          "text": "Das Kabel- und Tether-Management-System besteht aus Halteseil, Winde mit Windentrommel, Windenantrieb und Windenbremse sowie der Umlenkrolle. Das Halteseil leitet den Auftriebsüberschuss samt Windkraft in den Boden und führt bei Bedarf Leiter für Energie und Glasfaser für Daten. Der Windenantrieb gibt das Seil zum Steigen aus und holt es ein, die Windenbremse hält den Ballon in der gewählten Höhe. Weil das Seilgewicht mit der Länge wächst und vom Auftrieb getragen wird, begrenzen Halteseil und Nutzlast gemeinsam die Einsatzhöhe. Schnittstellen bestehen zum Lastgeschirr, zur Ankerstation und zum Leitstand.",
+          "text": "Das Kabel- und Tether-Management-System besteht aus Halteseil, Winde mit Windentrommel, Windenantrieb und Windenbremse sowie Umlenkrolle. Das Halteseil leitet den Auftriebsüberschuss samt Windkraft in den Boden und führt bei Bedarf Energieleiter und Glasfaser. Der Windenantrieb gibt das Seil aus und holt es ein; die Windenbremse hält die gewählte Höhe. Das mit der Länge wachsende Seilgewicht, Nutzlast, Windlast und abnehmende Luftdichte begrenzen die Einsatzhöhe. Mehrere Halteleinen an Winden oder Bodenankern verteilen die Last; die Windfahnenstellung entfällt. Schnittstellen bestehen zum Lastgeschirr, zur Ankerstation und zum Leitstand.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
-              "P23",
+              "P23 (größte Höhe abhängig von Luftkräften auf Aerostat und Halteseil, Heliumvolumen, Gesamtgewicht und Umgebung; ein oder mehrere Halteseile)",
               "P5",
               "P15",
               "Statik: Seilkraft gleich Auftrieb minus Gewicht plus Windkraft",
-              "Das Seilgewicht wächst mit der ausgegebenen Länge"
+              "Das Seilgewicht wächst mit der ausgegebenen Länge",
+              "Die Luftdichte nimmt mit der Höhe ab"
             ],
-            "schluss": "Halteseil, Winde und Umlenkrolle; Seilgewicht und Nutzlast begrenzen die Höhe."
+            "schluss": "Halteseil, Winde und Umlenkrolle; Seilgewicht, Nutzlast, Luftkräfte und Umgebung begrenzen die Höhe; mehrere Halteleinen verteilen die Last."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "aussagetyp": "funktion",
           "herangezogene_artikel_ids": []
         }
@@ -663,7 +698,7 @@
         },
         {
           "absatz_id": "P26",
-          "text": "Das Bergungs- und Landesystem besteht beim großen Aerostat aus der Ankerstation mit Ankermast, Mastverriegelung, Drehplattform und Hilfswinden. Die Mastverriegelung hält den Ballon am Bug fest, die Drehplattform lässt ihn als Windfahne mitdrehen, die Hilfswinden setzen ihn aus und bergen ihn, bis das Halteseil die Last allein trägt. Kugel- und Passagierballone brauchen keinen Mast und werden am zentralen Seil auf eine Plattform eingeholt. Eine fahrzeuggestützte Station macht das System verlegbar, begrenzt aber Ballongröße und Seillänge.",
+          "text": "Das Bergungs- und Landesystem besteht beim großen Aerostat aus der Ankerstation mit Ankermast, Mastverriegelung, Drehplattform und Hilfswinden. Die Mastverriegelung hält den Bug, die Drehplattform lässt den Ballon als Windfahne mitdrehen, die Hilfswinden setzen ihn aus und bergen ihn, bis das Halteseil allein trägt. Kugel- und Passagierballone brauchen keinen Mast und werden am zentralen Seil auf eine Plattform eingeholt. Eine fahrzeuggestützte Station macht das System verlegbar, begrenzt aber Ballongröße und Seillänge.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -687,7 +722,7 @@
       "absaetze": [
         {
           "absatz_id": "P27",
-          "text": "Architekturell besteht der Fesselballon aus Fahrzeugstruktur, Auftriebs- und Trimmsystem, Energieversorgungssystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Beleuchtung und Sicht, Neben- und Versorgungssystemen, Kabel- und Tether-Management-System sowie Bergungs- und Landesystem. Antrieb, Lenkung, Bremse und eigenständiges Thermomanagement entfallen, weil der Ballon keinen Vortrieb hat und seine Höhe über die Winde ändert. Zentrale Kopplung ist das Halteseil.",
+          "text": "Der Fesselballon gliedert sich in dreizehn Hauptsysteme. Lenkung, Bremse und eigenständiges Thermomanagement entfallen mangels Vortrieb; das Antriebssystem treibt nur den Generator. Zentrale Kopplung ist das Halteseil.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -695,6 +730,7 @@
               "P4",
               "P6",
               "P9",
+              "P31",
               "P11",
               "P13",
               "P14",
@@ -705,7 +741,7 @@
               "P24",
               "P26"
             ],
-            "schluss": "Zwölf Hauptsysteme, gekoppelt über das Halteseil."
+            "schluss": "Dreizehn Hauptsysteme, gekoppelt über das Halteseil."
           },
           "sicherheit": "hoch",
           "aussagetyp": "modellannahme",
@@ -719,13 +755,12 @@
       "absaetze": [
         {
           "absatz_id": "P28",
-          "text": "In SysML bildet der Block `Fesselballon` das Gesamtsystem mit den Hauptsystemen als Bestandteilen. Dekompositionspfade sind etwa `Kabel- und Tether-Management-System → Winde → Windenantrieb`, `Auftriebs- und Trimmsystem → Druckregelung → Gebläse`, `Energieversorgungssystem → Bordstromaggregat → Generator` und `Bergungs- und Landesystem → Ankerstation → Mastverriegelung`. Ports bilden Seilanschluss, Bugport, Gasanschlüsse und Bedienschnittstelle ab, Konnektoren verbinden sie im internen Blockdiagramm. Blockdefinitionsdiagramme zeigen die Zerlegung, Aktivitätsdiagramme Steigen, Halten, Einholen und Notentleerung, ein Zustandsautomat die Zustände von verankert bis losgerissen.",
+          "text": "In SysML enthält der Block `Fesselballon` die Hauptsysteme. Dekompositionspfade sind etwa `Kabel- und Tether-Management-System → Winde → Windenantrieb`, `Auftriebs- und Trimmsystem → Druckregelung → Gebläse` und `Bergungs- und Landesystem → Ankerstation → Mastverriegelung`. Ports bilden Seilanschluss, Bugport, Gasanschlüsse und Bedienschnittstelle ab, Konnektoren verbinden sie im internen Blockdiagramm. Blockdefinitionsdiagramme zeigen die Zerlegung, Aktivitätsdiagramme Steigen, Einholen und Notentleerung, ein Zustandsautomat die Betriebszustände.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P6",
-              "P9",
               "P24",
               "P26",
               "SysML trennt Struktur (Blöcke, Ports) und Verhalten (Aktivitäten, Zustände)"
@@ -744,7 +779,7 @@
       "absaetze": [
         {
           "absatz_id": "P29",
-          "text": "Kraft: Traggaszelle auf Hülle, Lastgeschirr über Halteseil zu Windentrommel und Drehplattform; Gondel und Nutzlastaufhängung ins Lastgeschirr; Bugstruktur auf Ankermast; Hilfswinden auf Lastgeschirr. Energie: Kraftstoff zum Verbrennungsmotor, Welle zum Generator; Generator, Bordnetzbatterie und Bodenstromversorgung über Halteseil zum Stromverteiler, weiter zu Gebläse, Nutzlast und Hindernisbefeuerung; Flüssiggas zum Brenner, Wärme in die Hülle; Drucköl zum Windenantrieb. Stoff: Luft ins Ballonett, Helium in die Traggaszelle, Notablass über die Schnellentleerungsvorrichtung nach Seilentlastung. Information: Drucksensor an Fahrzeugmanagement, Befehle an Druckventile, Nutzlastdaten über Telemetrieeinheit und Halteseil zu den Anzeigeelementen, Bedienelemente an Windenantrieb, Umfeldsensorik an Anzeigeelemente.",
+          "text": "Kraft: Traggaszelle auf Hülle, Lastgeschirr über Halteseil zu Windentrommel und Drehplattform; Gondel, Nutzlastaufhängung und Hilfswinden ins Lastgeschirr; Bugstruktur auf Ankermast. Energie: Kraftstoff zum Verbrennungsmotor, Welle zum Generator; Generator, Bordnetzbatterie und Bodenstromversorgung zum Stromverteiler, weiter zu Gebläse, Nutzlast und Hindernisbefeuerung; Flüssiggas zum Brenner, Wärme in die Hülle; Drucköl zum Windenantrieb. Stoff: Abgas in die Abgasanlage, Luft ins Ballonett, Helium in die Traggaszelle, Notablass über die Schnellentleerungsvorrichtung, Überdruckablass über das Traggasventil. Information: Drucksensor an Fahrzeugmanagement, Befehle an Druckventile, Nutzlastdaten über Telemetrieeinheit und Halteseil zu Anzeigeelementen, Bedienelemente an Windenantrieb, Umfeldsensorik an Anzeigeelemente.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -753,6 +788,7 @@
               "P6",
               "P7",
               "P9",
+              "P31",
               "P13",
               "P14",
               "P16",
@@ -776,7 +812,7 @@
       "absaetze": [
         {
           "absatz_id": "P30",
-          "text": "Hülle, Lastgeschirr und Bugstruktur tragen die Fahrzeuglasten, das Leitwerk stabilisiert das Fahrzeug. Traggaszelle und Brenner stellen Auftrieb bereit, Ballonett, Gebläse und Druckventile halten den Hüllendruck. Kraftstofftank, Bordnetzbatterie und Flüssiggasflaschen speichern Energie; Flüssiggasflaschen stellen Flüssiggas bereit; Verbrennungsmotor, Generator und Hilfsaggregat erzeugen elektrische Energie; Stromverteiler, Leitungssatz und Bodenstromversorgung verteilen sie. Bedienelemente erfassen Fahrereingaben, Anzeigeelemente zeigen Fahrerinformationen an. Die Passagiergondel nimmt Fahrgäste auf und schützt Insassen; die Sensor- und Funknutzlast erfasst Messdaten. Bussystem, Telemetrieeinheit und Halteseil übertragen Daten; Fahrzeugmanagement, Drucksensor und Diagnose überwachen den Fahrzeugzustand; die Umfeldsensorik erfasst das Fahrzeugumfeld; die Schnellentleerungsvorrichtung bricht den Flug ab. Die Hindernisbefeuerung gibt Lichtsignale ab und macht mit der Seilmarkierung das Fahrzeug kenntlich; die Hülleninnenbeleuchtung leuchtet die Fahrzeugumgebung aus. Das Hydraulikaggregat stellt hydraulische Leistung bereit, die Traggasversorgung füllt Traggas nach. Winde, Halteseil und Umlenkrolle geben den Tether aus und holen ihn ein; Ankermast, Mastverriegelung und Windenbremse halten das Fahrzeug fest; Hilfswinden und Drehplattform setzen es aus und bergen es.",
+          "text": "Hülle, Lastgeschirr, Bugstruktur: Fahrzeuglasten tragen. Leitwerk: Fahrzeug stabilisieren. Traggaszelle, Brenner: Auftrieb bereitstellen. Ballonett, Gebläse, Druckventile, Traggasventil: Hüllendruck halten. Kraftstofftank, Bordnetzbatterie, Flüssiggasflaschen: Energie speichern; Flüssiggasflaschen zudem Flüssiggas bereitstellen. Verbrennungsmotor: Antriebsleistung erzeugen. Generator, Hilfsaggregat: elektrische Energie erzeugen. Stromverteiler, Leitungssatz, Bodenstromversorgung: elektrische Energie verteilen. Bedienelemente: Fahrereingaben erfassen. Anzeigeelemente: Fahrerinformationen anzeigen. Passagiergondel: Fahrgäste aufnehmen, Insassen schützen. Sensor- und Funknutzlast: Messdaten erfassen. Bussystem, Telemetrieeinheit, Halteseil: Daten übertragen. Fahrzeugmanagement, Drucksensor, Diagnose: Fahrzeugzustand überwachen. Umfeldsensorik: Fahrzeugumfeld erfassen. Schnellentleerungsvorrichtung: Flug abbrechen. Hindernisbefeuerung: Lichtsignale abgeben, mit der Seilmarkierung Fahrzeug kenntlich machen. Hülleninnenbeleuchtung: Fahrzeugumgebung ausleuchten. Hydraulikaggregat: hydraulische Leistung bereitstellen. Traggasversorgung: Traggas nachfüllen. Winde, Halteseil, Umlenkrolle: Tether ausgeben und einholen. Ankermast, Mastverriegelung, Windenbremse: Fahrzeug festhalten. Hilfswinden, Drehplattform: Fahrzeug aussetzen und bergen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -785,6 +821,7 @@
               "P6",
               "P7",
               "P9",
+              "P31",
               "P11",
               "P13",
               "P14",
@@ -957,6 +994,16 @@
         ]
       },
       {
+        "id": "E71",
+        "name": "Traggasventil",
+        "typ": "komponente",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P6",
+          "P30"
+        ]
+      },
+      {
         "id": "E16",
         "name": "Brenner",
         "typ": "komponente",
@@ -989,9 +1036,10 @@
         "id": "E19",
         "name": "Verbrennungsmotor",
         "typ": "komponente",
-        "eltern_id": "E18",
+        "eltern_id": "E69",
         "absatz_ids": [
-          "P9"
+          "P9",
+          "P31"
         ]
       },
       {
@@ -1039,6 +1087,25 @@
         "absatz_ids": [
           "P7",
           "P9"
+        ]
+      },
+      {
+        "id": "E69",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P31"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E70",
+        "name": "Abgasanlage",
+        "typ": "komponente",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P31"
         ]
       },
       {
@@ -1518,7 +1585,8 @@
         "ausgefuehrt_von": [
           "E11",
           "E13",
-          "E14"
+          "E14",
+          "E71"
         ],
         "absatz_ids": [
           "P6",
@@ -1553,7 +1621,6 @@
         "id": "F7",
         "name": "Elektrische Energie erzeugen",
         "ausgefuehrt_von": [
-          "E19",
           "E20",
           "E54"
         ],
@@ -1776,6 +1843,17 @@
           "P26",
           "P30"
         ]
+      },
+      {
+        "id": "F26",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E19"
+        ],
+        "absatz_ids": [
+          "P31",
+          "P30"
+        ]
       }
     ],
     "fluesse": [
@@ -1883,8 +1961,10 @@
         "medium": "Kraftstoff",
         "absatz_ids": [
           "P9",
+          "P31",
           "P29"
-        ]
+        ],
+        "schnittstelle": "Kraftstoffleitung zum Aggregatmotor"
       },
       {
         "id": "S10",
@@ -1894,8 +1974,10 @@
         "medium": "Wellenleistung",
         "absatz_ids": [
           "P9",
+          "P31",
           "P29"
-        ]
+        ],
+        "schnittstelle": "Wellenkupplung zum Generator"
       },
       {
         "id": "S11",
@@ -2147,13 +2229,31 @@
           "P29"
         ],
         "schnittstelle": "Warnmeldung Umfeldsensorik"
+      },
+      {
+        "id": "S32",
+        "von": "E19",
+        "nach": "E70",
+        "art": "stoff",
+        "medium": "Abgas",
+        "absatz_ids": [
+          "P31",
+          "P29"
+        ]
+      },
+      {
+        "id": "S33",
+        "von": "E10",
+        "nach": "E71",
+        "art": "stoff",
+        "medium": "Traggas (Überdruckablass)",
+        "absatz_ids": [
+          "P6",
+          "P29"
+        ]
       }
     ],
     "entfallene_kategorien": [
-      {
-        "kategorie": "antrieb",
-        "grund": "Unmotorisiertes Luftfahrzeug ohne Vortrieb; Höhenänderung über die Winde im Kabel- und Tether-Management-System, Ausrichtung passiv in den Wind."
-      },
       {
         "kategorie": "lenkung",
         "grund": "Keine Kurssteuerung; der Ballon stellt sich über Leitwerk und Drehplattform als Windfahne ein."
@@ -2199,6 +2299,18 @@
           {
             "element_id": "E47",
             "beschreibung": "Zündschutz und Blitzschutz bei Wasserstoff verschärft"
+          },
+          {
+            "element_id": "E58",
+            "beschreibung": "Winde beim Heißluft-Fesselballon entbehrlich oder nur zum Begrenzen der Höhe; Höhe über den Brenner"
+          },
+          {
+            "element_id": "E25",
+            "beschreibung": "Führung durch Ballonführer im Korb mit Brennerbedienung statt vom Leitstand"
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Druckregelung und Ballonett entfallen beim Heißluftballon"
           }
         ],
         "absatz_ids": [
@@ -2229,7 +2341,7 @@
           },
           {
             "element_id": "E12",
-            "beschreibung": "Druckregelung mit Ballonett beim Drachenballon nötig"
+            "beschreibung": "Größere Drachenballone brauchen meist Ballonett und Druckregelung"
           },
           {
             "element_id": "E64",
@@ -2277,6 +2389,10 @@
           {
             "element_id": "E41",
             "beschreibung": "Fahrzeugmanagement an Bord nur mit Bordenergie"
+          },
+          {
+            "element_id": "E69",
+            "beschreibung": "Antriebssystem mit Verbrennungsmotor und Abgasanlage nur beim Bordstromaggregat"
           }
         ],
         "absatz_ids": [
@@ -2356,6 +2472,109 @@
           "P25",
           "P26"
         ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E56",
+        "bezeichnung": "Fesselungsart",
+        "alternativen": [
+          "Ein zentrales Halteseil an einer Winde",
+          "Mehrere Halteleinen an Winden oder festen Bodenankern"
+        ],
+        "auswahlkriterien": [
+          "Lagestabilität und Abdrift",
+          "Platzbedarf am Boden",
+          "Bodenhandhabung",
+          "Auftriebsprinzip"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E58",
+            "beschreibung": "Anzahl der Winden oder Ersatz durch feste Bodenanker"
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Mehrere Anschlagpunkte am Lastgeschirr bei mehreren Halteleinen"
+          },
+          {
+            "element_id": "E67",
+            "beschreibung": "Drehplattform entfällt bei mehreren Halteleinen, weil keine Windfahnenstellung möglich ist"
+          }
+        ],
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "V7",
+        "element_id": "E9",
+        "bezeichnung": "Druckhaltung der Hülle",
+        "alternativen": [
+          "Ballonett mit Gebläse und Druckventilen",
+          "Überdruckhülle ohne Ballonett"
+        ],
+        "auswahlkriterien": [
+          "Ballongröße",
+          "Höhenänderung im Betrieb",
+          "Temperaturgang des Traggases",
+          "Bordenergie"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E12",
+            "beschreibung": "Druckregelung entfällt ohne Ballonett"
+          },
+          {
+            "element_id": "E17",
+            "beschreibung": "Keine Gebläseversorgung durch die Energieversorgung ohne Ballonett"
+          },
+          {
+            "element_id": "E41",
+            "beschreibung": "Keine Druckregelung durch das Fahrzeugmanagement ohne Ballonett"
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Höhere Hüllenspannung bei der Überdruckhülle"
+          }
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "V8",
+        "element_id": "E42",
+        "bezeichnung": "Datenpfad zwischen Ballon und Bodenstation",
+        "alternativen": [
+          "Glasfaser im Halteseil",
+          "Kupferleiter im Halteseil",
+          "Funkverbindung"
+        ],
+        "auswahlkriterien": [
+          "Datenrate der Nutzlast",
+          "Seilgewicht",
+          "Störfestigkeit und Abhörsicherheit",
+          "Blitzschutz"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E57",
+            "beschreibung": "Seilaufbau mit Glasfaser oder Kupferleiter, bei Funk ohne Datenleiter"
+          },
+          {
+            "element_id": "E39",
+            "beschreibung": "Anbindung des Bussystems an Seilleiter oder Funkgerät"
+          },
+          {
+            "element_id": "E47",
+            "beschreibung": "Blitzschutz bei leitendem Halteseil"
+          }
+        ],
+        "absatz_ids": [
+          "P15",
+          "P16"
+        ]
       }
     ],
     "klaerungsfragen": [
@@ -2393,7 +2612,7 @@
         "anlass": "architekturentscheidung",
         "relevanz": "Davon hängen Bordenergiebedarf, Fahrzeugmanagement und die Formstabilität bei Wind ab.",
         "variante_ids": [
-          "V2"
+          "V7"
         ]
       },
       {
@@ -2490,7 +2709,7 @@
         "anlass": "schnittstelle",
         "relevanz": "Davon hängen Seilaufbau, Bussystem und Störfestigkeit ab.",
         "variante_ids": [
-          "V3"
+          "V8"
         ]
       },
       {
@@ -2501,6 +2720,30 @@
         ],
         "anlass": "betrieb",
         "relevanz": "Die Antwort bestimmt Gasvorrat, Füllanlage und Ausfallzeiten."
+      },
+      {
+        "id": "K14",
+        "frage": "Welcher Kraftstoff ist für das Bordstromaggregat am Ballon zulässig, und wie weit muss die Abgasführung von Hülle und Nutzlast entfernt sein?",
+        "element_ids": [
+          "E69"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Kraftstofftank, Abgasanlage, Zündschutz und Wartungsintervalle ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K15",
+        "frage": "Soll der Ballon an einem zentralen Halteseil oder an mehreren Halteleinen gefesselt werden?",
+        "element_ids": [
+          "E56"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Anzahl der Winden oder Bodenanker, die Anschlagpunkte am Lastgeschirr und die Drehplattform ab.",
+        "variante_ids": [
+          "V6"
+        ]
       }
     ],
     "anforderungsthemen": [
@@ -2700,13 +2943,25 @@
           "Nachführverhalten in den Wind",
           "Verlegbarkeit"
         ]
+      },
+      {
+        "id": "R14",
+        "element_ids": [
+          "E69"
+        ],
+        "thema": "Aggregatantrieb an Bord",
+        "kenngroessen": [
+          "Wellenleistung",
+          "Kraftstoffverbrauch",
+          "Wartungsintervall",
+          "Abstand der Abgasführung zur Hülle"
+        ]
       }
     ]
   },
   "offene_punkte": [
     "Glossarvorschlag: Hüllendruck halten (Innendruck der Hülle über Ballonett, Gebläse und Druckventile halten; kein Synonym zu Fahrzeug stabilisieren oder Fahrzeug trimmen).",
     "Glossarvorschlag: Traggas nachfüllen (Traggasverluste am Boden über die Traggasversorgung ausgleichen).",
-    "Zuordnungsabweichung: Verbrennungsmotor steht unter dem Energieversorgungssystem statt unter einem Antriebssystem, weil er nur den Generator des Bordstromaggregats antreibt und der Fesselballon kein Antriebssystem besitzt.",
     "Glossarklärung: Für den bodengeführten Fesselballon wurden Leitstand und Assistenz und Sicherheit gewählt; bei Passagierballonen mit Ballonführer an Bord wäre zu klären, ob Cockpit und Fahrerassistenz und Sicherheit passender sind.",
     "Recherche: EASA CS-31TGB (Certification Specifications for Tethered Gas Balloons) für Hülle, Halteseil, Winde und Gondel bemannter Gasfesselballone; easa.europa.eu blockte den Abruf (Client Challenge).",
     "Recherche: Verordnung (EU) 2018/1139 Anhang I und Verordnung (EU) 2018/395 zur Geltung für gefesselte Ballone in der EU; eur-lex.europa.eu blockte den Abruf.",

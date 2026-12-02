@@ -1,0 +1,3115 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0106",
+  "artikeltyp": "blatt",
+  "titel": "Solarflugzeug",
+  "betrachtungsumfang": "Generische Referenzarchitektur des Solarflugzeugs: Starrflügelflugzeug, dessen Vortrieb elektrisch angetriebene Propeller erzeugen und dessen Antriebsenergie am Tag aus Solarzellen auf der eigenen Oberfläche stammt, bemannt als Erprobungs- und Rekordflugzeug oder unbemannt als solarelektrische Höhenplattform, einschließlich der Bodenkontrollstation als Variante des Bedienraums und der Bodenausrüstung zum Laden und Betanken. Betrachtete Antriebsart ist der solarelektrische Antrieb mit Solargenerator (Solarzellenfeld, MPP-Regler) und Traktionsmaschine mit Motorregler als Energiewandlern; Nachtenergiespeicher ist die Traktionsbatterie, in der Variante ergänzt durch Wasserstoffspeicher mit Brennstoffzellensystem als Speicher und Wandler. Ausgeschlossen sind Solarluftschiffe und solarbetriebene Ballone, muskelkraft-solar-hybride Fluggeräte, Hybridantriebe mit Verbrennungsmotor, Senkrechtstarter, Solarflugzeuge für andere Planeten sowie militärische Missionsausrüstung.",
+  "status": "in_arbeit",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Solarflugzeug",
+      "urheber": "Wikipedia, die freie Enzyklopädie (Autorengemeinschaft)",
+      "stand": null,
+      "url": "https://de.wikipedia.org/wiki/Solarflugzeug",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Solar-powered aircraft",
+      "urheber": "Wikipedia, the free encyclopedia (Autorengemeinschaft)",
+      "stand": null,
+      "url": "https://en.wikipedia.org/wiki/Solar-powered_aircraft",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Investigation of the Helios Prototype Aircraft Mishap, Volume I: Mishap Report",
+      "urheber": "T. E. Noll, J. M. Brown, M. E. Perez-Davis, S. D. Ishmael, G. C. Tiffany, M. Gaier (NASA)",
+      "stand": "2004-01",
+      "url": "https://www.nasa.gov/pdf/64317main_helios.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Solar Impulse",
+      "urheber": "Wikipedia, the free encyclopedia (Autorengemeinschaft)",
+      "stand": null,
+      "url": "https://en.wikipedia.org/wiki/Solar_Impulse",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Sky-Sailor – Design of an Autonomous Solar Powered Martian Airplane",
+      "urheber": "A. Noth, S. Bouabdallah, S. Michaud, R. Siegwart, W. Engel (EPFL, Autonomous Systems Lab)",
+      "stand": null,
+      "url": "https://infoscience.epfl.ch/record/97522/files/Sky-Sailor-Paper-Final.pdf?version=1",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "fachliteratur"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit",
+      "urheber": "Europäisches Parlament und Rat der Europäischen Union",
+      "stand": "2018-07-04",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32018R1139",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q7",
+      "titel": "Helios Prototype Vehicle Mishap: Technical Findings, Recommendations, and Lessons Learned (Vortragsfolien)",
+      "urheber": "J. Del Frate (NASA Dryden Flight Research Center)",
+      "stand": null,
+      "url": "https://ntrs.nasa.gov/api/citations/20070035125/downloads/20070035125.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Solarflugzeuge werden elektrisch über Solarzellen und Elektromotoren angetrieben und gehören zu den Elektroflugzeugen. Sie beziehen ihre Energie ausschließlich aus der Sonneneinstrahlung und sind in großen Höhen besonders effektiv, wo die Atmosphäre die Strahlung weniger dämpft und Wolken nicht abschatten. Für die Nacht speichern sie Solarenergie in Batterien oder als Wasserstoff.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung des Artikels"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung des Artikels"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Unbemannte Solarflugzeuge sollen als Kommunikationsplattform oder zur Überwachung Monate bis Jahre in großer Höhe fliegen und Satelliten ergänzen. Für Passagier- und Frachtverkehr gelten sie als nicht praktikabel, für Großraumflugzeuge fehlt die Fläche für ausreichend Solarzellen. Das bemannte, einsitzige Experimentalflugzeug Solar Impulse 2 umrundete als erstes pilotiertes Starrflügelflugzeug allein mit Solarenergie die Erde.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Einsatzmöglichkeiten"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Usage"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Einleitung des Artikels"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "In der Europäischen Union gilt die Verordnung (EU) 2018/1139 nicht für Konstruktion, Herstellung, Instandhaltung und Betrieb der Luftfahrzeuge ihres Anhangs I, darunter speziell für Forschungs-, Versuchs- oder wissenschaftliche Zwecke konstruierte oder veränderte Luftfahrzeuge, die wahrscheinlich in sehr begrenzten Stückzahlen produziert werden. Solche Luftfahrzeuge bleiben unter der rechtlichen Kontrolle der Mitgliedstaaten.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Artikel 2 Absatz 3 Buchstabe d; Anhang I Nummer 1 Buchstabe b; Erwägungsgrund 4"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P4",
+          "text": "Dieser Artikel beschreibt das Solarflugzeug als Starrflügelflugzeug mit elektrisch angetriebenen Propellern, dessen Antriebsenergie am Tag aus Solarzellen auf der eigenen Oberfläche stammt, bemannt als Erprobungsflugzeug oder unbemannt als Höhenplattform. Weil die Solarleistung mit der Fläche wächst und jede Masse Leistung kostet, prägen große Spannweite, Leichtbau und die Energiebilanz über Tag und Nacht alle Hauptsysteme. Sie sind mechanisch, elektrisch, thermisch, stofflich und informationstechnisch gekoppelt, unbemannt zusätzlich per Funk mit dem Boden. Für die Dekomposition, etwa in SysML, wird das Solarflugzeug in Hauptsysteme, Subsysteme und Komponenten zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Q5 Abschnitt Flight Conditions: Die Leistung für den Horizontalflug wächst mit der Masse, die Solarleistung ist proportional zur Flügelfläche.",
+              "Q3 S. 31: Das unbemannte Flugzeug wird über eine Funkdatenverbindung von Bodenkontrollstationen geführt.",
+              "Betrachtungsumfang dieses Artikels"
+            ],
+            "schluss": "Das Solarflugzeug ist als solarelektrisches Starrflügelflugzeug in bemannter und unbemannter Form abzugrenzen; Flächen- und Massenbudget sowie die Energiebilanz koppeln alle Hauptsysteme."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur und Fahrwerk",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P5",
+          "text": "Die solarelektrischen Höhenflugzeuge des NASA-Programms ERAST waren Nurflügel. Pathfinder trug Fahrwerk, Batterien, Messtechnik und Flugregelungsrechner in zwei Gondeln unter dem Flügel, Centurion in vier Gondeln auch Ballast; beim Helios Prototyp HP03 saß an jeder Stoßstelle der Flügelsegmente eine Gondel.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "S. 17 (Evolution of the Spanloader Configurations), S. 18 (Pathfinder), S. 19 (Centurion), S. 24 (HP03 Characteristics)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Das Hauptsystem Fahrzeugstruktur und Fahrwerk trägt die Massen außerhalb des Flügels und stützt das Flugzeug am Boden. Die Zellenstruktur besteht aus Rumpf, Gondeln und Leitwerk: Der Rumpf nimmt Cockpit oder Nutzlast auf, das Leitwerk stabilisiert, Gondeln tragen Antriebseinheiten und Batterien. Beim Nurflügel entfallen Rumpf und Leitwerk weitgehend, die Gondeln verteilen die Massen über die Spannweite und senken so die Biegemomente im Flügel; an wenigen Punkten konzentrierte Massen verringern die Sicherheitsmargen derselben Struktur. Das Fahrwerk aus Hauptfahrwerk sowie Räder und Reifen leitet Lande- und Rolllasten in Rumpf oder Gondeln.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "Q4 Abschnitt Solar Impulse 1: Rumpf mit Cockpit, vier Gondeln unter dem Flügel mit Batterien, Motor und Propeller.",
+              "Q3 S. 9 und S. 22: Der Umbau von verteilter Spannweitenlast zu drei Punktmassen verringerte Robustheit und Sicherheitsmargen derselben Struktur.",
+              "Über die Spannweite verteilte Massen wirken der Auftriebsverteilung entgegen und verringern das Biegemoment am Flügel."
+            ],
+            "schluss": "Die Fahrzeugstruktur gliedert sich in Zellenstruktur (Rumpf, Gondeln, Leitwerk) und Fahrwerk; die Massenverteilung über die Spannweite ist eine Strukturentscheidung mit Folgen für den Flügel."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E2"
+    },
+    {
+      "ueberschrift": "Auftriebs- und Trimmsystem",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Beim Helios Prototyp HP03 bestand der Hauptholm aus Kohlefaser, die Rippen aus Epoxid und Kohlefaser, die Flügelnase aus geformtem Styropor; der ganze Flügel war mit dünner, transparenter Kunststoffhaut bespannt, und Batteriepakete wurden zum Massenausgleich umverteilt. Die Solar Impulse nutzt für einen möglichst leichten Flügel eine Kohlefaser-Wabensandwichstruktur.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "S. 23–24 (Aircraft Modifications Following HP01 Flights; HP03 Characteristics)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Solar Impulse 1 (HB-SIA)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Das Auftriebs- und Trimmsystem stellt den Auftrieb bereit und hält das Flugzeug im Gleichgewicht. Das Tragwerk besteht aus Flügelholm, Flügelrippen, Flügelnase und Flügelbespannung; der Flügelholm nimmt Biegung und Torsion auf, die Bespannung trägt das Solarzellenfeld. Spannweite und Fläche bestimmen so Auftrieb und Solarleistung zugleich. Getrimmt wird vor allem über die Massenverteilung, etwa mit Trimmballast oder verschobenen Batterien. Der schlanke Flügel verformt sich unter Last deutlich und wirkt damit auf Stabilität und Flugregelung zurück.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P7",
+              "Q5 Abschnitt Flight Conditions: Die Solarleistung ist proportional zur Flügelfläche.",
+              "Q3 S. 9: Bei Turbulenz nahm der Flügel eine bleibend starke V-Form an, die zur Instabilität in der Längsbewegung führte."
+            ],
+            "schluss": "Das Tragwerk aus Flügelholm, Flügelrippen, Flügelnase und Flügelbespannung trägt zugleich Auftrieb und Solarzellenfeld; getrimmt wird über Massen, und die Flügelverformung ist eine Schnittstelle zur Flugregelung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E10"
+    },
+    {
+      "ueberschrift": "Energieversorgungssystem",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Beim Sky-Sailor bedecken Solarzellen den Flügel. Galliumarsenid-Mehrfachzellen sind wirkungsvoller, aber schwerer als dünne, biegsame Siliziumzellen. Ein Maximum Power Point Tracker, im Kern ein Gleichspannungswandler mit verstellbarer Übersetzung, holt die größtmögliche Leistung aus den Zellen. Die Batterie ist das kritischste Bauteil, weil sie den größten Massenanteil hat; sie wird vor allem nachts genutzt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitte Solar cells and MPPT sowie Battery"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P10",
+          "text": "Der Helios Prototyp HP03 sollte tagsüber aus Solarzellen und nachts aus einem Wasserstoff-Luft-Brennstoffzellensystem fliegen, mit Batterien als Reserve; ein geplantes regeneratives System mit Elektrolyseuren wurde nicht rechtzeitig einsatzfähig. Die Solar Impulse nutzt zusätzlich die am Tag gewonnene Höhe als Energie für den Nachtflug.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "S. 9 (Executive Summary), S. 21 (Fuel Cell Development)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Solar Impulse 1 (HB-SIA)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Das Energieversorgungssystem gliedert sich in Solargenerator und Nachtenergiespeicher. Der Solargenerator besteht aus dem Solarzellenfeld auf Flügel und gegebenenfalls Rumpf und Leitwerk sowie den MPP-Reglern, die ins Antriebsnetz einspeisen. Am Tag versorgt er die Antriebseinheiten und lädt die Traktionsbatterie, nachts liefert sie allein. In der Wasserstoff-Variante ergänzen Wasserstoffspeicher und Brennstoffzellensystem die Batterie; das konzentriert Massen und erfordert Betankung am Boden. Ein Gleichspannungswandler erzeugt die Bordspannung für Avionik und Nutzlast, die Ladeeinrichtung lädt die Traktionsbatterie vor dem Start.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "P10",
+              "Q4 Abschnitt Solar Impulse 2, Specifications: Solarzellen auf Flügeln, Rumpf und Höhenleitwerk.",
+              "Q3 S. 22–23: Brennstoffzellengondel in der Mitte und zwei Wasserstofftanks unter den Außenflügeln machten das Flugzeug stärker punktbelastet.",
+              "Q3 S. 29: Wasserstoff-Füllstation am Einsatzort.",
+              "Q1 Abschnitt Solair II: mit aufgeladenen Akkus eigenstartfähig."
+            ],
+            "schluss": "Das Energieversorgungssystem besteht aus Solargenerator (Solarzellenfeld, MPP-Regler), Nachtenergiespeicher (Traktionsbatterie, optional Wasserstoffspeicher und Brennstoffzellensystem), Gleichspannungswandler und Ladeeinrichtung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E17"
+    },
+    {
+      "ueberschrift": "Antriebssystem",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Pathfinder flog mit sechs batteriegespeisten Elektromotoren, der Helios Prototyp HP03 mit bürstenlosen Gleichstrommotoren und zweiblättrigen Verbundpropellern. Bei der Solar Impulse trägt jede der vier Gondeln Elektromotor, Propeller und Batterien; beim Sky-Sailor treibt ein Gleichstrommotor den Propeller über ein Untersetzungsgetriebe an. Die Solair II hat Druckpropeller an den Spitzen ihres V-Leitwerks, zuletzt Faltpropeller mit Blattverstellung.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "S. 18 (Pathfinder), S. 25 (HP03 Characteristics)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Solar Impulse 1 (HB-SIA)"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt Motor, gear and propeller group"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Solair II"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Das Antriebssystem erzeugt den Vortrieb, der die Anströmung des Flügels aufrechterhält. Jede Antriebseinheit besteht aus Traktionsmaschine, Motorregler und, wo Motor- und Propellerdrehzahl nicht zusammenpassen, einem Getriebe und dreht einen Propeller. Der Motorregler erhält den Leistungssollwert vom Flugregler. Strukturändernd ist die Anordnung: Viele kleine Einheiten entlang der Spannweite verteilen Masse und Schub und erlauben Schubsteuerung, wenige größere an Rumpf oder Leitwerk sparen Leitungen und Bauteile.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P12",
+              "P14",
+              "Ein Starrflügelflugzeug braucht Vortrieb, um die Anströmung des Flügels zu halten.",
+              "Ein Elektromotor braucht einen Motorregler, der ihn aus dem Gleichstromnetz speist."
+            ],
+            "schluss": "Das Antriebssystem besteht aus Antriebseinheiten (Traktionsmaschine, Motorregler, optional Getriebe) und Propellern; Anzahl und Anordnung sind eine Architekturentscheidung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E27"
+    },
+    {
+      "ueberschrift": "Lenksystem",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Der Helios Prototyp HP03 hatte Höhenruder über die ganze Hinterkante, die Servomotoren auf Befehl des Flugregelungsrechners stellten. Für den Kurvenflug wurde die Leistung der äußeren Motoren eines Flügels erhöht und die des anderen verringert; die nach oben angestellten Außenflügel sorgten für Querstabilität.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "S. 24–25 (HP03 Characteristics)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Das Lenksystem steuert das Flugzeug um alle drei Achsen. Steuerflächen sind Höhenruder, Querruder und Seitenruder; Rudermaschinen stellen sie auf Befehl des Flugreglers, bemannt können Steuerseile die Bedienelemente mechanisch mit den Rudern verbinden. Beim Nurflügel ohne Seitenleitwerk übernimmt unterschiedlicher Schub die Richtungssteuerung; dann gehören Motorregler und Flugregler zum Lenkpfad, und ein Ausfall einer Antriebseinheit berührt die Steuerbarkeit.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P14",
+              "P6",
+              "Ein Flugzeug mit Leitwerk wird über Höhen-, Quer- und Seitenruder um seine drei Achsen gesteuert.",
+              "Wird über Schubunterschiede gelenkt, verändert ein ausgefallener Motor das Giermoment."
+            ],
+            "schluss": "Das Lenksystem besteht aus Steuerflächen, Rudermaschinen und gegebenenfalls Steuerseilen; beim Nurflügel ersetzt die Schubsteuerung über die Motorregler das Seitenruder."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        }
+      ],
+      "element_id": "E33"
+    },
+    {
+      "ueberschrift": "Bremssystem",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "Das Bremssystem verzögert das Flugzeug beim Ausrollen und hält es am Boden fest. Es besteht aus der Radbremse am Hauptfahrwerk und der Bremsbetätigung, bemannt im Cockpit, unbemannt als Stellglied des Flugreglers. Wegen geringer Rollgeschwindigkeit und knapper Masse ist es klein. Im Flug verzögern Widerstand und Gleitflug, bei einzelnen Bauweisen auch Propeller in einer Widerstandsbetriebsart. Ohne Fahrwerk entfällt das Bremssystem.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "Q4 Specifications: geringe Startgeschwindigkeit der Solar Impulse.",
+              "Q3 S. 27: Für die äußeren Motoren des HP03 gab es eine Widerstandsbetriebsart, die vor dem zweiten Flug abgeschaltet wurde.",
+              "Ein auf Rädern rollendes Flugzeug muss am Boden verzögert und festgehalten werden können."
+            ],
+            "schluss": "Ein Bremssystem aus Radbremse und Bremsbetätigung ist bei Flugzeugen mit Fahrwerk anzunehmen; Bauart und Umfang sind für Solarflugzeuge nicht belegt."
+          },
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E40"
+    },
+    {
+      "ueberschrift": "Cockpit",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P17",
+          "text": "Die einsitzige Solar Impulse hat ein Cockpit ohne Druckkabine. Bei der Solar Impulse 2 erlaubt ein Autopilot begrenzter Funktion dem Piloten kurze Schlafphasen und damit mehrtägige Flüge; Zusatzsauerstoff und weitere Lebenserhaltungssysteme ermöglichen den Reiseflug in großer Höhe.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitte Solar Impulse 1 (HB-SIA) und Solar Impulse 2, Design"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P18",
+          "text": "Im Cockpit des bemannten Solarflugzeugs bilden Sitze und Rückhaltesystem den Arbeitsplatz für lange Flüge. Bedienelemente erfassen Steuer-, Leistungs- und Autopilotvorgaben, Anzeigeelemente zeigen neben Fluglage und Navigation Solarleistung, Ladezustand und Energiebilanz. Unbemannt entfällt das Cockpit an Bord: Bedien- und Anzeigeelemente sitzen in einer Bodenkontrollstation, die über die Datenfunkanlage angebunden ist, und die Masse von Pilot und Sauerstoffanlage wird für Energiespeicher oder Nutzlast frei.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P17",
+              "P9",
+              "Q3 S. 31: stationäre und mobile Bodenkontrollstation mit Funkdatenverbindung.",
+              "Q3 S. 85: Die Hauptanzeige des Piloten diente der Auswahl von Autopilotfunktionen, Kameras lieferten wählbare Ansichten."
+            ],
+            "schluss": "Das Cockpit besteht aus Arbeitsplatz (Sitze, Rückhaltesystem), Bedienelementen und Anzeigeelementen; beim unbemannten Solarflugzeug wird es durch eine Bodenkontrollstation ersetzt."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        }
+      ],
+      "element_id": "E43"
+    },
+    {
+      "ueberschrift": "Nutzlastsystem",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P19",
+          "text": "Für die Solardrohne Phasa-35 sind Überwachungskameras, Sensoren oder Mobilfunkrelais als Nutzlast vorgesehen, der Airbus Zephyr S soll zunächst als Relaisstation für Kommunikation dienen. Genannt werden außerdem Bildaufnahme sowie Wetter- und Flughafenradar, deren Daten mit Bodenstationen ausgetauscht werden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitte Zephyr S und Phasa-35"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Usage"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P20",
+          "text": "Das Nutzlastsystem besteht aus der Nutzlastaufnahme, einer Gondel oder einem Rumpfabteil mit mechanischer, elektrischer und Datenschnittstelle, und der Missionsausrüstung wie Kommunikationsrelais oder Beobachtungssensorik. Es bezieht Strom aus dem Stromverteiler und überträgt Daten über die Datenfunkanlage. Weil die Nutzlast auch nachts Leistung braucht, bestimmt ihr Bedarf die Auslegung von Solargenerator und Nachtenergiespeicher mit.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P19",
+              "P5",
+              "P11",
+              "Eine elektrisch betriebene Nutzlast braucht Befestigung, Energieversorgung und eine Datenverbindung."
+            ],
+            "schluss": "Das Nutzlastsystem gliedert sich in Nutzlastaufnahme, Kommunikationsrelais und Beobachtungssensorik und ist mit Energie- und Datenpfaden an die übrigen Systeme gekoppelt."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E49"
+    },
+    {
+      "ueberschrift": "Elektrik und Elektronik",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P21",
+          "text": "Elektrik und Elektronik verbinden Energiequellen, Verbraucher und Rechner. Der Stromverteiler mit Schalt- und Schutzelementen verteilt Antriebs- und Bordstrom. Der Leitungssatz umfasst die Sammelschienen des Solarzellenfelds, die Leitungen entlang der Spannweite zu Antriebseinheiten und Gondeln sowie Datenleitungen. Ein Bussystem verbindet Flugregler, Motorregler, MPP-Regler, Batterieüberwachung, Sensoren und Nutzlast. Wegen der großen Spannweite sind Leitungsmasse und Leitungsverluste erheblich; die Spannungsebene beeinflusst beide.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P11",
+              "P13",
+              "Q3 S. 25: gebrochene Sammelschienen am Solarzellenfeld.",
+              "Q3 S. 23: Datenleitungen zwischen Wasserstofftanks und Brennstoffzellengondel.",
+              "Leitungsverluste wachsen mit dem Quadrat des Stroms; bei gleicher Leistung senkt eine höhere Spannung den Strom."
+            ],
+            "schluss": "Elektrik und Elektronik bestehen aus Stromverteiler, Leitungssatz und Bussystem; Spannweite und Spannungsebene bestimmen Leitungsmasse und Verluste."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E53"
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P22",
+          "text": "Für den Sky-Sailor waren Drucksensoren an einem Pitotrohr für Höhe und Geschwindigkeit, eine Kamera, eine Inertialmesseinheit und ein GPS-Empfänger vorgesehen; der Regelrechner erhält nur übergeordnete Befehle wie Wegpunkte über ein Funkmodem. Pathfinder erprobte eine redundante, fehlertolerante Flugsteuerung und eine leichte Avionik mit geringer Leistungsaufnahme.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt Navigation"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "S. 18 (Pathfinder)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P23",
+          "text": "Die Fahrzeugsteuerung und Information bildet die logische Ebene. Die Flugsteuerung besteht aus Flugregler, Inertialmesseinheit, GNSS-Empfänger und Luftdatensensorik; der Flugregler stabilisiert, hält als Autopilot Kurs, Höhe und Geschwindigkeit und stellt Rudermaschinen und Motorregler. Das Fahrzeugmanagement entscheidet als Energiemanagement aus Solarleistung, Ladezustand und Bedarf, wann gestiegen, gespeichert oder Höhe abgebaut wird, und verringert nachts die Geschwindigkeit. Die Datenfunkanlage überträgt Telemetrie und unbemannt die Steuerbefehle.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P22",
+              "P10",
+              "P14",
+              "Q4 Abschnitt Solar Impulse 2, Specifications: nachts geringere Reisegeschwindigkeit, um Energie zu sparen.",
+              "Q3 S. 31: Funkdatenverbindung zwischen Flugzeug und Bodenkontrollstationen."
+            ],
+            "schluss": "Die Fahrzeugsteuerung umfasst Flugsteuerung, Fahrzeugmanagement mit Energiemanagement und Datenfunkanlage."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E57"
+    },
+    {
+      "ueberschrift": "Fahrerassistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P24",
+          "text": "Vor dem Unfallflug des Helios Prototyp HP03 wurden die Funkdatenverbindung und das Verhalten des Autopiloten bei Verbindungsverlust getestet. Im Flug zeigte ein Dehnungsmessstreifen am Hauptholm Lasten knapp über der Grenzlast; danach brach die Flügelnase, und Solarzellen und Bespannung rissen von der Flügeloberseite ab.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "S. 31 (Preflight)"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Folien Description of Mishap"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P25",
+          "text": "Das Hauptsystem Fahrerassistenz und Sicherheit bündelt die Schutzfunktionen. Die Ausfallsicherung löst bei Verbindungsverlust, Energiemangel oder Grenzwertüberschreitung ein festgelegtes Verhalten aus, etwa Warteschleife oder kontrollierten Abstieg. Die Strukturüberwachung misst Holmdehnung und Flügelverformung und warnt vor Überlast. Ein Rettungsfallschirm schützt den Piloten; unbemannte Bauweisen können einen Gesamtrettungsfallschirm zum Flugabbruch tragen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P24",
+              "P8",
+              "P23",
+              "Ein leichter, verformbarer Flügel hat geringe Lastreserven; Überlast muss früh erkannt werden."
+            ],
+            "schluss": "Fahrerassistenz und Sicherheit umfassen Ausfallsicherung, Strukturüberwachung und Rettungsfallschirm; Bauart und Verbreitung des Rettungsfallschirms bei Solarflugzeugen sind nicht belegt."
+          },
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E65"
+    },
+    {
+      "ueberschrift": "Beleuchtung und Sicht",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P26",
+          "text": "Beleuchtung und Sicht sichern Erkennbarkeit und Außensicht. Weil Solarflugzeuge über Nacht fliegen, brauchen sie Signalleuchten zur Kenntlichmachung gegenüber anderem Luftverkehr, deren Leistung den Nachtenergiespeicher belastet. Bemannt sorgt die Kabinenhaube für die Außensicht. Unbemannt ersetzen Beobachtungskameras an Bord die Außensicht und zeigen dem Piloten am Boden auch die Flügelverformung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P17",
+              "Q3 S. 85: Kameras mit wählbaren Ansichten dienten dem Piloten zur Überwachung von V-Form und Stabilität.",
+              "Ein nachts fliegendes Luftfahrzeug muss für anderen Verkehr erkennbar sein."
+            ],
+            "schluss": "Beleuchtung und Sicht umfassen Signalleuchten, Kabinenhaube und Beobachtungskameras."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E69"
+    },
+    {
+      "ueberschrift": "Thermomanagement",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P27",
+          "text": "Pathfinder erprobte Systeme zur Temperaturregelung für den Höhenflug. Die Batterien der Solar Impulse 2 wurden auf einer Etappe thermisch beschädigt, danach wurde ein Batteriekühlsystem eingebaut. Ein Flug des Helios Prototyp HP03 endete vorzeitig, weil Kühlmittel- und Druckluftleitungen des Brennstoffzellensystems undicht waren.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "S. 18 (Pathfinder), S. 26 (First Flight HP03-1)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Einleitung des Artikels"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P28",
+          "text": "Das Thermomanagement hält die Komponenten zwischen nächtlicher Kälte in großer Höhe und Erwärmung durch Sonne, Laden und hohe Leistung im zulässigen Bereich. Die Batterietemperierung heizt oder kühlt die Traktionsbatterie, eine Wärmedämmung der Gondeln begrenzt Wärmeverluste von Batterien und Elektronik. In der Wasserstoff-Variante führt ein Kühlkreislauf die Abwärme des Brennstoffzellensystems ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P27",
+              "P1",
+              "P11",
+              "Batterien haben einen begrenzten zulässigen Temperaturbereich; in großer Höhe ist die Luft kalt."
+            ],
+            "schluss": "Das Thermomanagement besteht aus Batterietemperierung, Wärmedämmung und, in der Wasserstoff-Variante, einem Kühlkreislauf."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E73"
+    },
+    {
+      "ueberschrift": "Neben- und Versorgungssysteme",
+      "abschnittstyp": "hauptsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P29",
+          "text": "Neben- und Versorgungssysteme sind wegen des Massenbudgets auf das Nötigste beschränkt; Stellglieder arbeiten elektrisch, Hydraulik und Druckluft für Stellsysteme fehlen. Bemannt versorgt eine Sauerstoffanlage den Piloten ohne Druckkabine in großer Höhe. In der Wasserstoff-Variante füllt eine Wasserstoff-Betankungsanlage am Boden den Wasserstoffspeicher vor dem Start.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P17",
+              "P14",
+              "Q3 S. 29: Wasserstoff-Füllstation am Einsatzort.",
+              "Jede zusätzliche Masse erhöht den Leistungsbedarf (Q5 Abschnitt Flight Conditions)."
+            ],
+            "schluss": "Die Neben- und Versorgungssysteme beschränken sich auf Sauerstoffanlage und, am Boden, Wasserstoff-Betankungsanlage."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ],
+      "element_id": "E77"
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P30",
+          "text": "Architekturell besteht das Solarflugzeug aus Fahrzeugstruktur und Fahrwerk, Auftriebs- und Trimmsystem, Energieversorgungssystem, Antriebssystem, Lenksystem, Bremssystem, Cockpit, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Kern ist die Energiekette vom Solarzellenfeld über den Nachtenergiespeicher zu den Antriebseinheiten, die das Energiemanagement über Tag und Nacht führt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P8",
+              "P11",
+              "P13",
+              "P15",
+              "P16",
+              "P18",
+              "P20",
+              "P21",
+              "P23",
+              "P25",
+              "P26",
+              "P28",
+              "P29"
+            ],
+            "schluss": "Das Solarflugzeug besteht auf oberster Ebene aus vierzehn Hauptsystemen, gekoppelt über die solarelektrische Energiekette."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P31",
+          "text": "In SysML bildet der Block `Solarflugzeug` das Gesamtsystem. Dekompositionspfade sind etwa `Solarflugzeug → Energieversorgungssystem → Nachtenergiespeicher → Traktionsbatterie`, `Solarflugzeug → Antriebssystem → Antriebseinheit → Motorregler` und `Solarflugzeug → Auftriebs- und Trimmsystem → Tragwerk → Flügelholm`. Ports stehen für Solarfeldanschluss, Batterieanschluss, Antriebsstromanschluss, Propellerwelle, Servoausgang, Nutzlastschnittstelle und Funkstrecke. Blockdefinitionsdiagramme zeigen die Struktur, interne Blockdiagramme die Flüsse, Aktivitätsdiagramme die Energiebilanz über Tag und Nacht, Zustandsdiagramme die Betriebsarten Solarflug, Nachtflug und Gleitflug.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P30",
+              "Modellblock dieses Artikels (Elemente und Flüsse)",
+              "P10 und P23 (Tag- und Nachtbetrieb, Höhe als Energiespeicher)"
+            ],
+            "schluss": "Die Dekomposition lässt sich als Blockhierarchie mit Ports an den benannten Schnittstellen und Verhaltensmodellen für Energiebilanz und Betriebsarten abbilden."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P32",
+          "text": "Das Solarzellenfeld speist über die MPP-Regler den Stromverteiler; dieser lädt die Traktionsbatterie und versorgt Motorregler, Gleichspannungswandler und Signalleuchten, nachts speisen Traktionsbatterie oder Brennstoffzellensystem mit Wasserstoff aus dem Wasserstoffspeicher. Motorregler speisen Traktionsmaschinen, die über Getriebe die Propeller drehen; der Schub geht über die Gondeln in den Flügelholm und den Rumpf. Der Flugregler erhält Sensordaten und Bedienvorgaben, stellt über Bussystem und Rudermaschinen Motorregler und Ruder und sendet Telemetrie über die Datenfunkanlage. Batterietemperierung und Kühlkreislauf führen Wärme, Ladeeinrichtung und Wasserstoff-Betankungsanlage versorgen vom Boden.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P11",
+              "P13",
+              "P15",
+              "P18",
+              "P20",
+              "P21",
+              "P23",
+              "P28",
+              "P29"
+            ],
+            "schluss": "Energie-, Stoff-, mechanische, thermische und Informationsflüsse verbinden die Hauptsysteme wie im Modellblock angegeben."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P33",
+          "text": "Rumpf, Gondeln, Flügelholm und Flügelrippen tragen die Fahrzeuglasten, Hauptfahrwerk sowie Räder und Reifen stützen das Fahrzeug ab. Tragwerk und Flügelbespannung stellen Auftrieb bereit, Trimmballast trimmt, Leitwerk und Flugregler stabilisieren. Solarzellenfeld und Brennstoffzellensystem erzeugen elektrische Energie, Traktionsbatterie und Wasserstoffspeicher speichern sie, MPP-Regler und Ladeeinrichtung laden die Traktionsbatterie; Gleichspannungswandler, Stromverteiler und Leitungssatz verteilen elektrische Energie, Wasserstoff-Betankungsanlage und Wasserstoffspeicher fördern Treibstoff. Traktionsmaschine und Motorregler erzeugen Antriebsleistung, das Getriebe überträgt Drehmoment, der Propeller bewegt das Fahrzeug fort. Steuerflächen, Rudermaschinen, Steuerseile und Motorregler lenken, Radbremse und Bremsbetätigung verzögern, die Radbremse hält fest. Bedienelemente erfassen Fahrereingaben, Anzeigeelemente zeigen Fahrerinformationen an; Sitze, Rückhaltesystem und Rettungsfallschirm schützen Insassen. Ladung aufnehmen ist Aufgabe der Nutzlastaufnahme, Beobachtungssensorik erfasst Messdaten, Kommunikationsrelais, Bussystem und Datenfunkanlage übertragen Daten. Inertialmesseinheit und GNSS-Empfänger bestimmen die Fahrzeugposition; Fahrzeugmanagement, Luftdatensensorik und Strukturüberwachung überwachen den Fahrzeugzustand; Ausfallsicherung und Rettungsfallschirm brechen den Flug ab. Signalleuchten geben Lichtsignale ab, Kabinenhaube und Beobachtungskameras stellen die Fahrersicht sicher. Batterietemperierung, Kühlkreislauf und Wärmedämmung regeln die Betriebstemperatur, die Sauerstoffanlage bereitet Atemluft auf.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P8",
+              "P11",
+              "P13",
+              "P15",
+              "P16",
+              "P18",
+              "P20",
+              "P21",
+              "P23",
+              "P25",
+              "P26",
+              "P28",
+              "P29"
+            ],
+            "schluss": "Alle Funktionen des Modellblocks sind den ausführenden Systemen und Komponenten zugeordnet."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Solarflugzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P4",
+          "P30"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur und Fahrwerk",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P6",
+          "P30"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Zellenstruktur",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Rumpf",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P6",
+          "P33"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Gondeln",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P33"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Leitwerk",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P6",
+          "P33"
+        ]
+      },
+      {
+        "id": "E7",
+        "name": "Fahrwerk",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Hauptfahrwerk",
+        "typ": "komponente",
+        "eltern_id": "E7",
+        "absatz_ids": [
+          "P6",
+          "P16"
+        ]
+      },
+      {
+        "id": "E9",
+        "name": "Räder und Reifen",
+        "typ": "komponente",
+        "eltern_id": "E7",
+        "absatz_ids": [
+          "P6",
+          "P33"
+        ]
+      },
+      {
+        "id": "E10",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P8",
+          "P30"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E11",
+        "name": "Tragwerk",
+        "typ": "subsystem",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P8",
+          "P33"
+        ]
+      },
+      {
+        "id": "E12",
+        "name": "Flügelholm",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E13",
+        "name": "Flügelrippen",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E14",
+        "name": "Flügelnase",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "E15",
+        "name": "Flügelbespannung",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E16",
+        "name": "Trimmballast",
+        "typ": "komponente",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E17",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P11",
+          "P30"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E18",
+        "name": "Solargenerator",
+        "typ": "subsystem",
+        "eltern_id": "E17",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E19",
+        "name": "Solarzellenfeld",
+        "typ": "komponente",
+        "eltern_id": "E18",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "MPP-Regler",
+        "typ": "komponente",
+        "eltern_id": "E18",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "E21",
+        "name": "Nachtenergiespeicher",
+        "typ": "subsystem",
+        "eltern_id": "E17",
+        "absatz_ids": [
+          "P11",
+          "P30"
+        ]
+      },
+      {
+        "id": "E22",
+        "name": "Traktionsbatterie",
+        "typ": "komponente",
+        "eltern_id": "E21",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Wasserstoffspeicher",
+        "typ": "komponente",
+        "eltern_id": "E21",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "E24",
+        "name": "Brennstoffzellensystem",
+        "typ": "komponente",
+        "eltern_id": "E21",
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "E25",
+        "name": "Gleichspannungswandler",
+        "typ": "komponente",
+        "eltern_id": "E17",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Ladeeinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E17",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P13",
+          "P30"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E28",
+        "name": "Antriebseinheit",
+        "typ": "subsystem",
+        "eltern_id": "E27",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E29",
+        "name": "Traktionsmaschine",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "E30",
+        "name": "Motorregler",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P13",
+          "P15",
+          "P32"
+        ]
+      },
+      {
+        "id": "E31",
+        "name": "Getriebe",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "E32",
+        "name": "Propeller",
+        "typ": "komponente",
+        "eltern_id": "E27",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P15",
+          "P30"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E34",
+        "name": "Steuerflächen",
+        "typ": "subsystem",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P15",
+          "P33"
+        ]
+      },
+      {
+        "id": "E35",
+        "name": "Höhenruder",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E36",
+        "name": "Querruder",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E37",
+        "name": "Seitenruder",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Rudermaschinen",
+        "typ": "komponente",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P15",
+          "P32"
+        ]
+      },
+      {
+        "id": "E39",
+        "name": "Steuerseile",
+        "typ": "komponente",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P15",
+          "P33"
+        ]
+      },
+      {
+        "id": "E40",
+        "name": "Bremssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P16",
+          "P30"
+        ],
+        "kategorie": "bremse"
+      },
+      {
+        "id": "E41",
+        "name": "Radbremse",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P16",
+          "P33"
+        ]
+      },
+      {
+        "id": "E42",
+        "name": "Bremsbetätigung",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P16",
+          "P33"
+        ]
+      },
+      {
+        "id": "E43",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P17",
+          "P18",
+          "P30"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E44",
+        "name": "Arbeitsplatz",
+        "typ": "subsystem",
+        "eltern_id": "E43",
+        "absatz_ids": [
+          "P18"
+        ]
+      },
+      {
+        "id": "E45",
+        "name": "Sitze",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P18",
+          "P33"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "Rückhaltesystem",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P18",
+          "P33"
+        ]
+      },
+      {
+        "id": "E47",
+        "name": "Bedienelemente",
+        "typ": "komponente",
+        "eltern_id": "E43",
+        "absatz_ids": [
+          "P18",
+          "P15",
+          "P33"
+        ]
+      },
+      {
+        "id": "E48",
+        "name": "Anzeigeelemente",
+        "typ": "komponente",
+        "eltern_id": "E43",
+        "absatz_ids": [
+          "P18",
+          "P33"
+        ]
+      },
+      {
+        "id": "E49",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P20",
+          "P30"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E50",
+        "name": "Nutzlastaufnahme",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P20",
+          "P33"
+        ]
+      },
+      {
+        "id": "E51",
+        "name": "Kommunikationsrelais",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P20",
+          "P33"
+        ]
+      },
+      {
+        "id": "E52",
+        "name": "Beobachtungssensorik",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P20",
+          "P33"
+        ]
+      },
+      {
+        "id": "E53",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P21",
+          "P30"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E54",
+        "name": "Stromverteiler",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P21",
+          "P32"
+        ]
+      },
+      {
+        "id": "E55",
+        "name": "Leitungssatz",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P21",
+          "P33"
+        ]
+      },
+      {
+        "id": "E56",
+        "name": "Bussystem",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P21",
+          "P32"
+        ]
+      },
+      {
+        "id": "E57",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P23",
+          "P30"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E58",
+        "name": "Flugsteuerung",
+        "typ": "subsystem",
+        "eltern_id": "E57",
+        "absatz_ids": [
+          "P22",
+          "P23"
+        ]
+      },
+      {
+        "id": "E59",
+        "name": "Flugregler",
+        "typ": "komponente",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P23",
+          "P32"
+        ]
+      },
+      {
+        "id": "E60",
+        "name": "Inertialmesseinheit",
+        "typ": "komponente",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P22",
+          "P23"
+        ]
+      },
+      {
+        "id": "E61",
+        "name": "GNSS-Empfänger",
+        "typ": "komponente",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
+        "id": "E62",
+        "name": "Luftdatensensorik",
+        "typ": "komponente",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
+        "id": "E63",
+        "name": "Fahrzeugmanagement",
+        "typ": "komponente",
+        "eltern_id": "E57",
+        "absatz_ids": [
+          "P23",
+          "P33"
+        ]
+      },
+      {
+        "id": "E64",
+        "name": "Datenfunkanlage",
+        "typ": "komponente",
+        "eltern_id": "E57",
+        "absatz_ids": [
+          "P18",
+          "P23",
+          "P32"
+        ]
+      },
+      {
+        "id": "E65",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P25",
+          "P30"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E66",
+        "name": "Ausfallsicherung",
+        "typ": "komponente",
+        "eltern_id": "E65",
+        "absatz_ids": [
+          "P25"
+        ]
+      },
+      {
+        "id": "E67",
+        "name": "Rettungsfallschirm",
+        "typ": "komponente",
+        "eltern_id": "E65",
+        "absatz_ids": [
+          "P25",
+          "P33"
+        ]
+      },
+      {
+        "id": "E68",
+        "name": "Strukturüberwachung",
+        "typ": "komponente",
+        "eltern_id": "E65",
+        "absatz_ids": [
+          "P25"
+        ]
+      },
+      {
+        "id": "E69",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P26",
+          "P30"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E70",
+        "name": "Signalleuchten",
+        "typ": "komponente",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P26",
+          "P32"
+        ]
+      },
+      {
+        "id": "E71",
+        "name": "Kabinenhaube",
+        "typ": "komponente",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P26",
+          "P33"
+        ]
+      },
+      {
+        "id": "E72",
+        "name": "Beobachtungskameras",
+        "typ": "komponente",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P26",
+          "P33"
+        ]
+      },
+      {
+        "id": "E73",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P28",
+          "P30"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E74",
+        "name": "Batterietemperierung",
+        "typ": "komponente",
+        "eltern_id": "E73",
+        "absatz_ids": [
+          "P28",
+          "P32"
+        ]
+      },
+      {
+        "id": "E75",
+        "name": "Kühlkreislauf",
+        "typ": "komponente",
+        "eltern_id": "E73",
+        "absatz_ids": [
+          "P28",
+          "P32"
+        ]
+      },
+      {
+        "id": "E76",
+        "name": "Wärmedämmung",
+        "typ": "komponente",
+        "eltern_id": "E73",
+        "absatz_ids": [
+          "P28",
+          "P33"
+        ]
+      },
+      {
+        "id": "E77",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P29",
+          "P30"
+        ],
+        "kategorie": "nebensysteme"
+      },
+      {
+        "id": "E78",
+        "name": "Sauerstoffanlage",
+        "typ": "komponente",
+        "eltern_id": "E77",
+        "absatz_ids": [
+          "P29",
+          "P33"
+        ]
+      },
+      {
+        "id": "E79",
+        "name": "Wasserstoff-Betankungsanlage",
+        "typ": "komponente",
+        "eltern_id": "E77",
+        "absatz_ids": [
+          "P29",
+          "P32"
+        ]
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E4",
+          "E5",
+          "E12",
+          "E13"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8",
+          "P33"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Fahrzeug abstützen",
+        "ausgefuehrt_von": [
+          "E8",
+          "E9"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P33"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E11",
+          "E15"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P33"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E16"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P33"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E6",
+          "E59"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P23",
+          "P33"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E19",
+          "E24"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E22",
+          "E23"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Traktionsbatterie laden",
+        "ausgefuehrt_von": [
+          "E20",
+          "E26"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P33"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E25",
+          "E54",
+          "E55"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P21",
+          "P33"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Treibstoff fördern",
+        "ausgefuehrt_von": [
+          "E79",
+          "E23"
+        ],
+        "absatz_ids": [
+          "P29",
+          "P33"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E29",
+          "E30"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P33"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Drehmoment übertragen",
+        "ausgefuehrt_von": [
+          "E31"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P33"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E32"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P33"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E34",
+          "E38",
+          "E39",
+          "E30"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P33"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E41",
+          "E42"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P33"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrzeug festhalten",
+        "ausgefuehrt_von": [
+          "E41"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P33"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E47"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P33"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E48"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P33"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E45",
+          "E46",
+          "E67"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P25",
+          "P33"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E50"
+        ],
+        "absatz_ids": [
+          "P20",
+          "P33"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Messdaten erfassen",
+        "ausgefuehrt_von": [
+          "E52"
+        ],
+        "absatz_ids": [
+          "P20",
+          "P33"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E51",
+          "E56",
+          "E64"
+        ],
+        "absatz_ids": [
+          "P20",
+          "P21",
+          "P23",
+          "P33"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E60",
+          "E61"
+        ],
+        "absatz_ids": [
+          "P23",
+          "P33"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E63",
+          "E62",
+          "E68"
+        ],
+        "absatz_ids": [
+          "P23",
+          "P25",
+          "P33"
+        ]
+      },
+      {
+        "id": "F25",
+        "name": "Flug abbrechen",
+        "ausgefuehrt_von": [
+          "E66",
+          "E67"
+        ],
+        "absatz_ids": [
+          "P25",
+          "P33"
+        ]
+      },
+      {
+        "id": "F26",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E70"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P33"
+        ]
+      },
+      {
+        "id": "F27",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E71",
+          "E72"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P33"
+        ]
+      },
+      {
+        "id": "F28",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E74",
+          "E75",
+          "E76"
+        ],
+        "absatz_ids": [
+          "P28",
+          "P33"
+        ]
+      },
+      {
+        "id": "F29",
+        "name": "Atemluft aufbereiten",
+        "ausgefuehrt_von": [
+          "E78"
+        ],
+        "absatz_ids": [
+          "P29",
+          "P33"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E19",
+        "nach": "E20",
+        "art": "elektrisch",
+        "medium": "Gleichstrom (Zellenspannung)",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "S2",
+        "von": "E20",
+        "nach": "E54",
+        "art": "elektrisch",
+        "medium": "Gleichstrom (Solarleistung)",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ],
+        "schnittstelle": "Solarfeldanschluss"
+      },
+      {
+        "id": "S3",
+        "von": "E54",
+        "nach": "E22",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ],
+        "schnittstelle": "Batterieanschluss"
+      },
+      {
+        "id": "S4",
+        "von": "E22",
+        "nach": "E54",
+        "art": "elektrisch",
+        "medium": "Entladestrom",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ],
+        "schnittstelle": "Batterieanschluss"
+      },
+      {
+        "id": "S5",
+        "von": "E23",
+        "nach": "E24",
+        "art": "stoff",
+        "medium": "Wasserstoff",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "S6",
+        "von": "E24",
+        "nach": "E54",
+        "art": "elektrisch",
+        "medium": "Gleichstrom (Brennstoffzellenleistung)",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ],
+        "schnittstelle": "Brennstoffzellenanschluss"
+      },
+      {
+        "id": "S7",
+        "von": "E54",
+        "nach": "E30",
+        "art": "elektrisch",
+        "medium": "Gleichstrom (Antriebsstrom)",
+        "absatz_ids": [
+          "P13",
+          "P32"
+        ],
+        "schnittstelle": "Antriebsstromanschluss"
+      },
+      {
+        "id": "S8",
+        "von": "E30",
+        "nach": "E29",
+        "art": "elektrisch",
+        "medium": "Motorstrom",
+        "absatz_ids": [
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "S9",
+        "von": "E29",
+        "nach": "E31",
+        "art": "mechanisch",
+        "medium": "Drehmoment",
+        "absatz_ids": [
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "S10",
+        "von": "E31",
+        "nach": "E32",
+        "art": "mechanisch",
+        "medium": "Drehmoment",
+        "absatz_ids": [
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "S11",
+        "von": "E32",
+        "nach": "E5",
+        "art": "mechanisch",
+        "medium": "Schub",
+        "absatz_ids": [
+          "P13",
+          "P32"
+        ],
+        "schnittstelle": "Motoraufhängung"
+      },
+      {
+        "id": "S12",
+        "von": "E5",
+        "nach": "E12",
+        "art": "mechanisch",
+        "medium": "Massen- und Schubkräfte",
+        "absatz_ids": [
+          "P6",
+          "P32"
+        ],
+        "schnittstelle": "Gondelanschluss"
+      },
+      {
+        "id": "S13",
+        "von": "E12",
+        "nach": "E4",
+        "art": "mechanisch",
+        "medium": "Auftriebs- und Biegelasten",
+        "absatz_ids": [
+          "P6",
+          "P32"
+        ],
+        "schnittstelle": "Flügelanschluss"
+      },
+      {
+        "id": "S14",
+        "von": "E19",
+        "nach": "E15",
+        "art": "mechanisch",
+        "medium": "Zellengewicht und Befestigungskräfte",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Zellenbefestigung"
+      },
+      {
+        "id": "S15",
+        "von": "E8",
+        "nach": "E5",
+        "art": "mechanisch",
+        "medium": "Lande- und Rolllasten",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "S16",
+        "von": "E9",
+        "nach": "E8",
+        "art": "mechanisch",
+        "medium": "Bodenkräfte",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "S17",
+        "von": "E16",
+        "nach": "E5",
+        "art": "mechanisch",
+        "medium": "Ballastmasse",
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ],
+        "schnittstelle": "Ballastaufnahme"
+      },
+      {
+        "id": "S18",
+        "von": "E54",
+        "nach": "E25",
+        "art": "elektrisch",
+        "medium": "Gleichstrom (Antriebsnetz)",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ],
+        "schnittstelle": "Wandlereingang"
+      },
+      {
+        "id": "S19",
+        "von": "E25",
+        "nach": "E59",
+        "art": "elektrisch",
+        "medium": "Bordspannung",
+        "absatz_ids": [
+          "P11",
+          "P23"
+        ],
+        "schnittstelle": "Bordnetzanschluss"
+      },
+      {
+        "id": "S20",
+        "von": "E25",
+        "nach": "E50",
+        "art": "elektrisch",
+        "medium": "Bordspannung",
+        "absatz_ids": [
+          "P20"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      },
+      {
+        "id": "S21",
+        "von": "E59",
+        "nach": "E56",
+        "art": "information",
+        "medium": "Leistungssollwerte",
+        "absatz_ids": [
+          "P21",
+          "P32"
+        ],
+        "schnittstelle": "Busanschluss Flugregler"
+      },
+      {
+        "id": "S22",
+        "von": "E56",
+        "nach": "E30",
+        "art": "information",
+        "medium": "Leistungssollwerte",
+        "absatz_ids": [
+          "P13",
+          "P32"
+        ],
+        "schnittstelle": "Motorreglerschnittstelle"
+      },
+      {
+        "id": "S23",
+        "von": "E59",
+        "nach": "E38",
+        "art": "information",
+        "medium": "Stellbefehle",
+        "absatz_ids": [
+          "P15",
+          "P32"
+        ],
+        "schnittstelle": "Servoausgang"
+      },
+      {
+        "id": "S24",
+        "von": "E38",
+        "nach": "E35",
+        "art": "mechanisch",
+        "medium": "Stellbewegung",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "S25",
+        "von": "E47",
+        "nach": "E39",
+        "art": "mechanisch",
+        "medium": "Steuereingabe",
+        "absatz_ids": [
+          "P15"
+        ],
+        "schnittstelle": "Steuerseilanschluss"
+      },
+      {
+        "id": "S26",
+        "von": "E39",
+        "nach": "E36",
+        "art": "mechanisch",
+        "medium": "Steuerausschlag",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "S27",
+        "von": "E47",
+        "nach": "E59",
+        "art": "information",
+        "medium": "Bedien- und Autopilotvorgaben",
+        "absatz_ids": [
+          "P18",
+          "P32"
+        ],
+        "schnittstelle": "Pilotenschnittstelle"
+      },
+      {
+        "id": "S28",
+        "von": "E59",
+        "nach": "E48",
+        "art": "information",
+        "medium": "Flug- und Energiedaten",
+        "absatz_ids": [
+          "P18"
+        ],
+        "schnittstelle": "Anzeigeschnittstelle"
+      },
+      {
+        "id": "S29",
+        "von": "E60",
+        "nach": "E59",
+        "art": "information",
+        "medium": "Lage und Drehraten",
+        "absatz_ids": [
+          "P23",
+          "P32"
+        ]
+      },
+      {
+        "id": "S30",
+        "von": "E61",
+        "nach": "E59",
+        "art": "information",
+        "medium": "Position",
+        "absatz_ids": [
+          "P23",
+          "P32"
+        ]
+      },
+      {
+        "id": "S31",
+        "von": "E62",
+        "nach": "E59",
+        "art": "information",
+        "medium": "Höhe und Fluggeschwindigkeit",
+        "absatz_ids": [
+          "P23",
+          "P32"
+        ]
+      },
+      {
+        "id": "S32",
+        "von": "E22",
+        "nach": "E63",
+        "art": "information",
+        "medium": "Ladezustand und Batterietemperatur",
+        "absatz_ids": [
+          "P21",
+          "P23"
+        ],
+        "schnittstelle": "Batterieüberwachung"
+      },
+      {
+        "id": "S33",
+        "von": "E20",
+        "nach": "E63",
+        "art": "information",
+        "medium": "Solarleistung",
+        "absatz_ids": [
+          "P21",
+          "P23"
+        ],
+        "schnittstelle": "Busanschluss MPP-Regler"
+      },
+      {
+        "id": "S34",
+        "von": "E63",
+        "nach": "E59",
+        "art": "information",
+        "medium": "Energieplan und Leistungsgrenzen",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
+        "id": "S35",
+        "von": "E59",
+        "nach": "E64",
+        "art": "information",
+        "medium": "Telemetrie",
+        "absatz_ids": [
+          "P23",
+          "P32"
+        ]
+      },
+      {
+        "id": "S36",
+        "von": "E64",
+        "nach": "E66",
+        "art": "information",
+        "medium": "Verbindungsstatus",
+        "absatz_ids": [
+          "P25"
+        ],
+        "schnittstelle": "Verbindungsüberwachung"
+      },
+      {
+        "id": "S37",
+        "von": "E66",
+        "nach": "E59",
+        "art": "information",
+        "medium": "Ausfallbefehl",
+        "absatz_ids": [
+          "P25"
+        ],
+        "schnittstelle": "Ausfallschnittstelle"
+      },
+      {
+        "id": "S38",
+        "von": "E68",
+        "nach": "E59",
+        "art": "information",
+        "medium": "Holmdehnung und Flügelverformung",
+        "absatz_ids": [
+          "P25"
+        ],
+        "schnittstelle": "Strukturmessstellen"
+      },
+      {
+        "id": "S39",
+        "von": "E52",
+        "nach": "E64",
+        "art": "information",
+        "medium": "Nutzlastdaten",
+        "absatz_ids": [
+          "P20"
+        ],
+        "schnittstelle": "Nutzlastdatenschnittstelle"
+      },
+      {
+        "id": "S40",
+        "von": "E72",
+        "nach": "E64",
+        "art": "information",
+        "medium": "Videobilder",
+        "absatz_ids": [
+          "P26"
+        ],
+        "schnittstelle": "Videoschnittstelle"
+      },
+      {
+        "id": "S41",
+        "von": "E54",
+        "nach": "E70",
+        "art": "elektrisch",
+        "medium": "Bordstrom",
+        "absatz_ids": [
+          "P26",
+          "P32"
+        ],
+        "schnittstelle": "Leuchtenanschluss"
+      },
+      {
+        "id": "S42",
+        "von": "E42",
+        "nach": "E41",
+        "art": "mechanisch",
+        "medium": "Bremsbefehl",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "S43",
+        "von": "E41",
+        "nach": "E9",
+        "art": "mechanisch",
+        "medium": "Bremsmoment",
+        "absatz_ids": [
+          "P16"
+        ],
+        "schnittstelle": "Radbremsflansch"
+      },
+      {
+        "id": "S44",
+        "von": "E74",
+        "nach": "E22",
+        "art": "thermisch",
+        "medium": "Wärme oder Kälte",
+        "absatz_ids": [
+          "P28",
+          "P32"
+        ],
+        "schnittstelle": "Temperierschnittstelle"
+      },
+      {
+        "id": "S45",
+        "von": "E24",
+        "nach": "E75",
+        "art": "thermisch",
+        "medium": "Abwärme",
+        "absatz_ids": [
+          "P28",
+          "P32"
+        ],
+        "schnittstelle": "Kühlmittelanschluss"
+      },
+      {
+        "id": "S46",
+        "von": "E78",
+        "nach": "E44",
+        "art": "stoff",
+        "medium": "Sauerstoff",
+        "absatz_ids": [
+          "P29"
+        ],
+        "schnittstelle": "Atemmaske"
+      },
+      {
+        "id": "S47",
+        "von": "E79",
+        "nach": "E23",
+        "art": "stoff",
+        "medium": "Wasserstoff",
+        "absatz_ids": [
+          "P29",
+          "P32"
+        ],
+        "schnittstelle": "Betankungskupplung"
+      },
+      {
+        "id": "S48",
+        "von": "E26",
+        "nach": "E22",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P11",
+          "P32"
+        ],
+        "schnittstelle": "Ladeanschluss"
+      }
+    ],
+    "entfallene_kategorien": [],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E21",
+        "bezeichnung": "Art des Nachtenergiespeichers",
+        "alternativen": [
+          "Traktionsbatterie allein",
+          "Traktionsbatterie mit Wasserstoffspeicher und verbrauchendem Brennstoffzellensystem",
+          "Regeneratives Brennstoffzellensystem mit Elektrolyseur",
+          "Traktionsbatterie mit gezieltem Höhengewinn am Tag als ergänzendem Speicher"
+        ],
+        "auswahlkriterien": [
+          "Geforderte Flugdauer über eine oder mehrere Nächte",
+          "Spezifische Energie und Reifegrad des Speichers",
+          "Verfügbarkeit von Wasserstoff am Einsatzort",
+          "Massenverteilung und Strukturreserven"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Wasserstofftanks und Brennstoffzellengondel konzentrieren Massen an wenigen Punkten und verringern die Strukturreserven; Batterien lassen sich auf viele Gondeln verteilen."
+          },
+          {
+            "element_id": "E73",
+            "beschreibung": "Mit Brennstoffzellensystem kommt ein Kühlkreislauf hinzu; bei Batteriespeicher wird die Batterietemperierung zentral."
+          },
+          {
+            "element_id": "E77",
+            "beschreibung": "Die Wasserstoff-Variante braucht am Boden eine Wasserstoff-Betankungsanlage."
+          },
+          {
+            "element_id": "E57",
+            "beschreibung": "Das Energiemanagement im Fahrzeugmanagement plant bei Höhengewinn Steig- und Gleitphasen mit."
+          }
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P23"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E2",
+        "bezeichnung": "Grundkonfiguration der Zelle",
+        "alternativen": [
+          "Nurflügel mit Gondeln entlang der Spannweite",
+          "Flügel mit Rumpf und Leitwerk"
+        ],
+        "auswahlkriterien": [
+          "Bemannter oder unbemannter Betrieb",
+          "Strukturmasse und Biegemomente im Flügel",
+          "Steuerbarkeit und Stabilität bei Turbulenz",
+          "Fläche für Solarzellen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E33",
+            "beschreibung": "Beim Nurflügel ohne Seitenleitwerk übernimmt Schubsteuerung die Richtungssteuerung; mit Leitwerk wird über Ruder gesteuert."
+          },
+          {
+            "element_id": "E27",
+            "beschreibung": "Der Nurflügel nutzt viele verteilte Antriebseinheiten, die Bauweise mit Rumpf wenige größere."
+          },
+          {
+            "element_id": "E43",
+            "beschreibung": "Ein Cockpit setzt einen Rumpf voraus."
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Trimmung und Stabilität hängen beim Nurflügel stärker von Massenverteilung und Flügelverformung ab."
+          }
+        ],
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P15"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E43",
+        "bezeichnung": "Besatzung",
+        "alternativen": [
+          "Bemannt mit Cockpit an Bord",
+          "Unbemannt mit Bodenkontrollstation"
+        ],
+        "auswahlkriterien": [
+          "Flugdauer und Belastbarkeit eines Piloten",
+          "Mission (Erprobung, Rekord, Höhenplattform)",
+          "Massen- und Energiebudget",
+          "Zulassungs- und Betriebsrahmen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E77",
+            "beschreibung": "Unbemannt entfällt die Sauerstoffanlage."
+          },
+          {
+            "element_id": "E57",
+            "beschreibung": "Unbemannt wird die Datenfunkanlage zum Befehlspfad und muss entsprechend verfügbar sein."
+          },
+          {
+            "element_id": "E65",
+            "beschreibung": "Bemannt schützt ein Rettungsfallschirm den Piloten, unbemannt steht die Ausfallsicherung bei Verbindungsverlust im Vordergrund."
+          },
+          {
+            "element_id": "E69",
+            "beschreibung": "Die Kabinenhaube wird unbemannt durch Beobachtungskameras ersetzt."
+          },
+          {
+            "element_id": "E49",
+            "beschreibung": "Die Masse von Pilot und Lebenserhaltung steht unbemannt für Nutzlast oder Energiespeicher zur Verfügung."
+          }
+        ],
+        "absatz_ids": [
+          "P17",
+          "P18",
+          "P26"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E33",
+        "bezeichnung": "Art der Richtungssteuerung",
+        "alternativen": [
+          "Aerodynamische Ruder (Querruder, Seitenruder)",
+          "Unterschiedlicher Schub der Antriebseinheiten"
+        ],
+        "auswahlkriterien": [
+          "Konfiguration der Zelle",
+          "Masse und Widerstand zusätzlicher Steuerflächen",
+          "Steuerbarkeit bei Ausfall einer Antriebseinheit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E27",
+            "beschreibung": "Bei Schubsteuerung werden Motorregler und Antriebseinheiten Teil des Lenkpfads und brauchen Leistungsreserven."
+          },
+          {
+            "element_id": "E57",
+            "beschreibung": "Der Flugregler muss Schubunterschiede regeln und Antriebsausfälle ausgleichen."
+          }
+        ],
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E27",
+        "bezeichnung": "Anzahl und Anordnung der Antriebseinheiten",
+        "alternativen": [
+          "Viele kleine Antriebseinheiten entlang der Spannweite",
+          "Wenige größere Antriebseinheiten an Rumpf, Gondeln oder Leitwerk"
+        ],
+        "auswahlkriterien": [
+          "Massenverteilung über die Spannweite",
+          "Redundanz bei Antriebsausfall",
+          "Leitungslänge und Leitungsmasse",
+          "Wartungsaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E53",
+            "beschreibung": "Verteilte Einheiten verlängern den Leitungssatz entlang der Spannweite."
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Verteilte Einheiten sitzen in mehreren Gondeln und entlasten den Flügel."
+          },
+          {
+            "element_id": "E33",
+            "beschreibung": "Nur verteilte Einheiten ermöglichen Schubsteuerung."
+          }
+        ],
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E18",
+        "bezeichnung": "Zellentechnik des Solargenerators",
+        "alternativen": [
+          "Dünne, biegsame Siliziumzellen",
+          "Galliumarsenid-Mehrfachzellen"
+        ],
+        "auswahlkriterien": [
+          "Wirkungsgrad",
+          "Flächenmasse",
+          "Biegsamkeit und Integration in die Flügelbespannung",
+          "Kosten"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E10",
+            "beschreibung": "Flächenmasse und Biegsamkeit der Zellen bestimmen Bauart und Masse der Flügelbespannung."
+          },
+          {
+            "element_id": "E21",
+            "beschreibung": "Der Ertrag am Tag bestimmt, wie viel Energie der Nachtenergiespeicher aufnehmen kann."
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P11"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Solarflugzeug als Nurflügel mit Gondeln oder mit Rumpf und Leitwerk ausgeführt werden?",
+        "element_ids": [
+          "E2",
+          "E33"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Lenkprinzip, Anzahl der Antriebseinheiten und Lastpfade im Flügel ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Von welchen Pisten oder Flächen soll das Flugzeug starten und landen, und ist dafür ein Fahrwerk vorgesehen?",
+        "element_ids": [
+          "E2",
+          "E40"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Fahrwerk und Bremssystem ab oder ob beide entfallen."
+      },
+      {
+        "id": "K3",
+        "frage": "Welche Turbulenz und Böen muss das Flugzeug im Steigflug durch die unteren Luftschichten sicher durchfliegen können?",
+        "element_ids": [
+          "E10",
+          "E65"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Steifigkeit des Tragwerks, Strukturreserven und die Auslegung der Strukturüberwachung ab."
+      },
+      {
+        "id": "K4",
+        "frage": "Muss das Flugzeug durch die Nacht fliegen, und wie viele Tage und Nächte soll ein Flug ohne Landung dauern?",
+        "element_ids": [
+          "E17",
+          "E21"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Art und Größe des Nachtenergiespeichers und damit die Gesamtmasse ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "In welchen Breiten und Jahreszeiten soll das Flugzeug betrieben werden?",
+        "element_ids": [
+          "E18",
+          "E21"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen der Tagesertrag des Solargenerators, die Wahl der Zellentechnik und die Nachtdauer ab.",
+        "variante_ids": [
+          "V6",
+          "V1"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Soll der Ausfall einzelner Antriebseinheiten ohne Flugabbruch beherrscht werden?",
+        "element_ids": [
+          "E27",
+          "E33"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Anzahl und Anordnung der Antriebseinheiten und deren Leistungsreserven ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Darf die Richtungssteuerung über unterschiedlichen Schub der Antriebseinheiten erfolgen, oder werden aerodynamische Ruder verlangt?",
+        "element_ids": [
+          "E33",
+          "E27"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Seitenruder, Querruder und die Regelaufgaben des Flugreglers ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K8",
+        "frage": "Muss das Flugzeug am Boden aus eigener Kraft rollen und ohne Hilfsmittel festgehalten werden können?",
+        "element_ids": [
+          "E40"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängt ab, ob Radbremse und Bremsbetätigung vorzusehen sind oder Bodenpersonal das Flugzeug hält."
+      },
+      {
+        "id": "K9",
+        "frage": "Soll das Solarflugzeug bemannt oder unbemannt betrieben werden?",
+        "element_ids": [
+          "E43",
+          "E57",
+          "E77"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Cockpit, Sauerstoffanlage, Rettungsfallschirm und die Rolle der Datenfunkanlage ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K10",
+        "frage": "Wie lange darf ein Pilot ununterbrochen fliegen, und welche Ruhe- und Versorgungsmöglichkeiten braucht er an Bord?",
+        "element_ids": [
+          "E43",
+          "E57"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Arbeitsplatz, Autopilotfunktionen und Lebenserhaltung ab."
+      },
+      {
+        "id": "K11",
+        "frage": "Welche Masse und welche Dauerleistung darf die Nutzlast bei Tag und bei Nacht beanspruchen?",
+        "element_ids": [
+          "E49",
+          "E17"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Nutzlastaufnahme, Solargenerator und Nachtenergiespeicher ab."
+      },
+      {
+        "id": "K12",
+        "frage": "Welche Spannungsebene soll das Antriebsnetz haben?",
+        "element_ids": [
+          "E53",
+          "E17"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Leitungsquerschnitte, Leitungsmasse, Verluste und die Auslegung von MPP-Reglern und Motorreglern ab."
+      },
+      {
+        "id": "K13",
+        "frage": "Welche Entscheidungen soll das Energiemanagement selbsttätig treffen, etwa Steigen zur Energiespeicherung oder nächtliches Verlangsamen, und welche bleiben dem Piloten vorbehalten?",
+        "element_ids": [
+          "E57"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Funktionsumfang des Fahrzeugmanagements und die Anzeigen für den Piloten ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K14",
+        "frage": "Welches Verhalten soll das Flugzeug bei Verlust der Datenverbindung oder bei erschöpftem Energiespeicher zeigen?",
+        "element_ids": [
+          "E65",
+          "E57"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Ausfallsicherung, Flugabbruch und gegebenenfalls ein Rettungsfallschirm ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K15",
+        "frage": "In welchem Luftraum und zu welchen Tageszeiten wird geflogen, und welche Kenntlichmachung wird dort verlangt?",
+        "element_ids": [
+          "E69"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Signalleuchten und deren Anteil am nächtlichen Energiebedarf ab."
+      },
+      {
+        "id": "K16",
+        "frage": "Welche niedrigsten und höchsten Temperaturen treten in Flughöhe und am Boden auf?",
+        "element_ids": [
+          "E73",
+          "E21"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Batterietemperierung, Wärmedämmung und Kühlkreislauf ab."
+      },
+      {
+        "id": "K17",
+        "frage": "Steht am Einsatzflugplatz eine Wasserstoffversorgung zur Verfügung?",
+        "element_ids": [
+          "E77",
+          "E21"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängt ab, ob die Wasserstoff-Variante des Nachtenergiespeichers betrieben werden kann.",
+        "variante_ids": [
+          "V1"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E1"
+        ],
+        "thema": "Zulassungsweg und Lufttüchtigkeit",
+        "kenngroessen": [
+          "Zulassungsart",
+          "Stückzahl",
+          "Höchstzulässige Startmasse",
+          "Betriebsbeschränkungen"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Verordnung (EU) 2018/1139, Artikel 2 Absatz 3 Buchstabe d mit Anhang I Nummer 1 Buchstabe b (Geltung: EU; bemannte, speziell für Forschungs-, Versuchs- oder wissenschaftliche Zwecke konstruierte oder veränderte Luftfahrzeuge in sehr begrenzten Stückzahlen sind vom Anwendungsbereich ausgenommen und unterliegen nationalem Recht)",
+            "quellen_id": "Q6",
+            "fundstelle": "Artikel 2 Absatz 3 Buchstabe d; Anhang I Nummer 1 Buchstabe b"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E2"
+        ],
+        "thema": "Strukturfestigkeit und Massenverteilung",
+        "kenngroessen": [
+          "Grenzlast",
+          "Sicherheitsfaktor",
+          "Leermasse",
+          "Flächenbelastung"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E10"
+        ],
+        "thema": "Aerodynamische Güte und aeroelastische Stabilität",
+        "kenngroessen": [
+          "Gleitzahl",
+          "Streckung",
+          "Flügelverformung",
+          "Flattergrenze"
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E17"
+        ],
+        "thema": "Energiebilanz und Dauerflugfähigkeit",
+        "kenngroessen": [
+          "Solarleistung",
+          "Spezifische Energie des Speichers",
+          "Ladezustand bei Sonnenaufgang",
+          "Flugdauer"
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E27"
+        ],
+        "thema": "Antriebsleistung und Wirkungsgrad",
+        "kenngroessen": [
+          "Wellenleistung",
+          "Propellerwirkungsgrad",
+          "Steigrate",
+          "Gipfelhöhe"
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E33"
+        ],
+        "thema": "Steuerbarkeit",
+        "kenngroessen": [
+          "Rollrate",
+          "Kurvenradius",
+          "Steuerreserve bei Antriebsausfall"
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E40"
+        ],
+        "thema": "Bodenbetrieb",
+        "kenngroessen": [
+          "Ausrollstrecke",
+          "Haltemoment"
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E43"
+        ],
+        "thema": "Pilotenarbeitsplatz",
+        "kenngroessen": [
+          "Flugdauer je Pilot",
+          "Cockpitvolumen",
+          "Cockpittemperatur",
+          "Anzeigeumfang"
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E49"
+        ],
+        "thema": "Nutzlastkapazität",
+        "kenngroessen": [
+          "Nutzlastmasse",
+          "Nutzlastleistung",
+          "Datenrate"
+        ]
+      },
+      {
+        "id": "R10",
+        "element_ids": [
+          "E53"
+        ],
+        "thema": "Leitungsverluste und Leitungsmasse",
+        "kenngroessen": [
+          "Spannungsebene",
+          "Leitungsmasse",
+          "Verlustleistung"
+        ]
+      },
+      {
+        "id": "R11",
+        "element_ids": [
+          "E57"
+        ],
+        "thema": "Navigation, Energiemanagement und Datenverbindung",
+        "kenngroessen": [
+          "Positionsgenauigkeit",
+          "Reichweite der Datenverbindung",
+          "Leistungsaufnahme der Avionik"
+        ]
+      },
+      {
+        "id": "R12",
+        "element_ids": [
+          "E65"
+        ],
+        "thema": "Ausfallverhalten und Flugabbruch",
+        "kenngroessen": [
+          "Reaktionszeit bei Verbindungsverlust",
+          "Überlastwarnschwelle",
+          "Sinkgeschwindigkeit am Rettungsfallschirm"
+        ]
+      },
+      {
+        "id": "R13",
+        "element_ids": [
+          "E69"
+        ],
+        "thema": "Kenntlichmachung bei Nacht",
+        "kenngroessen": [
+          "Lichtstärke",
+          "Abstrahlwinkel",
+          "Leistungsaufnahme"
+        ]
+      },
+      {
+        "id": "R14",
+        "element_ids": [
+          "E73"
+        ],
+        "thema": "Temperaturbereiche",
+        "kenngroessen": [
+          "Zulässige Batterietemperatur",
+          "Umgebungstemperatur",
+          "Wärmeverlust"
+        ]
+      },
+      {
+        "id": "R15",
+        "element_ids": [
+          "E77"
+        ],
+        "thema": "Atemgasversorgung und Wasserstoffbetankung",
+        "kenngroessen": [
+          "Sauerstoffvorrat",
+          "Betankungsdauer",
+          "Speicherdruck"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Recherche: Lehrbuch- oder Dissertationsquelle zur Auslegung von Solarflugzeugen (A. Noth: Design of Solar Powered Airplanes for Continuous Flight, ETH Zürich; der Link auf research-collection.ethz.ch lieferte in diesem Lauf kein PDF; X. Zhu, Z. Guo, Z. Hou: Solar-powered airplanes – A historical perspective and future challenges, Progress in Aerospace Sciences 71, 2014), um P6, P8, P11, P13 und P21 zu belegen.",
+    "Recherche: Radbremse und Bremsbetätigung bei bemannten Solarflugzeugen (Suchbegriffe: Solar Impulse landing gear brake, Solair II Fahrwerk Bremse), um P16 abzusichern; Bauart nicht herleitbar.",
+    "Recherche: Rettungsfallschirm und Rettungssysteme bei bemannten Solarflugzeugen sowie Flugabbruchsysteme bei solarelektrischen Höhenplattformen (Suchbegriffe: Solar Impulse pilot parachute, HAPS flight termination system), um P25 abzusichern.",
+    "Recherche: Kenntlichmachung und Beleuchtung im Nachtflug (Suchbegriffe: Solar Impulse navigation lights night flight, HAPS anti-collision lights) als Beleg für P26.",
+    "Recherche: Batterietemperierung und Wärmedämmung bei Solarflugzeugen (Suchbegriffe: Solar Impulse battery insulation thermal management, Zephyr battery heating stratosphere), um P28 zu belegen.",
+    "Recherche: Regelwerke für bemannte Solarflugzeuge außerhalb von Anhang I der Verordnung (EU) 2018/1139 (EASA-Sonderbedingungen für elektrische Antriebe, nationale Vorschriften für Versuchsluftfahrzeuge) und für unbemannte solarelektrische Höhenplattformen (Durchführungsverordnung (EU) 2019/947, Kategorie speziell oder zulassungspflichtig) als Regelwerke zu R1, R4 und R12.",
+    "Abweichung von der Zuordnungsliste: Der Tragflügel ist als Tragwerk unter dem Auftriebs- und Trimmsystem (sonstig) modelliert, weil er zugleich das Solarzellenfeld trägt. Karosserie, Rohbau, Crashstruktur, Rahmen, Türen, Heckklappe, Motorhaube, Achse, Radaufhängung und Federung entfallen; Lenkrad, Lenksäule, Lenkgetriebe und Lenkunterstützung entfallen (Steuerflächen mit Rudermaschinen oder Steuerseilen). Verbrennungsmotor, Differenzial, Gelenkwelle, Antriebswelle, Abgasanlage, Kraftstofftank und Generator entfallen beim solarelektrischen Antrieb. Ein eigenes Hochvolt-Bordnetz ist nicht modelliert, weil die Spannungsebene des Antriebsnetzes bauartabhängig ist (K12); das Antriebsnetz ist im Stromverteiler enthalten."
+  ]
+}
