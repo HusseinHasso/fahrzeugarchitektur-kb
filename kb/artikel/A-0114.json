@@ -217,7 +217,7 @@
         },
         {
           "absatz_id": "P7",
-          "text": "Im Modell umfasst das Subsystem Chemischer Antrieb Haupttriebwerk, Steuertriebwerke sowie Ventile und Leitungen; Elektrischer Antrieb umfasst Ionentriebwerk und Neutralisator. Tanks gehören nach der Zuordnungsregel zum Energieversorgungssystem. Beim Manöver bestimmt der Leitstand die Geschwindigkeitsänderung, der Lageregelungsrechner richtet die Sonde aus, die Ventile geben Treibstoff frei, und der Schub wirkt über die Triebwerksbefestigung auf den Sondenbus. Die Antriebsart verändert Tanks, Solargenerator und Wärmehaushalt; Atmosphärensonden kann der Antrieb ganz fehlen.",
+          "text": "Im Modell umfasst das Subsystem Chemischer Antrieb Haupttriebwerk, Steuertriebwerke sowie Ventile und Leitungen; Elektrischer Antrieb umfasst Ionentriebwerk, Neutralisator, eine Leistungsaufbereitung, die aus der Busspannung die Hochspannungen des Triebwerks erzeugt, und die Xenon-Druckregelung. Tanks gehören nach der Zuordnungsregel zum Energieversorgungssystem. Beim Manöver bestimmt der Leitstand die Geschwindigkeitsänderung, der Lageregelungsrechner richtet die Sonde aus, die Ventile geben Treibstoff frei, und der Schub wirkt über die Triebwerksbefestigung auf den Sondenbus. Die Antriebsart verändert Tanks, Solargenerator und Wärmehaushalt; Atmosphärensonden kann der Antrieb ganz fehlen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -225,7 +225,8 @@
               "P6",
               "Q6: Das Bahnkorrekturteam bestimmt den Vektor der Geschwindigkeitsänderung, der in Ausrichtung und Triebwerkszündungen zerlegt wird",
               "Zuordnungsliste des Glossars: Kraftstofftank gehört zur Energieversorgung",
-              "P2"
+              "P2",
+              "Ein Ionentriebwerk braucht Hochspannungen, die der Hauptbus nicht direkt liefert."
             ],
             "schluss": "Das Antriebssystem gliedert sich in chemischen und elektrischen Antrieb; Tanks liegen im Energieversorgungssystem."
           },
@@ -430,7 +431,7 @@
         },
         {
           "absatz_id": "P17",
-          "text": "Im Modell bündelt Elektrik und Elektronik den Stromverteiler mit Hauptbus und Relais, den Leitungssatz und das Bussystem. Der Stromverteiler schaltet die aufbereitete Leistung an Instrumente, Reaktionsräder, Heizelemente, Ionentriebwerk und Pyro-Schalteinheit; das Bussystem verbindet Zentralrechner, Lageregelungsrechner, Instrumente und Temperatursensoren.",
+          "text": "Im Modell bündelt Elektrik und Elektronik den Stromverteiler mit Hauptbus und Relais, den Leitungssatz und das Bussystem. Der Stromverteiler schaltet die aufbereitete Leistung an Instrumente, Reaktionsräder, Heizelemente, die Leistungsaufbereitung des Ionentriebwerks und die Pyro-Schalteinheit; ein Bussystem oder Punkt-zu-Punkt-Datenleitungen verbinden Zentralrechner, Lageregelungsrechner, Instrumente und Temperatursensoren.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -439,9 +440,9 @@
               "P8",
               "Jeder geschaltete Verbraucher braucht eine Leitung vom Verteiler, jeder Datenaustausch zwischen Geräten ein Übertragungsmedium."
             ],
-            "schluss": "Elektrik und Elektronik besteht aus Stromverteiler, Leitungssatz und Bussystem."
+            "schluss": "Elektrik und Elektronik besteht aus Stromverteiler und Leitungssatz; den Datenaustausch übernimmt je nach Bauweise ein Bussystem oder Punkt-zu-Punkt-Datenleitungen."
           },
-          "sicherheit": "hoch",
+          "sicherheit": "mittel",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "loesung"
         }
@@ -480,14 +481,15 @@
         },
         {
           "absatz_id": "P20",
-          "text": "Im Modell umfasst Fahrzeugsteuerung und Information die Subsysteme Bordrechner und Datenverarbeitung mit Zentralrechner, Datenspeicher und Bordzeitgeber sowie Telekommunikation mit Hochgewinnantenne, Niedriggewinnantenne, Transponder, Leistungsverstärker und Relaisfunkgerät. Daten laufen von den Instrumenten über Zentralrechner, Transponder und Leistungsverstärker zur Antenne, Kommandos umgekehrt. Eine feste Hochgewinnantenne zwingt die ganze Sonde zur Erdausrichtung, eine schwenkbare braucht Nachführantriebe.",
+          "text": "Im Modell umfasst Fahrzeugsteuerung und Information die Subsysteme Bordrechner und Datenverarbeitung mit Zentralrechner, Datenspeicher und Bordzeitgeber sowie Telekommunikation mit Hochgewinnantenne, Niedriggewinnantenne, Transponder, Leistungsverstärker und Relaisfunkgerät. Daten laufen von den Instrumenten über Zentralrechner, Transponder und Leistungsverstärker zur Antenne, Kommandos umgekehrt. Die Niedriggewinnantenne hält bei fehlender Erdausrichtung, etwa im sicheren Zustand, eine Verbindung mit geringer Datenrate. Eine feste Hochgewinnantenne zwingt die ganze Sonde zur Erdausrichtung, eine schwenkbare braucht Nachführantriebe.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P18",
               "P19",
-              "P10"
+              "P10",
+              "P21"
             ],
             "schluss": "Bordrechner und Datenverarbeitung sowie Telekommunikation bilden die Subsysteme; die Antennenanordnung koppelt an das Lenksystem."
           },
@@ -603,7 +605,7 @@
         },
         {
           "absatz_id": "P26",
-          "text": "Im Modell gliedert sich das Bergungs- und Landesystem in das Eintritts- und Abstiegssystem mit Hitzeschild, Fallschirmsystem und Landeradar sowie das Aufsetz- und Rückführsystem mit Landevorrichtung und Rückkehrkapsel; es gehört zur Sonde oder zur Tochtersonde und entfällt bei Vorbeiflugsonden und Orbitern. Die Landevorrichtung besteht aus Landebeinen mit Bremstriebwerken, Airbags oder einer Aufprallstruktur und leitet Aufsetzkräfte in den Sondenbus. Ein Landeradar misst beim Abstieg Höhe und Geschwindigkeit, damit die Bremstriebwerke geregelt werden können. Probenrückführung verlangt zusätzlich eine Probennahmevorrichtung mit Probenbehälter im Nutzlastsystem und eine Rückkehrkapsel mit eigenem Hitzeschild für den Wiedereintritt.",
+          "text": "Im Modell gliedert sich das Bergungs- und Landesystem in das Eintritts- und Abstiegssystem mit Hitzeschild, Fallschirmsystem, Bremstriebwerken und Landeradar sowie das Aufsetz- und Rückführsystem mit Landevorrichtung und Rückkehrkapsel; es gehört zur Sonde oder zur Tochtersonde und entfällt bei Vorbeiflugsonden und Orbitern. Die Landevorrichtung besteht aus Landebeinen mit Bremstriebwerken, Airbags oder einer Aufprallstruktur und leitet Aufsetzkräfte in den Sondenbus. Ein Landeradar misst beim Abstieg Höhe und Geschwindigkeit, damit die Bremstriebwerke geregelt werden können. Auch Airbaglandungen nutzen Bremstriebwerke, die die Sinkgeschwindigkeit kurz vor dem Aufprall abbauen. Probenrückführung verlangt zusätzlich eine Probennahmevorrichtung mit Probenbehälter im Nutzlastsystem und eine Rückkehrkapsel mit eigenem Hitzeschild für den Wiedereintritt.",
           "begruendung": "modellwissen",
           "belege": [],
           "sicherheit": "gering",
@@ -696,7 +698,7 @@
       "absaetze": [
         {
           "absatz_id": "P30",
-          "text": "Elektrisch: Generatoren an Shunt-Regler und Stromverteiler; Pufferbatterie über den Hauptbus; Primärbatterie an Stromverteiler; Stromverteiler an Instrumente, Reaktionsräder, Heizelemente, Ionentriebwerk und Pyro-Schalteinheit, diese an Pyroelemente; Transponder über Leistungsverstärker an Hochgewinnantenne. Stofflich: Druckgastank an Treibstofftanks, Treibstoff über Ventile und Leitungen an die Triebwerke, Xenon an das Ionentriebwerk. Mechanisch: Schub, Hitzeschild und Landevorrichtung an den Sondenbus; Pyroelemente an Entfaltungsmechanismen, Fallschirmsystem und Tochtersonde; Entfaltungsmechanismen an Ausleger. Thermisch: Radionuklidgenerator an Treibstofftanks; Shunt-Regler und Instrumente an Radiatoren. Information: Lagesensorik an Lageregelungsrechner, dieser an Lagestellglieder, Nachführantriebe und Steuertriebwerke; Instrumente, Temperatursensoren, Fehlerschutzsoftware und Relaisfunkgerät an Zentralrechner, dieser an Datenspeicher, Transponder, Heizelemente und Lageregelungsrechner; Funkstrecke zwischen Hochgewinnantenne, Transponder und Bodenstationsnetz, dieses wechselseitig mit dem Missionskontrollzentrum; Kommandoverlust-Zeitgeber an Transponder.",
+          "text": "Elektrisch: Generatoren an Shunt-Regler und Stromverteiler; Pufferbatterie über den Hauptbus; Primärbatterie an Stromverteiler; Stromverteiler an Instrumente, Reaktionsräder, Heizelemente, Leistungsaufbereitung und Pyro-Schalteinheit; Leistungsaufbereitung an Ionentriebwerk, Pyro-Schalteinheit an Pyroelemente; Transponder über Leistungsverstärker an Hoch- und Niedriggewinnantenne. Stofflich: Druckgastank an Treibstofftanks, Treibstoff über Ventile und Leitungen an die Triebwerke, Xenon über die Xenon-Druckregelung an das Ionentriebwerk. Mechanisch: Schub, Hitzeschild und Landevorrichtung an den Sondenbus; Pyroelemente an Entfaltungsmechanismen, Fallschirmsystem und Tochtersonde; Entfaltungsmechanismen an Ausleger. Thermisch: Radionuklidgenerator an Treibstofftanks; Shunt-Regler, Leistungsaufbereitung und Instrumente an Radiatoren. Information: Lagesensorik an Lageregelungsrechner, dieser an Lagestellglieder, Nachführantriebe und Steuertriebwerke; Instrumente, Temperatursensoren, Fehlerschutzsoftware und Relaisfunkgerät an Zentralrechner, dieser an Datenspeicher, Transponder, Heizelemente und Lageregelungsrechner; Funkstrecke zwischen Hoch- und Niedriggewinnantenne und Bodenstationsnetz, die Niedriggewinnantenne als Notverbindung; Hoch- und Niedriggewinnantenne an Transponder; Tochtersonde über Relaisfunk an Relaisfunkgerät; Bodenstationsnetz dieses wechselseitig mit dem Missionskontrollzentrum; Kommandoverlust-Zeitgeber an Transponder.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -922,6 +924,25 @@
         "eltern_id": "E15",
         "absatz_ids": [
           "P7"
+        ]
+      },
+      {
+        "id": "E90",
+        "name": "Leistungsaufbereitung Ionentriebwerk",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "E91",
+        "name": "Xenon-Druckregelung",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P7",
+          "P9"
         ]
       },
       {
@@ -1568,6 +1589,15 @@
         ]
       },
       {
+        "id": "E89",
+        "name": "Bremstriebwerke",
+        "typ": "komponente",
+        "eltern_id": "E87",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
         "id": "E86",
         "name": "Landeradar",
         "typ": "komponente",
@@ -2018,11 +2048,11 @@
       {
         "id": "S9",
         "von": "E51",
-        "nach": "E16",
+        "nach": "E90",
         "art": "elektrisch",
-        "medium": "Leistung für das Ionentriebwerk",
+        "medium": "Busleistung für die Leistungsaufbereitung",
         "absatz_ids": [
-          "P6",
+          "P7",
           "P17",
           "P30"
         ],
@@ -2106,11 +2136,12 @@
       {
         "id": "S16",
         "von": "E27",
-        "nach": "E16",
+        "nach": "E91",
         "art": "stoff",
         "medium": "Xenon",
         "absatz_ids": [
           "P6",
+          "P7",
           "P9",
           "P30"
         ],
@@ -2253,9 +2284,9 @@
       {
         "id": "S28",
         "von": "E43",
-        "nach": "E62",
+        "nach": "E60",
         "art": "information",
-        "medium": "Kommandos im Uplink",
+        "medium": "Kommandos im Uplink über die Hochgewinnantenne",
         "absatz_ids": [
           "P13",
           "P19",
@@ -2499,6 +2530,117 @@
           "P30"
         ],
         "schnittstelle": "Wärmeleitpfad zum Radiator"
+      },
+      {
+        "id": "S48",
+        "von": "E90",
+        "nach": "E16",
+        "art": "elektrisch",
+        "medium": "Hochspannungen für Gitter, Entladung und Neutralisator",
+        "absatz_ids": [
+          "P7",
+          "P30"
+        ]
+      },
+      {
+        "id": "S49",
+        "von": "E91",
+        "nach": "E16",
+        "art": "stoff",
+        "medium": "Xenon mit geregeltem Druck",
+        "absatz_ids": [
+          "P7",
+          "P9",
+          "P30"
+        ]
+      },
+      {
+        "id": "S50",
+        "von": "E90",
+        "nach": "E83",
+        "art": "thermisch",
+        "medium": "Verlustwärme der Leistungsaufbereitung",
+        "absatz_ids": [
+          "P7",
+          "P30"
+        ],
+        "schnittstelle": "Wärmeleitpfad zum Radiator"
+      },
+      {
+        "id": "S51",
+        "von": "E63",
+        "nach": "E61",
+        "art": "elektrisch",
+        "medium": "verstärktes Mikrowellensignal",
+        "absatz_ids": [
+          "P19",
+          "P20",
+          "P30"
+        ],
+        "schnittstelle": "Hohlleiterschalter"
+      },
+      {
+        "id": "S52",
+        "von": "E61",
+        "nach": "E43",
+        "art": "information",
+        "medium": "Telemetrie mit geringer Datenrate (Notverbindung)",
+        "absatz_ids": [
+          "P13",
+          "P20",
+          "P30"
+        ],
+        "schnittstelle": "Funkstrecke Raumsonde–Boden"
+      },
+      {
+        "id": "S53",
+        "von": "E43",
+        "nach": "E61",
+        "art": "information",
+        "medium": "Kommandos mit geringer Datenrate (Notverbindung)",
+        "absatz_ids": [
+          "P13",
+          "P20",
+          "P30"
+        ],
+        "schnittstelle": "Funkstrecke Raumsonde–Boden"
+      },
+      {
+        "id": "S54",
+        "von": "E60",
+        "nach": "E62",
+        "art": "information",
+        "medium": "empfangene Kommandos im Uplink",
+        "absatz_ids": [
+          "P19",
+          "P20",
+          "P30"
+        ]
+      },
+      {
+        "id": "S55",
+        "von": "E61",
+        "nach": "E62",
+        "art": "information",
+        "medium": "empfangene Kommandos im Uplink",
+        "absatz_ids": [
+          "P19",
+          "P20",
+          "P30"
+        ]
+      },
+      {
+        "id": "S56",
+        "von": "E49",
+        "nach": "E64",
+        "art": "information",
+        "medium": "Messdaten der Tochtersonde",
+        "absatz_ids": [
+          "P15",
+          "P20",
+          "P30"
+        ],
+        "schnittstelle": "Relaisfunkstrecke"
       }
     ],
     "entfallene_kategorien": [
@@ -2694,6 +2836,10 @@
           {
             "element_id": "E17",
             "beschreibung": "Neutralisator nur beim Ionentriebwerk."
+          },
+          {
+            "element_id": "E83",
+            "beschreibung": "Zusätzliche Radiatorfläche für die Verlustwärme der Leistungsaufbereitung beim solarelektrischen Antrieb."
           }
         ],
         "absatz_ids": [
@@ -2750,12 +2896,12 @@
         ],
         "auswirkungen": [
           {
-            "element_id": "E12",
-            "beschreibung": "Bremstriebwerke und zusätzlicher Treibstoff nur bei Landebeinen mit Bremstriebwerken."
+            "element_id": "E89",
+            "beschreibung": "Landebeine mit Bremstriebwerken brauchen geregelte Abstiegstriebwerke mit großem Treibstoffvorrat. Airbaglandungen brauchen kurz vor dem Aufprall gezündete Bremsraketen. Nur die harte Landung mit Aufprallstruktur kommt ohne Bremstriebwerke aus."
           },
           {
             "element_id": "E40",
-            "beschreibung": "Abstiegsregelung mit Landeradar bei geregelter weicher Landung."
+            "beschreibung": "Abstiegsregelung bei weicher Landung: Auslösen oder Regeln der Bremstriebwerke über das Landeradar."
           },
           {
             "element_id": "E4",
@@ -3169,12 +3315,13 @@
     "Recherche Fachliteratur: Lehrbuch zur Raumfahrzeugarchitektur (etwa Ley, Wittmann, Hallmann: Handbuch der Raumfahrttechnik; Wertz, Everett, Puschell: Space Mission Engineering – The New SMAD), um die hergeleiteten Absätze P5, P7, P9, P11, P13, P15, P17, P20, P22 und P24 zu belegen.",
     "Recherche Norm: ECSS-Normen der ESA zur Gliederung von Raumfahrzeugen und zu Subsystemen (Suchbegriffe: ECSS-E-ST-10C system engineering, ECSS-E-ST-31C thermal control, ECSS-E-ST-20C electrical and electronic); in diesem Lauf nicht abgerufen.",
     "Recherche Norm: COSPAR Policy on Planetary Protection (aktuelle Fassung, cosparhq.cnes.fr); der Abruf lieferte in diesem Lauf nur eine Fehlerseite (nicht gefunden), Planetenschutz ist daher nur über den Weltraumvertrag (Q8) und die NASA (Q9) belegt.",
-    "Nicht herleitbarer Bestandteil: Bauweisen der Landevorrichtung (Landebeine mit Bremstriebwerken, Airbags, Aufprallstruktur) und der Rückkehrkapsel bei Probenrückführung sind nur Modellwissen (P26); Suchbegriffe: Mars Pathfinder airbag landing system, sample return capsule design, lander landing gear spacecraft.",
+    "Nicht herleitbarer Bestandteil: Bauweisen der Landevorrichtung (Landebeine mit Bremstriebwerken, Airbags, Aufprallstruktur) und der Rückkehrkapsel bei Probenrückführung sind nur Modellwissen (P26); Suchbegriffe: Mars Pathfinder airbag landing system RAD rockets, sample return capsule design, lander landing gear spacecraft.",
     "Taxonomie: Rover und Ballonsonden zählt Q5 zu den robotischen Raumfahrzeugen; im Inventar klären, ob eigene Artikel vorgesehen sind, da sie hier ausgeschlossen sind.",
     "Glossarvorschlag: Bauteile entfalten (Ausleger, Antennen, Solarpaneele und Abdeckungen nach dem Start in Betriebsstellung bringen).",
     "Glossarvorschlag: Antennen und Instrumente ausrichten (Anbauteile unabhängig von der Fahrzeuglage auf ein Ziel richten, Articulation).",
     "Glossarvorschlag: Kommandosequenzen ausführen (gespeicherte, zeitgesteuerte Kommandofolgen an Bord abarbeiten; kein Synonym zu Flugbahn automatisch halten).",
     "Glossarvorschlag: Mikrometeoroiden abschirmen (Schutz vor Einschlägen kleiner Partikel durch Schilde und Isolationsdecken).",
-    "Recherche Norm: Regelwerk zur Strahlungsumgebung und Strahlungsfestigkeit von Raumfahrzeugen für das Anforderungsthema Strahlungsfestigkeit und Lebensdauer (Suchbegriffe: ECSS space environment standard, ECSS radiation hardness assurance); in diesem Lauf nicht abgerufen."
+    "Recherche Norm: Regelwerk zur Strahlungsumgebung und Strahlungsfestigkeit von Raumfahrzeugen für das Anforderungsthema Strahlungsfestigkeit und Lebensdauer (Suchbegriffe: ECSS space environment standard, ECSS radiation hardness assurance); in diesem Lauf nicht abgerufen.",
+    "Zuordnungsabweichung: Die Bremstriebwerke (E89) stehen unter dem Bergungs- und Landesystem (Eintritts- und Abstiegssystem) statt unter dem Antriebssystem, weil sie bei Landern meist eigene Abstiegs- oder Bremstriebwerke der Landestufe sind und nur beim Abstieg arbeiten."
   ]
 }

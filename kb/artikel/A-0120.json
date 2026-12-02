@@ -1,0 +1,2339 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0120",
+  "artikeltyp": "blatt",
+  "titel": "Tankmodul",
+  "betrachtungsumfang": "Generische Referenzarchitektur unbemannter Tankmodule der Raumfahrtlogistik: Versorgungsraumfahrzeuge oder Raumfahrzeugmodule, deren Nutzlast Treibstoff und Druckgas ist und die diese Ladung in einer Umlaufbahn an ein Zielraumfahrzeug (Raumstation, Satellit, Transferstufe) abgeben, als frei fliegender Tanker mit einmaliger Lieferung oder als Treibstoffdepot, das von Tankern befüllt wird. Betrachtet werden lagerfähige und kryogene Treibstoffe, die Übergabe beim Andocken über integrierte Fluidkupplungen und die robotische Betankung über Manipulator und Betankungswerkzeug, einschließlich des Leitstands am Boden. Antriebsart des Tankmoduls selbst: chemisch mit lagerfähigem Zweistofftreibstoff (Energiespeicher Eigenbedarfstanks oder gemeinsames Tanksystem, Energiewandler Bahnkorrekturtriebwerke und Lageregelungstriebwerke) sowie die Bauweise ohne eigenes Antriebssystem, die ein Schlepper befördert oder die an Depot oder Station angebaut bleibt; elektrische Energie aus Solargenerator mit Pufferbatterie. Ausgeschlossen sind elektrische, solarthermische und nukleare Antriebe des Tankmoduls, der Schlepper selbst, Raumfrachter für trockene Fracht (eigener Artikel), die Betankung am Boden, Treibstoffumfüllung innerhalb einer Raketenstufe, Außentanks von Trägerraketen, Betankung durch Außenbordeinsatz einer Besatzung und die Herstellung von Treibstoff im Weltraum.",
+  "status": "in_arbeit",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Orbital propellant depot",
+      "urheber": "Wikipedia (englischsprachig), Autorengemeinschaft",
+      "stand": null,
+      "url": "https://en.wikipedia.org/wiki/Orbital_propellant_depot",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Progress (spacecraft)",
+      "urheber": "Wikipedia (englischsprachig), Autorengemeinschaft",
+      "stand": null,
+      "url": "https://en.wikipedia.org/wiki/Progress_(spacecraft)",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Automated Transfer Vehicle",
+      "urheber": "Wikipedia (englischsprachig), Autorengemeinschaft",
+      "stand": null,
+      "url": "https://en.wikipedia.org/wiki/Automated_Transfer_Vehicle",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "ATV cargo capacity",
+      "urheber": "European Space Agency (ESA)",
+      "stand": "Veröffentlicht 2008-01-31",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/ATV/ATV_cargo_capacity",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Robotic Refueling Mission",
+      "urheber": "NASA (In-Space Servicing, Assembly, and Manufacturing, Goddard Space Flight Center)",
+      "stand": "Seite zuletzt aktualisiert 2026-03-23",
+      "url": "https://www.nasa.gov/isam/rrm-1-2/",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "NASA's Exploration and In-Space Services (NExIS) Division OSAM-1 Propellant Transfer Subsystem Progress 2020",
+      "urheber": "Coll, G. T.; Webster, G. K.; Pankiewicz, O. K.; Schlee, K. L.; Aranyos, T. J.; Nufer, B. M. u. a. (NASA Goddard Space Flight Center und Kennedy Space Center)",
+      "stand": "AIAA Propulsion and Energy Forum 2020, NTRS-Dokument 20205004116",
+      "url": "https://ntrs.nasa.gov/citations/20205004116",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "fachliteratur"
+    },
+    {
+      "quellen_id": "Q7",
+      "titel": "In-Space Cryogenic Propellant Depot Stepping Stone",
+      "urheber": "Howell, J. T.; Mankins, J. C.; Fikes, J. C. (NASA Marshall Space Flight Center; Artemis Innovation Management Solutions)",
+      "stand": "IAC-05-D3.2.01, 56. International Astronautical Congress, Fukuoka 2005, NTRS-Dokument 20050243419",
+      "url": "https://ntrs.nasa.gov/citations/20050243419",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "fachliteratur"
+    },
+    {
+      "quellen_id": "Q8",
+      "titel": "Space Debris Mitigation Guidelines of the Committee on the Peaceful Uses of Outer Space",
+      "urheber": "United Nations Office for Outer Space Affairs (UNOOSA)",
+      "stand": "Wien 2010",
+      "url": "https://www.unoosa.org/pdf/publications/st_space_49E.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Ein Treibstoffdepot ist ein Treibstoffvorrat in einer Umlaufbahn um die Erde oder einen anderen Himmelskörper, aus dem Raumfahrzeuge oder ihre Transferstufen im Weltraum betankt werden. Dazu zählt auch der Tanker, der eine einzelne Ladung an einer festgelegten Bahnposition abgibt und wieder abfliegt. Der Augustine-Bericht an die NASA unterschied zwei Wege: Ein Tanker dockt an, überträgt Treibstoff und legt ab, oder viele Tanker befüllen ein Depot, an dem später Raumfahrzeuge tanken. Ein Depot braucht neben verdampfungsfreier Lagerung und Fluidübertragung leichte Strukturen, hoch zuverlässige Kupplungen und autonomen Betrieb.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung und Abschnitt Feasibility of propellant depots (Absatz zum Augustine-Bericht 2009)"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abstract"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Das Tankmodul ist hier die generische Bauform beider Wege: ein unbemanntes Versorgungsraumfahrzeug oder Raumfahrzeugmodul, dessen Nutzlast Treibstoff und Druckgas ist. Es bevorratet die Ladung, koppelt an ein Zielraumfahrzeug an und gibt sie kontrolliert ab; als Depot nimmt es Ladung von Tankern auf. Die Schnittstellen sind mechanisch, elektrisch, thermisch, informationstechnisch und vor allem stofflich. Die Dekomposition führt über Hauptsysteme und Subsysteme zu den Komponenten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "Q2: Die Tanksektion des Progress enthält Tanks, deren Leitungen zu Anschlüssen am Andockstutzen führen.",
+              "Q6: Das Servicefahrzeug gleicht einem Tankwagen und besteht aus Raumfahrzeugbus und Servicenutzlast mit dem Übertragungssystem.",
+              "Ein Raumfahrzeug, das Treibstoff abgibt, muss ihn tragen, temperieren, fördern, messen und an einer Kupplung übergeben und dafür an das Ziel herangeführt werden."
+            ],
+            "schluss": "Das Tankmodul ist ein unbemanntes Raumfahrzeug oder Modul mit Treibstoff als Nutzlast, dessen Systeme um die stoffliche Übergabeschnittstelle angeordnet sind."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E2",
+      "absaetze": [
+        {
+          "absatz_id": "P3",
+          "text": "Das Automated Transfer Vehicle (ATV) der ESA bestand aus einem Systembus mit Antrieb, Avionik und Solargeneratoren sowie einem integrierten Frachtträger mit Druckmodul, äußeren Fächern für Flüssigkeits- und Gasladung, weiterer Avionik, Rendezvoussensoren und Andockmechanismus. Seine Primärstruktur aus der Aluminiumlegierung Al-2219 schützte ein Meteoriten- und Trümmerschutz. Eine Zeichnung des Progress zeigt die Tanksektion zwischen dem Frachtabteil und dem verlängerten Geräte- und Antriebsabteil.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Design, erster Absatz (Systembus, integrierter Frachtträger, Primärstruktur)"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Design (drei Sektionen) und Bildunterschrift der Progress-Zeichnung im Abschnitt Progress 7K-TG"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P4",
+          "text": "Im Modell besteht die Fahrzeugstruktur aus Primärstruktur, Tankaufhängungen und Meteoriten- und Trümmerschutz. Da Treibstoff einen großen Teil der Masse ausmacht, führt der Startlastpfad von den gefüllten Transfertanks über die Tankaufhängungen in die Primärstruktur und zur Trägerraketenschnittstelle; schwappende Flüssigkeit erzeugt wechselnde Lasten. Kopplungskräfte leitet der Andockmechanismus in die Primärstruktur. Kryogene Tanks brauchen wärmedämmende Aufhängungen, Werkstoffe im Wasserstoffkontakt Versprödungsbeständigkeit. Ein Druckmodul entfällt, wenn nur Fluide befördert werden.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "Q1: Treibstoff macht bei Raketen und Raumfahrzeugen meist zwei Drittel oder mehr der Gesamtmasse aus.",
+              "Q1: Wasserstoff versprödet manche Metalle; die entstehenden Lecks erschweren die Lagerung kryogener Treibstoffe.",
+              "Q1: Kryogene Treibstoffe verdampfen durch Wärmeeintrag; jede wärmeleitende Verbindung zum Tank ist ein Wärmepfad.",
+              "Q2: Die Tanksektion des Progress ist drucklos.",
+              "Trägheitskräfte jeder Masse müssen über tragende Elemente zur Startschnittstelle geleitet werden."
+            ],
+            "schluss": "Die Fahrzeugstruktur besteht aus Primärstruktur, Tankaufhängungen und Trümmerschutz; Tankmasse und Treibstoffart bestimmen Lastpfad, Aufhängung und Werkstoffwahl."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Antriebssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E6",
+      "absaetze": [
+        {
+          "absatz_id": "P5",
+          "text": "Der Systembus des ATV trug Treibstofftanks, vier Haupttriebwerke und 28 Triebwerke für Lageregelung und Abbremsen. Für Rendezvous und Andocken, Manöver unterwegs und das Verlassen der Umlaufbahn führte das ATV nach der ESA etwa 2,5 Tonnen eigenen Treibstoff mit; bis zu 4,0 Tonnen weiterer Treibstoff dienten dem Anheben der Raumstation, der Lageregelung und dem Ausweichen vor Trümmern. Das Antriebsabteil des Progress enthält Triebwerke für Lageregelung und automatisches Andocken, mit denen auch die angekoppelte Station angehoben wird.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Design, Absatz zum Systembus"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Einleitung und Abschnitt Wet cargo, Propulsive support propellant"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Design, Instrumentation/propulsion section"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Im Modell umfasst das Antriebssystem Bahnkorrekturtriebwerke, Lageregelungstriebwerke sowie Ventile und Leitungen; den Eigentreibstoff liefern die Eigenbedarfstanks. Bahnkorrekturtriebwerke leisten Bahnänderung, Rendezvous und Entsorgung, Lageregelungstriebwerke Feinannäherung und Lageregelung; angekoppelt kann der Antrieb den Verbund anheben. Ein Tankmodul ohne Antriebssystem befördert ein Schlepper, oder es bleibt an Depot oder Station angebaut; Rendezvous, Bahnhaltung und Entsorgung übernimmt dann das andere Fahrzeug. Triebwerksstrahlen dürfen Zielraumfahrzeug und Kupplungen nicht treffen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "Q7: Beim modularen Hybrid-Treibstoffmodul werden die einzelnen Depotmodule von einem solarelektrischen Transferfahrzeug befördert.",
+              "Q1: Depoteigene chemische Schlepper können das Andocken von Tankern vereinfachen.",
+              "Q2: Der Progress verlässt am Missionsende mit einer Bremszündung die Umlaufbahn und verglüht.",
+              "Ein Triebwerksstrahl überträgt Impuls, Wärme und Abgasbestandteile auf getroffene Flächen."
+            ],
+            "schluss": "Das Antriebssystem besteht aus Bahnkorrektur- und Lageregelungstriebwerken mit Ventilen und Leitungen; ohne eigenen Antrieb übernimmt ein anderes Fahrzeug Transport und Entsorgung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Energieversorgungssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E10",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Der Systembus des ATV trug auch Solargeneratoren und Batterien. Eigen- und Abgabetreibstoff waren getrennt: Für Bahnanhebung und Lageregelung dienten Monomethylhydrazin und gemischte Stickoxide, an die Station abgegeben wurden unsymmetrisches Dimethylhydrazin und Distickstofftetroxid, die sie für Bahn- und Lageregelung mit eigenen Triebwerken nutzt. Der Progress hat getrennte Tank- und Antriebsabteile; der nicht verwirklichte Frachterentwurf TGK PG sah dagegen ein gemeinsames Tanksystem vor, das Masse sparen und einen größeren Treibstoffanteil übertragbar machen sollte.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Design, Absatz zum Systembus"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Wet cargo, Propulsive support propellant und Refuelling propellant"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Proposed replacement (TGK PG)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Im Modell besteht das Energieversorgungssystem aus der elektrischen Energieversorgung mit Solargenerator, Pufferbatterie und Leistungsregeleinheit sowie aus den Eigenbedarfstanks. Der Solargenerator speist über die Leistungsregeleinheit das Bordnetz und lädt die Pufferbatterie für Schattenphasen; die Eigenbedarfstanks versorgen das Antriebssystem. Nutzen eigener Antrieb und Zielraumfahrzeug denselben Treibstoff, kann ein gemeinsames Tanksystem die Eigenbedarfstanks ersetzen. Aktiv gekühlte Kryogendepots brauchen zusätzliche Leistung für Kryokühler, was Solargenerator und Leistungsregeleinheit vergrößert.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "Q1: Ein aktives Kryogendepot ist ein passives Depot mit zusätzlicher Energieversorgung und Kälteanlage oder Kryokühlern.",
+              "Im Erdschatten liefert ein Solargenerator keine Leistung; ein Speicher muss diese Phasen überbrücken.",
+              "Ein gemeinsames Tanksystem setzt voraus, dass Triebwerke und Zielraumfahrzeug denselben Treibstoff verwenden."
+            ],
+            "schluss": "Das Energieversorgungssystem besteht aus Solargenerator, Pufferbatterie, Leistungsregeleinheit und Eigenbedarfstanks; Tankverbund und Kühlkonzept verändern seine Struktur."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Lenksystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E16",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "In einem Konzept nutzt ein passives Kryogendepot verdampfenden Wasserstoff für Lageregelung, Energieversorgung oder Bahnanhebung; ein Konzept der United Launch Alliance sieht den Abdampf als Einstofftreibstoff für Bahnhaltung, Lageregelung und begrenzte Rendezvousmanöver vor. Andere aktive Depotkonzepte nutzen elektrisch betriebene Lageregelungseinrichtungen, um Treibstoff für die Abgabe zu sparen. Weil Flüssigkeit und Gas in Schwerelosigkeit ungewiss im Tank verteilt sind, sah die United Launch Alliance eine Flugerprobung des Sammelns durch Zentrifugalkraft auf einer Centaur-Oberstufe vor.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitte Cryogenic depot architectures and types, History and plans (Konzept der United Launch Alliance von 2010) und Propellant settling"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P10",
+          "text": "Im Modell besteht das Lenksystem aus Lagesensoren, Lageregelungsrechner und Reaktionsrädern; Stellglieder sind zusätzlich die Lageregelungstriebwerke. Der Lageregelungsrechner verarbeitet Sensorwerte und Lagevorgaben des Fahrzeugmanagements. Vor einer Abgabe kann ein kleiner Schubimpuls oder eine Drehung den Treibstoff am Tankauslass sammeln. Angekoppelt regelt entweder das Zielraumfahrzeug den Verbund und das Tankmodul bleibt passiv, oder das Tankmodul übernimmt die Lageregelung. Reaktionsräder sparen Treibstoff, Kryogendepots können Triebwerke mit Abdampf speisen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "P5: Angekoppelte Versorgungsfahrzeuge heben mit ihren Triebwerken die Station an.",
+              "Q3: Die Triebwerke eines angekoppelten ATV drehten die Raumstation für das Andocken eines Progress.",
+              "Lageregelung braucht Lagemessung, Regelrechner und Stellglieder; elektrisch betriebene Stellglieder verbrauchen keinen Treibstoff."
+            ],
+            "schluss": "Das Lenksystem besteht aus Lagesensoren, Lageregelungsrechner und Reaktionsrädern und koppelt über Sammelmanöver an die Tankanlage und angekoppelt an das Zielraumfahrzeug."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Leitstand",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E20",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Das ATV wurde aus dem ATV-Kontrollzentrum in Toulouse überwacht und kommandiert, das sich mit den Kontrollzentren in Houston und Moskau abstimmte und über das Columbus-Kontrollzentrum Zugang zu Relaissatellitennetzen hatte. Bei der Robotic Refueling Mission der NASA an der Internationalen Raumstation steuerten Flugleiter am Boden den Roboter Dextre vollständig fern: Er öffnete Thermalisolation, schraubte Kappen ab, betätigte Ventile und übertrug Fluid. Für das OSAM-1-Servicefahrzeug war vorgesehen, Roboterarm und Schlauchantrieb abwechselnd zu kommandieren und die Schlauchstellung mit Kameras zu bestätigen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt ATV Control Centre"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitte How RRM Works, What Makes RRM Unique und Mission Operations"
+            },
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Abschnitt IV.B.1 HMA Motion Operations"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P12",
+          "text": "Im Modell umfasst der Leitstand Missionskontrollzentrum und Bodenstationsnetz. Das Missionskontrollzentrum plant Rendezvous und Übergabe, überwacht Füllstände, Drücke und Temperaturen und gibt Schritte frei; das Bodenstationsnetz hält die Funkverbindung. Mit der Betriebsführung des Zielraumfahrzeugs stimmt es Annäherungskorridore, Ventilstellungen und Abbruchkriterien ab. Der Autonomiegrad reicht von ferngesteuerten Einzelschritten bis zu selbsttätigen Abläufen mit wenigen Freigabepunkten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P11",
+              "Q1: Die Treibstoffübertragung bei Orbital Express galt als erste autonome Fluidübertragung zwischen Raumfahrzeugen ohne Besatzung.",
+              "Die Funkverbindung ist die einzige Verbindung zwischen Leitstand und unbemanntem Tankmodul."
+            ],
+            "schluss": "Der Leitstand besteht aus Missionskontrollzentrum und Bodenstationsnetz und stimmt sich mit der Betriebsführung des Zielraumfahrzeugs ab; der Autonomiegrad bestimmt seine Eingriffe."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Nutzlastsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E23",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Die drucklose Tanksektion des Progress enthält Tanks für unsymmetrisches Dimethylhydrazin, Distickstofftetroxid, Trinkwasser und Atemgase. Leitungen führen außen am Frachtabteil entlang zu Anschlüssen am Andockstutzen, über die automatisch übergeben wird; die Bauweise soll verhindern, dass Treibstoff in die Stationsatmosphäre gelangt. Das ATV konnte nach der ESA bis zu 860 Kilogramm Treibstoff an die Station abgeben.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Design, Cargo section und Tanker section"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Wet cargo, Refuelling propellant"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P14",
+          "text": "Das Übertragungssystem des OSAM-1-Servicefahrzeugs sollte Hydrazin an einen Satelliten übergeben, Drücke und Durchfluss steuern, möglichst wenig Treibstoff freisetzen, Temperaturgrenzen einhalten und Dichtheitsprüfungen mit Helium ausführen. Dazu dienen Filter, Verriegelungs-, Rückschlag- und Magnetventile, Druckaufnehmer, ein Durchflussmesser und ein Entlüftungstriebwerk, das Helium und Hydrazin-Helium-Gemische ablässt. Eine Schlauchbaugruppe fährt einen beheizten Schlauch aus und ein, an dessen Ende ein robotisch angesetztes Betankungswerkzeug mit Schnellkupplung sitzt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Abschnitte II.A General Description, III ConOps and Architecture, IV.A.1 Hydrazine Transfer Subassembly, IV.A.2 Vent Thruster Subassembly und IV.B Hose Management Assembly"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Ältere Satelliten haben nach der NASA keinen Betankungsanschluss; betankt wird über ihre Füll- und Ablassventile für die Bodenbetankung, neue Satelliten können kooperative Serviceventile erhalten. Ihre Tanks halten den Treibstoff mit Membranen oder Oberflächenspannungseinbauten. Für Kryogendepots fordern Howell und Kollegen eine Flüssigkeitserfassungseinrichtung, die gasfreie Flüssigkeit bei annehmbarem Druckverlust liefert, eine Massenmessung bei geringer Schwerkraft und leckfreies Kuppeln und Entkuppeln.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Abschnitt I Introduction und Abschnitt II.A General Description"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt Needed ISCPD Research and Development"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P16",
+          "text": "Im Modell gliedert sich das Nutzlastsystem in die Tankanlage mit Transfertanks, Flüssigkeitserfassungseinrichtung und Füllstandsmessung, die Förder- und Messanlage mit Druckgasbehälter, Transferventilen und Durchflussmesser sowie die Übergabeschnittstelle mit Andockmechanismus, Fluidkupplungen und Manipulator. Druckgas drückt den Treibstoff durch die Flüssigkeitserfassungseinrichtung über Transferventile und Durchflussmesser zu den Fluidkupplungen; ein Depot nimmt auf demselben Weg Ladung auf. Danach werden die Transferleitungen entlüftet. Erfasst wird die Flüssigkeit über Membran, Oberflächenspannungseinbauten oder Sammeln durch Beschleunigung. Gekuppelt wird beim Andocken über integrierte Fluidkupplungen oder robotisch mit Manipulator, Schlauch und Betankungswerkzeug.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P13",
+              "P14",
+              "P15",
+              "P9: Das Sammeln durch Zentrifugalkraft ist eine Alternative zu Tankeinbauten.",
+              "Q6: Helium und Hydrazin werden vom Raumfahrzeugbus an die Übertragungsbaugruppe geliefert; nach der Übergabe werden Leitungen und Kupplung entleert.",
+              "Ein Depot muss von Tankern befüllt werden (Q1), also auch Ladung über eine Kupplung aufnehmen."
+            ],
+            "schluss": "Das Nutzlastsystem besteht aus Tankanlage, Förder- und Messanlage und Übergabeschnittstelle; Erfassungsart und Übergabeart sind strukturändernde Varianten."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Elektrik und Elektronik",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E36",
+      "absaetze": [
+        {
+          "absatz_id": "P17",
+          "text": "Im Modell umfasst Elektrik und Elektronik Stromverteiler, Leitungssatz und Bussystem. Die Stromverteiler schalten und sichern Ventiltreiber, Heizkreise, Schlauch- und Kopplungsantriebe und Avionik; das Bussystem verbindet Fahrzeugmanagement, Sensoren und Ventilansteuerung. Sicherheitskritische Ventile erhalten redundante Strom- und Signalwege, Heizleitungen dürfen Messsignale nicht stören. Tauscht das Tankmodul angekoppelt Strom oder Daten mit dem Zielraumfahrzeug, gehören Steckverbinder zur Übergabeschnittstelle.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "Q6: Das Entlüftungstriebwerk hat in Reihe redundante Magnetventile und getrennte primäre und sekundäre Strom- und Signalanschlüsse.",
+              "Q6: Nach einer Prüfung der elektromagnetischen Verträglichkeit erhielten die Schlauchheizungen einen Filter, damit die Temperaturüberwachung genau bleibt.",
+              "P16: Ventile, Schlauchantrieb und Manipulator werden elektrisch angesteuert."
+            ],
+            "schluss": "Elektrik und Elektronik besteht aus Stromverteilern, Leitungssatz und Bussystem mit redundanter Ansteuerung sicherheitskritischer Ventile."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E40",
+      "absaetze": [
+        {
+          "absatz_id": "P18",
+          "text": "Das ATV näherte sich der Station mit einer Kombination aus GPS und Astronavigation; vor dem Endanflug bestand eine Telemetrieverbindung zwischen Station und ATV. Angekoppelt blieb es bis zu sechs Monate überwiegend im Ruhezustand und wurde in Abständen von 10 bis 45 Tagen reaktiviert, um die Bahn der Station anzuheben. Beim OSAM-1-Übertragungssystem misst der Durchflussmesser den Hydrazinstrom, aus dem der Flugrechner die übertragene Gesamtmasse bildet.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Use and operation, Absätze zu Rendezvous und angekoppeltem Betrieb"
+            },
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Abschnitt IV.A.1 Hydrazine Transfer Subassembly (Funktion 2)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P19",
+          "text": "Im Modell umfasst die Fahrzeugsteuerung und Information Fahrzeugmanagement, Navigationsempfänger und Telekommunikationseinheit. Das Fahrzeugmanagement arbeitet Rendezvous-, Kopplungs- und Übergabeabläufe ab, wertet Füllstandsmessung, Durchflussmesser, Drücke und Temperaturen aus und bilanziert die abgegebene Menge. Der Navigationsempfänger liefert Bahn und Zeit, die Telekommunikationseinheit verbindet mit Bodenstationsnetz und Zielraumfahrzeug. Lange Wartezeiten als Depot oder angekoppelt verlangen einen sparsamen Ruhebetrieb.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P18",
+              "P15: Ein Depot braucht eine Massenmessung bei geringer Schwerkraft.",
+              "P12: Der Leitstand gibt Schritte frei und überwacht den Zustand über die Funkverbindung."
+            ],
+            "schluss": "Die Fahrzeugsteuerung und Information besteht aus Fahrzeugmanagement, Navigationsempfänger und Telekommunikationseinheit und führt Abläufe und Mengenbilanz."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Assistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E44",
+      "absaetze": [
+        {
+          "absatz_id": "P20",
+          "text": "Für den Endanflug nutzte das ATV ab 249 Metern Abstand Videometer und Telegoniometer; das russische Kurs-System lieferte zusätzliche Daten und Redundanz. Bei Problemen in letzter Minute konnte die Besatzung der Station eine vorprogrammierte Folge von Ausweichmanövern auslösen, die von der Hauptnavigation vollständig unabhängig war.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Design, Absatz zum Andocksystem, und Abschnitt Use and operation, Absatz zum Endanflug"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P21",
+          "text": "Die Leitlinien des UN-Weltraumausschusses zur Vermeidung von Weltraummüll empfehlen, Raumfahrzeuge ohne Fehlerarten auszulegen, die zum Zerbrechen führen, und am Nutzungsende alle gespeicherten Energien abzubauen, ausdrücklich Resttreibstoffe und Druckfluide. Frühere Zerbrechen gingen teils auf katastrophale Ausfälle von Antriebs- und Energiesystemen zurück. Die Leitlinien gelten für Missionsplanung und Betrieb neu ausgelegter Raumfahrzeuge und Oberstufen, werden von Mitgliedstaaten und internationalen Organisationen freiwillig umgesetzt und sind völkerrechtlich nicht bindend.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q8",
+              "fundstelle": "Abschnitt 3 (Application) und Abschnitt 4, Leitlinien 2 und 5"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P22",
+          "text": "Im Modell besteht Assistenz und Sicherheit aus Rendezvoussensorik, Kollisionsvermeidungseinheit und Leckageüberwachung. Die Rendezvoussensorik misst Abstand und Lage zum Zielraumfahrzeug, die Kollisionsvermeidungseinheit löst unabhängig vom Fahrzeugmanagement ein Ausweichmanöver aus. Die Leckageüberwachung prüft vor dem Öffnen der Transferventile die Kupplung auf Dichtheit, überwacht Drücke und schließt bei Abweichung die Ventile. Hypergole Treibstoffe und bemannte Ziele verlangen mehrere unabhängige Sperren. Am Missionsende werden Resttreibstoff und Druckgas abgebaut.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P20",
+              "P21",
+              "P14: Das Übertragungssystem prüft die Kupplung mit Helium auf Dichtheit.",
+              "P13: Treibstoff darf nicht in die Atmosphäre einer bemannten Station gelangen.",
+              "Ein einzelner Fehler darf bei giftigen, selbstzündenden Treibstoffen keine ungewollte Freisetzung auslösen."
+            ],
+            "schluss": "Assistenz und Sicherheit besteht aus Rendezvoussensorik, unabhängiger Kollisionsvermeidung und Leckageüberwachung mit Ventilsperren und umfasst die Passivierung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Thermomanagement",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E48",
+      "absaetze": [
+        {
+          "absatz_id": "P23",
+          "text": "Kryogene Treibstoffe verdampfen durch Wärmeeintrag; anteilig verlieren kleinere Tanks schneller. Ein passives Kryogendepot ist vereinfacht eine Transferstufe mit gestreckten Tanks, zusätzlicher Isolation und Sonnenschild, ein aktives hat zusätzlich Leistung und Kryokühler, um die Verdampfung zu verringern oder zu vermeiden. In einem NASA-Versuch verhinderten Mehrlagenisolation, Kondensator und Kryokühler die Verdampfung von Flüssigwasserstoff. Bei lagerfähigen Treibstoffen ist Verdampfung kein wesentliches Auslegungsproblem; der OSAM-1-Schlauch hat Heizelemente, Temperatursensoren und eine Thermalbeschichtung für volle Sonne.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitte Cryogenic depot architectures and types und Boil-off mitigation"
+            },
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Abschnitt IV.B Hose Management Assembly (Hose Subassembly)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P24",
+          "text": "Im Modell gliedert sich das Thermomanagement in die passive Thermalkontrolle mit Mehrlagenisolation, Sonnenschild und Radiatoren und die aktive Thermalkontrolle mit Heizelementen, Temperatursensoren und Kryokühler. Wärme aus Avionik und Kryokühler fließt zu den Radiatoren. Lagerfähige Treibstoffe werden in Tanks und Leitungen beheizt; Sonnenschild und Kryokühler braucht nur kryogene Ladung. Der Sonnenschild schränkt zulässige Lagen ein und koppelt an das Lenksystem, der Kryokühler an das Energieversorgungssystem.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P23",
+              "Q1: Der kegelförmige Sonnenschild eines Depotkonzepts dämpft Strahlung von Sonne und Erde und lässt Restwärme über das offene Ende abstrahlen; er wirkt also nur in bestimmter Lage.",
+              "Q6: Das Übertragungssystem hält Hydrazin innerhalb seiner Temperaturgrenzen.",
+              "Im Vakuum wird Wärme nur durch Leitung zu Radiatoren und Abstrahlung abgegeben; ein Kryokühler braucht elektrische Leistung und gibt Wärme ab."
+            ],
+            "schluss": "Das Thermomanagement besteht aus passiver und aktiver Thermalkontrolle; die Treibstoffart entscheidet über Sonnenschild und Kryokühler."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P25",
+          "text": "Architekturell ist das Tankmodul auf oberster Ebene ein Gesamtsystem aus Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Lenksystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit sowie Thermomanagement. Den Kern bildet die Übergabekette des Nutzlastsystems von den Transfertanks bis zu den Fluidkupplungen; die übrigen Systeme halten die Ladung, bringen das Tankmodul an das Zielraumfahrzeug und sichern die Übergabe. Treibstoffart, Übergabeart und Eigenantrieb verändern die Struktur am stärksten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P2",
+              "P4",
+              "P6",
+              "P8",
+              "P10",
+              "P12",
+              "P16",
+              "P17",
+              "P19",
+              "P22",
+              "P24"
+            ],
+            "schluss": "Die oberste Ebene umfasst zehn Hauptsysteme, angeordnet um die stoffliche Übergabekette."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P26",
+          "text": "In SysML bildet der Block Tankmodul das Gesamtsystem mit den Hauptsystemen als Bestandteilen. Dekompositionspfade sind etwa Nutzlastsystem → Tankanlage → Flüssigkeitserfassungseinrichtung, Nutzlastsystem → Förder- und Messanlage → Durchflussmesser, Nutzlastsystem → Übergabeschnittstelle → Fluidkupplungen, Energieversorgungssystem → Elektrische Energieversorgung → Solargenerator und Thermomanagement → Aktive Thermalkontrolle → Kryokühler. Ports bilden Fluidanschlüsse für Treibstoff und Druckgas, die mechanische Andockschnittstelle sowie elektrische, Daten- und Wärmeschnittstellen ab. Blockdefinitionsdiagramme zeigen die Struktur, interne Blockdiagramme die Übergabekette, Zustandsautomaten und Aktivitätsdiagramme den Ablauf aus Annäherung, Kopplung, Dichtheitsprüfung, Abgabe, Entlüften und Abkoppeln.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P16",
+              "P8",
+              "P24",
+              "P22",
+              "Die Elemente, Flüsse und Varianten des Modellblocks dieses Artikels."
+            ],
+            "schluss": "Die Dekomposition lässt sich über mehrere Ebenen als SysML-Blöcke mit Fluid-, mechanischen, elektrischen, Daten- und Wärmeports abbilden."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P27",
+          "text": "Stoff: Druckgas in die Transfertanks; Treibstoff von der Flüssigkeitserfassungseinrichtung über Transferventile und Durchflussmesser zu den Fluidkupplungen, beim Depot von den Fluidkupplungen in die Transfertanks; Eigentreibstoff von den Eigenbedarfstanks über Ventile und Leitungen zu den Bahnkorrekturtriebwerken. Elektrisch: vom Solargenerator über Leistungsregeleinheit und Stromverteiler zu Heizelementen und Kryokühler. Information: Rendezvoussensorik, Navigationsempfänger, Füllstandsmessung und Durchflussmesser an das Fahrzeugmanagement, Sensorwerte und Lagevorgaben an den Lageregelungsrechner, Stellbefehle an die Lageregelungstriebwerke, Schließbefehle der Leckageüberwachung an die Transferventile, Telemetrie und Kommandos über die Funkstrecke. Mechanisch: Tanklasten in die Tankaufhängungen, Kopplungskräfte in die Primärstruktur. Thermisch: Abwärme zu den Radiatoren, Kälte vom Kryokühler an die Transfertanks.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P6",
+              "P8",
+              "P10",
+              "P12",
+              "P16",
+              "P19",
+              "P22",
+              "P24"
+            ],
+            "schluss": "Die Flüsse verbinden die Hauptsysteme entlang Übergabekette, Energieversorgung, Regelung und Wärmeabfuhr."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P28",
+          "text": "Die physische Perspektive folgt der Dekomposition, die Fluss- und Schnittstellenperspektive dem Abschnitt Flüsse. Funktional gilt: Fahrzeuglasten tragen leisten Primärstruktur und Tankaufhängungen; Energie speichern Eigenbedarfstanks, Pufferbatterie und Transfertanks; Elektrische Energie erzeugen der Solargenerator; Elektrische Energie verteilen Leistungsregeleinheit, Stromverteiler und Leitungssatz; Antriebsleistung erzeugen Bahnkorrekturtriebwerke und Lageregelungstriebwerke; Treibstoff fördern Ventile und Leitungen, Druckgasbehälter und Transferventile; Fahrzeug manövrieren Antriebssystem und Lenksystem; Fahrzeug stabilisieren Lagesensoren, Lageregelungsrechner, Reaktionsräder und Lageregelungstriebwerke; Fahrzeugposition bestimmen der Navigationsempfänger; Fahrzeugumfeld erfassen die Rendezvoussensorik; Fahrzeuge kuppeln der Andockmechanismus; Objekte handhaben der Manipulator; Ladung aufnehmen Transfertanks und Fluidkupplungen; Ladung entladen Förder- und Messanlage und Fluidkupplungen; Transferleitungen entlüften die Transferventile; Ladung temperieren Sonnenschild, Kryokühler und Heizelemente; Betriebstemperatur regeln passive und aktive Thermalkontrolle; Daten übertragen Bussystem und Telekommunikationseinheit; Fahrzeugzustand überwachen Fahrzeugmanagement, Leckageüberwachung, Füllstandsmessung und Durchflussmesser; Flugbetrieb leiten Missionskontrollzentrum und Bodenstationsnetz; Fahrzeug entsorgen Antriebssystem und Fahrzeugmanagement.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P6",
+              "P8",
+              "P10",
+              "P12",
+              "P16",
+              "P17",
+              "P19",
+              "P22",
+              "P24",
+              "Funktionen des Modellblocks"
+            ],
+            "schluss": "Jede Funktion des Modellblocks ist ausführenden Systemen und Komponenten zugeordnet."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Tankmodul",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P2",
+          "P25"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Primärstruktur",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Tankaufhängungen",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Meteoriten- und Trümmerschutz",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E7",
+        "name": "Bahnkorrekturtriebwerke",
+        "typ": "komponente",
+        "eltern_id": "E6",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Lageregelungstriebwerke",
+        "typ": "komponente",
+        "eltern_id": "E6",
+        "absatz_ids": [
+          "P6",
+          "P10"
+        ]
+      },
+      {
+        "id": "E9",
+        "name": "Ventile und Leitungen",
+        "typ": "komponente",
+        "eltern_id": "E6",
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "E10",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E11",
+        "name": "Elektrische Energieversorgung",
+        "typ": "subsystem",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E12",
+        "name": "Solargenerator",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E13",
+        "name": "Pufferbatterie",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E14",
+        "name": "Leistungsregeleinheit",
+        "typ": "komponente",
+        "eltern_id": "E11",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "E15",
+        "name": "Eigenbedarfstanks",
+        "typ": "komponente",
+        "eltern_id": "E10",
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "E16",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E17",
+        "name": "Lagesensoren",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E18",
+        "name": "Lageregelungsrechner",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E19",
+        "name": "Reaktionsräder",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "Leitstand",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E21",
+        "name": "Missionskontrollzentrum",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "E22",
+        "name": "Bodenstationsnetz",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E24",
+        "name": "Tankanlage",
+        "typ": "subsystem",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P13",
+          "P16"
+        ]
+      },
+      {
+        "id": "E25",
+        "name": "Transfertanks",
+        "typ": "komponente",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P13",
+          "P16"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Flüssigkeitserfassungseinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P15",
+          "P16"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Füllstandsmessung",
+        "typ": "komponente",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P16",
+          "P19"
+        ]
+      },
+      {
+        "id": "E28",
+        "name": "Förder- und Messanlage",
+        "typ": "subsystem",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E29",
+        "name": "Druckgasbehälter",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E30",
+        "name": "Transferventile",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P16",
+          "P22"
+        ]
+      },
+      {
+        "id": "E31",
+        "name": "Durchflussmesser",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P14",
+          "P16",
+          "P18"
+        ]
+      },
+      {
+        "id": "E32",
+        "name": "Übergabeschnittstelle",
+        "typ": "subsystem",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P15",
+          "P16"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Andockmechanismus",
+        "typ": "komponente",
+        "eltern_id": "E32",
+        "absatz_ids": [
+          "P3",
+          "P16"
+        ]
+      },
+      {
+        "id": "E34",
+        "name": "Fluidkupplungen",
+        "typ": "komponente",
+        "eltern_id": "E32",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E35",
+        "name": "Manipulator",
+        "typ": "komponente",
+        "eltern_id": "E32",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E36",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P17"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E37",
+        "name": "Stromverteiler",
+        "typ": "komponente",
+        "eltern_id": "E36",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Leitungssatz",
+        "typ": "komponente",
+        "eltern_id": "E36",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E39",
+        "name": "Bussystem",
+        "typ": "komponente",
+        "eltern_id": "E36",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E40",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P18",
+          "P19"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E41",
+        "name": "Fahrzeugmanagement",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E42",
+        "name": "Navigationsempfänger",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P18",
+          "P19"
+        ]
+      },
+      {
+        "id": "E43",
+        "name": "Telekommunikationseinheit",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E44",
+        "name": "Assistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P20",
+          "P21",
+          "P22"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E45",
+        "name": "Rendezvoussensorik",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P20",
+          "P22"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "Kollisionsvermeidungseinheit",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P20",
+          "P22"
+        ]
+      },
+      {
+        "id": "E47",
+        "name": "Leckageüberwachung",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P22"
+        ]
+      },
+      {
+        "id": "E48",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E49",
+        "name": "Passive Thermalkontrolle",
+        "typ": "subsystem",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E50",
+        "name": "Mehrlagenisolation",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "E51",
+        "name": "Sonnenschild",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "E52",
+        "name": "Radiatoren",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E53",
+        "name": "Aktive Thermalkontrolle",
+        "typ": "subsystem",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E54",
+        "name": "Heizelemente",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "E55",
+        "name": "Temperatursensoren",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "E56",
+        "name": "Kryokühler",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P23",
+          "P24"
+        ]
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E4"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P28"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E15",
+          "E13",
+          "E25"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P16",
+          "P28"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P28"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E14",
+          "E37",
+          "E38"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P17",
+          "P28"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E7",
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P28"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Treibstoff fördern",
+        "ausgefuehrt_von": [
+          "E9",
+          "E29",
+          "E30"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P16",
+          "P28"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E6",
+          "E16"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P10",
+          "P28"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E17",
+          "E18",
+          "E19",
+          "E8"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P28"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E42"
+        ],
+        "absatz_ids": [
+          "P19",
+          "P28"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrzeugumfeld erfassen",
+        "ausgefuehrt_von": [
+          "E45"
+        ],
+        "absatz_ids": [
+          "P22",
+          "P28"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrzeuge kuppeln",
+        "ausgefuehrt_von": [
+          "E33"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P28"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Objekte handhaben",
+        "ausgefuehrt_von": [
+          "E35"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P28"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E25",
+          "E34"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P28"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Ladung entladen",
+        "ausgefuehrt_von": [
+          "E28",
+          "E34"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P28"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Transferleitungen entlüften",
+        "ausgefuehrt_von": [
+          "E30"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P28"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Ladung temperieren",
+        "ausgefuehrt_von": [
+          "E51",
+          "E56",
+          "E54"
+        ],
+        "absatz_ids": [
+          "P24",
+          "P28"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E49",
+          "E53"
+        ],
+        "absatz_ids": [
+          "P24",
+          "P28"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E39",
+          "E43"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P19",
+          "P28"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E41",
+          "E47",
+          "E27",
+          "E31"
+        ],
+        "absatz_ids": [
+          "P19",
+          "P22",
+          "P28"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Flugbetrieb leiten",
+        "ausgefuehrt_von": [
+          "E21",
+          "E22"
+        ],
+        "absatz_ids": [
+          "P12",
+          "P28"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Fahrzeug entsorgen",
+        "ausgefuehrt_von": [
+          "E6",
+          "E41"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P22",
+          "P28"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E12",
+        "nach": "E14",
+        "art": "elektrisch",
+        "medium": "Gleichstrom aus dem Solargenerator",
+        "absatz_ids": [
+          "P8",
+          "P27"
+        ]
+      },
+      {
+        "id": "S2",
+        "von": "E14",
+        "nach": "E37",
+        "art": "elektrisch",
+        "medium": "Bordnetzspannung",
+        "absatz_ids": [
+          "P8",
+          "P17",
+          "P27"
+        ],
+        "schnittstelle": "Bordnetzschnittstelle Leistungsregeleinheit–Stromverteiler"
+      },
+      {
+        "id": "S3",
+        "von": "E37",
+        "nach": "E54",
+        "art": "elektrisch",
+        "medium": "Heizleistung",
+        "absatz_ids": [
+          "P17",
+          "P24",
+          "P27"
+        ],
+        "schnittstelle": "Heizkreisversorgung"
+      },
+      {
+        "id": "S4",
+        "von": "E37",
+        "nach": "E56",
+        "art": "elektrisch",
+        "medium": "Antriebsleistung des Kryokühlers",
+        "absatz_ids": [
+          "P8",
+          "P24",
+          "P27"
+        ],
+        "schnittstelle": "Leistungsversorgung Kryokühler"
+      },
+      {
+        "id": "S5",
+        "von": "E15",
+        "nach": "E9",
+        "art": "stoff",
+        "medium": "Eigentreibstoff",
+        "absatz_ids": [
+          "P6",
+          "P8",
+          "P27"
+        ],
+        "schnittstelle": "Treibstoffversorgungsschnittstelle Antrieb"
+      },
+      {
+        "id": "S6",
+        "von": "E9",
+        "nach": "E7",
+        "art": "stoff",
+        "medium": "Eigentreibstoff",
+        "absatz_ids": [
+          "P6",
+          "P27"
+        ]
+      },
+      {
+        "id": "S7",
+        "von": "E29",
+        "nach": "E25",
+        "art": "stoff",
+        "medium": "Druckgas",
+        "absatz_ids": [
+          "P16",
+          "P27"
+        ]
+      },
+      {
+        "id": "S8",
+        "von": "E26",
+        "nach": "E30",
+        "art": "stoff",
+        "medium": "Treibstoff (Ladung)",
+        "absatz_ids": [
+          "P16",
+          "P27"
+        ]
+      },
+      {
+        "id": "S9",
+        "von": "E30",
+        "nach": "E31",
+        "art": "stoff",
+        "medium": "Treibstoff (Ladung)",
+        "absatz_ids": [
+          "P16",
+          "P27"
+        ]
+      },
+      {
+        "id": "S10",
+        "von": "E31",
+        "nach": "E34",
+        "art": "stoff",
+        "medium": "Treibstoff zum Zielraumfahrzeug",
+        "absatz_ids": [
+          "P16",
+          "P27"
+        ]
+      },
+      {
+        "id": "S11",
+        "von": "E34",
+        "nach": "E25",
+        "art": "stoff",
+        "medium": "Treibstoff von einem Tanker (Depotbefüllung)",
+        "absatz_ids": [
+          "P16",
+          "P27"
+        ]
+      },
+      {
+        "id": "S12",
+        "von": "E45",
+        "nach": "E41",
+        "art": "information",
+        "medium": "Relativposition und Relativlage",
+        "absatz_ids": [
+          "P22",
+          "P27"
+        ],
+        "schnittstelle": "Rendezvous-Datenschnittstelle"
+      },
+      {
+        "id": "S13",
+        "von": "E41",
+        "nach": "E18",
+        "art": "information",
+        "medium": "Lagevorgaben",
+        "absatz_ids": [
+          "P10",
+          "P27"
+        ],
+        "schnittstelle": "Lagevorgabe Fahrzeugmanagement–Lageregelung"
+      },
+      {
+        "id": "S14",
+        "von": "E18",
+        "nach": "E8",
+        "art": "information",
+        "medium": "Stellbefehle",
+        "absatz_ids": [
+          "P10",
+          "P27"
+        ],
+        "schnittstelle": "Triebwerksansteuerung"
+      },
+      {
+        "id": "S15",
+        "von": "E43",
+        "nach": "E22",
+        "art": "information",
+        "medium": "Telemetrie",
+        "absatz_ids": [
+          "P12",
+          "P19",
+          "P27"
+        ],
+        "schnittstelle": "Funkstrecke"
+      },
+      {
+        "id": "S16",
+        "von": "E22",
+        "nach": "E43",
+        "art": "information",
+        "medium": "Kommandos",
+        "absatz_ids": [
+          "P12",
+          "P19",
+          "P27"
+        ],
+        "schnittstelle": "Funkstrecke"
+      },
+      {
+        "id": "S17",
+        "von": "E47",
+        "nach": "E30",
+        "art": "information",
+        "medium": "Schließbefehl und Ventilsperre",
+        "absatz_ids": [
+          "P22",
+          "P27"
+        ],
+        "schnittstelle": "Sicherheitsabschaltung Transferventile"
+      },
+      {
+        "id": "S18",
+        "von": "E31",
+        "nach": "E41",
+        "art": "information",
+        "medium": "Durchfluss",
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P27"
+        ],
+        "schnittstelle": "Messdatenschnittstelle Übertragungssystem"
+      },
+      {
+        "id": "S19",
+        "von": "E27",
+        "nach": "E41",
+        "art": "information",
+        "medium": "Füllstand",
+        "absatz_ids": [
+          "P19",
+          "P27"
+        ],
+        "schnittstelle": "Messdatenschnittstelle Tankanlage"
+      },
+      {
+        "id": "S20",
+        "von": "E33",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Kopplungskräfte",
+        "absatz_ids": [
+          "P4",
+          "P27"
+        ],
+        "schnittstelle": "Befestigung Andockmechanismus an der Primärstruktur"
+      },
+      {
+        "id": "S21",
+        "von": "E25",
+        "nach": "E4",
+        "art": "mechanisch",
+        "medium": "Trägheits- und Schwapplasten der Ladung",
+        "absatz_ids": [
+          "P4",
+          "P27"
+        ],
+        "schnittstelle": "Tankbefestigung"
+      },
+      {
+        "id": "S22",
+        "von": "E41",
+        "nach": "E52",
+        "art": "thermisch",
+        "medium": "Abwärme der Avionik",
+        "absatz_ids": [
+          "P24",
+          "P27"
+        ],
+        "schnittstelle": "Wärmepfad Avionik–Radiator"
+      },
+      {
+        "id": "S23",
+        "von": "E56",
+        "nach": "E25",
+        "art": "thermisch",
+        "medium": "Wärmeentzug an der kryogenen Ladung",
+        "absatz_ids": [
+          "P24",
+          "P27"
+        ],
+        "schnittstelle": "Kühlschnittstelle Transfertank"
+      },
+      {
+        "id": "S24",
+        "von": "E17",
+        "nach": "E18",
+        "art": "information",
+        "medium": "Lagemesswerte",
+        "absatz_ids": [
+          "P10",
+          "P27"
+        ]
+      },
+      {
+        "id": "S25",
+        "von": "E42",
+        "nach": "E41",
+        "art": "information",
+        "medium": "Bahn und Zeit",
+        "absatz_ids": [
+          "P19",
+          "P27"
+        ]
+      },
+      {
+        "id": "S26",
+        "von": "E56",
+        "nach": "E52",
+        "art": "thermisch",
+        "medium": "Abwärme des Kryokühlers",
+        "absatz_ids": [
+          "P24",
+          "P27"
+        ]
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "Kein Bremssystem: Verzögerung, Bahnabsenkung und Entsorgung leisten die Triebwerke des Antriebssystems oder ein Schlepper; festgehalten wird das Tankmodul angekoppelt über den Andockmechanismus."
+      },
+      {
+        "kategorie": "beleuchtung_sicht",
+        "grund": "Unbemanntes Fahrzeug ohne Sichtaufgabe einer führenden Person; die optische Erfassung des Zielraumfahrzeugs gehört zur Rendezvoussensorik unter Assistenz und Sicherheit, die Schlauchbeobachtung zur Übergabeschnittstelle."
+      },
+      {
+        "kategorie": "nebensysteme",
+        "grund": "Keine Druckluft-, Hydraulik- oder Unterdruckversorgung und keine Nebenabtriebe; das Druckgas zur Förderung der Ladung gehört zur Förder- und Messanlage im Nutzlastsystem, der Kryokühler zum Thermomanagement."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E6",
+        "bezeichnung": "Eigenantrieb des Tankmoduls",
+        "alternativen": [
+          "Frei fliegendes Tankmodul mit eigenem Antriebssystem für Rendezvous, Bahnänderung und Entsorgung",
+          "Tankmodul ohne eigenes Antriebssystem, von einem Schlepper befördert oder an Depot oder Station angebaut"
+        ],
+        "auswahlkriterien": [
+          "Einsatzart als Tanker mit einmaliger Lieferung oder als Depot",
+          "Verfügbarkeit eines Schleppers oder Transferfahrzeugs",
+          "Bedarf an Bahnhaltung über die Lagerdauer",
+          "Anteil der Startmasse, der als Ladung übertragbar sein soll"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E15",
+            "beschreibung": "Ohne eigenen Antrieb entfallen die Eigenbedarfstanks."
+          },
+          {
+            "element_id": "E16",
+            "beschreibung": "Ohne Triebwerke regeln Reaktionsräder oder das befördernde Fahrzeug die Lage; Sammelmanöver vor der Abgabe übernimmt der Schlepper."
+          },
+          {
+            "element_id": "E45",
+            "beschreibung": "Die aktive Rendezvoussensorik sitzt beim Schlepper; das Tankmodul trägt nur passive Zielmarken."
+          },
+          {
+            "element_id": "E33",
+            "beschreibung": "Der Andockmechanismus wird zum passiven Gegenstück für Schlepper und Zielraumfahrzeug."
+          }
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E24",
+        "bezeichnung": "Treibstoffart der Ladung",
+        "alternativen": [
+          "Lagerfähige Treibstoffe wie Hydrazinderivate und Distickstofftetroxid",
+          "Kryogene Treibstoffe wie Flüssigsauerstoff, Flüssigwasserstoff oder Methan"
+        ],
+        "auswahlkriterien": [
+          "Treibstoff des Zielraumfahrzeugs",
+          "Lagerdauer bis zur Abgabe",
+          "Zulässiger Verdampfungsverlust",
+          "Verfügbare elektrische Leistung für aktive Kühlung",
+          "Giftigkeit und Handhabung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E56",
+            "beschreibung": "Kryogene Ladung braucht für geringe Verluste einen Kryokühler; lagerfähige Ladung nur Heizelemente."
+          },
+          {
+            "element_id": "E51",
+            "beschreibung": "Ein Sonnenschild ist nur bei kryogener Ladung nötig und schränkt die zulässigen Lagen ein."
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Der Kryokühler erhöht den Leistungsbedarf an Solargenerator und Leistungsregeleinheit."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Kryogene Tanks brauchen wärmedämmende Aufhängungen und versprödungsbeständige Werkstoffe."
+          },
+          {
+            "element_id": "E26",
+            "beschreibung": "Bei kryogener Ladung scheiden Membranen meist aus; Siebkanäle oder Sammeln durch Beschleunigung treten an ihre Stelle."
+          }
+        ],
+        "absatz_ids": [
+          "P4",
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E32",
+        "bezeichnung": "Übergabeart",
+        "alternativen": [
+          "Kooperative Übergabe beim Andocken über integrierte Fluidkupplungen",
+          "Robotische Betankung mit Manipulator, Schlauch und Betankungswerkzeug an Füll- und Ablassventilen oder Serviceventilen"
+        ],
+        "auswahlkriterien": [
+          "Ausstattung des Zielraumfahrzeugs mit kooperativen Anschlüssen",
+          "Anzahl und Vielfalt der Zielraumfahrzeuge",
+          "Geforderter Autonomiegrad",
+          "Zulässiges Risiko bei Fehlbedienung am Zielraumfahrzeug"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E35",
+            "beschreibung": "Robotische Betankung braucht Manipulator, Schlauchführung und Werkzeuge; bei kooperativer Übergabe entfallen sie."
+          },
+          {
+            "element_id": "E45",
+            "beschreibung": "Kooperativ führt die Rendezvoussensorik bis zum Andocken, robotisch bis zur Halteposition und zum Ergreifen."
+          },
+          {
+            "element_id": "E21",
+            "beschreibung": "Robotische Betankung verlangt Bedienplätze für Manipulator und Kamerasicht im Missionskontrollzentrum."
+          },
+          {
+            "element_id": "E54",
+            "beschreibung": "Ein ausfahrbarer Schlauch braucht eigene Heizelemente und Temperatursensoren."
+          }
+        ],
+        "absatz_ids": [
+          "P15",
+          "P16"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E10",
+        "bezeichnung": "Tankverbund von Eigenbedarf und Ladung",
+        "alternativen": [
+          "Getrennte Eigenbedarfstanks und Transfertanks",
+          "Gemeinsames Tanksystem für eigenen Antrieb und Abgabe"
+        ],
+        "auswahlkriterien": [
+          "Gleicher Treibstoff für eigenen Antrieb und Zielraumfahrzeug",
+          "Masse und Anteil übertragbaren Treibstoffs",
+          "Reinheitsanforderungen des Zielraumfahrzeugs",
+          "Fehlerausbreitung zwischen Antrieb und Übergabe"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E25",
+            "beschreibung": "Im gemeinsamen Tanksystem speisen die Transfertanks auch die Triebwerke."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Ventile und Leitungen des Antriebs zweigen aus der Tankanlage ab; Absperrungen trennen Antrieb und Übergabe."
+          },
+          {
+            "element_id": "E31",
+            "beschreibung": "Die Mengenbilanz muss Eigenverbrauch und Abgabe aus demselben Tank unterscheiden."
+          }
+        ],
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E26",
+        "bezeichnung": "Flüssigkeitserfassung in Schwerelosigkeit",
+        "alternativen": [
+          "Membran oder Blase mit Verdrängung durch Druckgas",
+          "Oberflächenspannungseinbauten wie Siebkanäle und Leitbleche",
+          "Sammeln durch Beschleunigung mit Schubimpuls oder Drehung"
+        ],
+        "auswahlkriterien": [
+          "Verträglichkeit mit Treibstoff und Temperatur",
+          "Anzahl der Abgabevorgänge und Wiederbefüllungen",
+          "Zulässige Restmenge im Tank",
+          "Treibstoffaufwand für Sammelmanöver"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E8",
+            "beschreibung": "Sammeln durch Beschleunigung verbraucht Eigentreibstoff für Schubimpulse vor jeder Abgabe."
+          },
+          {
+            "element_id": "E18",
+            "beschreibung": "Der Lageregelungsrechner muss Sammelmanöver oder Drehungen in den Übergabeablauf einplanen."
+          },
+          {
+            "element_id": "E27",
+            "beschreibung": "Die Füllstandsmessung hängt von der Erfassungsart ab, etwa über Membranstellung oder Druck-Volumen-Verfahren."
+          },
+          {
+            "element_id": "E29",
+            "beschreibung": "Membranen trennen Druckgas und Treibstoff; ohne Membran kann Druckgas in die Flüssigkeit gelangen."
+          }
+        ],
+        "absatz_ids": [
+          "P15",
+          "P16",
+          "P10"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Tankmodul als Tanker eine einzelne Ladung liefern oder als Depot Treibstoff lange bevorraten und von Tankern befüllt werden?",
+        "element_ids": [
+          "E1",
+          "E23"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Eigenantrieb, Befüllanschluss, Lagerdauer und Thermalkonzept ab.",
+        "variante_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Muss das Tankmodul selbst Rendezvous fliegen und sich am Missionsende selbst entsorgen, oder übernimmt ein Schlepper Transport und Entsorgung?",
+        "element_ids": [
+          "E6"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob Antriebssystem, Eigenbedarfstanks und aktive Rendezvoussensorik an Bord sind.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welche Treibstoffe soll das Tankmodul abgeben, und wie lange müssen sie bis zur Abgabe gelagert werden?",
+        "element_ids": [
+          "E24",
+          "E48"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Tankwerkstoffe, Isolation, Sonnenschild, Kryokühler und Leistungsbedarf ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Haben die Zielraumfahrzeuge kooperative Betankungsanschlüsse, oder müssen vorhandene Füll- und Ablassventile robotisch erschlossen werden?",
+        "element_ids": [
+          "E32"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängt ab, ob Manipulator, Schlauch und Betankungswerkzeuge nötig sind oder integrierte Fluidkupplungen genügen.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Verwendet der eigene Antrieb denselben Treibstoff wie das Zielraumfahrzeug, und darf die Ladung auch für eigene Manöver genutzt werden?",
+        "element_ids": [
+          "E10",
+          "E25"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob ein gemeinsames Tanksystem möglich ist und wie die Mengenbilanz geführt wird.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Wie oft und in welchen Teilmengen soll aus den Transfertanks abgegeben werden, und welche Restmenge ist zulässig?",
+        "element_ids": [
+          "E26",
+          "E27"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Erfassungsart, Füllstandsmessung und Treibstoffbedarf für Sammelmanöver ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Mit welcher Trägerrakete und mit welchem Füllgrad soll das Tankmodul gestartet werden?",
+        "element_ids": [
+          "E2"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Startlasten, Tankaufhängungen, Primärstruktur und die übertragbare Ladung ab."
+      },
+      {
+        "id": "K8",
+        "frage": "Soll das Tankmodul während der Übergabe die Lage des Verbunds regeln, oder bleibt es passiv und das Zielraumfahrzeug übernimmt?",
+        "element_ids": [
+          "E16"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Stellgliedauslegung, Regelgesetz für den Verbund und die Abstimmung mit dem Zielraumfahrzeug ab."
+      },
+      {
+        "id": "K9",
+        "frage": "Welcher Autonomiegrad ist für Annäherung, Kopplung und Übergabe gefordert, und an welchen Haltepunkten muss der Leitstand freigeben?",
+        "element_ids": [
+          "E20",
+          "E41"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Kontaktzeiten, Bodenstationsnetz und Umfang der Bordsoftware ab."
+      },
+      {
+        "id": "K10",
+        "frage": "Sollen angekoppelt auch elektrische Energie und Daten mit dem Zielraumfahrzeug ausgetauscht werden?",
+        "element_ids": [
+          "E36",
+          "E32"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Steckverbinder an der Übergabeschnittstelle, Stromverteilung und Ruhebetrieb ab."
+      },
+      {
+        "id": "K11",
+        "frage": "Wie genau muss die übergebene Treibstoffmasse gemessen und gegenüber dem Betreiber des Zielraumfahrzeugs nachgewiesen werden?",
+        "element_ids": [
+          "E40",
+          "E41",
+          "E31"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Durchflussmesser, Füllstandsmessung und Datenaufzeichnung ab."
+      },
+      {
+        "id": "K12",
+        "frage": "Welche Fehlerfälle müssen eine Übergabe selbsttätig abbrechen, und wie viele unabhängige Sperren gegen ungewolltes Öffnen sind gefordert?",
+        "element_ids": [
+          "E44",
+          "E47"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Ventilanordnung, Leckageüberwachung und redundante Ansteuerung ab."
+      },
+      {
+        "id": "K13",
+        "frage": "Welcher Verdampfungsverlust ist über die Lagerdauer zulässig, und steht Leistung für eine aktive Kühlung zur Verfügung?",
+        "element_ids": [
+          "E48",
+          "E56"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängt ab, ob passive Isolation genügt oder Kryokühler und größere Radiatoren nötig sind.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K14",
+        "frage": "Wie sollen Resttreibstoff und Druckgas am Missionsende abgebaut werden, durch Verbrauch, Ablassen oder Übergabe an ein anderes Fahrzeug?",
+        "element_ids": [
+          "E44",
+          "E6"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Entlüftungsleitungen, Ventilanordnung und das Entsorgungskonzept ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2"
+        ],
+        "thema": "Strukturfestigkeit mit gefüllten Tanks",
+        "kenngroessen": [
+          "Startlasten",
+          "Schwapplasten",
+          "Eigenfrequenz",
+          "Strukturmasse",
+          "Kopplungslasten"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E6"
+        ],
+        "thema": "Manövrierfähigkeit und Entsorgung",
+        "kenngroessen": [
+          "Geschwindigkeitsänderungsvermögen",
+          "Schubniveau",
+          "Eigentreibstoffmasse",
+          "Mindestabstand der Triebwerksstrahlen zum Ziel"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E10"
+        ],
+        "thema": "Elektrische Energiebilanz",
+        "kenngroessen": [
+          "Leistungsbedarf je Betriebsart",
+          "Batteriekapazität",
+          "Dauer der Schattenphasen",
+          "Leistungsbedarf der aktiven Kühlung"
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E16"
+        ],
+        "thema": "Lageregelung im Einzelflug und im Verbund",
+        "kenngroessen": [
+          "Lagegenauigkeit",
+          "Lagestabilität im Verbund",
+          "Sammelbeschleunigung",
+          "Treibstoffverbrauch der Lageregelung"
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E20"
+        ],
+        "thema": "Betriebsführung und Autonomie",
+        "kenngroessen": [
+          "Kontaktzeiten",
+          "Anzahl der Freigabepunkte",
+          "Reaktionszeit des Leitstands",
+          "Abstimmung mit dem Leitstand des Zielraumfahrzeugs"
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E23"
+        ],
+        "thema": "Übergabeleistung und Reinheit",
+        "kenngroessen": [
+          "Übertragbare Treibstoffmasse",
+          "Restmenge",
+          "Durchflussrate",
+          "Übergabedruck",
+          "Treibstoffreinheit",
+          "Anzahl der Übergaben",
+          "Freigesetzte Treibstoffmenge"
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E36"
+        ],
+        "thema": "Bordnetz und elektromagnetische Verträglichkeit",
+        "kenngroessen": [
+          "Spannungsniveau",
+          "Absicherung",
+          "Redundanz der Ventilansteuerung",
+          "Störaussendung der Heizkreise"
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E40"
+        ],
+        "thema": "Mengenbilanz und Kommunikation",
+        "kenngroessen": [
+          "Messunsicherheit der übergebenen Masse",
+          "Datenrate",
+          "Datenspeicherbedarf",
+          "Leistungsaufnahme im Ruhebetrieb"
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E44"
+        ],
+        "thema": "Kollisionsschutz, Dichtheit und Passivierung",
+        "kenngroessen": [
+          "Annäherungskorridor",
+          "Abbruchkriterien",
+          "Zulässige Leckrate",
+          "Anzahl unabhängiger Sperren",
+          "Restenergie am Missionsende"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Space Debris Mitigation Guidelines des UN-Weltraumausschusses (COPUOS), Leitlinien 2 und 5 (Geltung: freiwillige Umsetzung durch Mitgliedstaaten und internationale Organisationen; Missionsplanung und Betrieb neu ausgelegter Raumfahrzeuge und Oberstufen, möglichst auch bestehender; völkerrechtlich nicht bindend)",
+            "quellen_id": "Q8",
+            "fundstelle": "Abschnitt 3 (Application) und Abschnitt 4, Leitlinien 2 und 5"
+          }
+        ]
+      },
+      {
+        "id": "R10",
+        "element_ids": [
+          "E48"
+        ],
+        "thema": "Temperaturhaltung von Ladung und Geräten",
+        "kenngroessen": [
+          "Verdampfungsrate",
+          "Zulässiger Temperaturbereich des Treibstoffs",
+          "Heizleistung",
+          "Kühlleistung",
+          "Radiatorfläche"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Glossarvorschlag: Funktion „Transferleitungen entlüften“ (Übertragungsleitungen und Fluidkupplung nach einer Treibstoffübergabe druckentlasten und entleeren, bevor entkuppelt wird; kein Synonym zu „Ladung entladen“ oder „Treibstoff fördern“).",
+    "Glossarvorschlag: Funktion „Fahrzeug entsorgen“ (Raumfahrzeug am Missionsende passivieren und aus der genutzten Bahnregion entfernen; bereits in A-0113 vorgeschlagen, im Glossar noch nicht geführt; kein Synonym zu „Fahrzeug bergen“ oder „Fahrzeug verzögern“).",
+    "Zuordnungshinweis: Die Transfertanks tragen Treibstoff als Ladung und sind daher abweichend von der Zuordnung „Kraftstofftank → energieversorgung“ unter der Tankanlage im Nutzlastsystem geführt; nur die Eigenbedarfstanks für den eigenen Antrieb stehen nach der Zuordnungsliste im Energieversorgungssystem. Triebwerke stehen unter dem Antriebssystem, der Manipulator unter dem Nutzlastsystem, der Navigationsempfänger unter Fahrzeugsteuerung und Information und die Rendezvoussensorik als Umfeldsensorik unter Assistenz und Sicherheit. Bordnetzbatterie ist als Pufferbatterie, Generator und Gleichspannungswandler sind in der Leistungsregeleinheit zusammengefasst; Karosserie, Rahmen, Räder, Lenkrad, Betriebsbremse, Sitze, Scheinwerfer und Leuchten entfallen.",
+    "Recherche Fachliteratur: Lehrbuch oder Handbuch zu Raumfahrtantrieben und Fluidübertragung im Orbit (etwa Ley, Wittmann, Hallmann: Handbuch der Raumfahrttechnik; Suchbegriffe: on-orbit propellant transfer system design, propellant management device design), um die hergeleiteten Absätze P4, P6, P8, P10, P16, P17, P19, P22 und P24 zu belegen.",
+    "Recherche Primärquelle: technische Beschreibung des Betankungssystems des Progress und des russischen Segments der ISS sowie des ATV-Betankungssystems (Suchbegriffe: Progress refueling system ODU, ATV refuelling subsystem Zvezda), um Übergabeablauf, Druckgasförderung und Sperren an einem kooperativen System zu belegen.",
+    "Recherche Primärquelle: NASA-Berichte zu Orbital Express und zum Orbital Refueling System Experiment (Suchbegriffe: Orbital Express fluid transfer demonstration system, STS-41G orbital refueling system) für die Bauweise mit Andocken und integrierter Fluidkupplung; in diesem Lauf nur über Q1 und Q5 erwähnt.",
+    "Recherche Kryogen: NASA-Unterlagen zu Flüssigkeitserfassung mit Siebkanälen und zur Massenmessung bei geringer Schwerkraft (NTRS, Suchbegriffe: screen channel liquid acquisition device, low-gravity mass gauging) sowie aktuelle Erprobungen der Treibstoffübertragung zwischen Fahrzeugen, um V2 und V5 zu belegen.",
+    "Recherche Regelwerk: Normen zur Vermeidung von Weltraummüll und zu Druckbehältern und gefährlichen Fluiden in Raumfahrzeugen (Suchbegriffe: ISO 24113, ECSS-E-ST-35 propulsion, ECSS-E-ST-32-02 pressurized hardware) als weitere Regelwerke zu R6 und R9; in diesem Lauf nicht abgerufen.",
+    "Nicht abrufbare Quellen: Die NASA-Seite www.nasa.gov/mission/robotic-refueling-mission/ lieferte eine Fehlerseite (nicht gefunden), ersetzt durch Q5; die ESA-Seite zur russischen Ausrüstung des ATV (esa.int …/ATV/Russian_equipment) lieferte eine Fehlerseite; ein deutschsprachiger Wikipedia-Artikel „Treibstoffdepot“ existiert nicht. Die Versionskennungen der Wikipedia-Artikel Q1 bis Q3 ließen sich wegen Abfragebegrenzung nicht ermitteln."
+  ]
+}

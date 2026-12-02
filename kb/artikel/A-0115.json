@@ -4,7 +4,7 @@
   "artikeltyp": "blatt",
   "titel": "Weltraumteleskop",
   "betrachtungsumfang": "Generische Referenzarchitektur unbemannter, frei fliegender Weltraumteleskope mit abbildender Spiegeloptik für den Röntgen-, Ultraviolett-, sichtbaren und Infrarotbereich, in Erdumlaufbahnen, Umlaufbahnen um Lagrange-Punkte und Sonnenumlaufbahnen, in wartbarer und nicht wartbarer Ausführung, einschließlich des Leitstands am Boden. Antriebsart: chemisch mit Einstofftreibstoff Hydrazin und Zweistofftreibstoff Hydrazin und Distickstofftetroxid (Energiespeicher Treibstofftanks, Energiewandler Bahnkorrekturtriebwerke und Steuertriebwerke) sowie die Bauweise ohne Antriebssystem; elektrische Energie aus Solargenerator mit Pufferbatterie. Ausgeschlossen sind elektrische und nukleare Antriebe, Gammastrahlungsobservatorien ohne abbildende Spiegeloptik, Radioteleskope mit entfaltbaren Antennen, Weltrauminterferometer und Gravitationswellendetektoren im Formationsflug, an Raumstationen angebaute Instrumente, Raumsonden und Erdbeobachtungssatelliten, bemannte Raumfahrzeuge, das Wartungsfahrzeug sowie die Trägerrakete.",
-  "status": "geprueft",
+  "status": "in_arbeit",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -316,7 +316,7 @@
         },
         {
           "absatz_id": "P8",
-          "text": "Im Modell besteht das Energieversorgungssystem aus der elektrischen Energieversorgung mit den Bauteilen Solargenerator, Pufferbatterie und Leistungsregeleinheit sowie den Treibstofftanks. Der Solargenerator speist die Leistungsregeleinheit, die die Pufferbatterie lädt und das Bordnetz versorgt. In niedriger Erdumlaufbahn durchläuft die Pufferbatterie je Umlauf einen Ladezyklus, in schattenfreien Bahnen überbrückt sie vor allem Startphase und Sicherheitsmodi. Die Sonnenausrichtung des Solargenerators koppelt das System an Lenksystem und Sonnenschild.",
+          "text": "Im Modell besteht das Energieversorgungssystem aus der elektrischen Energieversorgung mit den Bauteilen Solargenerator, Pufferbatterie und Leistungsregeleinheit sowie Treibstofftanks und Druckgasbehälter. Der Solargenerator speist die Leistungsregeleinheit, die die Pufferbatterie lädt und das Bordnetz versorgt. In niedriger Erdumlaufbahn durchläuft die Pufferbatterie je Umlauf einen Ladezyklus, in schattenfreien Bahnen überbrückt sie vor allem Startphase und Sicherheitsmodi. Druckgas aus einem Druckgasbehälter oder einem Gaspolster im Tank fördert den Treibstoff; am Missionsende werden Treibstoff und Druckgas abgelassen. Die Sonnenausrichtung des Solargenerators koppelt das System an Lenksystem und Sonnenschild.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -324,11 +324,12 @@
               "P7",
               "Q2: Die Batterien versorgen das Hubble-Weltraumteleskop in den Schattenphasen jedes Umlaufs.",
               "Q7: Sonnenschild und Spiegel entfalten sich erst nach der Trennung von der Trägerrakete; vor einer Entfaltung liefert ein gefalteter Generator keine oder wenig Leistung.",
-              "Q9: Der Sonnenschild muss stets zwischen Sonne und Teleskop liegen."
+              "Q9: Der Sonnenschild muss stets zwischen Sonne und Teleskop liegen.",
+              "Ein druckgefördertes Einstoff- oder Zweistoffsystem braucht ein Druckgas, das den Treibstoff aus dem Tank verdrängt; P22: am Missionsende sind Resttreibstoff und Druckfluide abzubauen."
             ],
-            "schluss": "Die elektrische Energieversorgung besteht aus Solargenerator, Pufferbatterie und Leistungsregeleinheit; die Bahn bestimmt die Rolle der Pufferbatterie."
+            "schluss": "Die elektrische Energieversorgung besteht aus Solargenerator, Pufferbatterie und Leistungsregeleinheit, die Treibstoffversorgung aus Treibstofftanks mit Druckgasversorgung; die Bahn bestimmt die Rolle der Pufferbatterie."
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "modellannahme"
         }
@@ -354,21 +355,23 @@
         },
         {
           "absatz_id": "P10",
-          "text": "Im Modell gliedert sich das Lenksystem in die Lagesensorik mit den Bauteilen Sonnensensoren, in Erdumlaufbahnen Magnetometer, Kreisel, Sternsensoren und Feinleitsensoren, die Lagestellglieder mit den Bauteilen Reaktionsräder und Magnettorquer sowie den Lageregelungsrechner. Die Lagebestimmung arbeitet gestuft von grob nach fein. Die Feinleitsensoren nutzen das Licht der Teleskopoptik, eine optische Schnittstelle zum Nutzlastsystem. Fern vom Erdmagnetfeld, etwa am Lagrange-Punkt, übernehmen Steuertriebwerke den Drehimpulsabbau. Alternativ übernimmt ein beweglicher Spiegel im Strahlengang die Feinausrichtung.",
+          "text": "Im Modell gliedert sich das Lenksystem in die Lagesensorik mit den Bauteilen Sonnensensoren, in Erdumlaufbahnen Magnetometer, Kreisel, Sternsensoren und Feinleitsensoren, die Lagestellglieder mit den Bauteilen Reaktionsräder und Magnettorquer sowie den Lageregelungsrechner. Die Lagebestimmung arbeitet gestuft von grob nach fein. Die Feinleitsensoren nutzen das Licht der Teleskopoptik, eine optische Schnittstelle zum Nutzlastsystem. Fern vom Erdmagnetfeld, etwa am Lagrange-Punkt, übernehmen Steuertriebwerke den Drehimpulsabbau. Zusätzlich kann ein beweglicher Feinlenkspiegel die Bildlage nachführen, geregelt aus den Messwerten der Feinleitsensoren. Schwingungsisolatoren entkoppeln die Reaktionsräder von der Struktur, damit ihre Mikrovibrationen die Bildschärfe nicht begrenzen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
             "praemissen": [
               "P9",
               "Q8: Die Lageregelung liefert die Grobausrichtung; Einstofftriebwerke bauen den Drehimpuls der Reaktionsräder ab.",
-              "Q10: Ein Feinlenkspiegel liegt im Strahlengang vor den Instrumenten; ein beweglicher Spiegel im Strahlengang kann das Bild auf den Instrumenten verschieben.",
+              "Q10: Ein flacher Feinlenkspiegel liegt im Strahlengang vor den Instrumenten.",
+              "Ein beweglicher Spiegel im Strahlengang kann die Bildlage auf den Instrumenten verschieben; als Stellglied braucht er ein Messsignal der Bildlage, wie es die Feinleitsensoren liefern.",
               "Q12: Chandra nutzt Kreisel, Aspektkamera, Erd- und Sonnensensoren sowie Reaktionsräder.",
               "Magnettorquer erzeugen Drehmoment nur im Zusammenwirken mit einem äußeren Magnetfeld (Q4).",
-              "Magnetometer messen die Lage nur gegenüber einem ausreichend starken äußeren Magnetfeld, also in Erdumlaufbahnen."
+              "Magnetometer messen die Lage nur gegenüber einem ausreichend starken äußeren Magnetfeld, also in Erdumlaufbahnen.",
+              "Rotierende Reaktionsräder erzeugen Mikrovibrationen, die über die Struktur zur Optik gelangen und die Bildschärfe begrenzen; nachgiebige, dämpfende Lagerungen verringern diese Übertragung."
             ],
-            "schluss": "Das Lenksystem besteht aus Lagesensorik, Lagestellgliedern und Lageregelungsrechner; die Art des Drehimpulsabbaus hängt von der Bahn ab."
+            "schluss": "Das Lenksystem besteht aus Lagesensorik, Lagestellgliedern mit Schwingungsisolatoren und Lageregelungsrechner, der bei Bedarf auch einen Feinlenkspiegel regelt; die Art des Drehimpulsabbaus hängt von der Bahn ab."
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "modellannahme"
         }
@@ -468,7 +471,7 @@
         },
         {
           "absatz_id": "P15",
-          "text": "Im Modell besteht das Nutzlastsystem aus der Teleskopoptik mit den Bauteilen Hauptspiegel, Sekundärspiegel, Spiegelaktuatoren und Streulichtblende sowie aus dem Subsystem Wissenschaftliche Instrumente mit den Bauteilen Kameras, Spektrografen und Instrumentenmodul. Die Strahlung läuft vom Hauptspiegel über den Sekundärspiegel zu den Detektoren und den Feinleitsensoren. Die Streulichtblende hält Fremdlicht fern. Drei-Spiegel-Anastigmaten ergänzen Tertiärspiegel und Feinlenkspiegel, der vor den Instrumenten liegt und die Feinausrichtung übernehmen kann. Der Spektralbereich ist die führende Entscheidung: Er bestimmt Spiegelbauart und Beschichtung, Detektortemperatur und Kühlkonzept. Ein starrer, am Boden justierter Spiegel braucht keine Spiegelaktuatoren.",
+          "text": "Im Modell besteht das Nutzlastsystem aus der Teleskopoptik mit den Bauteilen Hauptspiegel, Sekundärspiegel, Spiegelaktuatoren und Streulichtblende sowie aus dem Subsystem Wissenschaftliche Instrumente mit den Bauteilen Kameras, Spektrografen und Instrumentenmodul. Die Strahlung läuft vom Hauptspiegel über den Sekundärspiegel zu den Detektoren und den Feinleitsensoren. Die Streulichtblende hält Fremdlicht fern. Drei-Spiegel-Anastigmaten ergänzen Tertiärspiegel und Feinlenkspiegel, der vor den Instrumenten liegt und die Feinausrichtung übernehmen kann. Der Spektralbereich ist die führende Entscheidung: Er bestimmt Spiegelbauart und Beschichtung, Detektortemperatur und Kühlkonzept. Auch bei starrem, am Boden justiertem Hauptspiegel bleibt ein Stellmechanismus am Sekundärspiegel zum Nachfokussieren nötig.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -478,11 +481,12 @@
               "Q10: Eine Infrarotoptik muss kalt sein und ist mit Gold beschichtet; Q3: die Hubble-Spiegel tragen Aluminium und Magnesiumfluorid.",
               "Q4: Die Feinleitsensoren nutzen das von den Spiegeln gesammelte Sternlicht.",
               "Q10: Das James-Webb-Weltraumteleskop hat neben Haupt- und Sekundärspiegel einen Tertiärspiegel und einen Feinlenkspiegel im Strahlengang vor den Instrumenten.",
-              "P20: Streulicht und Sonnenlicht gefährden Detektoren und Bildqualität; Licht von außerhalb des Gesichtsfelds muss daher abgeschirmt werden."
+              "P20: Streulicht und Sonnenlicht gefährden Detektoren und Bildqualität; Licht von außerhalb des Gesichtsfelds muss daher abgeschirmt werden.",
+              "Die Tragstruktur der Optik kann sich im Orbit, etwa durch Ausgasen oder Temperaturänderungen, geringfügig verformen; schon kleine Abstandsänderungen zwischen Haupt- und Sekundärspiegel defokussieren das Bild, daher muss der Fokus im Betrieb nachstellbar sein."
             ],
             "schluss": "Das Nutzlastsystem besteht aus Teleskopoptik und wissenschaftlichen Instrumenten; der Spektralbereich legt ihre Bauart fest."
           },
-          "sicherheit": "mittel",
+          "sicherheit": "gering",
           "herangezogene_artikel_ids": [],
           "aussagetyp": "modellannahme"
         }
@@ -766,7 +770,7 @@
       "absaetze": [
         {
           "absatz_id": "P27",
-          "text": "Elektrisch: Solargenerator → Leistungsregeleinheit → Pufferbatterie und Stromverteiler → Instrumente und aktive Thermalkontrolle. Stoff: Treibstofftanks → Ventile und Leitungen → Bahnkorrekturtriebwerke und Steuertriebwerke. Strahlung: Hauptspiegel → Sekundärspiegel → Instrumente und Feinleitsensoren, mit Feinlenkspiegel Sekundärspiegel → Feinlenkspiegel → Instrumente. Mechanisch: Schub und Raddrehmoment → Primärstruktur und Satellitenbus; Optische Bank → Teleskopoptik. Thermisch: Instrumente → Radiatoren; Kryokühler → Instrumente. Information: Lagesensorik → Lageregelungsrechner → Lagestellglieder und Steuertriebwerke; Sonnensensoren → Sonnenschutzüberwachung; Fehlerschutzsoftware → Lageregelungsrechner; Instrumente und Temperatursensoren → Kommandorechner → Datenspeicher und Telekommunikation → Bodenstationsnetz → Missionskontrollzentrum → Wissenschaftszentrum; Kommandos laufen umgekehrt.",
+          "text": "Elektrisch: Solargenerator → Leistungsregeleinheit → Pufferbatterie und Stromverteiler → Instrumente, Lenksystem, Bordrechner, Telekommunikation, Mechanismen, Spiegelaktuatoren und aktive Thermalkontrolle. Pneumatisch: Druckgasbehälter → Treibstofftanks. Stoff: Treibstofftanks → Ventile und Leitungen → Bahnkorrekturtriebwerke und Steuertriebwerke. Strahlung: Hauptspiegel → Sekundärspiegel → Instrumente und Feinleitsensoren, mit Feinlenkspiegel Sekundärspiegel → Feinlenkspiegel → Instrumente. Mechanisch: Schub → Primärstruktur; Reaktionsräder → Schwingungsisolatoren → Satellitenbus; Optische Bank → Teleskopoptik. Thermisch: Instrumente → Radiatoren; Kryokühler → Instrumente. Information: Lagesensorik → Lageregelungsrechner → Lagestellglieder, Steuertriebwerke und Feinlenkspiegel; Kommandorechner → Spiegelaktuatoren und Entfaltungsmechanismen; Sonnensensoren → Sonnenschutzüberwachung; Fehlerschutzsoftware → Lageregelungsrechner; Instrumente und Temperatursensoren → Kommandorechner → Datenspeicher und Telekommunikation → Bodenstationsnetz → Missionskontrollzentrum → Wissenschaftszentrum; Kommandos laufen umgekehrt.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -888,7 +892,8 @@
         "eltern_id": "E2",
         "absatz_ids": [
           "P4",
-          "P14"
+          "P14",
+          "P27"
         ]
       },
       {
@@ -898,7 +903,8 @@
         "eltern_id": "E6",
         "absatz_ids": [
           "P4",
-          "P28"
+          "P28",
+          "P27"
         ]
       },
       {
@@ -1039,6 +1045,16 @@
         ]
       },
       {
+        "id": "E73",
+        "name": "Druckgasbehälter",
+        "typ": "komponente",
+        "eltern_id": "E14",
+        "absatz_ids": [
+          "P8",
+          "P27"
+        ]
+      },
+      {
         "id": "E20",
         "name": "Lenksystem",
         "typ": "hauptsystem",
@@ -1046,7 +1062,8 @@
         "absatz_ids": [
           "P9",
           "P10",
-          "P25"
+          "P25",
+          "P27"
         ],
         "kategorie": "lenkung"
       },
@@ -1150,6 +1167,16 @@
         "absatz_ids": [
           "P9",
           "P10"
+        ]
+      },
+      {
+        "id": "E72",
+        "name": "Schwingungsisolatoren",
+        "typ": "komponente",
+        "eltern_id": "E27",
+        "absatz_ids": [
+          "P10",
+          "P27"
         ]
       },
       {
@@ -1266,7 +1293,8 @@
         "eltern_id": "E36",
         "absatz_ids": [
           "P15",
-          "P28"
+          "P28",
+          "P27"
         ]
       },
       {
@@ -1275,6 +1303,7 @@
         "typ": "komponente",
         "eltern_id": "E36",
         "absatz_ids": [
+          "P10",
           "P13",
           "P15",
           "P27",
@@ -1396,7 +1425,8 @@
         "absatz_ids": [
           "P18",
           "P19",
-          "P25"
+          "P25",
+          "P27"
         ],
         "kategorie": "steuerung_information"
       },
@@ -1691,9 +1721,11 @@
         "name": "Treibstoff fördern",
         "ausgefuehrt_von": [
           "E19",
-          "E13"
+          "E13",
+          "E73"
         ],
         "absatz_ids": [
+          "P8",
           "P6",
           "P28"
         ]
@@ -1933,6 +1965,54 @@
         "schnittstelle": "Versorgung Heizelemente und Kryokühler"
       },
       {
+        "id": "S36",
+        "von": "E45",
+        "nach": "E20",
+        "art": "elektrisch",
+        "absatz_ids": [
+          "P17",
+          "P27"
+        ],
+        "medium": "Gleichstrom",
+        "schnittstelle": "Stromversorgung Lenksystem"
+      },
+      {
+        "id": "S37",
+        "von": "E45",
+        "nach": "E48",
+        "art": "elektrisch",
+        "absatz_ids": [
+          "P17",
+          "P27"
+        ],
+        "medium": "Gleichstrom",
+        "schnittstelle": "Stromversorgung Bordrechner und Telekommunikation"
+      },
+      {
+        "id": "S38",
+        "von": "E45",
+        "nach": "E36",
+        "art": "elektrisch",
+        "absatz_ids": [
+          "P17",
+          "P27"
+        ],
+        "medium": "Gleichstrom",
+        "schnittstelle": "Stromversorgung Spiegelaktuatoren"
+      },
+      {
+        "id": "S39",
+        "von": "E45",
+        "nach": "E6",
+        "art": "elektrisch",
+        "absatz_ids": [
+          "P17",
+          "P27"
+        ],
+        "medium": "Gleichstrom",
+        "schnittstelle": "Stromversorgung Mechanismen"
+      },
+      {
         "id": "S6",
         "von": "E19",
         "nach": "E13",
@@ -1965,6 +2045,18 @@
           "P27"
         ],
         "medium": "Treibstoff"
+      },
+      {
+        "id": "S35",
+        "von": "E73",
+        "nach": "E19",
+        "art": "pneumatisch",
+        "absatz_ids": [
+          "P8",
+          "P27"
+        ],
+        "medium": "Druckgas",
+        "schnittstelle": "Druckgasanschluss Treibstofftanks"
       },
       {
         "id": "S9",
@@ -2038,6 +2130,17 @@
       {
         "id": "S13",
         "von": "E28",
+        "nach": "E72",
+        "art": "mechanisch",
+        "absatz_ids": [
+          "P10",
+          "P27"
+        ],
+        "medium": "Reaktionsdrehmoment und Mikrovibrationen"
+      },
+      {
+        "id": "S34",
+        "von": "E72",
         "nach": "E4",
         "art": "mechanisch",
         "absatz_ids": [
@@ -2116,6 +2219,42 @@
         ],
         "medium": "Zündbefehle",
         "schnittstelle": "Triebwerksansteuerung"
+      },
+      {
+        "id": "S33",
+        "von": "E30",
+        "nach": "E68",
+        "art": "information",
+        "absatz_ids": [
+          "P10",
+          "P27"
+        ],
+        "medium": "Stellbefehle",
+        "schnittstelle": "Ansteuerung Feinlenkspiegel"
+      },
+      {
+        "id": "S40",
+        "von": "E50",
+        "nach": "E39",
+        "art": "information",
+        "absatz_ids": [
+          "P15",
+          "P27"
+        ],
+        "medium": "Stellbefehle",
+        "schnittstelle": "Ansteuerung Spiegelaktuatoren"
+      },
+      {
+        "id": "S41",
+        "von": "E50",
+        "nach": "E7",
+        "art": "information",
+        "absatz_ids": [
+          "P4",
+          "P27"
+        ],
+        "medium": "Stellbefehle",
+        "schnittstelle": "Ansteuerung Entfaltungsmechanismen"
       },
       {
         "id": "S20",
@@ -2321,7 +2460,7 @@
           },
           {
             "element_id": "E39",
-            "beschreibung": "Segmente brauchen Spiegelaktuatoren für Lage und Krümmung, ein monolithischer Spiegel kommt ohne aus."
+            "beschreibung": "Segmente brauchen Spiegelaktuatoren für Lage und Krümmung jedes Segments; auch ein monolithischer Hauptspiegel braucht in der Regel einen verstellbaren Sekundärspiegel zum Nachfokussieren, etwa wegen Schrumpfung der Struktur im Orbit."
           },
           {
             "element_id": "E31",
@@ -2535,6 +2674,44 @@
           "P5",
           "P6"
         ]
+      },
+      {
+        "id": "V8",
+        "element_id": "E3",
+        "bezeichnung": "Anordnung von Satellitenbus und Optischer Bank",
+        "alternativen": [
+          "Satellitenbus als tragende Primärstruktur, Optische Bank darin oder daran gelagert",
+          "Optische Bank als tragendes Rückgrat mit angesetztem Satellitenbus",
+          "Satellitenbus über Sonnenschild und Entkopplungsstruktur von der Optik getrennt"
+        ],
+        "auswahlkriterien": [
+          "Startlasten und Lastpfad",
+          "thermische Trennung von Elektronik und Optik",
+          "Schwingungsentkopplung der Reaktionsräder",
+          "Zugänglichkeit für Wartung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E5",
+            "beschreibung": "Steifigkeit und Anschlusspunkte der Optischen Bank hängen davon ab, ob sie die Startlasten selbst trägt oder vom Satellitenbus getragen wird."
+          },
+          {
+            "element_id": "E59",
+            "beschreibung": "Lage der Radiatoren und der Grenze zwischen warmer und kalter Seite folgen aus der Anordnung von Satellitenbus und Optik."
+          },
+          {
+            "element_id": "E46",
+            "beschreibung": "Der Leitungssatz muss über die Trennstelle zwischen Satellitenbus und Optik geführt werden."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Die Lage der austauschbaren Geräte und ihrer Wartungsschnittstellen hängt von der Anordnung ab."
+          }
+        ],
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
       }
     ],
     "klaerungsfragen": [
@@ -2705,7 +2882,7 @@
       },
       {
         "id": "K14",
-        "frage": "Welche Missionsdauer wird gefordert, und soll sie durch Wartung im Orbit verlängert werden können?",
+        "frage": "Welche Missionsdauer wird gefordert, und welcher Vorrat an Treibstoff und gegebenenfalls Kühlmittel ist dafür einzuplanen?",
         "element_ids": [
           "E1",
           "E10",
@@ -2713,10 +2890,24 @@
           "E59"
         ],
         "anlass": "anforderung",
-        "relevanz": "Davon hängen Treibstoff- und Kühlmittelvorrat, Redundanzgrad und Generatorauslegung am Lebensende ab.",
+        "relevanz": "Davon hängen Treibstoff- und Kühlmittelvorrat, Tankgröße und Generatorauslegung am Lebensende ab.",
         "variante_ids": [
-          "V5",
-          "V4"
+          "V4",
+          "V7"
+        ]
+      },
+      {
+        "id": "K15",
+        "frage": "Soll die Optische Bank die Startlasten selbst tragen, oder wird sie vom Satellitenbus getragen und thermisch und mechanisch von ihm entkoppelt?",
+        "element_ids": [
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Lastpfad, Steifigkeit der Optischen Bank, thermische Trennung und Schwingungsentkopplung ab.",
+        "variante_ids": [
+          "V8"
         ]
       }
     ],
@@ -2751,7 +2942,7 @@
         ],
         "regelwerke": [
           {
-            "bezeichnung": "Space Debris Mitigation Guidelines des UN-Weltraumausschusses (COPUOS), Leitlinien 6 und 7; freiwillig, völkerrechtlich nicht bindend, für neu konstruierte Raumfahrzeuge und Oberstufen",
+            "bezeichnung": "Space Debris Mitigation Guidelines des UN-Weltraumausschusses (COPUOS), Leitlinien 6 und 7; freiwillig, völkerrechtlich nicht bindend, für neu konstruierte Raumfahrzeuge und Oberstufen; gilt nur für Bahnen, die den niedrigen Erdorbit oder den geosynchronen Bereich durchqueren; für Bahnen um Lagrange-Punkte und Sonnenumlaufbahnen ohne Aussage",
             "quellen_id": "Q14",
             "fundstelle": "Abschnitt 3 und Abschnitt 4, Leitlinien 6 und 7"
           }
@@ -2783,7 +2974,8 @@
           "Ausrichtungsgenauigkeit",
           "Lagestabilität während der Belichtung",
           "Schwenkgeschwindigkeit",
-          "Drehimpulsspeicherkapazität"
+          "Drehimpulsspeicherkapazität",
+          "Mikrovibrationsniveau an der Optik"
         ]
       },
       {
@@ -2889,6 +3081,21 @@
           "Ausgasung der Werkstoffe",
           "Abstand und Ausrichtung der Triebwerksabgase zur Optik"
         ]
+      },
+      {
+        "id": "R12",
+        "element_ids": [
+          "E48",
+          "E44",
+          "E40"
+        ],
+        "thema": "Strahlungsfestigkeit",
+        "kenngroessen": [
+          "ionisierende Gesamtdosis über die Missionsdauer",
+          "Empfindlichkeit gegen Einzelereignisse",
+          "Abschirmung",
+          "Detektordegradation"
+        ]
       }
     ]
   },
@@ -2900,6 +3107,7 @@
     "Recherche Beleg: Kühlung mit Kryostat und verbrauchbarem Kühlmittel (P29, V4) ist nicht belegt; Suchbegriffe: Spitzer cryostat superfluid helium, Herschel cryostat, ISO cryostat lifetime.",
     "Nicht herleitbarer Bestandteil: Ausführung der Wartungsschnittstellen (Haltegriffe, Greifvorrichtungen, Andockpunkte) und der Aperturtür ist nur Modellwissen; Suchbegriffe: Hubble grapple fixture handrails servicing, Hubble aperture door.",
     "Recherche: Gammastrahlungsobservatorien und Radioteleskope zählt Q1 zu den Weltraumteleskopen; im Inventar klären, ob eigene Artikel vorgesehen sind, da sie hier ausgeschlossen sind (Suchbegriffe: coded aperture mask telescope, Fermi Large Area Telescope design, space radio telescope deployable antenna).",
+    "Recherche Regelwerk: Entsorgungsvorgaben für Missionen an Lagrange-Punkten und in Sonnenumlaufbahnen, für die die COPUOS-Leitlinien keine Aussage treffen (Suchbegriffe: ESA Space Debris Mitigation Requirements Lagrange point disposal, ISO 24113 disposal heliocentric).",
     "Glossarvorschlag: Bauteile entfalten (Ausleger, Spiegelsegmente, Sonnenschild und Solargenerator nach dem Start in Betriebsstellung bringen).",
     "Glossarvorschlag: Kommandosequenzen ausführen (gespeicherte, zeitgesteuerte Kommandofolgen an Bord abarbeiten; kein Synonym zu Flugbahn automatisch halten).",
     "Glossarvorschlag: Optik justieren (Lage und Form von Spiegeln oder Spiegelsegmenten im Betrieb über Aktuatoren einstellen; kein Synonym zu Fahrzeug stabilisieren)."
