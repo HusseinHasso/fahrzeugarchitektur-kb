@@ -4,7 +4,7 @@
   "artikeltyp": "blatt",
   "titel": "Flächendrohne",
   "betrachtungsumfang": "Generische Referenzarchitektur der zivilen Flächendrohne (unbemanntes Luftfahrzeugsystem mit starrem Tragflügel, Auftrieb nur im Vorwärtsflug) für Beobachtungs-, Vermessungs-, Kartierungs- und Inspektionsflüge, von der handgestarteten Kleindrohne bis zur katapult- oder pistengestarteten Drohne mit Verbrennungsmotor, einschließlich Leitstand, Datenverbindung sowie Start- und Bergungseinrichtungen. Betrachtete Antriebsarten: batterieelektrisch (Energiespeicher Traktionsbatterie, Wandler Traktionsmaschine mit Motorregler) und verbrennungsmotorisch (Energiespeicher Kraftstofftank, Wandler Verbrennungsmotor). Die Senkrechtstart-Erweiterung mit zusätzlichen elektrischen Hubmotoren (QuadPlane, Tailsitter) wird nur als Variante behandelt; ihre Hubmotoren werden aus der Traktionsbatterie gespeist und nicht als eigene Elemente modelliert. Nicht betrachtet werden Strahltriebwerke, Brennstoffzellen-, Solar- und Hybridantriebe, große MALE- und HALE-Drohnen mit Satellitenführung als eigene Bauklasse, bewaffnete Drohnen und Loitering Munitions, Multicopter und Hubschrauberdrohnen (eigene Artikel) sowie Flugmodelle für Freizeit und Luftsport.",
-  "status": "zu_pruefen",
+  "status": "geprueft",
   "quellenzugriff": "ja",
   "kindartikel_ids": [],
   "quellen": [
@@ -158,7 +158,7 @@
         },
         {
           "absatz_id": "P3",
-          "text": "Dieser Artikel beschreibt die Flächendrohne als zivile Starrflügeldrohne für Beobachtungs-, Vermessungs- und Inspektionsflüge, einschließlich Leitstand und Start- und Bergungseinrichtungen. Ihre Systeme sind mechanisch, elektrisch, stofflich und informationstechnisch gekoppelt, Leitstand und Fluggerät nur über Funk. Die Dekomposition, etwa in SysML, zerlegt sie in Hauptsysteme, Subsysteme und Komponenten.",
+          "text": "Dieser Artikel beschreibt die Flächendrohne als zivile Starrflügeldrohne für Beobachtungs-, Vermessungs- und Inspektionsflüge, einschließlich Leitstand und Start- und Bergungseinrichtungen. Ihre Systeme sind mechanisch, elektrisch, stofflich und informationstechnisch gekoppelt, Leitstand und Fluggerät nur über Funk. Die Dekomposition zerlegt sie in Hauptsysteme, Subsysteme und Komponenten.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -244,7 +244,7 @@
         },
         {
           "absatz_id": "P8",
-          "text": "Das Antriebssystem der Flächendrohne erzeugt den Vortrieb, der die Anströmung des Tragflügels aufrechterhält. Kern ist das Triebwerk: batterieelektrisch aus Traktionsmaschine und Motorregler, verbrennungsmotorisch aus dem Verbrennungsmotor. Es treibt den Propeller an. Der Motorregler erhält den Schubsollwert vom Flugregler und speist die Traktionsmaschine aus der Traktionsbatterie. Zug- oder Druckpropeller beeinflussen Schwerpunkt und Kamerasicht. Gekühlt wird durch Fahrtwind und Propellerstrahl.",
+          "text": "Das Antriebssystem erzeugt den Vortrieb, der die Anströmung des Tragflügels aufrechterhält. Das Triebwerk besteht batterieelektrisch aus Traktionsmaschine und Motorregler, sonst aus dem Verbrennungsmotor, und treibt den Propeller an. Der Motorregler speist die Traktionsmaschine nach Schubsollwert des Flugreglers aus der Traktionsbatterie. Zug- oder Druckpropeller beeinflussen Schwerpunkt und Kamerasicht. Fahrtwind und Propellerstrahl kühlen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -300,7 +300,7 @@
         },
         {
           "absatz_id": "P11",
-          "text": "Das Energieversorgungssystem gliedert sich in Antriebsenergiespeicher und Bordenergieversorgung. Antriebsenergiespeicher ist die Traktionsbatterie oder der Kraftstofftank. Die Bordenergieversorgung speist Flugregler, Funkgeräte, Rudermaschinen und Nutzlast: Ein Gleichspannungswandler setzt die Batteriespannung herab, beim Verbrennungsmotor liefert ein Generator die Bordenergie, und eine Bordnetzbatterie puffert sie, damit Flugregler, Funk und Bergungsauslösung einen Motorausfall überbrücken. Die Ladeeinrichtung lädt die Traktionsbatterie am Boden.",
+          "text": "Das Energieversorgungssystem gliedert sich in Antriebsenergiespeicher und Bordenergieversorgung. Antriebsenergiespeicher ist die Traktionsbatterie oder der Kraftstofftank. Für die Bordenergie setzt ein Gleichspannungswandler die Batteriespannung herab, beim Verbrennungsmotor liefert ein Generator die Bordenergie, und eine Bordnetzbatterie puffert sie, damit die Bordsysteme einen Motorausfall überbrücken. Die Ladeeinrichtung lädt die Traktionsbatterie am Boden.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -378,7 +378,7 @@
         },
         {
           "absatz_id": "P15",
-          "text": "Der Leitstand ist der Arbeitsplatz des Fernpiloten am Boden und gliedert sich in Fernsteuersender und Bodenkontrollstation. Am Fernsteuersender erfassen Bedienelemente Steuerbefehle und Flugmodus; das Bodenfunkgerät sendet Befehle und empfängt Telemetrie und Video. In der Bodenkontrollstation plant der Bodenrechner die Mission und zeigt über die Anzeigeelemente Position, Fluglage, Energie, Verbindung und Videobild. Kleine Systeme nutzen Handsender und Tablet, größere eine mobile Bodenkontrollstation.",
+          "text": "Der Leitstand ist der Arbeitsplatz des Fernpiloten am Boden und gliedert sich in Fernsteuersender und Bodenkontrollstation. Am Fernsteuersender erfassen Bedienelemente Steuerbefehle und Flugmodus; das Bodenfunkgerät sendet Befehle und empfängt Telemetrie und Video. Der Bodenrechner der Bodenkontrollstation plant die Mission und zeigt über die Anzeigeelemente Flugzustand und Videobild. Kleine Systeme nutzen Handsender und Tablet, größere eine mobile Station.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -455,7 +455,7 @@
         },
         {
           "absatz_id": "P19",
-          "text": "Die Elektrik und Elektronik verbindet Energiespeicher, Verbraucher und Rechner. Der Stromverteiler verteilt die Batteriespannung auf Motorregler, Gleichspannungswandler, Nutzlast und Leuchten; getrennte Zweige halten Antriebsstörungen von Flugregler und Funk fern. Der Leitungssatz führt Energie und Signale durch Rumpf, Flügel und Leitwerk, steckbar am Flügelanschluss. Digitale Sensoren hängen über ein Bussystem am Flugregler, Rudermaschinen und Motorregler an dessen Stellausgängen.",
+          "text": "Der Stromverteiler verteilt die Batteriespannung auf Motorregler, Gleichspannungswandler, Nutzlast und Leuchten; getrennte Zweige halten Antriebsstörungen von Flugregler und Funk fern. Der Leitungssatz führt Energie und Signale durch Rumpf, Flügel und Leitwerk. Digitale Sensoren hängen über ein Bussystem am Flugregler, Rudermaschinen und Motorregler an dessen Stellausgängen.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -508,7 +508,7 @@
         },
         {
           "absatz_id": "P22",
-          "text": "Die Fahrzeugsteuerung und Information gliedert sich in Flugsteuerung und Datenverbindung. Zur Flugsteuerung gehören Flugregler, Inertialmesseinheit, GNSS-Empfänger, Magnetometer und Luftdatensensorik mit Staurohr und Barometer. Der Flugregler schätzt Lage, Position, Höhe und Fluggeschwindigkeit, vergleicht sie mit Sollwerten und stellt Schub und Ruder. Die Datenverbindung besteht aus Fernsteuerempfänger, Bordfunkgerät für Telemetrie und Missionsbefehle sowie Videosender. Alternativ trägt ein gemeinsames Funkgerät alle drei Datenarten.",
+          "text": "Die Fahrzeugsteuerung und Information gliedert sich in Flugsteuerung und Datenverbindung. Zur Flugsteuerung gehören Flugregler, Inertialmesseinheit, GNSS-Empfänger, Magnetometer und Luftdatensensorik mit Staurohr und Barometer. Der Flugregler schätzt den Flugzustand, vergleicht ihn mit Sollwerten und stellt Schub und Ruder. Die Datenverbindung besteht aus Fernsteuerempfänger, Bordfunkgerät für Telemetrie und Missionsbefehle sowie Videosender, alternativ einem gemeinsamen Funkgerät.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -544,7 +544,7 @@
         },
         {
           "absatz_id": "P24",
-          "text": "In der EU teilt die Durchführungsverordnung (EU) 2019/947 den Drohnenbetrieb in die Kategorien offen, speziell und zulassungspflichtig. Offen setzt unter anderem eine höchstzulässige Startmasse unter 25 kg, direkte Sicht und höchstens 120 m Abstand zur Erdoberfläche voraus, speziell eine Betriebsgenehmigung auf Grundlage einer Risikobewertung. Die Delegierte Verordnung (EU) 2019/945 verlangt für Klasse C2 (unter 4 kg, ausschließlich elektrisch) bei Verlust des Steuerungs- und Kontrolllinks dessen Wiederherstellung oder die Flugbeendigung, einen gegen unbefugten Zugang gesicherten Link, direkte Fernidentifizierung, Geo-Sensibilisierung und eine Warnung bei niedrigem Batteriestand; Starrflügler sind vom Langsamflugmodus und von den Lärmvorgaben ausgenommen. Klasse C6 übernimmt die Anforderungen von C3 ohne Pflicht zu elektrischem Betrieb und verlangt zusätzlich programmierbare Flugbahn, Betriebsraumbegrenzung, von der automatischen Flugsteuerung unabhängige Flugbeendigung mit erzwungenem Sinkflug und Überwachung der Linkqualität; Klasse C5 schließt nicht gefesselte Starrflügler aus.",
+          "text": "In der EU teilt die Durchführungsverordnung (EU) 2019/947 den Drohnenbetrieb in die Kategorien offen, speziell und zulassungspflichtig. Offen setzt unter anderem eine höchstzulässige Startmasse unter 25 kg, direkte Sicht und höchstens 120 m Abstand zur Erdoberfläche voraus, speziell eine Betriebsgenehmigung auf Grundlage einer Risikobewertung. Die Delegierte Verordnung (EU) 2019/945 verlangt für Klasse C2 (unter 4 kg, ausschließlich elektrisch) bei Verlust des Steuerungs- und Kontrolllinks dessen Wiederherstellung oder die Flugbeendigung, einen gegen unbefugten Zugang gesicherten Link, direkte Fernidentifizierung, Geo-Sensibilisierung und eine Warnung bei niedrigem Batteriestand; Starrflügler sind vom Langsamflugmodus und von den Lärmvorgaben ausgenommen. Klasse C6 übernimmt die Anforderungen von C3 mit Ausnahme der Höhenbegrenzung, der Geo-Sensibilisierung (nur Pflicht, wenn eine solche Funktion vorhanden ist) und der Pflicht zu elektrischem Betrieb und verlangt zusätzlich programmierbare Flugbahn, Betriebsraumbegrenzung, von der automatischen Flugsteuerung unabhängige Flugbeendigung mit erzwungenem Sinkflug und Überwachung der Linkqualität; Klasse C5 schließt nicht gefesselte Starrflügler aus.",
           "begruendung": "belegt",
           "belege": [
             {
@@ -553,14 +553,14 @@
             },
             {
               "quellen_id": "Q1",
-              "fundstelle": "Anhang Teil 3 (Klasse C2) Nr. 1, 7, 8, 9 bis 12, 14, 15 und 17; Teil 4 (Klasse C3) Nr. 7; Teil 16 (Klasse C5) Nr. 1; Teil 17 (Klasse C6) Einleitungssatz und Nr. 4 bis 7"
+              "fundstelle": "Anhang Teil 3 (Klasse C2) Nr. 1, 7, 8, 9 bis 12, 14, 15 und 17; Teil 4 (Klasse C3) Nr. 2, 7 und 10; Teil 16 (Klasse C5) Nr. 1; Teil 17 (Klasse C6) Einleitungssatz und Nr. 2 und 4 bis 7"
             }
           ],
           "herangezogene_artikel_ids": []
         },
         {
           "absatz_id": "P25",
-          "text": "Assistenz und Sicherheit umfasst Ausfallsicherung, Fernidentifizierung und Geo-Sensibilisierung. Die Ausfallsicherung überwacht Verbindung, Navigation und Energie und befiehlt dem Flugregler Rückkehr, Kreisen oder Flugabbruch, notfalls mit dem Bergungsfallschirm. Die Fernidentifizierung sendet Kennung und Position aus dem GNSS-Empfänger, die Geo-Sensibilisierung warnt den Fernpiloten vor Luftraumgrenzen. Beim reinen Starrflügler ist Anhalten mangels Schwebefähigkeit keine Ausfallreaktion; mit Senkrechtstart-Erweiterung kommen Schweben und senkrechte Landung hinzu. Sie läuft im Flugregler oder als unabhängiges Flugbeendigungssystem mit eigener Fallschirmauslösung und Versorgung.",
+          "text": "Assistenz und Sicherheit umfasst Ausfallsicherung, Fernidentifizierung und Geo-Sensibilisierung. Die Ausfallsicherung überwacht Verbindung, Navigation und Energie und befiehlt Rückkehr, Kreisen oder Flugabbruch, notfalls mit dem Bergungsfallschirm; ohne Senkrechtstart-Erweiterung scheidet Schweben als Reaktion aus. Die Fernidentifizierung sendet Kennung und GNSS-Position, die Geo-Sensibilisierung warnt vor Luftraumgrenzen. Die Ausfallsicherung läuft im Flugregler oder als unabhängiges Flugbeendigungssystem.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -661,7 +661,7 @@
         },
         {
           "absatz_id": "P31",
-          "text": "Das Bergungs- und Landesystem umfasst Startkatapult, Fahrwerk und die Bergungsmittel Bergungsfallschirm und Fangnetz; welche vorhanden sind, bestimmt das Start- und Landeverfahren. Beim Handstart mit Bauchlandung entfallen sie. Das Startkatapult beschleunigt die Drohne auf einem Schlitten. Der Bergungsfallschirm liegt in einem Rumpffach, das Fangnetz steht am Boden oder an Deck. Das Fahrwerk verlangt eine Piste und lenkt über ein Bug- oder Spornrad.",
+          "text": "Das Bergungs- und Landesystem umfasst Startkatapult, Fahrwerk und die Bergungsmittel Bergungsfallschirm und Fangnetz; welche vorhanden sind, bestimmt das Start- und Landeverfahren. Beim Handstart mit Bauchlandung entfallen sie. Der Bergungsfallschirm liegt in einem Rumpffach, das Fangnetz steht am Boden oder an Deck. Das Fahrwerk verlangt eine Piste und lenkt über ein Bug- oder Spornrad.",
           "begruendung": "hergeleitet",
           "belege": [],
           "herleitung": {
@@ -2844,9 +2844,9 @@
             "fundstelle": "Artikel 3, Artikel 4 Abs. 1 und Artikel 5 Abs. 1 und 2"
           },
           {
-            "bezeichnung": "Delegierte Verordnung (EU) 2019/945, Anhang Teil 17 (Geltung: EU, UAS der Klasse C6 für den Betrieb in der offenen Kategorie oder auf Grundlage einer Betriebserklärung in der speziellen Kategorie), Begrenzung des Betriebsraums, unabhängige Flugbeendigung, Überwachung des Steuerungs- und Kontrolllinks",
+            "bezeichnung": "Delegierte Verordnung (EU) 2019/945, Anhang Teil 17 (Geltung: EU, UAS der Klasse C6, die mit dem Klassen-Identifizierungskennzeichen nach Anhang Teil 17 in Verkehr gebracht werden), Begrenzung des Betriebsraums, unabhängige Flugbeendigung, Überwachung des Steuerungs- und Kontrolllinks",
             "quellen_id": "Q1",
-            "fundstelle": "Artikel 2 Abs. 1 Buchst. a; Anhang Teil 17 Einleitungssatz und Nr. 4, 5, 7 und 8"
+            "fundstelle": "Anhang Teil 17 Einleitungssatz und Nr. 4, 5, 7 und 8"
           }
         ]
       },
