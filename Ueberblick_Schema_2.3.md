@@ -74,7 +74,18 @@ Text und Modell sind über IDs verknüpft (`E…` Element, `F…` Funktion, `V�
 
 ## Stand
 
-Die Landfahrzeuge sind in Arbeit. Alle 60 Blattartikel sind geprüft, die 23 Übersichten werden gerade erstellt. Danach folgen Wasser-, Luft-, Raum- und Mehrraumfahrzeuge. Die Ergebnisse liegen auf dem Branch `lauf/2026-11-24`.
+Die Wissensbasis ist vollständig: Alle **191 Artikel** (124 Blattartikel, 67 Übersichten) haben den Status `geprueft`, die Validierung meldet 0 Fehler und 0 Warnungen. Die Ergebnisse liegen auf dem Branch `lauf/2026-11-24`.
+
+| Inhalt | Anzahl |
+|---|---|
+| Quellen (alle abgerufen, mit Fundstellen) | 1.459 |
+| Absätze mit Begründung | 4.991 |
+| Elemente | 12.943 |
+| Funktionen | 4.864 |
+| Flüsse | 5.819 |
+| Varianten | 1.282 |
+| Klärungsfragen | 2.681 |
+| Anforderungsthemen | 2.001 |
 
 ```bash
 python3 tools/kb_tool.py plan kb
