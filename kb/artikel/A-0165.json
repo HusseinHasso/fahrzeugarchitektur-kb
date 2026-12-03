@@ -1,0 +1,1370 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0165",
+  "artikeltyp": "uebersicht",
+  "titel": "Schwerer als Luft",
+  "betrachtungsumfang": "Übersicht über die bemannten Luftfahrzeuge schwerer als Luft, das heißt Luftfahrzeuge, die ihr Gewicht im Flug mit dynamischem Auftrieb an Tragflächen oder Rotoren oder mit Triebwerksschub tragen, mit den Kindartikeln Starrflügler (A-0166), Drehflügler (A-0167) und Mischformen (A-0168): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Die Antriebsarten im Umfang der Kindartikel (ohne Dauerantrieb oder mit Klapptriebwerk beim Segelflugzeug, Kolbenmotor, Propellerturbine, Wellenturbine und Strahltriebwerk mit Kraftstofftank, beim VTOL-Flugzeug und beim elektrischen Klapptriebwerk auch batterieelektrisch mit Traktionsbatterie und beim VTOL-Flugzeug turboelektrisch) werden nur vergleichend behandelt; ihre Energiespeicher und Energiewandler sind in den Kindartikeln und deren Blattartikeln modelliert. Begriffsabgrenzung nach 14 CFR § 1.1 (USA) und § 1 Abs. 2 LuftVG (Deutschland). Luftfahrzeuge leichter als Luft nur zur Abgrenzung; Hängegleiter, Gleitschirme, Flugschrauber, Heckstarter, Schwingenflugzeuge, unbemannte Luftfahrzeuge sowie Raketen und Flugkörper deckt kein Kindartikel ab.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0166",
+    "A-0167",
+    "A-0168"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "14 CFR Part 1, § 1.1 General definitions",
+      "urheber": "U.S. Government, Electronic Code of Federal Regulations",
+      "stand": "2026-11-01",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-14.xml?part=1&section=1.1",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Luftverkehrsgesetz (LuftVG), § 1",
+      "urheber": "Bundesministerium der Justiz, gesetze-im-internet.de",
+      "stand": null,
+      "url": "https://www.gesetze-im-internet.de/luftvg/__1.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Luftfahrzeug",
+      "urheber": "Wikipedia (deutschsprachig)",
+      "stand": null,
+      "url": "https://de.wikipedia.org/wiki/Luftfahrzeug",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Aircraft",
+      "urheber": "Wikipedia (englischsprachig)",
+      "stand": null,
+      "url": "https://en.wikipedia.org/wiki/Aircraft",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Pilot's Handbook of Aeronautical Knowledge, Chapter 5: Aerodynamics of Flight",
+      "urheber": "Federal Aviation Administration (FAA)",
+      "stand": null,
+      "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Das US-Luftrecht (14 CFR § 1.1, Geltungsbereich USA) unterscheidet bei den Luftfahrzeugen schwerer als Luft das Flugzeug, ein triebwerksgetriebenes Starrflügelluftfahrzeug, das von der dynamischen Reaktion der Luft an seinen Flügeln getragen wird, das Segelflugzeug, dessen freier Flug nicht hauptsächlich von einem Triebwerk abhängt, den Drehflügler, der hauptsächlich vom Auftrieb eines oder mehrerer Rotoren getragen wird, und Powered-lift: Luftfahrzeuge, die senkrecht starten, landen und langsam fliegen, dabei von triebwerksgetriebenen Auftriebseinrichtungen oder Triebwerksschub und im Horizontalflug von nicht rotierenden Tragflächen getragen werden. Ballone und Luftschiffe sind dort Luftfahrzeuge leichter als Luft. Das Luftverkehrsgesetz (§ 1 Abs. 2 LuftVG, Geltungsbereich Deutschland) zählt unter anderem Flugzeuge, Drehflügler, Luftschiffe, Segelflugzeuge, Motorsegler sowie Frei- und Fesselballone als Luftfahrzeuge auf.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "§ 1.1, Begriffe Airplane, Glider, Rotorcraft, Powered-lift, Balloon und Airship"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "§ 1 Abs. 2 Nr. 1 bis 6"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Nach der deutschsprachigen Enzyklopädie schweben Luftfahrzeuge leichter als Luft durch statischen Auftrieb, während Luftfahrzeuge schwerer als Luft fliegen, indem sie dynamischen Auftrieb erzeugen: ohne Kraftantrieb Segelflugzeuge, Hängegleiter und Gleitschirme, mit Kraftantrieb Flugzeuge und Drehflügler, daneben Mischformen wie Kippflügel- und Kipprotorflugzeuge. Raketen und Geschosse sind schwerer als Luft, fliegen aber nicht mit dynamischem Auftrieb. Nach der englischsprachigen Enzyklopädie entsteht der Auftrieb entweder aerodynamisch an einem umströmten Profil oder als Powered lift aus nach unten gerichtetem Triebwerksschub; Starrflügler erzeugen die Anströmung durch die Vorwärtsbewegung des ganzen Luftfahrzeugs, Drehflügler durch Rotorblätter, die um einen Mast rotieren.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Systematik (Gliederung leichter und schwerer als Luft, mit und ohne Kraftantrieb); Abschnitt Schwerer als Luft, Unterabschnitte Mit dynamischem Auftrieb und Flugobjekte ohne statischen und ohne dynamischen Auftrieb"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Heavier-than-air, einleitender Absatz"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Das Taxon gliedert sich hier in drei Übersichten: Starrflügler mit Segelflugzeug, Propellerflugzeug und Jet, Drehflügler mit Hubschrauber und Tragschrauber sowie Mischformen mit Kipprotorflugzeug und VTOL-Flugzeug. Kein Kindartikel deckt Hängegleiter, Gleitschirme, Flugschrauber, Heckstarter, Schwingenflugzeuge, unbemannte Luftfahrzeuge und Raketen ab, ebenso wenig die in den Kindartikeln ausgeschlossenen Bauarten wie Ultraleicht-, Überschall- und Kampfflugzeuge, Reisemotorsegler, Propellerflugzeuge der Transportkategorie, Verbundhubschrauber, Multicopter und Stopprotorflugzeuge. Die Hauptsysteme sind mechanisch, elektrisch, pneumatisch, thermisch, stofflich, informationstechnisch und bei angetriebenen Bauarten hydraulisch gekoppelt; über sie wird jedes Luftfahrzeug dieses Taxons zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "A-0166/P3",
+              "A-0167/P3",
+              "A-0168/P3",
+              "A-0166/P19",
+              "A-0167/P16",
+              "A-0168/P16"
+            ],
+            "schluss": "Die drei Kindartikel decken je einen Teil der im US-Recht unterschiedenen Klassen schwerer als Luft ab (Flugzeug und Segelflugzeug, Drehflügler, Powered-lift); die von dieser Übersicht und von den Kindartikeln ausgeschlossenen Bauarten bleiben ohne Kindartikel. Die Kopplungsarten stammen nur aus A-0166/P3, das die hydraulische Kopplung auf angetriebene Muster beschränkt; A-0167/P3 und A-0168/P3 tragen nur die Ausschlüsse."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: dreizehn Hauptsysteme um den Auftriebserzeuger",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Nach dem Handbuch der FAA wirken Schub, Widerstand, Auftrieb und Gewicht auf alle Luftfahrzeuge im Flug. Das Gewicht umfasst Luftfahrzeug, Besatzung, Kraftstoff und Fracht oder Gepäck und wirkt im Schwerpunkt; den Schub liefern Triebwerksanlage und Propeller oder Rotor, und im stationären Flug ist der Auftrieb von Tragfläche oder Rotor die wesentliche nach oben gerichtete Kraft. Nach der englischsprachigen Enzyklopädie steuern Luftfahrzeuge schwerer als Luft ihre Höhe nicht wie Aerostaten über ihr Gewicht, sondern mit Steuerflächen oder über die Geschwindigkeit; die meisten haben eine steife Struktur aus Gerüst und Haut und tragen Nutzlast meist im Rumpf.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "S. 5-1 bis 5-2, Abschnitt Forces Acting on the Aircraft (Definitionen Thrust, Drag, Lift, Weight; Absatz zu Steigflug und Gleitflug)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Design and construction, Unterabschnitt Aerodynes"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Alle drei Kindartikel zerlegen mit denselben Glossarnamen und Kategorien, und dreizehn Hauptsysteme sind allen gemeinsam: Fahrzeugstruktur und Fahrwerk, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Lenksystem, Bremssystem, Cockpit, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Das Nutzlastsystem führen Drehflügler und Mischformen im Grundmodell, die Starrflügler nur bei Propellerflugzeug und Jet, weil das Segelflugzeug keine Nutzlast über die Besatzung hinaus trägt; es gehört daher zur Spezialisierung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0166/P5",
+              "A-0167/P5",
+              "A-0168/P4"
+            ],
+            "schluss": "Die Schnittmenge der Hauptsysteme der drei Kindartikel umfasst dreizehn Hauptsysteme; das Nutzlastsystem fehlt nur im Grundmodell der Starrflügler und ist deshalb kein gemeinsames Hauptsystem."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Gemeinsamer Kern ist der Lastpfad: Weil der Auftrieb das ganze Gewicht einschließlich Kraftstoff und Zuladung trägt, braucht jede Bauart einen Lastanschluss an die Fahrzeugstruktur und Fahrwerk, beim Starrflügler am Flügelholm, beim Drehflügler am Rotormast, den der Tragschrauber zur Zelle zählt. Bei Mischformen tragen im Schwebeflug die Hub- und Schuberzeuger, die das Kipprotorflugzeug dem Auftriebs- und Trimmsystem, das VTOL-Flugzeug dem Antriebssystem zuordnet, im Reiseflug der Tragflügel. Verbrauch, Ballast und Zuladung verschieben den Schwerpunkt, den alle Kindartikel über Trimmung oder Schwerpunktlage berücksichtigen; bei Mischformen begrenzt zudem die Schwebeflugleistung die Zuladung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "A-0166/P6",
+              "A-0167/P6",
+              "A-0167/P7",
+              "A-0167/P8",
+              "A-0168/P7",
+              "A-0168/P10",
+              "A-0168/P14"
+            ],
+            "schluss": "Da das Gewicht mit Kraftstoff und Zuladung im Schwerpunkt wirkt und vom Auftrieb getragen wird, braucht jede Bauart einen Lastanschluss des Auftriebserzeugers an die Zelle und eine Berücksichtigung der Schwerpunktlage. Der Anschluss geht vom Auftriebs- und Trimmsystem aus, außer beim Tragschrauber, dessen Rotormast zur Zelle gehört, und beim VTOL-Flugzeug, dessen Hub- und Schuberzeuger im Antriebssystem liegen, sodass die Schwebelast dort vom Antriebssystem in die Zelle läuft."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Auch die übrigen Hauptsysteme teilen ihren Grundaufbau. Das Cockpit bündelt Steuerknüppel oder Steuerhorn, Pedale, Sitze, Rückhaltesystem und Anzeigeelemente. Das Energieversorgungssystem umfasst bei Bauarten mit Triebwerk Kraftstoffanlage und Generator, beim Segelflugzeug ohne Klapptriebwerk nur Bordnetzbatterie und gegebenenfalls Solarmodul; Elektrik und Elektronik verteilen den Strom über ein Niedervolt-Bordnetz. Fahrzeugsteuerung und Information umfassen Navigation und Funk, Beleuchtung und Sicht Leuchten und die Sicht nach außen, das Thermomanagement kühlt Triebwerk und Öl und heizt den Innenraum, soweit ein Triebwerk vorhanden ist. Fahrerassistenz und Sicherheit sowie Neben- und Versorgungssysteme wachsen mit Triebwerksbauart und Größe und sind uneinheitlich bestückt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0166/P6",
+              "A-0166/P8",
+              "A-0166/P10",
+              "A-0167/P7",
+              "A-0167/P13",
+              "A-0168/P6",
+              "A-0168/P8"
+            ],
+            "schluss": "Die in allen drei Kindartikeln wiederkehrenden Komponenten bilden den gemeinsamen Grundaufbau dieser Hauptsysteme; wo die Kindartikel abweichende Ausstattungen nennen, wird nur die Abhängigkeit von Triebwerksbauart und Größe übernommen."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Auftriebserzeuger",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Nach der deutschsprachigen Enzyklopädie liefert beim Hubschrauber der angetriebene Rotor sowohl den Auftrieb als auch die Vortriebskraft, während Flugzeuge eine Mindestgeschwindigkeit gegenüber der Luft brauchen, um Auftrieb zu erzeugen; der Rotor des Tragschraubers wird passiv durch den Fahrtwind gedreht, ein Triebwerk sorgt für den Vortrieb. Nach der englischsprachigen Enzyklopädie wirkt der Rotor wie ein rotierender Flügel und erlaubt das Schweben auf der Stelle; Luftfahrzeuge mit Powered lift müssen vom senkrechten in den waagerechten Flug übergehen, was als gefährlichste Flugphase gilt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt Schwerer als Luft, Unterabschnitt Mit dynamischem Auftrieb"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Design and construction, Unterabschnitt Aerodynes; Abschnitt Heavier-than-air, Unterabschnitt Other methods of lift (powered lift)"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P9",
+          "text": "Erstes Merkmal ist daher der Auftriebserzeuger im Auftriebs- und Trimmsystem: die feste Tragfläche des Starrflüglers, die dauernde Vorwärtsfahrt braucht, der Rotor des Drehflüglers aus Rotorblättern, Rotorkopf und Rotormast, der im ganzen Flug trägt, und bei Mischformen angetriebene Hub- und Schuberzeuger im Schwebeflug neben dem Tragflügel im Reiseflug. Die Wahl bestimmt den Lastanschluss in Fahrzeugstruktur und Fahrwerk und das Steuerprinzip des Lenksystems, bei Mischformen zusätzlich den Übergang, den ein Steuermischer oder Flugsteuerungsrechner beherrschen muss. Damit fällt die Wahl der Fahrzeugart: Schwebeflug verlangt einen angetriebenen Rotor (Hubschrauber) oder eine Mischform. Der Tragschrauber trägt zwar mit dem Rotor, kann aber nicht schweben und braucht einen Startlauf.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P8",
+              "A-0166/P6",
+              "A-0167/P6",
+              "A-0167/P9",
+              "A-0167/P12",
+              "A-0168/P4",
+              "A-0168/P6"
+            ],
+            "schluss": "Der Auftriebserzeuger unterscheidet die drei Kindartikel grundlegend und zieht Lastanschluss und Steuerprinzip nach sich; schweben können nur der Hubschrauber mit angetriebenem Rotor und die Mischformen mit angetriebenen Hub- und Schuberzeugern, nicht der Tragschrauber mit frei autorotierendem Rotor."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Leistungspfad, Ausfallkonzept und Antriebsart",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Nach der englischsprachigen Enzyklopädie können antriebslose Luftfahrzeuge keinen Schub erzeugen und sind für einen dauerhaften Flug auf die Umgebung angewiesen; Segelflugzeuge gewinnen Höhe etwa durch Kreisen in Thermik und brauchen meist eine Starthilfe, häufig den Flugzeugschlepp. Angetriebene Luftfahrzeuge haben eine mechanische Leistungsquelle für den Schub, meist Verbrennungsmotoren als Kolbenmotor oder Turbine mit Flugbenzin oder Kerosin, nur sehr wenige Elektromotoren.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Propulsion and steering, Unterabschnitte Unpowered aircraft und Powered aircraft; Abschnitt Design and construction, Unterabschnitt Power"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Zweites Merkmal ist, wohin das Antriebssystem Leistung liefert. Das Segelflugzeug hat keinen Dauerantrieb, als Variante ein Klapptriebwerk. Bei Propellerflugzeug, Jet und Tragschrauber wirkt der Schub an der Zelle, und der Auftrieb hängt nicht unmittelbar an der Antriebsleistung. Beim Hubschrauber führt der Rotorantrieb Wellenleistung dauernd zum Rotor, bei Mischformen tragen die Hub- und Schuberzeuger im Schwebeflug das ganze Gewicht. Je mehr das Gewicht am Antrieb hängt, desto anspruchsvoller wird das Ausfallkonzept: Der Starrflügler gleitet ohne Antrieb weiter, der Drehflügler landet in Autorotation, Mischformen sichern den Hubpfad über Querwelle, verteilte Antriebe oder ein Rettungssystem der Besatzung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P10",
+              "A-0166/P9",
+              "A-0166/P10",
+              "A-0167/P6",
+              "A-0167/P9",
+              "A-0167/P10",
+              "A-0168/P7",
+              "A-0168/P13"
+            ],
+            "schluss": "Ob der Antrieb nur Vortrieb liefert oder das Gewicht über Rotor oder Hub- und Schuberzeuger trägt, unterscheidet die Kindartikel und bestimmt, wie sie einen Antriebsausfall beherrschen: Gleitflug am weiter getragenen Flügel, Autorotation oder redundante Hubpfade."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        },
+        {
+          "absatz_id": "P12",
+          "text": "Die Antriebsarten verteilen sich ungleich: Starrflügler nutzen Kolbenmotor, Propellerturbine und Strahltriebwerk, das Segelflugzeug als Klapptriebwerk auch eine Traktionsmaschine; Drehflügler bleiben bei Kolbenmotor und Wellenturbine; nur das VTOL-Flugzeug behandelt batterieelektrische und turboelektrische Antriebe. Ein elektrischer Antrieb ergänzt das Energieversorgungssystem um ein Hochvolt-Energiesystem und das Thermomanagement um eine Batterietemperierung; eine Turbine liefert Zapfluft für Heizung, Kabinendruck oder Vereisungsschutz.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0166/P10",
+              "A-0166/P11",
+              "A-0167/P13",
+              "A-0168/P11"
+            ],
+            "schluss": "Die Antriebsarten der Kindartikel überschneiden sich nur bei Verbrennungskraftmaschinen mit Kraftstoff; elektrische Antriebe erscheinen nur bei Segelflugzeug und VTOL-Flugzeug und verändern Energieversorgung und Thermomanagement, Turbinen die Wärme- und Druckluftversorgung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Steuerprinzip",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Nach der englischsprachigen Enzyklopädie braucht ein Starrflügler für Nick- und Gierstabilität Höhen- und Seitenleitwerk und wird mit Querrudern, Höhenruder und Seitenruder gesteuert. Drehflügler werden hauptsächlich durch zyklisches Verstellen der Rotorblätter gesteuert; solche mit angetriebenem Rotor haben einen Heckrotor, der das Rotordrehmoment ausgleicht, Tragschrauber mit nicht angetriebenem Rotor ein Seitenruder.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Flight characteristics, Unterabschnitt Flight dynamics, Absätze Stability und Control"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P14",
+          "text": "Drittes Merkmal ist das Steuerprinzip des Lenksystems. Starrflügler steuern über Steuerflächen, rein mechanisch beim Segelflugzeug bis zu hydraulischen Stellantrieben oder Fly-by-wire bei größeren Jets. Der Hubschrauber verstellt die Rotorblätter über die Taumelscheibe zyklisch und kollektiv, der Tragschrauber kippt den Rotor. Mischformen haben ein zweigeteiltes Lenksystem: Schubsteuerung im Schwebeflug, Steuerflächen im Reiseflug, dazwischen Steuermischer oder Flugsteuerungsrechner. Mit den Steuerkräften und, bei Mischformen, der fehlenden natürlichen Stabilität im Schwebeflug wachsen die Hydraulikanlage der Neben- und Versorgungssysteme, die Redundanz von Elektrik und Elektronik und die Stabilitätserhöhung; das Cockpit erhält Kollektivhebel oder eine Vorgabe der Schubrichtung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P13",
+              "A-0166/P13",
+              "A-0167/P11",
+              "A-0168/P5",
+              "A-0168/P6"
+            ],
+            "schluss": "Das Steuerprinzip folgt aus dem Auftriebserzeuger und unterscheidet die Kindartikel; mit Kraftverstärkung und künstlicher Stabilisierung wachsen Hydraulik, Bordnetzredundanz und Rechnerausstattung, und das Cockpit erhält zusätzliche Bedienelemente."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Start, Landung und Verzögerung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P15",
+          "text": "Viertes Merkmal sind Start und Landung. Starrflügler und Tragschrauber brauchen einen Startlauf und ein Radfahrwerk mit Bugrad oder Sporn, Starrflügler auch einziehbar oder mit Schwimmern oder Kufen, Tragschrauber auch mit Schwimmern. Der Hubschrauber startet und landet senkrecht auf Kufenlandegestell oder Radfahrwerk; Mischformen landen senkrecht und nutzen wahlweise einen Rollstart für mehr Nutzlast oder Reichweite, Strahl- und Gebläsebauweisen mit Hitzeschutz an Fahrwerk und Zelle. Die Verzögerungsmittel folgen: Radbremsen, je nach Starrflüglermuster ergänzt um Luftbremsen, Spoiler oder Schubumkehrer, eine Rotorbremse im Bremssystem der Drehflügler, bei Mischformen ein Bremssystem nur für den Boden, weil in der Luft Schubvektor oder Blattverstellung verzögern.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P8",
+              "A-0166/P17",
+              "A-0167/P6",
+              "A-0167/P12",
+              "A-0168/P7",
+              "A-0168/P10"
+            ],
+            "schluss": "Ob ein Startlauf nötig ist, folgt aus dem Auftriebserzeuger und bestimmt Fahrwerksbauart und Verzögerungsmittel in den Kindartikeln."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "Luftfahrzeuge schwerer als Luft teilen damit ein Grundmodell aus dreizehn Hauptsystemen um einen Auftriebserzeuger, der das ganze Gewicht in die Zelle leitet. Starrflügler, Drehflügler und Mischformen unterscheiden sich in Auftriebserzeuger, Leistungspfad mit Ausfallkonzept, Steuerprinzip sowie Start und Landung. Schwebeflug, Außenlasten oder Senkrechtstart ohne hohe Reisegeschwindigkeit führen zum Hubschrauber, Senkrechtstart mit hoher Reisegeschwindigkeit zur Mischform, antriebsloser Segelflug zum Segelflugzeug, Flug mit Startlauf von Pisten zum angetriebenen Starrflügler. Der Tragschrauber ist die Alternative zum leichten Propellerflugzeug, wo Langsamflug und kurze Start- und Landestrecken mehr zählen als Reisegeschwindigkeit, Zuladung und Instrumentenflug.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P9",
+              "P11",
+              "P14",
+              "P15",
+              "A-0166/P18",
+              "A-0167/P12",
+              "A-0167/P14",
+              "A-0168/P5",
+              "A-0168/P15"
+            ],
+            "schluss": "Auf der Ebene der Kindartikel bestimmen Schwebe- oder Senkrechtstartforderung, Reisegeschwindigkeit und Antrieb die Wahl zwischen Hubschrauber, Mischform, Segelflugzeug und angetriebenem Starrflügler. Der Auswahlhinweis aus A-0167/P14 unterscheidet nur Hubschrauber und Tragschrauber; auf das Taxon übertragen konkurriert der Tragschrauber mit dem leichten Propellerflugzeug, das nach A-0166/P18 dem langsameren Reiseflug dient, und wird nur dort bevorzugt, wo Langsamflug und kurze Start- und Landestrecken den Ausschlag geben."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P17",
+          "text": "In SysML bildet ein abstrakter Block Luftfahrzeug schwerer als Luft den Grundblock mit den dreizehn gemeinsamen Hauptsystemen als Teilen. Die abstrakten Blöcke Starrflügler, Drehflügler und Mischform-Luftfahrzeug spezialisieren ihn und werden ihrerseits von den Blattartikeln spezialisiert; das Nutzlastsystem kommt bei Drehflügler und Mischform-Luftfahrzeug eine Ebene, bei Propellerflugzeug und Jet zwei Ebenen tiefer hinzu. Auftriebserzeuger, Leistungspfad, Steuerprinzip sowie Start und Landung werden Variationspunkte von Auftriebs- und Trimmsystem, Antriebssystem, Lenksystem und Fahrzeugstruktur und Fahrwerk. Dekompositionspfade sind etwa Starrflügler → Lenksystem → Steuerflächen → Querruder, Drehflügler → Auftriebs- und Trimmsystem → Rotor → Rotorkopf und Kipprotorflugzeug → Auftriebs- und Trimmsystem → Konversionssystem → Konversionsaktuator.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "A-0166/P6",
+              "A-0166/P19",
+              "A-0167/P6",
+              "A-0167/P15",
+              "A-0168/P14",
+              "A-0168/P16"
+            ],
+            "schluss": "Die Grundblöcke der drei Kindartikel lassen sich als Spezialisierungen eines gemeinsamen Grundblocks mit den dreizehn gemeinsamen Hauptsystemen auffassen; die Unterscheidungsmerkmale werden zu Variationspunkten, die Dekompositionspfade stammen aus den Kindartikeln."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        },
+        {
+          "absatz_id": "P18",
+          "text": "Wiederverwendbare Teilmodelle sind der Lastport vom Auftriebserzeuger zur Zelle mit den Ausprägungen Flügel-Rumpf-Anschluss, Rotormastanschluss und Anschluss der Hub- und Schuberzeuger über Gondellager, Flügelgelenk oder Triebwerksaufhängung, der Kraftstoffanschluss des Triebwerks, das Niedervolt-Bordnetz mit Einspeisung und Verbraucherabgängen, das Cockpit mit Steuerknüppel, Pedalen und Anzeigeelementen und die Hydraulikanlage als optionales Teil. Internal Block Diagrams zeigen Last-, Kraftstoff-, Strom-, Steuer- und Datenflüsse, Zustandsdiagramme die Flugphasen bis zu Gleitflug, Autorotation oder Übergang. Zuvor sind abweichende Zuordnungen der Kindartikel, etwa von Leitwerk, Rotormast, Luftbremse und Spoilern, Stabilitätserhöhung sowie Hub- und Schuberzeugern, zu vereinheitlichen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P7",
+              "A-0166/P20",
+              "A-0167/P8",
+              "A-0167/P16",
+              "A-0168/P14",
+              "A-0168/P17"
+            ],
+            "schluss": "Teilmodelle, die mindestens zwei Kindartikel als wiederverwendbar nennen und die zum gemeinsamen Grundaufbau gehören, eignen sich für das ganze Taxon; die von den Kindartikeln gemeldeten Zuordnungsabweichungen sind vorher aufzulösen."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0166",
+            "A-0167",
+            "A-0168"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Luftfahrzeug schwerer als Luft",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P3",
+          "P16",
+          "P17"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur und Fahrwerk",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P15"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P9"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E4",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P11"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E5",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P12"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E6",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P9",
+          "P14"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E7",
+        "name": "Bremssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P15"
+        ],
+        "kategorie": "bremse"
+      },
+      {
+        "id": "E8",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P14"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E9",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P14"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E10",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E11",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E12",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E13",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P12"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E14",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P14"
+        ],
+        "kategorie": "nebensysteme"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E4"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P11"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E4",
+          "E3"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P12"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P14"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E2",
+          "E10",
+          "E11"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P14"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P14"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E8",
+          "E11"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P11"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P12"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Innenraum klimatisieren",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E14"
+        ],
+        "absatz_ids": [
+          "P14"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E5",
+        "nach": "E4",
+        "art": "stoff",
+        "medium": "Kraftstoff (Bauarten mit Triebwerk)",
+        "absatz_ids": [
+          "P7",
+          "P18"
+        ],
+        "schnittstelle": "Kraftstoffanschluss des Triebwerks"
+      },
+      {
+        "id": "S2",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Auftrieb der Tragfläche oder Rotorkraft",
+        "absatz_ids": [
+          "P6",
+          "P18"
+        ],
+        "schnittstelle": "Lastanschluss des Auftriebserzeugers (Flügel-Rumpf-Anschluss, Rotormastanschluss oder Gondellager)"
+      },
+      {
+        "id": "S3",
+        "von": "E4",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub (Starrflügler, Tragschrauber, Hub- und Schuberzeuger der Mischformen)",
+        "absatz_ids": [
+          "P11",
+          "P6"
+        ],
+        "schnittstelle": "Triebwerksaufhängung"
+      },
+      {
+        "id": "S4",
+        "von": "E4",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Wellenleistung zum Rotor oder zu den Proprotoren (Hubschrauber, Kipprotorflugzeug)",
+        "absatz_ids": [
+          "P11"
+        ],
+        "schnittstelle": "Rotorantrieb am Auftriebserzeuger"
+      },
+      {
+        "id": "S5",
+        "von": "E5",
+        "nach": "E9",
+        "art": "elektrisch",
+        "medium": "Bordstrom aus Generator oder Bordnetzbatterie",
+        "absatz_ids": [
+          "P7",
+          "P18"
+        ],
+        "schnittstelle": "Einspeisung in das Niedervolt-Bordnetz"
+      },
+      {
+        "id": "S6",
+        "von": "E9",
+        "nach": "E10",
+        "art": "elektrisch",
+        "medium": "Strom für Navigation und Funk",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Verbraucherabgang des Niedervolt-Bordnetzes"
+      },
+      {
+        "id": "S7",
+        "von": "E9",
+        "nach": "E12",
+        "art": "elektrisch",
+        "medium": "Strom für die Leuchten",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Verbraucherabgang des Niedervolt-Bordnetzes"
+      },
+      {
+        "id": "S8",
+        "von": "E10",
+        "nach": "E8",
+        "art": "information",
+        "medium": "Navigations-, Funk- und Zustandsdaten",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Anzeigeschnittstelle im Cockpit"
+      },
+      {
+        "id": "S9",
+        "von": "E8",
+        "nach": "E6",
+        "art": "mechanisch",
+        "medium": "Steuerbewegung von Steuerknüppel oder Steuerhorn und Pedalen (mechanisch übertragene Flugsteuerung)",
+        "absatz_ids": [
+          "P7",
+          "P14"
+        ],
+        "schnittstelle": "Anschluss der Bedienelemente an die Steuerungsübertragung"
+      },
+      {
+        "id": "S10",
+        "von": "E14",
+        "nach": "E6",
+        "art": "hydraulisch",
+        "medium": "Hydraulikdruck für Stellantriebe (wo vorhanden)",
+        "absatz_ids": [
+          "P14"
+        ],
+        "schnittstelle": "Hydraulikanschluss der Stellantriebe"
+      },
+      {
+        "id": "S11",
+        "von": "E4",
+        "nach": "E13",
+        "art": "thermisch",
+        "medium": "Triebwerkswärme und Öl",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Kühler- und Ölkühleranschluss"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "aufbau_nutzlast",
+        "grund": "Kein gemeinsames Hauptsystem: Das Nutzlastsystem führen Drehflügler (A-0167) und Mischformen (A-0168) im Grundmodell, die Starrflügler (A-0166) nur bei Propellerflugzeug und Jet, nicht beim Segelflugzeug. Es wird als Spezialisierung modelliert."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E3",
+        "bezeichnung": "Art des Auftriebserzeugers",
+        "alternativen": [
+          "Feste Tragfläche, angeströmt durch die Vorwärtsfahrt des ganzen Luftfahrzeugs",
+          "Rotor, der im ganzen Flug trägt, angetrieben oder frei autorotierend",
+          "Angetriebene Hub- und Schuberzeuger im Schwebe- und Langsamflug und Tragflügel im Reiseflug"
+        ],
+        "auswahlkriterien": [
+          "Forderung nach Schwebeflug und Senkrechtstart; Schwebeflug nur bei Hubschrauber (Drehflügler) und Mischformen, nicht beim Tragschrauber",
+          "Geforderte Reisegeschwindigkeit und Reichweite",
+          "Beherrschbarkeit des Übergangs zwischen zwei Auftriebsquellen",
+          "Zuordnung: erste Lösung Starrflügler, zweite Drehflügler, dritte Mischformen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Lastanschluss über Flügelholm, Rotormast oder zwei Lastpfade für Schwebe- und Reiseflug"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Steuerflächen, Taumelscheibe oder gekippter Rotor, bei Mischformen zweigeteiltes Lenksystem mit Steuermischer oder Flugsteuerungsrechner"
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Kollektivhebel beim Hubschrauber, Vorgabe der Schubrichtung bei Mischformen"
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Rotorbremse nur bei Drehflüglern"
+          }
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E4",
+        "bezeichnung": "Leistungspfad vom Antrieb und Ausfallkonzept",
+        "alternativen": [
+          "Kein Dauerantrieb, Höhengewinn durch Schlepp, Winde oder Aufwind, gegebenenfalls Klapptriebwerk",
+          "Antrieb liefert nur Vortrieb an die Zelle, Auftrieb unabhängig von der Antriebsleistung",
+          "Antrieb trägt über Rotor oder Hub- und Schuberzeuger das Gewicht"
+        ],
+        "auswahlkriterien": [
+          "Gefordertes Verhalten nach Antriebsausfall: Gleitflug, Autorotation oder Weiterflug",
+          "Leistungsbedarf im Schwebe- und Steigflug",
+          "Zuordnung: erste Lösung Segelflugzeug (Starrflügler), zweite Propellerflugzeug und Jet (Starrflügler) sowie Tragschrauber (Drehflügler), dritte Hubschrauber (Drehflügler) und Mischformen im Schwebeflug"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E5",
+            "beschreibung": "Ohne Dauerantrieb nur Bordnetzbatterie; je stärker das Gewicht am Antrieb hängt, desto größer der Energiespeicher, bei verteilten Antrieben mit unabhängigen Versorgungskanälen"
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Rotorantrieb mit Kupplung zum Rotor beim Hubschrauber, Querwelle zwischen den Proprotoren beim Kipprotorflugzeug"
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Rettungsfallschirm beim Segelflugzeug, Rettungssystem bei Strahlbauweisen mit einem Triebwerk"
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Ohne Dauerantrieb keine Hydraulik- und Druckluftversorgung aus dem Triebwerk"
+          }
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E6",
+        "bezeichnung": "Steuerprinzip der Flugsteuerung",
+        "alternativen": [
+          "Aerodynamische Steuerflächen Querruder, Höhenruder und Seitenruder, mechanisch, kraftverstärkt oder als Fly-by-wire übertragen",
+          "Zyklische und kollektive Blattverstellung über die Taumelscheibe mit Ausgleich des Rückdrehmoments",
+          "Kippen des frei drehenden Rotors mit Seitenruder",
+          "Schubsteuerung im Schwebeflug und Steuerflächen im Reiseflug mit Steuermischer oder Flugsteuerungsrechner"
+        ],
+        "auswahlkriterien": [
+          "Steuerbarkeit ohne Vorwärtsfahrt",
+          "Steuerkräfte und Bedarf an Kraftunterstützung",
+          "Geforderte Stabilitätserhöhung und Redundanz",
+          "Zuordnung: erste Lösung Starrflügler, zweite Hubschrauber und dritte Tragschrauber (Drehflügler), vierte Mischformen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E14",
+            "beschreibung": "Hydraulikanlage für Stellantriebe bei kraftverstärkter Steuerung"
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Redundantes Bordnetz und Bussystem bei elektrischer Flugsteuerung"
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Kollektivhebel oder Bedienelement für die Schubrichtung zusätzlich zu Steuerknüppel und Pedalen"
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Flugsteuerungsrechner und Stabilitätserhöhung bei Mischformen und Fly-by-wire"
+          }
+        ],
+        "absatz_ids": [
+          "P13",
+          "P14"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E2",
+        "bezeichnung": "Start, Landung und Fahrwerk",
+        "alternativen": [
+          "Startlauf mit Radfahrwerk mit Bugrad oder Sporn, starr oder einziehbar, oder mit Schwimmern oder Kufen",
+          "Senkrechtstart und Senkrechtlandung mit Kufenlandegestell oder Radfahrwerk",
+          "Senkrechtstart mit wahlweisem Rollstart"
+        ],
+        "auswahlkriterien": [
+          "Verfügbare Start- und Landeflächen am Einsatzort",
+          "Land- oder Wasserbetrieb",
+          "Abwind- und Hitzebelastung der Landefläche",
+          "Zuordnung: erste Lösung Starrflügler und Tragschrauber (Drehflügler), zweite Hubschrauber (Drehflügler), dritte Mischformen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E7",
+            "beschreibung": "Radbremsen, bei Starrflüglern je nach Muster mit Luftbremsen, Spoilern oder Schubumkehrern, bei Kufen keine Radbremse, bei Mischformen nur Bodenbremse"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Bugradlenkung zum Rollen bei Bauarten mit Startlauf"
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Schubumkehrer am Triebwerk größerer Jets"
+          }
+        ],
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E5",
+        "bezeichnung": "Energiequelle des Antriebs",
+        "alternativen": [
+          "Kraftstoff für Kolbenmotor, Propellerturbine, Wellenturbine oder Strahltriebwerk",
+          "Traktionsbatterie für batterieelektrischen Antrieb",
+          "Turboelektrisch mit Triebwerk, Generator und puffernder Traktionsbatterie"
+        ],
+        "auswahlkriterien": [
+          "Reichweite, Flugdauer und Schwebedauer",
+          "Betankungs- oder Ladeinfrastruktur am Einsatzort",
+          "Zuordnung: Kraftstoff in allen Kindartikeln, Traktionsbatterie beim elektrischen Klapptriebwerk des Segelflugzeugs (Starrflügler) und beim VTOL-Flugzeug (Mischformen), turboelektrisch nur beim VTOL-Flugzeug (Mischformen); Drehflügler ohne elektrischen Antrieb"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Traktionsmaschinen statt oder neben dem Triebwerk"
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Batterietemperierung beim elektrischen Antrieb, Zapfluftheizung bei Turbinen"
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Hochvoltverteilung neben dem Niedervolt-Bordnetz"
+          }
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Muss das Luftfahrzeug schweben und ohne Startlauf senkrecht starten und landen, und welche Reisegeschwindigkeit und Reichweite muss es zugleich erreichen?",
+        "element_ids": [
+          "E1",
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Von der Antwort hängt ab, ob Starrflügler, Drehflügler oder Mischform als Fahrzeugart gewählt wird.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Soll das Luftfahrzeug ohne Dauerantrieb im Aufwind segeln, oder soll ein Antrieb dauernd Schub oder Wellenleistung liefern?",
+        "element_ids": [
+          "E4",
+          "E5"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Umfang von Antriebssystem, Energieversorgungssystem und Neben- und Versorgungssystemen ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welches Verhalten wird nach Ausfall des Antriebs gefordert: Gleitflug, Landung in Autorotation oder Weiterflug mit den verbleibenden Hub- und Schuberzeugern?",
+        "element_ids": [
+          "E4",
+          "E3",
+          "E11"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort bestimmt Leistungsverbund, Redundanz der Energieversorgung und den Bedarf an einem Rettungssystem.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Soll die Flugsteuerung mechanisch, kraftverstärkt oder elektrisch übertragen werden, und muss das Luftfahrzeug ohne Vorwärtsfahrt steuerbar sein?",
+        "element_ids": [
+          "E6",
+          "E14",
+          "E9"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Steuerprinzip, Hydraulikanlage, Bordnetzredundanz und Stabilitätserhöhung ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Welche Start- und Landeflächen stehen zur Verfügung: befestigte Piste, unvorbereitetes Gelände, Wasser oder Landeplätze ohne Anlaufstrecke?",
+        "element_ids": [
+          "E2",
+          "E7"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Die Antwort legt Fahrwerksbauart, Verzögerungsmittel und gegebenenfalls Hitzeschutz fest.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Welche Energiequelle ist für den Antrieb vorgesehen: Kraftstoff, Traktionsbatterie oder turboelektrische Erzeugung an Bord?",
+        "element_ids": [
+          "E5",
+          "E4",
+          "E13"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Energiespeicher, Energiewandler, Hochvoltverteilung und Thermomanagement ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Soll das Luftfahrzeug über die Besatzung hinaus Fluggäste, Fracht, Außenlasten oder Missionsausrüstung befördern?",
+        "element_ids": [
+          "E1",
+          "E2"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort entscheidet, ob das Nutzlastsystem als Spezialisierung ergänzt wird und wie Schwerpunktbereich und Zuladung auszulegen sind."
+      },
+      {
+        "id": "K8",
+        "frage": "Muss das Luftfahrzeug mit Startlauf langsam fliegen und auf kurzen, unvorbereiteten Flächen starten und landen, oder sind Reisegeschwindigkeit, Zuladung und Instrumentenflug wichtiger?",
+        "element_ids": [
+          "E1",
+          "E3",
+          "E2"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet zwischen Tragschrauber und angetriebenem Starrflügler.",
+        "variante_ids": [
+          "V1",
+          "V4"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E3",
+          "E4"
+        ],
+        "thema": "Verhalten nach Antriebsausfall",
+        "kenngroessen": [
+          "Sinkgeschwindigkeit ohne Antrieb",
+          "Gleitstrecke",
+          "Verhalten nach Ausfall eines Hub- und Schuberzeugers"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "thema": "Masse und Schwerpunkt",
+        "kenngroessen": [
+          "Höchstmasse",
+          "Schwerpunktbereich",
+          "Zuladung"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E2",
+          "E7"
+        ],
+        "thema": "Start- und Landeeigenschaften",
+        "kenngroessen": [
+          "Startstrecke",
+          "Landestrecke",
+          "Schwebeflugfähigkeit"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Recherche Norm: Primärtext der ICAO-Klassifikation der Luftfahrzeuge (Suchbegriffe: ICAO Annex 7 classification of aircraft heavier-than-air aerodyne), um die Gliederung schwerer als Luft mit Geltungsbereich für die ICAO-Vertragsstaaten zu belegen; in diesem Lauf wurden nur US-Recht und LuftVG gelesen.",
+    "Recherche Norm: EU-Begriffsbestimmungen der Luftfahrzeugkategorien (Suchbegriffe: Verordnung (EU) Nr. 1178/2011 FCL.010 aeroplane helicopter powered-lift sailplane, EASA Easy Access Rules Aircrew), um die Abgrenzung in P1 auch für die EU zu belegen.",
+    "Recherche Fachliteratur: vergleichende Darstellung von Starrflügler, Drehflügler und Powered-lift nach Auftriebserzeugung, Leistungsbedarf und Ausfallverhalten (Suchbegriffe: Raymer Aircraft Design VTOL comparison, Leishman Principles of Helicopter Aerodynamics hover power fixed wing), um die aus den Kindartikeln hergeleiteten Absätze P9, P11, P14 und P15 zu belegen.",
+    "Taxonomie: Hängegleiter, Gleitschirme, Flugschrauber, Heckstarter, Schwingenflugzeuge, Auftriebskörper, unbemannte Luftfahrzeuge sowie Raketenflugzeuge deckt kein Kindartikel ab; im Inventar klären, ob unter Schwerer als Luft weitere Artikel vorgesehen sind.",
+    "Vereinheitlichung Kindartikel: Zuordnung von Luftbremse und Spoilern (A-0166), Rotormast, Leitwerk und Anlasser (A-0167) sowie Hub- und Schuberzeugern, Schwenkmechanik, Stabilitätserhöhung und Brandschutz (A-0168) angleichen, bevor das Grundmodell Luftfahrzeug schwerer als Luft zusammengeführt wird; die Stabilitätserhöhung ist hier E10 und E11 zugeordnet.",
+    "Uneinheitliche Ausstattung: Fahrerassistenz und Sicherheit sind in den Kindartikeln unterschiedlich bestückt (Kollisionswarnung, Überziehwarnung, Brandschutz, Rettungsfallschirm, automatisches Flugsteuerungssystem); klären, welche Funktionen außer Insassen schützen ins gemeinsame Grundmodell gehören.",
+    "Recherche Fachliteratur: Ausfallkonzept der Mischformen (Querwellenverbund der Proprotoren, verteilte Antriebe, Rettungssystem) belegen; P11 stützt sich dafür auf A-0168/P13 mit Sicherheit gering, belegt ist im Kindartikel nur der mechanische Leistungsverbund früher Versuchsmuster (A-0168/P12). Suchbegriffe: tiltrotor cross-shaft interconnect one engine inoperative hover, distributed propulsion VTOL failure redundancy."
+  ]
+}

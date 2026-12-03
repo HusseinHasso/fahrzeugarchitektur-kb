@@ -1,0 +1,3353 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0085",
+  "artikeltyp": "blatt",
+  "titel": "ROV (ferngesteuertes Unterwasserfahrzeug)",
+  "betrachtungsumfang": "Generische Referenzarchitektur des schiffsgestützten, über Versorgungskabel und Tether ferngesteuerten Unterwasserfahrzeugs (ROV) vom mittelgroßen Inspektions-ROV mit offenem Rahmen bis zum schweren Arbeits-ROV, einschließlich Versorgungskabel, Tether-Management (frei schwimmend, Garage, Top-Hat, Zweikörpersystem mit Begleitfahrzeug), Leitstand, Oberflächenstromversorgung sowie Aussetz- und Bergeeinrichtung mit Kabelwinde. Betrachtete Antriebsarten: elektrisch (Energiequelle Oberflächenstromversorgung über das Versorgungskabel, kein Energiespeicher an Bord; Energiewandler Traktionsmaschine mit Motorregler im elektrischen Thrusterantrieb) und elektrohydraulisch (Energiequelle Oberflächenstromversorgung; Energiewandler Hydraulikaggregat mit Pumpenmotor und Hydraulikpumpe sowie Hydraulikmotoren im hydraulischen Thrusterantrieb). Ausdrücklich ausgeschlossen sind batteriegespeiste und hybride ROV mit Energiespeicher an Bord, kleine tragbare Micro- und Mini-ROV (eigener Artikel Unterwasserdrohne), autonome Unterwasserfahrzeuge (eigener Artikel AUV), geschleppte ROTV ohne eigenen Antrieb, Graben- und Kabelverlegefahrzeuge sowie Kettenfahrzeuge am Meeresboden, bemannte Tauchboote und das Trägerschiff selbst.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Remotely operated underwater vehicle",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "Revision oldid=1386118142 vom 17. November 2026",
+      "url": "https://en.wikipedia.org/wiki/Remotely_operated_underwater_vehicle",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Ferngesteuertes Unterwasserfahrzeug",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "Revision oldid=268096679 vom 21. Juni 2026",
+      "url": "https://de.wikipedia.org/wiki/Ferngesteuertes_Unterwasserfahrzeug",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "What is an ROV?",
+      "urheber": "NOAA Ocean Exploration, National Oceanic and Atmospheric Administration (USA)",
+      "stand": "veröffentlicht 27. Februar 2014, zuletzt aktualisiert 16. Dezember 2020",
+      "url": "https://oceanexplorer.noaa.gov/facts/rov.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Remotely Operated Vehicles (ROVs)",
+      "urheber": "NOAA Ocean Exploration, National Oceanic and Atmospheric Administration (USA)",
+      "stand": "veröffentlicht 22. Juni 2020, zuletzt aktualisiert 9. Mai 2023",
+      "url": "https://oceanexplorer.noaa.gov/technology/subs/rovs/rovs.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Remotely Operated Vehicle Deep Discoverer",
+      "urheber": "NOAA Ocean Exploration, National Oceanic and Atmospheric Administration (USA)",
+      "stand": "veröffentlicht 25. September 2018, zuletzt aktualisiert 22. Mai 2026",
+      "url": "https://oceanexplorer.noaa.gov/technology/subs/deep-discoverer/deep-discoverer.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "Remotely Operated Vehicle Seirios",
+      "urheber": "NOAA Ocean Exploration, National Oceanic and Atmospheric Administration (USA)",
+      "stand": "veröffentlicht 29. Oktober 2018, zuletzt aktualisiert 8. April 2026",
+      "url": "https://oceanexplorer.noaa.gov/technology/subs/seirios/seirios.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q7",
+      "titel": "Inspection-Class Remotely Operated Vehicles—A Review",
+      "urheber": "Romano Capocci, Gerard Dooly, Edin Omerdić, Joseph Coleman, Thomas Newe, Daniel Toal (University of Limerick), Journal of Marine Science and Engineering 5 (2017) 13, doi:10.3390/jmse5010013; abgerufen über das Research Repository der University of Limerick",
+      "stand": "veröffentlicht 16. März 2017",
+      "url": "https://hdl.handle.net/10344/5920",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "fachliteratur"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Ein ferngesteuertes Unterwasserfahrzeug (remotely operated vehicle, ROV) ist ein unbemanntes, frei schwimmendes und meist sehr wendiges Tauchfahrzeug, das Personen an der Oberfläche steuern, meist aus einem Kontrollraum auf einem Schiff, einer schwimmenden Plattform oder an Land. ROVs dienen der Beobachtung, der Inspektion und Arbeiten wie dem Betätigen von Ventilen in der Offshore-Öl- und Gasindustrie, beim Militär und in der Wissenschaft. Sie sind meist über einen Tether oder ein Versorgungskabel verbunden, das Energie, Video und Daten überträgt, weil Wasser Funkwellen schnell absorbiert.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung und Abschnitt Description (free-swimming submersible craft; operated by a crew aboard a vessel/floating platform or on proximate land; tether or umbilical transmits power, video and data; radio waves absorbed by water)"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Einleitender Absatz: ROVs are unoccupied, highly maneuverable underwater machines operated by someone at the water surface"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "ROVs sind meist Rahmen oder Gerüste mit verschiedenen Komponenten und einer Vielzahl von Antriebspropellern (Thrustern), um in alle Richtungen zu manövrieren; AUVs kommen dagegen ohne Kabelverbindung aus. Kleinere ROVs sind meist rein elektrisch, größere werden elektrohydraulisch betrieben. Geschleppte ROTVs haben keinen eigenen Antrieb.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Beschreibung (Rahmen oder Gerüste, Vielzahl an Thrustern; AUV ohne Kabelverbindung; kleinere ROVs rein elektrisch, größere elektrohydraulisch) und Abschnitt ROTV"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Dieser Artikel beschreibt das schiffsgestützte ROV vom mittelgroßen Inspektions-ROV bis zum schweren Arbeits-ROV. Das Gesamtsystem umfasst Fahrzeug, Versorgungskabel, Tether-Management, Leitstand, Oberflächenstromversorgung und Aussetzeinrichtung. Die Systeme sind mechanisch, elektrisch, hydraulisch, optisch und informationstechnisch gekoppelt; zentrale Schnittstelle ist das Versorgungskabel. Der Artikel zerlegt das Gesamtsystem in Hauptsysteme, Subsysteme und Komponenten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Ein kabelgespeistes Fahrzeug ohne Speicher hängt für Energie und Daten vollständig am Kabel"
+            ],
+            "schluss": "Systemgrenze schließt die Oberflächenteile ein; das Versorgungskabel ist die zentrale Schnittstelle."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E2",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Arbeits-ROVs tragen ein großes Auftriebspaket auf einem Aluminiumrahmen; unten kann ein Werkzeugschlitten für Sensoren oder Werkzeugpakete sitzen. Elektrische Komponenten liegen in ölgefüllten wasserdichten Kammern oder in Ein-Atmosphären-Kammern, die sie vor Korrosion und Druck schützen. Größere, von Schiffen betriebene ROVs können Landekufen für die Bergung an Deck haben. Neben dem verbreiteten offenen Rahmen gibt es torpedoförmige ROVs mit geringem Strömungswiderstand, die bei langsamer Fahrt instabil sind.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Construction (flotation pack on top of an aluminium chassis; tooling skid; oil-filled or one-atmosphere compartments; landing skids) und Abschnitt Configurations (open or box frame; torpedo shaped, instabilities at slow speeds)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Die Fahrzeugstruktur besteht aus Rahmen, Landekufen und Elektronikgehäuse. Der Rahmen nimmt Thruster, Auftriebskörper, Kameras, Leuchten und Nutzlast auf und leitet Schub, Gewicht, Auftrieb und die Hebelast beim Bergen ab. Das Elektronikgehäuse gliedert sich in das Druckgehäuse bei Atmosphärendruck für Rechner und Telemetrie und das ölgefüllte Gehäuse für Transformator und Verteiler, dessen Druckkompensator das Öl auf Umgebungsdruck hält.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P25",
+              "Ein ölgefülltes Gehäuse bleibt nur druckneutral, wenn ein Ausgleichsvolumen die Kompression des Öls aufnimmt"
+            ],
+            "schluss": "Rahmen als Lastträger, Elektronikgehäuse in zwei Bauarten mit Druckkompensator."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Auftriebs- und Trimmsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E9",
+      "absaetze": [
+        {
+          "absatz_id": "P6",
+          "text": "Die Stabilität eines ROV hängt vom Abstand zwischen Massenschwerpunkt und Auftriebsschwerpunkt ab. Der Auftriebsschwerpunkt soll über dem Massenschwerpunkt liegen, damit ein aufrichtendes Moment das Fahrzeug nach Störungen durch Strömung oder Thrusterkräfte zurückdreht. Auftrieb liefern Blöcke aus Werkstoffen geringerer Dichte als Wasser, die dem Druck standhalten müssen: Polyurethanschaum bei geringer Tiefe, syntaktischer Schaum aus hohlen Glaskugeln in Epoxidharz für tiefe Einsätze. Das Auftriebspaket hält das Fahrzeug leicht und gut manövrierbar.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt 4.1 ROV Shape and Design (Abstand von CG und CB, aufrichtendes Moment) und Abschnitt 4.1.1 Buoyancy (Polyurethanschaum, syntaktischer Schaum)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Absatz zur Ausstattung: buoyancy foam pack, which allows the vehicle to remain light and easy to maneuver"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Das Auftriebs- und Trimmsystem besteht aus Auftriebskörpern oben am Rahmen und Ballastgewichten unten. Zusammen stellen sie vor dem Tauchgang geringen Restauftrieb und Trimmlage ein. Ändern Werkzeugwechsel oder gesammelte Proben die Masse, wird mit Ballastgewichten nachgetrimmt oder der Vertikalschub gleicht aus. Der Werkstoff der Auftriebskörper begrenzt die Einsatztiefe. Schnittstellen bestehen zu Fahrzeugstruktur, Antriebssystem und Nutzlastsystem.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P6",
+              "P14",
+              "Archimedisches Prinzip: Restauftrieb ist die Differenz aus Auftrieb und Gewicht"
+            ],
+            "schluss": "Auftriebskörper oben und Ballastgewichte unten stellen Restauftrieb und Trimmlage ein und gleichen Nutzlaständerungen aus."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Antriebssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E12",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Inspektions-ROVs werden fast ausschließlich durch Thruster bewegt, die je nach System elektrisch oder hydraulisch angetrieben sind und Manövrieren, Positionshalten und Fahrt in Strömung ermöglichen. Bürstenlose Gleichstrommotoren benötigen einen elektronischen Drehzahlregler. Meist hat ein ROV mindestens drei Thruster, einen vertikalen und zwei horizontale; vier vektoriert angeordnete Horizontalthruster verbessern Längs-, Quer- und Kursregelung und die Fehlertoleranz.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt 4.4 Thrust (Thruster elektrisch oder hydraulisch; brushless DC motors require an electronic speed controller) und Unterabschnitt Thruster Configurations/Architectures (mindestens drei Thruster; vectored configuration, fault tolerance)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P9",
+          "text": "Das Antriebssystem besteht aus Horizontalthrustern, Vertikalthrustern und je nach Leistungsart dem elektrischen oder dem hydraulischen Thrusterantrieb. Beim elektrischen Thrusterantrieb speist je Thruster ein Motorregler die Traktionsmaschine des Propellers. Beim hydraulischen dosiert meist ein Servoventil oder Proportionalventil je Thruster den Ölstrom zum Hydraulikmotor. Die Schubsollwerte errechnet der Steuerrechner. Anzahl und Anordnung der Thruster bestimmen regelbare Freiheitsgrade und Leistungsbedarf.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P2",
+              "P8",
+              "P22 (Q1: die Hydraulikpumpe versorgt auch den Antrieb)",
+              "Ein Thruster braucht einen Wandler, der Propellerdrehmoment erzeugt, und ein Stellglied, das ihn dosiert"
+            ],
+            "schluss": "Zwei Thrusterantriebe mit Motorregler und Traktionsmaschine oder einem dosierenden Ventil, in der Regel Servo- oder Proportionalventil, und Hydraulikmotor, gemeinsam vom Steuerrechner geführt."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Energieversorgungssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E21",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Bei kabelgespeisten ROVs begrenzt das Kabel das Energiesystem. Arbeits-ROVs übertragen meist Wechselstrom hoher Spannung durch das Versorgungskabel, mit Aufwärtstransformatoren an der Oberfläche und Abwärtstransformatoren am Fahrzeug; höhere Frequenzen verkleinern die Transformatoren. Bei Inspektions-ROVs geht der Trend zu Gleichstrom mittlerer Spannung, der am Fahrzeug auf die Arbeitsspannungen umgesetzt wird. Die Kabelspeisung erlaubt unbegrenzte Einsatzdauer, vergrößert aber System, Personalbedarf und Kosten.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt 4.2.1 Tethered Power System (cable limitations; work-class ROVs send AC, step up/step down transformers, high frequency AC; trend to medium voltage DC; unlimited operation times and drawbacks)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Das Energieversorgungssystem gliedert sich in Oberflächenstromversorgung und fahrzeugseitige Energiewandlung. An der Oberfläche hebt ein Aufwärtstransformator die Bordnetzspannung des Trägerschiffs an, bei Gleichstromübertragung erzeugt ein Gleichrichter die Übertragungsspannung. Am Fahrzeug speisen bei Wechselstrom Abwärtstransformator und fahrzeugseitiger Gleichrichter die Gleichspannungswandler, bei Gleichstrom wandeln diese die Übertragungsspannung direkt; den Pumpenmotor speist der Abwärtstransformator oder ein Umrichter am Gleichstromzwischenkreis.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P10",
+              "P17",
+              "Ohne Speicher an Bord gibt es keine Energiereserve nach Unterbrechung der Zuleitung",
+              "Ein Gleichspannungswandler nimmt nur Gleichstrom auf; Wechselstrom muss vorher gleichgerichtet werden"
+            ],
+            "schluss": "Zweiteilige Energieversorgung mit Wandlern an beiden Kabelenden; am Fahrzeug Abwärtstransformator und Gleichrichter vor den Gleichspannungswandlern bei Wechselstromübertragung, Gleichspannungswandler direkt am Tether bei Gleichstromübertragung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Leitstand",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E28",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Piloten steuern Fahrzeug und Manipulatorarme vom Schiff aus über Joysticks und Berührungsbildschirme einer Steuerkonsole und werten im Kontrollraum Sonar- und Live-Videodaten aus. Per Telepräsenz gelangt das Video über das Schiff und eine Satellitenverbindung zu Wissenschaftlern an Land, die den Piloten Hinweise zu Fahrziel und Proben geben. Bei ROV-Einsätzen zusammen mit Tauchern liegt die Gesamtaufsicht beim Tauchaufsichtsführenden; für solche Offshore-Einsätze hat der Verband IMCA die Leitlinien IMCA D 054 und IMCA R 020 für Auftragnehmer und Kunden herausgegeben.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Bildunterschrift zum Kontrollraum (pilots examine sonar and live video data) und Absatz zur Ausstattung (joysticks and touchscreens on a control box)"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Zweiter Absatz: controlled by a person typically on a surface vessel, using a joystick"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Absatz zur Telepräsenz (live video via satellite connection to scientists on shore who provide guidance to the pilots)"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Applications, Unterabschnitt Support of diving operations (diving supervisor; IMCA D 054, IMCA R 020)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Der Leitstand besteht aus der Pilotenkonsole mit Bedienelementen und Anzeigeelementen, dem Oberflächenrechner und der Telepräsenzanbindung. Die Bedienelemente erfassen Fahr-, Kamera- und Manipulatorbefehle; der Oberflächenrechner gibt sie an das Versorgungskabel weiter und zeichnet Video-, Navigations- und Zustandsdaten auf. Die Anzeigeelemente zeigen Video, Sonarbild, Lage, Tiefe und Warnungen. Pilot und Manipulatorbediener können getrennte Plätze haben, der Leitstand kann ein eigener Raum an Deck sein.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P12",
+              "P17",
+              "Jede Eingabe braucht ein erfassendes und jede Anzeige ein darstellendes Element"
+            ],
+            "schluss": "Pilotenkonsole, Oberflächenrechner und Telepräsenzanbindung bilden den Leitstand."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Nutzlastsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E34",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Zusätzlich zu Videokamera und Leuchten tragen ROVs je nach Aufgabe Sonare, Magnetometer, Fotokamera, Manipulator- oder Schneidarm, Wasserschöpfer und Messgeräte etwa für Trübung, Temperatur und Schallgeschwindigkeit, außerdem Werkzeugpakete etwa zum Anschließen flexibler Leitungen. Deep Discoverer hat zwei Manipulatorarme, Probenboxen, Niskin-Flaschen für Wasserproben, einen Saugprobennehmer für empfindliche Organismen und Sensoren für Salzgehalt, Temperatur, Tiefe und gelösten Sauerstoff.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Description (Most ROVs are equipped with at least a video camera and lights; sonars, magnetometers, still camera, manipulator or cutting arm, water samplers, instruments) und Einleitung (tooling packages, pull-in and connection of flexible flowlines)"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Absatz zur Probenahme (two manipulator arms, rock and bio storage boxes, Niskin bottles, rotary suction sampler, sensors)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Das Nutzlastsystem gliedert sich in Interventionsausrüstung (Manipulator, Werkzeugschlitten), Probenahmeausrüstung (Probenbehälter, Wasserschöpfer, Saugprobennehmer), Inspektionssensorik (Vermessungssonar, Magnetometer, Korrosionsschutzsonde, Wanddickenmessgerät) und CTD-Sonde. Bei Arbeits-ROVs speist der Ventilblock Manipulator und Werkzeuge hydraulisch, bei Inspektions-ROVs der Stromverteiler elektrisch. Wissenschaftliche ROVs betonen Probenahme und Messung, industrielle Werkzeuge und Inspektion. Jeder Ausrüstungswechsel ändert Masse und Trimmung.",
+          "begruendung": "gemischt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Classification, Inspection Class (imaging sonar, cathodic protection (CP) probe, ultra-sonic thickness (UT) gauge, other data collection sensors)"
+            }
+          ],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P14",
+              "P22",
+              "P7",
+              "Q1 Abschnitt Classification, Inspection Class: Inspektions-ROVs tragen bildgebendes Sonar, Sonde für kathodischen Korrosionsschutz und Ultraschall-Wanddickenmessgerät"
+            ],
+            "schluss": "Vierteiliges Nutzlastsystem mit Interventionsausrüstung, Probenahmeausrüstung, Inspektionssensorik und CTD-Sonde; Versorgung hydraulisch oder elektrisch je nach Leistungsart."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Elektrik und Elektronik",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E43",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "Die Elektrik und Elektronik verteilt die gewandelte Energie und vernetzt die Geräte. Der Stromverteiler im ölgefüllten Gehäuse schaltet und sichert die Abgänge zu Motorreglern, Rechnern, Leuchten, Kameras und Nutzlast. Der Leitungssatz verbindet die Gehäuse über druckfeste Steckverbinder. Das Bussystem koppelt Steuerrechner, Sensoren und Aktoren über serielle Schnittstellen oder Ethernet. Schnittstellen bestehen zu Energieversorgung, Fahrzeugsteuerung und Fehlerüberwachung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P11",
+              "Q7 Abschnitt 4.3.2: in der ROV-Industrie verbreitete serielle Protokolle und Ethernet",
+              "Getrennte Gehäuse brauchen druckfeste Verbindungen"
+            ],
+            "schluss": "Stromverteiler, Leitungssatz und Bussystem bilden die Elektrik und Elektronik."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E47",
+      "absaetze": [
+        {
+          "absatz_id": "P17",
+          "text": "Drahtlose Übertragung unter Wasser reicht zur Steuerung eines ROV nicht aus, daher laufen die Daten über Tether oder Versorgungskabel in Kupferleitern oder Lichtwellenleitern. Bei Arbeits-ROVs sind Lichtwellenleiter Industriestandard, auch weil sie gegen Störungen aus der Wechselstromübertragung unempfindlich sind; Wellenlängenmultiplex schafft Kanäle für Sonar, HD-Kameras, Navigation und Steuerung. Fast jedes ROV hat Sensoren für Kurs und Tiefe, etwa Fluxgate-Kompass und Drucksensor; ein Höhenmesser misst den Bodenabstand. Trägheitsnavigationsanlagen werden mit Doppler-Geschwindigkeitslog und akustischer Positionierung gestützt; für Inspektions-ROVs eignet sich besonders Ultrakurzbasis-Ortung.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt 4.3.1 Transmission Hardware (wireless transmission unsuitable; metallic conductors or fibre optics; fibre optic industry standard in work-class field; CWDM channels) und Abschnitt 4.5 Navigation and Positioning Sensors (fluxgate compass, pressure sensor, altimeter, INS aided by DVL, USBL most suitable for inspection-class ROVs)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P18",
+          "text": "Die Fahrzeugsteuerung und Information gliedert sich in das Fahrzeugmanagement mit Steuerrechner und Telemetrieeinheit, die Navigationssensorik mit Kompass, Drucksensor, Höhenmesser, Trägheitsnavigationsanlage und Doppler-Geschwindigkeitslog sowie die Unterwasserpositionierung. Die Telemetrieeinheit bündelt Befehle, Video und Sensordaten auf die Tetherleiter. Der Steuerrechner verteilt Sollwerte an Thruster, Ventile, Leuchten und Kameras und nutzt die Navigationsdaten zur Kurs-, Tiefen- und Positionshaltung. Bei Ultrakurzbasis-Ortung antwortet der Positioniertransponder einem Wandler am Schiff, andere Verfahren nutzen Transponder am Meeresboden.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "P12",
+              "P17",
+              "Regelung braucht Messgröße, Regler und Stellglied"
+            ],
+            "schluss": "Fahrzeugmanagement, Navigationssensorik und Unterwasserpositionierung bilden die Fahrzeugsteuerung und Information."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Assistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E58",
+      "absaetze": [
+        {
+          "absatz_id": "P19",
+          "text": "Assistenz und Sicherheit umfasst die Umfeldsensorik, die Fehlerüberwachung mit Leckagesensor und Isolationsüberwachung sowie die Ortungsbake. Ein bildgebendes Sonar als Umfeldsensorik zeigt Hindernisse und Strukturen auch in trübem Wasser. Leckagesensor und Isolationsüberwachung melden Wassereinbruch und Isolationsfehler der Übertragungsspannung an Steuerrechner und Leitstand, die warnen und Abgänge abschalten. Die Ortungsbake hilft, das Fahrzeug nach einem Kabelbruch wiederzufinden.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "Q7 Abschnitt 2.2: bildgebende Sonare als akustische Augen für Navigation in trübem Wasser",
+              "P4",
+              "P10",
+              "P11",
+              "Hohe Übertragungsspannung im Seewasser erfordert Erkennung von Isolationsfehlern"
+            ],
+            "schluss": "Umfeldsensorik, Fehlerüberwachung und Ortungsbake unterstützen den Piloten."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Beleuchtung und Sicht",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E64",
+      "absaetze": [
+        {
+          "absatz_id": "P20",
+          "text": "Forschungs-ROVs tragen leistungsstarke Beleuchtung und Kameras in Sendequalität. Hercules erkundet den Meeresboden mit LED-Leuchten und Videokameras an der Vorderseite; die Hauptkamera von Deep Discoverer ist zoomfähig. Am Begleitfahrzeug Seirios beleuchten LED-Leuchtenbänke das Hauptfahrzeug von oben, eine HD-Kamera und mehrere Standardkameras liefern den Überblick. Inspektions-ROVs können Blitzleuchten tragen, Kameras können gegen Stöße geschützt sein.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Science (high-output lighting systems and broadcast quality cameras), Abschnitt Applications/Survey (strobe flasher) und Abschnitt Construction (cameras guarded)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Bildunterschrift zu Hercules (LED lights and video cameras along the front)"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Einleitender Absatz (primary camera able to zoom)"
+            },
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Absatz zur Ausstattung (rear-mounted LED light banks illuminate Deep Discoverer from above; one high-definition and several standard-definition cameras) und einleitender Absatz (wide-angle view from above)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P21",
+          "text": "Beleuchtung und Sicht umfasst Leuchten, Signalleuchten und das Kamerasystem mit Hauptkamera, Übersichtskameras und Schwenk-Neige-Einheit. Die Leuchten leuchten das Arbeitsfeld aus; die Hauptkamera liefert das Bild für Fahrt, Manipulatorarbeit und Dokumentation, die Übersichtskameras zeigen Manipulator, Tether und Umgebung. Die Schwenk-Neige-Einheit richtet die Hauptkamera aus. Signalleuchten machen das aufgetauchte Fahrzeug sichtbar.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P12",
+              "P17",
+              "P20",
+              "Ohne Tageslicht in der Tiefe braucht jede Kamera eigene Beleuchtung"
+            ],
+            "schluss": "Leuchten, Signalleuchten und Kamerasystem mit Haupt- und Übersichtskameras."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Neben- und Versorgungssysteme",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E71",
+      "absaetze": [
+        {
+          "absatz_id": "P22",
+          "text": "Bei Anwendungen hoher Leistung treibt der größte Teil der elektrischen Energie am ROV einen leistungsstarken Elektromotor mit Hydraulikpumpe an; die Pumpe versorgt den Antrieb und Geräte wie Drehmomentwerkzeuge und Manipulatorarme, wo Elektromotoren unter Wasser zu aufwendig wären. Schwere Arbeits-ROVs haben meist hydraulische Antriebe und Manipulatoren, Standard-Arbeits-ROVs sind meist vollelektrisch, teils mit hydraulischen Teilsystemen für die Manipulatoren.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Description (in high-power applications, most of the electric power drives a high-power electric motor which drives a hydraulic pump)"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt 2.1 Intervention-Class ROVs (standard work-class generally all-electric, some with hydraulic subsystems for manipulator control; heavy duty work-class hydraulically actuated)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P23",
+          "text": "Die Neben- und Versorgungssysteme bestehen beim elektrohydraulischen ROV aus dem Hydraulikaggregat mit Pumpenmotor, Hydraulikpumpe und Ausgleichsbehälter sowie dem Ventilblock. Der Pumpenmotor treibt die Hydraulikpumpe, die Drucköl an die Servoventile der Thruster und an den Ventilblock für Manipulator und Werkzeuge liefert. Der Ausgleichsbehälter hält das Öl auf Umgebungsdruck und gleicht Volumenänderungen aus. Beim vollelektrischen ROV entfällt das Hydraulikaggregat oder schrumpft auf eine Einheit für den Manipulator.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P22",
+              "P9",
+              "Ein offener Hydraulikkreis unter Wasser braucht einen druckausgeglichenen Ölvorrat"
+            ],
+            "schluss": "Hydraulikaggregat und Ventilblock versorgen Thruster und Werkzeuge; Umfang hängt von der Leistungsart ab."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Kabel- und Tether-Management-System",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E77",
+      "absaetze": [
+        {
+          "absatz_id": "P24",
+          "text": "ROVs sind meist über einen neutral auftreibenden Tether mit dem Trägerschiff verbunden, bei rauen Bedingungen oder großer Tiefe über ein lasttragendes Versorgungskabel mit Tether-Management-System. Dieses ist eine Garage, die das ROV durch die Spritzwasserzone trägt, oder bei größeren Arbeits-ROVs eine eigene Baugruppe über dem Fahrzeug (Top-Hat). Es verlängert und verkürzt den Tether, um den Kabelwiderstand in Strömung zu mindern. Das armierte Versorgungskabel führt elektrische Leiter und Lichtwellenleiter für Energie, Video und Daten.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Description (neutrally buoyant tether; load-carrying umbilical with TMS; garage-like device or separate assembly on top; armored umbilical with conductors and fiber optics) und Abschnitt Classification (free swimming or garaged, tophat; very deep work normally done with a garage)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P25",
+          "text": "Manche ROVs sind Zweikörpersysteme: Deep Discoverer hängt am Tether des schwebenden Begleitfahrzeugs Seirios, das mit dem Schiff verbunden ist und dessen Hubbewegung aufnimmt; solche Systeme sind schwieriger zu steuern und zu transportieren. Der Festigkeitsträger um die Kabeladern muss mindestens das Trockengewicht des ROV tragen, weil das ROV meist am Kabel geborgen wird.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Absatz zu Zweikörpersystemen (two bodies; Seirios absorbs the ship's heave; more difficult to control and transport)"
+            },
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Einleitender Absatz (directly tethered to Okeanos Explorer and further tethered to Deep Discoverer)"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt 4.3.1 Transmission Hardware, letzter Absatz (reinforcing material; withstand the dry weight of the ROV, recovered using the umbilical)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P26",
+          "text": "Das Kabel- und Tether-Management-System besteht aus Versorgungskabel, Tether und Tether-Management-Einheit mit Tethertrommel und Verriegelung. Das Versorgungskabel trägt die Einheit und überträgt Energie und Daten; die Tethertrommel gibt den Tether aus und holt ihn ein, die Verriegelung hält das ROV beim Absenken und Bergen. Beim frei schwimmenden Betrieb entfällt die Einheit, der Tether führt direkt zur Kabelwinde. Die Wahl der Betriebsart bestimmt Bergungs- und Landesystem und Leistungsübertragung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P24",
+              "P25",
+              "Ein Fahrzeug in der Garage muss beim Absenken festgehalten werden"
+            ],
+            "schluss": "Versorgungskabel, Tether und Tether-Management-Einheit mit Trommel und Verriegelung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Bergungs- und Landesystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E83",
+      "absaetze": [
+        {
+          "absatz_id": "P27",
+          "text": "Größere ROVs sind sehr schwer und brauchen zum Aussetzen und Bergen eine Winde und einen A-Rahmen oder Kran. Schwere Interventions-ROVs nutzen ein Aussetz- und Bergesystem und ein Tether-Management-System, die viel Raum an Bord beanspruchen. Ein langes Versorgungskabel erfordert eine Winde und damit einen Schleifring, der Energie und Signale elektrisch oder optisch über die drehende Trommel überträgt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Absatz zur Größe (larger ROVs need a winch and an A-frame or a crane to launch and recover them)"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Absatz zur Größe (larger ROVs are very heavy and need a winch)"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt 2.1 (LARS and TMS for intervention-class ROVs), Abschnitt 2.2 (medium sized ROVs deployed using manpower) und Abschnitt 4.2.1 (winch requires a slip ring)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P28",
+          "text": "Das Bergungs- und Landesystem besteht aus der Aussetz- und Bergevorrichtung, der Kabelwinde mit Windentrommel und Schleifring und der Seegangskompensation. Die Aussetz- und Bergevorrichtung hebt ROV und Tether-Management-Einheit über Bord und durch die Spritzwasserzone. Die Windentrommel speichert das Versorgungskabel, der Schleifring verbindet es mit Oberflächenstromversorgung und Leitstand. Die Seegangskompensation entkoppelt das Fahrzeug von der Schiffsbewegung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P24",
+              "P25",
+              "P27",
+              "Annahme ohne Quelle: aktive oder passive Seegangskompensation an Winde oder Kran"
+            ],
+            "schluss": "Aussetz- und Bergevorrichtung, Kabelwinde und Seegangskompensation bilden das Bergungs- und Landesystem."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P29",
+          "text": "Das ROV besteht aus Fahrzeugstruktur, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Beleuchtung und Sicht, Neben- und Versorgungssystemen, Kabel- und Tether-Management-System sowie Bergungs- und Landesystem; Lenksystem, Bremssystem und Thermomanagement entfallen. Das Versorgungskabel koppelt Fahrzeug und Oberfläche und führt Energie, Daten und Hebelasten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P7",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P16",
+              "P18",
+              "P19",
+              "P21",
+              "P23",
+              "P26",
+              "P28"
+            ],
+            "schluss": "Dreizehn Hauptsysteme, gekoppelt über das Versorgungskabel."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P30",
+          "text": "Der SysML-Block `Ferngesteuertes Unterwasserfahrzeug` enthält die Hauptsysteme als Bestandteile. Dekompositionspfade sind etwa `Antriebssystem → Hydraulischer Thrusterantrieb → Servoventil`, `Energieversorgungssystem → Fahrzeugseitige Energiewandlung → Abwärtstransformator` und `Kabel- und Tether-Management-System → Tether-Management-Einheit → Tethertrommel`. Ports bilden elektrische, hydraulische, optische, mechanische und informationstechnische Schnittstellen ab. Geeignet sind Blockdefinitions- und interne Blockdiagramme sowie Aktivitäts- und Zustandsdiagramme für Tauchgang und Fehlerüberwachung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "P11",
+              "P18",
+              "P19",
+              "P26",
+              "P28",
+              "SysML trennt Struktur (Blöcke, Ports) und Verhalten (Aktivitäten, Zustände)"
+            ],
+            "schluss": "Mehrstufige Pfade bis zu Komponenten; Abläufe als Aktivitäten, Fehlerreaktionen als Zustandsautomat."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P31",
+          "text": "Energie fließt über Schleifring, Versorgungskabel und Tether, bei Wechselstrom über Abwärtstransformator und fahrzeugseitigen Gleichrichter, zu Gleichspannungswandlern, Stromverteiler und Verbrauchern, zum Pumpenmotor direkt oder über Umrichter; Drucköl von der Hydraulikpumpe zu Servoventilen und Ventilblock; Kräfte von Thrustern und Auftriebskörpern in den Rahmen, die Hebelast über Verriegelung und Kabel zur Winde. Befehle laufen über Kabel und Telemetrieeinheit zum Steuerrechner, Video und Zustandsdaten zurück zum Leitstand.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P11",
+              "P13",
+              "P16",
+              "P18",
+              "P23",
+              "P26",
+              "P28",
+              "Jeder Fluss braucht Ursprung und Ziel"
+            ],
+            "schluss": "Energie-, Hydraulik-, Kraft- und Datenflüsse nach dem Modellblock."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P32",
+          "text": "Rahmen und Druckgehäuse tragen die Fahrzeuglasten; Auftriebskörper und Ballastgewichte stellen Auftrieb bereit und stabilisieren mit dem Steuerrechner das Fahrzeug. Traktionsmaschine und Hydraulikmotor erzeugen Antriebsleistung, Thruster bewegen das Fahrzeug fort und manövrieren es. Transformatoren, Gleichrichter, Gleichspannungswandler, Versorgungskabel, Stromverteiler und Leitungssatz verteilen elektrische Energie, das Hydraulikaggregat stellt hydraulische Leistung bereit, der Ventilblock versorgt Arbeitsgeräte. Bedienelemente erfassen Fahrereingaben, Anzeigeelemente zeigen Fahrerinformationen, der Oberflächenrechner zeichnet Betriebsdaten auf. Telemetrieeinheit, Bussystem, Kabel, Tether, Schleifring und Telepräsenzanbindung übertragen Daten. Navigationssensorik und Unterwasserpositionierung bestimmen die Fahrzeugposition, Umfeldsensorik und Inspektionssensorik erfassen das Fahrzeugumfeld, Leckagesensor, Isolationsüberwachung und Steuerrechner überwachen den Fahrzeugzustand, die Ortungsbake gibt akustische Signale ab. Leuchten leuchten die Fahrzeugumgebung aus, das Kamerasystem stellt die Fahrersicht sicher, Signalleuchten geben Lichtsignale ab. Manipulator, Werkzeugschlitten und Saugprobennehmer handhaben Objekte, Probenbehälter nehmen Ladung auf, der Wasserschöpfer entnimmt Wasserproben, die CTD-Sonde kann Umweltparameter messen. Tether- und Windentrommel geben Tether und Kabel aus und holen sie ein; mit Aussetz- und Bergevorrichtung und Verriegelung lässt sich das Fahrzeug aussetzen und bergen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P7",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P16",
+              "P18",
+              "P19",
+              "P21",
+              "P23",
+              "P26",
+              "P28",
+              "Jede Funktion braucht ein ausführendes Element"
+            ],
+            "schluss": "Vollständige Zuordnung aller Funktionen des Modellblocks zu Komponenten."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Ferngesteuertes Unterwasserfahrzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P3",
+          "P29"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Rahmen",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Landekufen",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Elektronikgehäuse",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Druckgehäuse",
+        "typ": "komponente",
+        "eltern_id": "E5",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "E7",
+        "name": "Ölgefülltes Gehäuse",
+        "typ": "komponente",
+        "eltern_id": "E5",
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Druckkompensator",
+        "typ": "komponente",
+        "eltern_id": "E5",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "E9",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E10",
+        "name": "Auftriebskörper",
+        "typ": "komponente",
+        "eltern_id": "E9",
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "E11",
+        "name": "Ballastgewichte",
+        "typ": "komponente",
+        "eltern_id": "E9",
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "E12",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E13",
+        "name": "Horizontalthruster",
+        "typ": "komponente",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E14",
+        "name": "Vertikalthruster",
+        "typ": "komponente",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E15",
+        "name": "Elektrischer Thrusterantrieb",
+        "typ": "subsystem",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E16",
+        "name": "Traktionsmaschine",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E17",
+        "name": "Motorregler",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P9",
+          "P11"
+        ]
+      },
+      {
+        "id": "E18",
+        "name": "Hydraulischer Thrusterantrieb",
+        "typ": "subsystem",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E19",
+        "name": "Hydraulikmotor",
+        "typ": "komponente",
+        "eltern_id": "E18",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "Servoventil",
+        "typ": "komponente",
+        "eltern_id": "E18",
+        "absatz_ids": [
+          "P9",
+          "P23"
+        ]
+      },
+      {
+        "id": "E21",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E22",
+        "name": "Oberflächenstromversorgung",
+        "typ": "subsystem",
+        "eltern_id": "E21",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Aufwärtstransformator",
+        "typ": "komponente",
+        "eltern_id": "E22",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "E24",
+        "name": "Gleichrichter",
+        "typ": "komponente",
+        "eltern_id": "E22",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E25",
+        "name": "Fahrzeugseitige Energiewandlung",
+        "typ": "subsystem",
+        "eltern_id": "E21",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Abwärtstransformator",
+        "typ": "komponente",
+        "eltern_id": "E25",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Gleichspannungswandler",
+        "typ": "komponente",
+        "eltern_id": "E25",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E89",
+        "name": "Fahrzeugseitiger Gleichrichter",
+        "typ": "komponente",
+        "eltern_id": "E25",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E28",
+        "name": "Leitstand",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E29",
+        "name": "Pilotenkonsole",
+        "typ": "subsystem",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E30",
+        "name": "Bedienelemente",
+        "typ": "komponente",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E31",
+        "name": "Anzeigeelemente",
+        "typ": "komponente",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E32",
+        "name": "Oberflächenrechner",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Telepräsenzanbindung",
+        "typ": "komponente",
+        "eltern_id": "E28",
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "E34",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E35",
+        "name": "Interventionsausrüstung",
+        "typ": "subsystem",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E36",
+        "name": "Manipulator",
+        "typ": "komponente",
+        "eltern_id": "E35",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E37",
+        "name": "Werkzeugschlitten",
+        "typ": "komponente",
+        "eltern_id": "E35",
+        "absatz_ids": [
+          "P4",
+          "P15"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Probenahmeausrüstung",
+        "typ": "subsystem",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E39",
+        "name": "Probenbehälter",
+        "typ": "komponente",
+        "eltern_id": "E38",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E40",
+        "name": "Wasserschöpfer",
+        "typ": "komponente",
+        "eltern_id": "E38",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E41",
+        "name": "Saugprobennehmer",
+        "typ": "komponente",
+        "eltern_id": "E38",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E42",
+        "name": "CTD-Sonde",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E90",
+        "name": "Inspektionssensorik",
+        "typ": "subsystem",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E91",
+        "name": "Vermessungssonar",
+        "typ": "komponente",
+        "eltern_id": "E90",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E92",
+        "name": "Magnetometer",
+        "typ": "komponente",
+        "eltern_id": "E90",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E93",
+        "name": "Korrosionsschutzsonde",
+        "typ": "komponente",
+        "eltern_id": "E90",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E94",
+        "name": "Wanddickenmessgerät",
+        "typ": "komponente",
+        "eltern_id": "E90",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E43",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P16"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E44",
+        "name": "Stromverteiler",
+        "typ": "komponente",
+        "eltern_id": "E43",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E45",
+        "name": "Leitungssatz",
+        "typ": "komponente",
+        "eltern_id": "E43",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "Bussystem",
+        "typ": "komponente",
+        "eltern_id": "E43",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "E47",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E48",
+        "name": "Fahrzeugmanagement",
+        "typ": "subsystem",
+        "eltern_id": "E47",
+        "absatz_ids": [
+          "P18"
+        ]
+      },
+      {
+        "id": "E49",
+        "name": "Steuerrechner",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P9",
+          "P18"
+        ]
+      },
+      {
+        "id": "E50",
+        "name": "Telemetrieeinheit",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P18"
+        ]
+      },
+      {
+        "id": "E51",
+        "name": "Navigationssensorik",
+        "typ": "subsystem",
+        "eltern_id": "E47",
+        "absatz_ids": [
+          "P18"
+        ]
+      },
+      {
+        "id": "E52",
+        "name": "Kompass",
+        "typ": "komponente",
+        "eltern_id": "E51",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ]
+      },
+      {
+        "id": "E53",
+        "name": "Drucksensor",
+        "typ": "komponente",
+        "eltern_id": "E51",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ]
+      },
+      {
+        "id": "E54",
+        "name": "Höhenmesser",
+        "typ": "komponente",
+        "eltern_id": "E51",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ]
+      },
+      {
+        "id": "E55",
+        "name": "Trägheitsnavigationsanlage",
+        "typ": "komponente",
+        "eltern_id": "E51",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ]
+      },
+      {
+        "id": "E56",
+        "name": "Doppler-Geschwindigkeitslog",
+        "typ": "komponente",
+        "eltern_id": "E51",
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ]
+      },
+      {
+        "id": "E57",
+        "name": "Unterwasserpositionierung",
+        "typ": "komponente",
+        "eltern_id": "E47",
+        "absatz_ids": [
+          "P18"
+        ]
+      },
+      {
+        "id": "E58",
+        "name": "Assistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P19"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E59",
+        "name": "Umfeldsensorik",
+        "typ": "komponente",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E60",
+        "name": "Fehlerüberwachung",
+        "typ": "subsystem",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E61",
+        "name": "Leckagesensor",
+        "typ": "komponente",
+        "eltern_id": "E60",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E62",
+        "name": "Isolationsüberwachung",
+        "typ": "komponente",
+        "eltern_id": "E60",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E63",
+        "name": "Ortungsbake",
+        "typ": "komponente",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E64",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P20",
+          "P21"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E65",
+        "name": "Leuchten",
+        "typ": "komponente",
+        "eltern_id": "E64",
+        "absatz_ids": [
+          "P20",
+          "P21"
+        ]
+      },
+      {
+        "id": "E66",
+        "name": "Signalleuchten",
+        "typ": "komponente",
+        "eltern_id": "E64",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E67",
+        "name": "Kamerasystem",
+        "typ": "subsystem",
+        "eltern_id": "E64",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E68",
+        "name": "Hauptkamera",
+        "typ": "komponente",
+        "eltern_id": "E67",
+        "absatz_ids": [
+          "P20",
+          "P21"
+        ]
+      },
+      {
+        "id": "E69",
+        "name": "Übersichtskameras",
+        "typ": "komponente",
+        "eltern_id": "E67",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E70",
+        "name": "Schwenk-Neige-Einheit",
+        "typ": "komponente",
+        "eltern_id": "E67",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E71",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P22",
+          "P23"
+        ],
+        "kategorie": "nebensysteme"
+      },
+      {
+        "id": "E72",
+        "name": "Hydraulikaggregat",
+        "typ": "subsystem",
+        "eltern_id": "E71",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
+        "id": "E73",
+        "name": "Pumpenmotor",
+        "typ": "komponente",
+        "eltern_id": "E72",
+        "absatz_ids": [
+          "P11",
+          "P23"
+        ]
+      },
+      {
+        "id": "E74",
+        "name": "Hydraulikpumpe",
+        "typ": "komponente",
+        "eltern_id": "E72",
+        "absatz_ids": [
+          "P22",
+          "P23"
+        ]
+      },
+      {
+        "id": "E75",
+        "name": "Ausgleichsbehälter",
+        "typ": "komponente",
+        "eltern_id": "E72",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
+        "id": "E76",
+        "name": "Ventilblock",
+        "typ": "komponente",
+        "eltern_id": "E71",
+        "absatz_ids": [
+          "P15",
+          "P23"
+        ]
+      },
+      {
+        "id": "E77",
+        "name": "Kabel- und Tether-Management-System",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P24",
+          "P25",
+          "P26"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E78",
+        "name": "Versorgungskabel",
+        "typ": "komponente",
+        "eltern_id": "E77",
+        "absatz_ids": [
+          "P24",
+          "P26"
+        ]
+      },
+      {
+        "id": "E79",
+        "name": "Tether",
+        "typ": "komponente",
+        "eltern_id": "E77",
+        "absatz_ids": [
+          "P24",
+          "P26"
+        ]
+      },
+      {
+        "id": "E80",
+        "name": "Tether-Management-Einheit",
+        "typ": "subsystem",
+        "eltern_id": "E77",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E81",
+        "name": "Tethertrommel",
+        "typ": "komponente",
+        "eltern_id": "E80",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E82",
+        "name": "Verriegelung",
+        "typ": "komponente",
+        "eltern_id": "E80",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E83",
+        "name": "Bergungs- und Landesystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P27",
+          "P28"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E84",
+        "name": "Aussetz- und Bergevorrichtung",
+        "typ": "komponente",
+        "eltern_id": "E83",
+        "absatz_ids": [
+          "P27",
+          "P28"
+        ]
+      },
+      {
+        "id": "E85",
+        "name": "Kabelwinde",
+        "typ": "subsystem",
+        "eltern_id": "E83",
+        "absatz_ids": [
+          "P26",
+          "P28"
+        ]
+      },
+      {
+        "id": "E86",
+        "name": "Windentrommel",
+        "typ": "komponente",
+        "eltern_id": "E85",
+        "absatz_ids": [
+          "P28"
+        ]
+      },
+      {
+        "id": "E87",
+        "name": "Schleifring",
+        "typ": "komponente",
+        "eltern_id": "E85",
+        "absatz_ids": [
+          "P27",
+          "P28"
+        ]
+      },
+      {
+        "id": "E88",
+        "name": "Seegangskompensation",
+        "typ": "komponente",
+        "eltern_id": "E83",
+        "absatz_ids": [
+          "P28"
+        ]
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E6"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P32"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E10",
+          "E11"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P32"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E10",
+          "E11",
+          "E49"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P18",
+          "P32"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E16",
+          "E19"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P32"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E13",
+          "E14"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P32"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E13",
+          "E14",
+          "E49"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P18",
+          "P32"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E23",
+          "E24",
+          "E26",
+          "E27",
+          "E89",
+          "E78",
+          "E44",
+          "E45"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P16",
+          "P32"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E73",
+          "E74",
+          "E75"
+        ],
+        "absatz_ids": [
+          "P23",
+          "P32"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Arbeitsgeräte versorgen",
+        "ausgefuehrt_von": [
+          "E76"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P23",
+          "P32"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E30"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E31"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Betriebsdaten aufzeichnen",
+        "ausgefuehrt_von": [
+          "E32"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E50",
+          "E46",
+          "E78",
+          "E79",
+          "E87",
+          "E33"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P16",
+          "P18",
+          "P26",
+          "P32"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E51",
+          "E57"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P32"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrzeugumfeld erfassen",
+        "ausgefuehrt_von": [
+          "E59",
+          "E90"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P19",
+          "P32"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E61",
+          "E62",
+          "E49"
+        ],
+        "absatz_ids": [
+          "P19",
+          "P32"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Akustische Signale abgeben",
+        "ausgefuehrt_von": [
+          "E63"
+        ],
+        "absatz_ids": [
+          "P19",
+          "P32"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Fahrzeugumgebung ausleuchten",
+        "ausgefuehrt_von": [
+          "E65"
+        ],
+        "absatz_ids": [
+          "P21",
+          "P32"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E67"
+        ],
+        "absatz_ids": [
+          "P21",
+          "P32"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E66"
+        ],
+        "absatz_ids": [
+          "P21",
+          "P32"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Objekte handhaben",
+        "ausgefuehrt_von": [
+          "E36",
+          "E37",
+          "E41"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P32"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E39"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P32"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Wasserproben entnehmen",
+        "ausgefuehrt_von": [
+          "E40"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P32"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Umweltparameter messen",
+        "ausgefuehrt_von": [
+          "E42"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P32"
+        ]
+      },
+      {
+        "id": "F25",
+        "name": "Tether ausgeben und einholen",
+        "ausgefuehrt_von": [
+          "E81",
+          "E86"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P28",
+          "P32"
+        ]
+      },
+      {
+        "id": "F26",
+        "name": "Fahrzeug aussetzen und bergen",
+        "ausgefuehrt_von": [
+          "E84",
+          "E86",
+          "E82"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P28",
+          "P32"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E23",
+        "nach": "E87",
+        "art": "elektrisch",
+        "medium": "Wechselstrom hoher Spannung",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ],
+        "schnittstelle": "Leistungsabgang Oberfläche zur Kabelwinde"
+      },
+      {
+        "id": "S2",
+        "von": "E24",
+        "nach": "E87",
+        "art": "elektrisch",
+        "medium": "Gleichstrom mittlerer Spannung",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ],
+        "schnittstelle": "Leistungsabgang Oberfläche zur Kabelwinde"
+      },
+      {
+        "id": "S3",
+        "von": "E87",
+        "nach": "E78",
+        "art": "elektrisch",
+        "medium": "Übertragungsspannung",
+        "absatz_ids": [
+          "P28",
+          "P31"
+        ],
+        "schnittstelle": "Windenanschluss Versorgungskabel"
+      },
+      {
+        "id": "S4",
+        "von": "E78",
+        "nach": "E79",
+        "art": "elektrisch",
+        "medium": "Übertragungsspannung",
+        "absatz_ids": [
+          "P24",
+          "P26",
+          "P31"
+        ]
+      },
+      {
+        "id": "S5",
+        "von": "E79",
+        "nach": "E26",
+        "art": "elektrisch",
+        "medium": "Wechselstrom hoher Spannung (Wechselstromübertragung)",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ],
+        "schnittstelle": "Tetheranschluss Fahrzeug"
+      },
+      {
+        "id": "S6",
+        "von": "E26",
+        "nach": "E89",
+        "art": "elektrisch",
+        "medium": "Wechselstrom herabgesetzter Spannung",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ]
+      },
+      {
+        "id": "S53",
+        "von": "E89",
+        "nach": "E27",
+        "art": "elektrisch",
+        "medium": "Gleichstrom (Wechselstromübertragung)",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ]
+      },
+      {
+        "id": "S54",
+        "von": "E79",
+        "nach": "E27",
+        "art": "elektrisch",
+        "medium": "Gleichstrom mittlerer Spannung (Gleichstromübertragung)",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ],
+        "schnittstelle": "Tetheranschluss Fahrzeug"
+      },
+      {
+        "id": "S7",
+        "von": "E27",
+        "nach": "E44",
+        "art": "elektrisch",
+        "medium": "Gleichstrom (Arbeitsspannungen)",
+        "absatz_ids": [
+          "P16",
+          "P31"
+        ],
+        "schnittstelle": "Einspeisung Stromverteiler"
+      },
+      {
+        "id": "S8",
+        "von": "E44",
+        "nach": "E17",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P16",
+          "P31"
+        ],
+        "schnittstelle": "Leistungsabgang Antrieb"
+      },
+      {
+        "id": "S9",
+        "von": "E17",
+        "nach": "E16",
+        "art": "elektrisch",
+        "medium": "Motorstrom",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "S10",
+        "von": "E26",
+        "nach": "E73",
+        "art": "elektrisch",
+        "medium": "Wechselstrom (Wechselstromübertragung)",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ],
+        "schnittstelle": "Leistungsabgang Hydraulikaggregat"
+      },
+      {
+        "id": "S55",
+        "von": "E79",
+        "nach": "E73",
+        "art": "elektrisch",
+        "medium": "Gleichstrom mittlerer Spannung über Umrichter am Gleichstromzwischenkreis (Gleichstromübertragung)",
+        "absatz_ids": [
+          "P11",
+          "P31"
+        ],
+        "schnittstelle": "Leistungsabgang Hydraulikaggregat"
+      },
+      {
+        "id": "S11",
+        "von": "E73",
+        "nach": "E74",
+        "art": "mechanisch",
+        "medium": "Drehmoment",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
+        "id": "S12",
+        "von": "E74",
+        "nach": "E20",
+        "art": "hydraulisch",
+        "medium": "Drucköl",
+        "absatz_ids": [
+          "P23",
+          "P31"
+        ],
+        "schnittstelle": "Druckölanschluss Antrieb"
+      },
+      {
+        "id": "S13",
+        "von": "E20",
+        "nach": "E19",
+        "art": "hydraulisch",
+        "medium": "Drucköl (dosiert)",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "S14",
+        "von": "E19",
+        "nach": "E75",
+        "art": "hydraulisch",
+        "medium": "Rücklauföl",
+        "absatz_ids": [
+          "P23"
+        ],
+        "schnittstelle": "Rücklaufanschluss Hydraulikaggregat"
+      },
+      {
+        "id": "S15",
+        "von": "E74",
+        "nach": "E76",
+        "art": "hydraulisch",
+        "medium": "Drucköl",
+        "absatz_ids": [
+          "P23",
+          "P31"
+        ]
+      },
+      {
+        "id": "S16",
+        "von": "E76",
+        "nach": "E36",
+        "art": "hydraulisch",
+        "medium": "Drucköl",
+        "absatz_ids": [
+          "P15",
+          "P23"
+        ],
+        "schnittstelle": "Werkzeughydraulik-Anschluss"
+      },
+      {
+        "id": "S17",
+        "von": "E13",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Schubkraft",
+        "absatz_ids": [
+          "P5",
+          "P31"
+        ],
+        "schnittstelle": "Thrusterbefestigung"
+      },
+      {
+        "id": "S18",
+        "von": "E14",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Schubkraft",
+        "absatz_ids": [
+          "P5",
+          "P31"
+        ],
+        "schnittstelle": "Thrusterbefestigung"
+      },
+      {
+        "id": "S19",
+        "von": "E10",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Auftriebskraft",
+        "absatz_ids": [
+          "P7",
+          "P31"
+        ],
+        "schnittstelle": "Auftriebsbefestigung"
+      },
+      {
+        "id": "S20",
+        "von": "E11",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Gewichtskraft",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Ballastbefestigung"
+      },
+      {
+        "id": "S21",
+        "von": "E3",
+        "nach": "E82",
+        "art": "mechanisch",
+        "medium": "Hebelast",
+        "absatz_ids": [
+          "P26",
+          "P31"
+        ],
+        "schnittstelle": "Verriegelungspunkt am Rahmen"
+      },
+      {
+        "id": "S22",
+        "von": "E80",
+        "nach": "E78",
+        "art": "mechanisch",
+        "medium": "Hebelast",
+        "absatz_ids": [
+          "P25",
+          "P26"
+        ]
+      },
+      {
+        "id": "S23",
+        "von": "E78",
+        "nach": "E86",
+        "art": "mechanisch",
+        "medium": "Seilzug",
+        "absatz_ids": [
+          "P28",
+          "P31"
+        ],
+        "schnittstelle": "Kabelanschluss Winde"
+      },
+      {
+        "id": "S24",
+        "von": "E86",
+        "nach": "E84",
+        "art": "mechanisch",
+        "medium": "Seilzug über Umlenkung",
+        "absatz_ids": [
+          "P28"
+        ]
+      },
+      {
+        "id": "S25",
+        "von": "E81",
+        "nach": "E79",
+        "art": "mechanisch",
+        "medium": "Tetherausgabe",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "S26",
+        "von": "E30",
+        "nach": "E32",
+        "art": "information",
+        "medium": "Bedienbefehle",
+        "absatz_ids": [
+          "P13",
+          "P31"
+        ]
+      },
+      {
+        "id": "S27",
+        "von": "E32",
+        "nach": "E78",
+        "art": "information",
+        "medium": "Steuerbefehle (Lichtwellenleiter oder Kupfer)",
+        "absatz_ids": [
+          "P13",
+          "P31"
+        ],
+        "schnittstelle": "Telemetrieanschluss Oberfläche"
+      },
+      {
+        "id": "S28",
+        "von": "E79",
+        "nach": "E50",
+        "art": "information",
+        "medium": "Steuerbefehle",
+        "absatz_ids": [
+          "P18",
+          "P31"
+        ],
+        "schnittstelle": "Tetheranschluss Fahrzeug"
+      },
+      {
+        "id": "S29",
+        "von": "E50",
+        "nach": "E49",
+        "art": "information",
+        "medium": "Steuerbefehle",
+        "absatz_ids": [
+          "P18"
+        ]
+      },
+      {
+        "id": "S30",
+        "von": "E49",
+        "nach": "E17",
+        "art": "information",
+        "medium": "Schubsollwerte",
+        "absatz_ids": [
+          "P9",
+          "P18"
+        ],
+        "schnittstelle": "Sollwertschnittstelle Motorregler"
+      },
+      {
+        "id": "S31",
+        "von": "E49",
+        "nach": "E20",
+        "art": "information",
+        "medium": "Ventilsollwerte",
+        "absatz_ids": [
+          "P9",
+          "P18"
+        ],
+        "schnittstelle": "Sollwertschnittstelle Servoventil"
+      },
+      {
+        "id": "S32",
+        "von": "E51",
+        "nach": "E46",
+        "art": "information",
+        "medium": "Navigationsdaten",
+        "absatz_ids": [
+          "P16",
+          "P18"
+        ],
+        "schnittstelle": "Sensoranschluss Bussystem"
+      },
+      {
+        "id": "S33",
+        "von": "E46",
+        "nach": "E49",
+        "art": "information",
+        "medium": "Sensor- und Navigationsdaten",
+        "absatz_ids": [
+          "P16",
+          "P18"
+        ],
+        "schnittstelle": "Busanschluss Steuerrechner"
+      },
+      {
+        "id": "S34",
+        "von": "E68",
+        "nach": "E50",
+        "art": "information",
+        "medium": "Video",
+        "absatz_ids": [
+          "P21",
+          "P31"
+        ],
+        "schnittstelle": "Videoanschluss Telemetrie"
+      },
+      {
+        "id": "S35",
+        "von": "E59",
+        "nach": "E50",
+        "art": "information",
+        "medium": "Sonarbild",
+        "absatz_ids": [
+          "P19",
+          "P31"
+        ],
+        "schnittstelle": "Sonaranschluss Telemetrie"
+      },
+      {
+        "id": "S36",
+        "von": "E50",
+        "nach": "E79",
+        "art": "information",
+        "medium": "Video, Sonar- und Zustandsdaten",
+        "absatz_ids": [
+          "P18",
+          "P31"
+        ],
+        "schnittstelle": "Tetheranschluss Fahrzeug"
+      },
+      {
+        "id": "S37",
+        "von": "E78",
+        "nach": "E32",
+        "art": "information",
+        "medium": "Video, Sonar- und Zustandsdaten",
+        "absatz_ids": [
+          "P13",
+          "P31"
+        ],
+        "schnittstelle": "Telemetrieanschluss Oberfläche"
+      },
+      {
+        "id": "S38",
+        "von": "E32",
+        "nach": "E31",
+        "art": "information",
+        "medium": "Anzeigedaten",
+        "absatz_ids": [
+          "P13",
+          "P31"
+        ]
+      },
+      {
+        "id": "S39",
+        "von": "E32",
+        "nach": "E33",
+        "art": "information",
+        "medium": "Live-Video",
+        "absatz_ids": [
+          "P12",
+          "P31"
+        ]
+      },
+      {
+        "id": "S40",
+        "von": "E61",
+        "nach": "E49",
+        "art": "information",
+        "medium": "Leckagemeldung",
+        "absatz_ids": [
+          "P19"
+        ],
+        "schnittstelle": "Fehlermeldung Fahrzeugmanagement"
+      },
+      {
+        "id": "S41",
+        "von": "E62",
+        "nach": "E49",
+        "art": "information",
+        "medium": "Isolationsmeldung",
+        "absatz_ids": [
+          "P19"
+        ],
+        "schnittstelle": "Fehlermeldung Fahrzeugmanagement"
+      },
+      {
+        "id": "S42",
+        "von": "E57",
+        "nach": "E32",
+        "art": "sonstige",
+        "medium": "Akustisches Positioniersignal über Schiffswandler",
+        "absatz_ids": [
+          "P18"
+        ],
+        "schnittstelle": "Akustische Positionierstrecke"
+      },
+      {
+        "id": "S43",
+        "von": "E63",
+        "nach": "E32",
+        "art": "sonstige",
+        "medium": "Akustisches Ortungssignal",
+        "absatz_ids": [
+          "P19"
+        ],
+        "schnittstelle": "Akustische Ortung"
+      },
+      {
+        "id": "S44",
+        "von": "E45",
+        "nach": "E65",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P16",
+          "P31"
+        ],
+        "schnittstelle": "Leuchtenabgang"
+      },
+      {
+        "id": "S45",
+        "von": "E44",
+        "nach": "E45",
+        "art": "elektrisch",
+        "medium": "Gleichstrom (abgesichert)",
+        "absatz_ids": [
+          "P16"
+        ]
+      },
+      {
+        "id": "S46",
+        "von": "E45",
+        "nach": "E42",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P16",
+          "P31"
+        ],
+        "schnittstelle": "Nutzlastabgang"
+      },
+      {
+        "id": "S47",
+        "von": "E45",
+        "nach": "E66",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P16",
+          "P21"
+        ],
+        "schnittstelle": "Leuchtenabgang"
+      },
+      {
+        "id": "S48",
+        "von": "E49",
+        "nach": "E70",
+        "art": "information",
+        "medium": "Stellbefehle",
+        "absatz_ids": [
+          "P18",
+          "P21"
+        ],
+        "schnittstelle": "Stellschnittstelle Kamera"
+      },
+      {
+        "id": "S49",
+        "von": "E70",
+        "nach": "E68",
+        "art": "mechanisch",
+        "medium": "Schwenk- und Neigebewegung",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "S50",
+        "von": "E41",
+        "nach": "E39",
+        "art": "stoff",
+        "medium": "Proben",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "S51",
+        "von": "E8",
+        "nach": "E7",
+        "art": "hydraulisch",
+        "medium": "Ausgleichsöl",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "S52",
+        "von": "E26",
+        "nach": "E7",
+        "art": "thermisch",
+        "medium": "Abwärme an Isolieröl und Seewasser",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Gehäusewand ölgefülltes Gehäuse"
+      },
+      {
+        "id": "S56",
+        "von": "E45",
+        "nach": "E90",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P15",
+          "P16"
+        ],
+        "schnittstelle": "Nutzlastabgang"
+      },
+      {
+        "id": "S57",
+        "von": "E90",
+        "nach": "E50",
+        "art": "information",
+        "medium": "Inspektionsmessdaten",
+        "absatz_ids": [
+          "P15",
+          "P18"
+        ],
+        "schnittstelle": "Nutzlastanschluss Telemetrie"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "lenkung",
+        "grund": "Kein Ruder und keine Lenkanlage; Kurs und Lage stellen die Thruster des Antriebssystems mit dem Steuerrechner ein (Funktion „Fahrzeug manövrieren“)."
+      },
+      {
+        "kategorie": "bremse",
+        "grund": "Keine Bremsanlage; Verzögerung durch Schubumkehr der Thruster und Wasserwiderstand, Festhalten entfällt, die Positionshaltung übernimmt die Fahrzeugsteuerung und Information."
+      },
+      {
+        "kategorie": "thermomanagement",
+        "grund": "Keine eigenständige Baugruppe; die Abwärme von Transformator, Motorreglern, Pumpenmotor und Hydrauliköl geht über ölgefülltes Gehäuse, Ausgleichsbehälter und Rahmen an das umgebende Wasser (Fluss S52); die Klimatisierung des Leitstands gehört zur Schiffsausrüstung außerhalb der Systemgrenze."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E12",
+        "bezeichnung": "Leistungsart von Antrieb und Werkzeugen",
+        "alternativen": [
+          "Elektrisch: Thruster mit Traktionsmaschine und Motorregler, elektrische Werkzeuge",
+          "Elektrohydraulisch: Hydraulikaggregat speist Hydraulikmotoren über Servoventile und Werkzeuge über den Ventilblock"
+        ],
+        "auswahlkriterien": [
+          "Leistungsbedarf von Antrieb und Werkzeugen",
+          "Kraftbedarf der Interventionsaufgaben",
+          "Fahrzeugmasse und Einsatztiefe",
+          "Wartungsaufwand und Auflagen zu Hydrauliköl"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E71",
+            "beschreibung": "Das Hydraulikaggregat mit Ventilblock kommt hinzu oder entfällt beziehungsweise schrumpft auf eine Manipulatoreinheit."
+          },
+          {
+            "element_id": "E21",
+            "beschreibung": "Beim elektrohydraulischen ROV ist der Pumpenmotor der Hauptverbraucher der fahrzeugseitigen Energiewandlung."
+          },
+          {
+            "element_id": "E34",
+            "beschreibung": "Manipulator und Werkzeuge werden hydraulisch oder elektrisch versorgt."
+          },
+          {
+            "element_id": "E43",
+            "beschreibung": "Beim elektrischen ROV führt der Stromverteiler die Leistungsabgänge zu allen Motorreglern."
+          }
+        ],
+        "absatz_ids": [
+          "P2",
+          "P8",
+          "P9",
+          "P22",
+          "P23"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E21",
+        "bezeichnung": "Energieübertragung im Versorgungskabel",
+        "alternativen": [
+          "Wechselstrom hoher Spannung und erhöhter Frequenz mit Aufwärtstransformator, Abwärtstransformator und fahrzeugseitigem Gleichrichter",
+          "Gleichstrom mittlerer Spannung mit Gleichrichter an der Oberfläche und Gleichspannungswandlern direkt am Tether"
+        ],
+        "auswahlkriterien": [
+          "Kabellänge und Leitungsverluste",
+          "Leiterquerschnitt und Kabelgewicht",
+          "Masse und Bauraum der Wandler am Fahrzeug",
+          "Störbeeinflussung der Datenübertragung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E77",
+            "beschreibung": "Leiterquerschnitt, Aufbau und Gewicht des Versorgungskabels ändern sich."
+          },
+          {
+            "element_id": "E47",
+            "beschreibung": "Wechselstromübertragung legt Lichtwellenleiter für die Telemetrie nahe."
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Bei Wechselstromübertragung bestimmen Abwärtstransformator und fahrzeugseitiger Gleichrichter, bei Gleichstromübertragung allein die Gleichspannungswandler Größe und Wärmeabgabe des ölgefüllten Gehäuses."
+          },
+          {
+            "element_id": "E83",
+            "beschreibung": "Der Schleifring der Kabelwinde muss für Spannung und Stromart ausgelegt sein."
+          }
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E77",
+        "bezeichnung": "Betriebsart des Tether-Managements",
+        "alternativen": [
+          "Frei schwimmend direkt am Tether vom Schiff",
+          "Garage als Tether-Management-Einheit",
+          "Top-Hat über dem Fahrzeug",
+          "Zweikörpersystem mit Begleitfahrzeug"
+        ],
+        "auswahlkriterien": [
+          "Einsatztiefe",
+          "Seegang und Strömung",
+          "Deckfläche und Hebezeug des Trägerschiffs",
+          "Licht- und Übersichtsbedarf",
+          "Transport- und Bedienaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E83",
+            "beschreibung": "Die Aussetz- und Bergevorrichtung muss Garage, Top-Hat oder Begleitfahrzeug zusätzlich heben."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Beim Top-Hat oder Zweikörpersystem ändern sich Auftriebsbedarf und Lastangriff."
+          },
+          {
+            "element_id": "E64",
+            "beschreibung": "Ein Begleitfahrzeug trägt zusätzliche Leuchten und Übersichtskameras."
+          },
+          {
+            "element_id": "E28",
+            "beschreibung": "Der Leitstand muss Tethertrommel und gegebenenfalls zwei Fahrzeuge führen."
+          }
+        ],
+        "absatz_ids": [
+          "P24",
+          "P25",
+          "P26"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E2",
+        "bezeichnung": "Bauform des Fahrzeugs",
+        "alternativen": [
+          "Offener Rahmen",
+          "Torpedoform"
+        ],
+        "auswahlkriterien": [
+          "Anteil von Schwebe- und Arbeitsbetrieb gegenüber Streckenfahrt",
+          "Strömung im Einsatzgebiet",
+          "Anbauraum für Werkzeuge und Sensoren",
+          "Schleppeinsatz"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E12",
+            "beschreibung": "Der offene Rahmen erlaubt vektorierte Thruster in allen Richtungen, die Torpedoform nur wenige Freiheitsgrade mit Heckflächen."
+          },
+          {
+            "element_id": "E34",
+            "beschreibung": "In der Torpedoform ist der Anbauraum für Manipulator und Werkzeugschlitten begrenzt."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Lage und Form der Auftriebskörper folgen der Bauform."
+          }
+        ],
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E12",
+        "bezeichnung": "Anordnung der Thruster",
+        "alternativen": [
+          "Nicht vektorierte Horizontalthruster in Längs- und Querrichtung",
+          "Vektoriert angeordnete Horizontalthruster",
+          "Ergänzend ein oder mehrere Vertikalthruster für Hub, Rollen und Nicken"
+        ],
+        "auswahlkriterien": [
+          "Geforderte Freiheitsgrade",
+          "Fehlertoleranz bei Thrusterausfall",
+          "Leistungsbedarf und Kabelauslegung",
+          "Arbeiten in Strömung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E47",
+            "beschreibung": "Der Steuerrechner braucht eine passende Schubverteilung und Ausfallbehandlung."
+          },
+          {
+            "element_id": "E21",
+            "beschreibung": "Mehr Thruster erhöhen die zu übertragende Leistung."
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Der Rahmen braucht Befestigungen und freie Anströmung für jede Thrusterlage."
+          }
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E47",
+        "bezeichnung": "Übertragungsmedium der Daten",
+        "alternativen": [
+          "Kupferleiter (verdrillte Paare oder Koaxialleiter)",
+          "Lichtwellenleiter mit Wellenlängenmultiplex"
+        ],
+        "auswahlkriterien": [
+          "Bandbreite für Video und Sonar",
+          "Kabellänge",
+          "Störfestigkeit gegenüber der Energieübertragung",
+          "Kosten von Kabel und Schleifring"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E77",
+            "beschreibung": "Versorgungskabel und Tether erhalten Kupferadern oder Fasern."
+          },
+          {
+            "element_id": "E83",
+            "beschreibung": "Lichtwellenleiter erfordern einen optischen Schleifring an der Kabelwinde."
+          },
+          {
+            "element_id": "E64",
+            "beschreibung": "Die verfügbare Bandbreite begrenzt Anzahl und Auflösung der Kameras."
+          },
+          {
+            "element_id": "E28",
+            "beschreibung": "Der Oberflächenrechner braucht die passende Gegenstelle zur Telemetrieeinheit."
+          }
+        ],
+        "absatz_ids": [
+          "P17",
+          "P18"
+        ]
+      },
+      {
+        "id": "V7",
+        "element_id": "E5",
+        "bezeichnung": "Unterbringung der Elektronik",
+        "alternativen": [
+          "Druckgehäuse bei Atmosphärendruck",
+          "Ölgefülltes, druckkompensiertes Gehäuse"
+        ],
+        "auswahlkriterien": [
+          "Einsatztiefe",
+          "Druckempfindlichkeit der Bauteile",
+          "Wärmeabgabe",
+          "Wartungszugang"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E9",
+            "beschreibung": "Gehäusemasse und Verdrängung ändern den Auftriebsbedarf."
+          },
+          {
+            "element_id": "E43",
+            "beschreibung": "Anzahl und Bauart druckfester Steckverbinder und Durchführungen ändern sich."
+          },
+          {
+            "element_id": "E21",
+            "beschreibung": "Die Wärmeabgabe der Wandler erfolgt über Gehäusewand oder Isolieröl."
+          },
+          {
+            "element_id": "E47",
+            "beschreibung": "Rechner und Telemetrie brauchen ein Druckgehäuse oder druckfeste Bauteile im Öl."
+          }
+        ],
+        "absatz_ids": [
+          "P4",
+          "P5"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das ROV überwiegend an Strukturen schweben und arbeiten oder auch längere Strecken in Strömung zurücklegen?",
+        "element_ids": [
+          "E2",
+          "E12"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Bauform, Thrusteranordnung und Anbauraum ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Welche Geräte sollen in Gehäusen bei Atmosphärendruck und welche in ölgefüllten, druckkompensierten Gehäusen untergebracht werden?",
+        "element_ids": [
+          "E5",
+          "E6",
+          "E7"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Gehäusemassen, Wartungszugang und Wärmeabgabe ab.",
+        "variante_ids": [
+          "V7"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welche größte Einsatztiefe soll das Fahrzeug erreichen, und wie stark darf sich seine Masse durch Werkzeugwechsel und Proben im Einsatz ändern?",
+        "element_ids": [
+          "E9",
+          "E10",
+          "E11"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Werkstoff und Volumen der Auftriebskörper sowie die Trimmreserve ab."
+      },
+      {
+        "id": "K4",
+        "frage": "Sollen Antrieb und Werkzeuge elektrisch oder elektrohydraulisch arbeiten?",
+        "element_ids": [
+          "E12",
+          "E71"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Hydraulikaggregat, Leistungsbedarf und Werkzeugschnittstellen ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Welche Freiheitsgrade muss das ROV aktiv regeln, und soll es nach Ausfall eines Thrusters weiterarbeiten können?",
+        "element_ids": [
+          "E12",
+          "E49"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Anzahl und Anordnung der Thruster und die Schubverteilung im Steuerrechner ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Wie lang wird das Versorgungskabel, und welche Leistung muss am Fahrzeug ankommen?",
+        "element_ids": [
+          "E21",
+          "E78"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Stromart, Übertragungsspannung und Kabelaufbau ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Liefert das Trägerschiff die Energie aus seinem Bordnetz, oder bringt das ROV-System eine eigene Stromerzeugung an Deck mit?",
+        "element_ids": [
+          "E22"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Anschlussleistung, Netzrückwirkung und Umfang der Oberflächenstromversorgung ab."
+      },
+      {
+        "id": "K8",
+        "frage": "Sollen Pilot und Manipulatorbediener getrennte Plätze haben, und sollen Fachleute an Land per Telepräsenz zugeschaltet werden?",
+        "element_ids": [
+          "E28",
+          "E29",
+          "E33"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Aufbau der Pilotenkonsole und Bandbreite der Telepräsenzanbindung ab."
+      },
+      {
+        "id": "K9",
+        "frage": "Welche Arbeitsaufgaben, Werkzeuge und Probenarten muss das Nutzlastsystem abdecken?",
+        "element_ids": [
+          "E34",
+          "E35",
+          "E38"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Manipulatorart, Werkzeugschlitten, Probenahmeausrüstung und Versorgung ab."
+      },
+      {
+        "id": "K10",
+        "frage": "Über welche Bus- und Steckverbinderschnittstellen sollen kundenseitige Nutzlastgeräte angeschlossen werden?",
+        "element_ids": [
+          "E43",
+          "E46",
+          "E45"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Bussystem, Leitungssatz und Abgänge des Stromverteilers ab."
+      },
+      {
+        "id": "K11",
+        "frage": "Welche Bandbreite brauchen Kameras und Sonare, und genügen Kupferleiter oder sind Lichtwellenleiter nötig?",
+        "element_ids": [
+          "E47",
+          "E50",
+          "E78"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Telemetrieeinheit, Kabelaufbau und Schleifring ab.",
+        "variante_ids": [
+          "V6"
+        ]
+      },
+      {
+        "id": "K12",
+        "frage": "Welche Positioniergenauigkeit wird für Vermessung und Positionshaltung verlangt, und welches akustische Positionierverfahren steht zur Verfügung?",
+        "element_ids": [
+          "E51",
+          "E57"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Güte der Trägheitsnavigationsanlage, Doppler-Geschwindigkeitslog und akustische Positionierung ab."
+      },
+      {
+        "id": "K13",
+        "frage": "Wie soll das System bei Wassereinbruch, Isolationsfehler oder Kabelbruch reagieren?",
+        "element_ids": [
+          "E58",
+          "E60",
+          "E63"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Fehlerüberwachung, Abschaltlogik und Ortungsbake ab."
+      },
+      {
+        "id": "K14",
+        "frage": "Wird das ROV gleichzeitig mit Tauchern im Wasser eingesetzt?",
+        "element_ids": [
+          "E58",
+          "E28"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Aufsichtsregelung, Schutzabstände und anzuwendende Verbandsleitlinien ab."
+      },
+      {
+        "id": "K15",
+        "frage": "Unter welchen Sichtbedingungen und in welchem Arbeitsabstand muss das ROV filmen, und welche Bildqualität und wie viele gleichzeitig übertragene Kameras verlangt die Dokumentation?",
+        "element_ids": [
+          "E64",
+          "E65",
+          "E68",
+          "E69"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Leuchtenleistung, Kamerasystem und Bandbreite der Telemetrie ab."
+      },
+      {
+        "id": "K16",
+        "frage": "Welche hydraulische Leistung verlangen Werkzeuge und Antrieb, und bestehen Auflagen zu biologisch abbaubarem Hydrauliköl?",
+        "element_ids": [
+          "E71",
+          "E72"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Pumpenmotor, Hydraulikpumpe, Ausgleichsbehälter und Dichtungswerkstoffe ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K17",
+        "frage": "Soll das ROV frei schwimmend, aus einer Garage, mit Top-Hat oder als Zweikörpersystem betrieben werden?",
+        "element_ids": [
+          "E77",
+          "E80"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Tether-Management-Einheit, Hebezeug und Kabelaufbau ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K18",
+        "frage": "Welche Deckfläche, welche Hebezeuge und welche Seegangsgrenzen bietet das Trägerschiff für Aussetzen und Bergen?",
+        "element_ids": [
+          "E83",
+          "E84",
+          "E88"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Aussetz- und Bergevorrichtung, Kabelwinde und Seegangskompensation ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2",
+          "E6",
+          "E7"
+        ],
+        "thema": "Druckfestigkeit und Dichtheit",
+        "kenngroessen": [
+          "Zulässige Einsatztiefe",
+          "Prüfdruck der Gehäuse",
+          "Dichtheit der Steckverbinder"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E9"
+        ],
+        "thema": "Trimm und Restauftrieb",
+        "kenngroessen": [
+          "Restauftrieb",
+          "Abstand von Auftriebs- und Massenschwerpunkt",
+          "Trimmreserve für Nutzlast"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E12"
+        ],
+        "thema": "Manövrierfähigkeit und Positionshaltung",
+        "kenngroessen": [
+          "Schub je Richtung",
+          "Fahrgeschwindigkeit",
+          "Zulässige Strömung",
+          "Geregelte Freiheitsgrade"
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E21"
+        ],
+        "thema": "Leistungsübertragung",
+        "kenngroessen": [
+          "Leistung am Fahrzeug",
+          "Übertragungsverluste",
+          "Übertragungsspannung",
+          "Anschlussleistung am Bordnetz"
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E28"
+        ],
+        "thema": "Bedienung und Telepräsenz",
+        "kenngroessen": [
+          "Anzahl der Bedienplätze",
+          "Videolatenz",
+          "Aufzeichnungsumfang"
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E34",
+          "E90"
+        ],
+        "thema": "Interventions-, Probenahme- und Inspektionsfähigkeit",
+        "kenngroessen": [
+          "Manipulatorreichweite",
+          "Hubkraft des Manipulators",
+          "Werkzeugschnittstellen",
+          "Probenvolumen",
+          "Messgenauigkeit der Inspektionssensorik"
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E43"
+        ],
+        "thema": "Elektrische Sicherheit",
+        "kenngroessen": [
+          "Isolationswiderstand",
+          "Absicherung der Abgänge",
+          "Schutz der Steckverbinder gegen Wassereinbruch"
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E47"
+        ],
+        "thema": "Navigation und Datenübertragung",
+        "kenngroessen": [
+          "Positionsgenauigkeit",
+          "Datenrate",
+          "Latenz",
+          "Redundanz der Übertragungskanäle"
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E58",
+          "E28"
+        ],
+        "thema": "Betriebssicherheit und Einsatz mit Tauchern",
+        "kenngroessen": [
+          "Reaktionszeit der Fehlerabschaltung",
+          "Ortungsreichweite",
+          "Schutzabstand zu Tauchern"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "IMCA D 054 / IMCA R 020 „Remotely Operated Vehicle Intervention During Diving Operations“ (Leitlinie des Verbands International Marine Contractors Association; Geltungsbereich: Offshore-Einsätze von ROV gemeinsam mit Tauchern, international, für Auftragnehmer und Kunden)",
+            "quellen_id": "Q1",
+            "fundstelle": "Abschnitt Applications, Unterabschnitt Support of diving operations"
+          }
+        ]
+      },
+      {
+        "id": "R10",
+        "element_ids": [
+          "E64"
+        ],
+        "thema": "Sicht und Bildqualität",
+        "kenngroessen": [
+          "Bildauflösung",
+          "Beleuchtungsstärke",
+          "Sichtweite in trübem Wasser"
+        ]
+      },
+      {
+        "id": "R11",
+        "element_ids": [
+          "E71"
+        ],
+        "thema": "Hydraulikversorgung",
+        "kenngroessen": [
+          "Hydraulikdruck",
+          "Volumenstrom",
+          "Ölverträglichkeit",
+          "Leckagerate"
+        ]
+      },
+      {
+        "id": "R12",
+        "element_ids": [
+          "E77"
+        ],
+        "thema": "Kabel und Tether",
+        "kenngroessen": [
+          "Zugfestigkeit des Versorgungskabels",
+          "Tetherlänge",
+          "Kabelwiderstand in Strömung",
+          "Biegeradius"
+        ]
+      },
+      {
+        "id": "R13",
+        "element_ids": [
+          "E83"
+        ],
+        "thema": "Aussetzen und Bergen",
+        "kenngroessen": [
+          "Hubkraft",
+          "Zulässiger Seegang",
+          "Deckflächenbedarf",
+          "Windenzugkraft"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Glossarvorschlag: Funktion „Umweltparameter messen“ (Messgrößen des Wassers wie Leitfähigkeit, Temperatur, Tiefe oder gelösten Sauerstoff mit Sonden erfassen; nicht synonym mit „Fahrzeugumfeld erfassen“, das Hindernisse und Strukturen betrifft); bereits in A-0084 und A-0086 vorgeschlagen, hier gleichlautend verwendet.",
+    "Glossarvorschlag: Funktion „Wasserproben entnehmen“ (Wasser mit Wasserschöpfern in Behältern sammeln; nicht synonym mit „Objekte handhaben“, das Greifen und Bewegen von Gegenständen meint); bereits in A-0084 vorgeschlagen, hier gleichlautend verwendet.",
+    "Abweichung von der Zuordnungsliste: Traktionsmaschine und Thruster (als Horizontal- und Vertikalthruster) stehen unter dem Antriebssystem; Verbrennungsmotor, Getriebe, Differenzial, Gelenkwelle, Antriebswelle und Abgasanlage entfallen. Achse, Federung, Radaufhängung, Räder und Reifen, Türen und Karosserie (struktur_fahrwerk) entfallen mangels Fahrwerk. Lenkrad, Lenksäule, Lenkgetriebe und Lenkunterstützung sowie Betriebs- und Feststellbremse entfallen. Traktionsbatterie und Bordnetzbatterie (energieversorgung) entfallen, da der Betrachtungsumfang kein Energiespeicher an Bord vorsieht; ein Generator ist nicht modelliert, weil die Energie aus dem Bordnetz des Trägerschiffs kommt (Klärungsfrage K7). Sitze und Rückhaltesysteme entfallen am Leitstand. Kühlkreislauf und Kühler entfallen bei passiver Wärmeabgabe. Der Elektromotor des Hydraulikaggregats heißt Pumpenmotor und steht unter Neben- und Versorgungssysteme, weil er Antrieb und Werkzeuge gemeinsam versorgt.",
+    "Recherche: Hegde, Utne, Schjølberg: Applicability of Current Remotely Operated Vehicle Standards and Guidelines to Autonomous Subsea IMR Operations (OMAE2015-41620, doi:10.1115/omae2015-41620); Volltext im NTNU-Repositorium (hdl.handle.net/11250/2493234) war in diesem Lauf nicht abrufbar (Download verweigert). Damit Regelwerke zu Konstruktion und Betrieb von ROV (etwa Normen für ROV-Schnittstellen an Unterwasser-Produktionssystemen, nationale Offshore-Normen, IMCA-Betriebsleitfäden) mit Geltungsbereich unter regelwerke belegen.",
+    "Recherche: IMCA-Leitfaden zum sicheren Betrieb von ROV (Suchbegriffe: IMCA R 004 code of practice safe and efficient operation of remotely operated vehicles) als Primärquelle für Betrieb, Aussetzen und Bergen; der bei Q1 genannte Leitfaden IMCA D 054 / R 020 wurde nicht im Original gelesen.",
+    "Recherche: Fachquelle zu Tether-Management-Einheit, Verriegelung und Seegangskompensation an Winde oder Kran (Suchbegriffe: ROV tether management system latch, ROV LARS active heave compensation), um P26 und P28 zu belegen.",
+    "Recherche: Fachquelle zu Isolationsüberwachung, Leckageerkennung und Ortungsbake bei Arbeits-ROV (Suchbegriffe: ROV ground fault monitoring, ROV water ingress sensor, ROV emergency locator beacon), um P19 zu belegen.",
+    "Recherche: Fachbuch zur Architektur von Arbeits-ROV mit elektrohydraulischem Antrieb (etwa Christ und Wernli: The ROV Manual), um Hydraulikaggregat, Ausgleichsbehälter und Ventilblock (P23) sowie Pilotenkonsole (P13) zu belegen."
+  ]
+}

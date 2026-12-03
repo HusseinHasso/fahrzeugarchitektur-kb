@@ -1,0 +1,1439 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0158",
+  "artikeltyp": "uebersicht",
+  "titel": "Unbemannt",
+  "betrachtungsumfang": "Übersicht über unbemannte, frei schwimmende Unterwasserfahrzeuge mit eigenem Antrieb (Gruppe Wasserfahrzeuge, Recherchepfad Wasserfahrzeuge – Unterwasserfahrzeuge – Unbemannt) mit den Kindartikeln Unterwasserdrohne (A-0084), ROV (A-0085) und AUV (A-0086): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell einschließlich der Oberflächenausrüstung (Leitstand, Tether oder Versorgungskabel, Aussetz- und Bergeeinrichtung). Antriebsarten wie in den Kindartikeln: batterieelektrisch (Energiespeicher Traktionsbatterie an Bord, Energiewandler Thruster mit Motorregler beziehungsweise Traktionsmaschine mit Propeller) bei Unterwasserdrohne und AUV; elektrisch mit Speisung von der Oberfläche über Tether oder Versorgungskabel (Energiequelle Oberflächenstromversorgung, kein Energiespeicher an Bord, Energiewandler Thruster mit Motorregler) bei Unterwasserdrohne und ROV; elektrohydraulisch (Energiequelle Oberflächenstromversorgung, Energiewandler Hydraulikaggregat mit Pumpenmotor und Hydraulikpumpe sowie Hydraulikmotoren) nur beim ROV. Ausgeschlossen sind Unterwassergleiter mit Auftriebsantrieb, Brennstoffzellen-, luftunabhängige Verbrennungs-, Solar- und Kernenergieantriebe, hybride ROV-AUV (nur zur Abgrenzung), geschleppte Systeme ohne eigenen Antrieb, bemannte Tauchboote sowie Torpedos und militärische Wirkmittel.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0084",
+    "A-0085",
+    "A-0086"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Unmanned underwater vehicle",
+      "urheber": "Wikipedia, the free encyclopedia (englischsprachig)",
+      "stand": "Version oldid=1388160206",
+      "url": "https://en.wikipedia.org/wiki/Unmanned_underwater_vehicle",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Unbemanntes Unterwasserfahrzeug",
+      "urheber": "Wikipedia, die freie Enzyklopädie (deutschsprachig)",
+      "stand": "Version oldid=272195253, zuletzt bearbeitet am 15. November 2026",
+      "url": "https://de.wikipedia.org/wiki/Unbemanntes_Unterwasserfahrzeug",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "What is the difference between an AUV and a ROV? (Ocean Facts)",
+      "urheber": "National Oceanic and Atmospheric Administration (NOAA), National Ocean Service",
+      "stand": "Last updated 09/23/26",
+      "url": "https://oceanservice.noaa.gov/facts/auv-rov.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "State-of-the-Art Underwater Vehicles and Technologies Enabling Smart Ocean: Survey and Classifications",
+      "urheber": "Jiajie Xu, Xabier Irigoien, Mohamed-Slim Alouini (KAUST, NEOM)",
+      "stand": "arXiv:2412.18667v1, 24. Dezember 2024",
+      "url": "https://arxiv.org/pdf/2412.18667",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "fachliteratur"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Ein unbemanntes Unterwasserfahrzeug (UUV, von englisch unmanned underwater vehicle), auch Unterwasserdrohne genannt, ist ein tauchfähiges Fahrzeug, das ohne Menschen an Bord unter Wasser arbeitet. Es gliedert sich in ferngesteuerte (ROV) und autonome Unterwasserfahrzeuge (AUV). Unterwasserroboter ohne eigenen Antrieb zur Fortbewegung zählen nur im weiteren Sinne dazu und sind keine Unterwasserfahrzeuge; der Begriff U-Boot ist für unbemannte Fahrzeuge nicht üblich. Einsatzgebiete sind etwa die Inspektion von Unterwasserbauwerken und Schiffshüllen, die Vermessung des Meeresbodens, die Unterstützung von Tauchern, die Überwachung von Aquakulturen sowie militärisch Minensuche und -beseitigung.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung (unmanned underwater vehicles, also known as underwater drones; either remotely operated underwater vehicles or autonomous underwater vehicles)"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung (Gliederung in ROV und AUV, Unterwasserroboter ohne eigenen Antrieb, Hinweis zum Begriff U-Boot) und Liste der Einsatzgebiete einschließlich militärischem Anwendungsbereich"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Nach der US-Behörde NOAA arbeitet ein AUV unabhängig vom Schiff und ohne Verbindungskabel, führt seine Vermessungsmission ohne Eingriff eines Bedieners aus und kehrt danach zu einer vorprogrammierten Position zurück, an der die Daten ausgelesen werden. Ein ROV ist dagegen über Kabel mit dem Schiff verbunden, die Steuersignale zwischen Bediener und Fahrzeug übertragen. Beide tragen Ausrüstung wie Videokameras, Leuchten und Greifarme. Eine Übersichtsarbeit fasst den Unterschied so: Das ROV braucht fortlaufende Steuerung über den Tether, der Energie und Kommunikation liefert, aber Reichweite und Beweglichkeit begrenzt; das AUV entscheidet nach vorprogrammierten Anweisungen und Sensordaten und kann ohne Kabel größere Gebiete abfahren.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Kurzantwort, Absätze zu AUV und ROV sowie Video Transcript (ROVs and AUVs carry equipment like video cameras, lights, robotic arms)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt II-A (ROVs are tethered; the tether provides power and communication) und Abschnitt II-B, Aufzählung der Unterschiede (Control and Autonomy; Mobility and Range)"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Diese Übersicht behandelt das Elterntaxon Unbemannt der Unterwasserfahrzeuge: frei schwimmende, unbemannte Fahrzeuge mit eigenem Antrieb samt ihrer Oberflächenausrüstung. Kindartikel sind die Unterwasserdrohne als kleine, tragbare, über einen dünnen Tether ferngesteuerte Beobachtungsdrohne, das ROV als schiffsgestütztes Fahrzeug vom Inspektions- bis zum schweren Arbeits-ROV mit Versorgungskabel und Tether-Management sowie das AUV ohne Kabelverbindung in Marschfahrt- und Schwebebauweise. Unterwasserdrohne und ROV sind beide ferngesteuert und grenzen sich über Größe und Einsatzlogistik ab. Nicht abgedeckt sind Unterwassergleiter, geschleppte Systeme, hybride Fahrzeuge zwischen ROV und AUV, bemannte Tauchboote sowie Torpedos.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "A-0084/P2",
+              "A-0084/P3",
+              "A-0085/P2",
+              "A-0085/P3",
+              "A-0086/P1",
+              "A-0086/P2",
+              "Betrachtungsumfang der Kindartikel A-0084, A-0085 und A-0086",
+              "Inventar A-0158: Recherchepfad Wasserfahrzeuge, Unterwasserfahrzeuge, Unbemannt"
+            ],
+            "schluss": "Das Taxon umfasst frei schwimmende unbemannte Unterwasserfahrzeuge mit eigenem Antrieb; die Kindartikel teilen es nach Führungsart (ferngesteuert, autonom) und bei den ferngesteuerten nach Größe und Logistik."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": [
+            "A-0084",
+            "A-0085",
+            "A-0086"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Hauptsysteme und Grundaufbau",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Alle drei Kindartikel zerlegen ihr Fahrzeug in zehn gemeinsame Hauptsysteme: Fahrzeugstruktur, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit sowie Beleuchtung und Sicht. Das Auftriebs- und Trimmsystem ist das Kennzeichen des Taxons, der Leitstand an der Oberfläche ersetzt den Bedienraum. Bremssystem und Thermomanagement entfallen überall: Verzögert wird durch Schubumkehr und Wasserwiderstand, die Abwärme geht über Druckgehäuse und Rahmen ins Wasser. Weitere Hauptsysteme hängen von den Unterscheidungsmerkmalen ab: das Kabel- und Tether-Management-System bei Unterwasserdrohne und ROV, das Bergungs- und Landesystem bei ROV und AUV, die Neben- und Versorgungssysteme bei Unterwasserdrohne und ROV. Ein Lenksystem hat nur das AUV.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0084/P33",
+              "A-0085/P29",
+              "A-0086/P27",
+              "A-0084/P28",
+              "A-0085/P23",
+              "A-0086/P9",
+              "A-0084: modell.entfallene_kategorien (lenkung, bremse, thermomanagement)",
+              "A-0085: modell.entfallene_kategorien (lenkung, bremse, thermomanagement)",
+              "A-0086: modell.entfallene_kategorien (bremse, thermomanagement, nebensysteme)"
+            ],
+            "schluss": "Zehn Hauptsysteme bilden das gemeinsame Grundmodell; Kabel- und Tether-Management-System, Bergungs- und Landesystem, Neben- und Versorgungssysteme und Lenksystem treten nur bei einem Teil der Kindartikel auf."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": [
+            "A-0084",
+            "A-0085",
+            "A-0086"
+          ]
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Die Fahrzeugstruktur verbindet Rahmen oder Rumpf mit Druckgehäusen für Elektronik und Batterie; jede Leitung führt über eine Kabeldurchführung nach außen und bildet eine Dichtstelle, alternativ liegen Komponenten ölgefüllt und druckkompensiert im Wasser. Diese strukturändernde Variante verlangt mehr Auftriebsmaterial im Auftriebs- und Trimmsystem, in Elektrik und Elektronik druckfeste Steckverbinder oder druckausgeglichene Leitungsübergänge statt Kabeldurchführungen und beim AUV eine druckfeste Batterie. Das Auftriebs- und Trimmsystem gleicht mit Auftriebskörpern und Ballastgewichten das Gewicht in der Grundform bis auf einen geringen positiven Restauftrieb aus, sodass das Fahrzeug bei Antriebsausfall aufsteigt, und legt den Schwerpunkt unter den Auftriebsmittelpunkt; jede Änderung der Nutzlast verlangt neues Austrimmen. Im Antriebssystem erzeugen Propeller oder Thruster (elektrisch, beim schweren ROV auch hydraulisch) den Schub, der über die Fahrzeugstruktur wirkt; Motorregler oder Ventile setzen die Schubsollwerte der Fahrzeugsteuerung und Information um.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0084/P6",
+              "A-0084/P8",
+              "A-0084/P9",
+              "A-0084/P12",
+              "A-0085/P5",
+              "A-0085/P6",
+              "A-0085/P7",
+              "A-0085/P9",
+              "A-0086/P4",
+              "A-0086/P31",
+              "A-0086/P6",
+              "A-0086/P8",
+              "A-0086: modell.varianten V2 (variable Auftriebseinheit als Alternative)",
+              "A-0084/P4",
+              "A-0085: modell.varianten V7 (Unterbringung der Elektronik)",
+              "A-0086: modell.varianten V9 (Druckaufnahme)"
+            ],
+            "schluss": "Druckgehäuse mit Kabeldurchführungen, ausgetrimmter Restauftrieb und schubgesteuerter Antrieb sind in allen Kindartikeln der gemeinsame Grundaufbau; die druckkompensierte Unterbringung ist eine Variante mit Folgen für Auftrieb, Leitungsübergänge und Batterie."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": [
+            "A-0084",
+            "A-0085",
+            "A-0086"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Information, Navigation und Sicherheit",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P6",
+          "text": "Die Kommunikation ist ein Hauptproblem unbemannter Unterwasserfahrzeuge: Sie nutzen akustische statt elektromagnetischer Wellen, deren Übertragung verzögert ist und durch Reflexion, Brechung und Absorption gestört wird; die verbreitete akustische Positionierung hat dieselben Schwierigkeiten, weil sie dasselbe System nutzt. Akustische Kommunikation ist der einzige Weg zu drahtloser Übertragung über größere Entfernungen. Optische Modems im blaugrünen Spektrum erreichen hohe Datenraten über kurze bis mittlere Entfernungen, hängen aber stark von der Wasserqualität ab.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Concerns, Absätze eins und zwei (acoustic waves rather than electromagnetic waves, delay, reflection, refraction, absorption; acoustic positioning faces the same problems)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt III-A (UWAC as the only way to achieve long-distance underwater wireless communication) und Abschnitt III-B (blue-green spectrum, high data rates over short to moderate distances, dependent on water quality)"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Daraus folgt eine gemeinsame Informationsarchitektur. Weil Funk und Satellitenortung unter Wasser fehlen, bestimmen alle Kindartikel die Position durch Koppelnavigation aus Inertialsensorik und Drucksensor, beim ROV und AUV ergänzt durch ein Doppler-Geschwindigkeitslog, bei Unterwasserdrohne und ROV durch Kompass oder Magnetometer; gestützt wird sie akustisch, beim AUV auch durch Auftauchen für eine Satellitenposition. Diese Navigationssensorik gehört zur Fahrzeugsteuerung und Information, deren Fahrzeugmanagement Lage, Tiefe und Kurs regelt. Der Leitstand ist die einzige Mensch-Maschine-Schnittstelle. Assistenz und Sicherheit überwacht überall mit Leckagesensoren das Druckgehäuse und reagiert mit Warnung, Abschalten oder Auftauchen. Beleuchtung und Sicht braucht eigene Leuchten, weil in der Tiefe kein Tageslicht ankommt. Sonar und Messsensorik bilden den Kern des Nutzlastsystems. Elektrik und Elektronik verteilt die Energie über Stromverteiler und Leitungssatz an Antrieb, Nutzlast und Leuchten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "A-0084/P22",
+              "A-0085/P17",
+              "A-0085/P18",
+              "A-0086/P18",
+              "A-0086/P21",
+              "A-0086: modell.varianten V7 (Navigationsstützung)",
+              "A-0084/P17",
+              "A-0085/P13",
+              "A-0086/P13",
+              "A-0084/P24",
+              "A-0085/P19",
+              "A-0086/P23",
+              "A-0084/P26",
+              "A-0085/P21",
+              "A-0086/P24",
+              "A-0084/P19",
+              "A-0085/P15",
+              "A-0086/P15",
+              "A-0084/P20",
+              "A-0085/P16",
+              "A-0086/P17"
+            ],
+            "schluss": "Koppelnavigation aus Inertialsensorik und Drucksensor mit akustischer Stützung, der Leitstand als einzige Mensch-Maschine-Schnittstelle, Leckageüberwachung, eigene Beleuchtung und sonargestützte Messnutzlast sind allen Kindartikeln gemeinsam."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": [
+            "A-0084",
+            "A-0085",
+            "A-0086"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Verbindung zur Oberfläche und Führungsart",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Prägend ist die Verbindung zur Oberfläche und mit ihr die Führungsart. Die Unterwasserdrohne hängt an einem dünnen, neutral auftreibenden Tether, den eine Kabeltrommel ausgibt und einholt; der Pilot führt sie in Echtzeit nach dem Kamerabild. Das ROV hängt bei großer Tiefe oder rauer See an einem armierten, lasttragenden Versorgungskabel mit Tether-Management-Einheit als Garage oder Top-Hat, das Energie, Daten und Hebelast führt; Pilot und Manipulatorbediener arbeiten in einem Kontrollraum. Das AUV hat keine Verbindung: Der Leitstand plant die Mission, überwacht nur über eine schmale akustische Verbindung und liest die Daten nach der Bergung aus. Beim AUV entfällt daher das Kabel- und Tether-Management-System, die Fahrzeugsteuerung und Information führt den Missionsplan selbst aus, und Assistenz und Sicherheit braucht eine unabhängige Notfallüberwachung, die die Mission abbricht.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0084/P17",
+              "A-0084/P29",
+              "A-0084/P30",
+              "A-0084/P31",
+              "A-0085/P12",
+              "A-0085/P13",
+              "A-0085/P24",
+              "A-0085/P26",
+              "A-0086/P1",
+              "A-0086/P13",
+              "A-0086/P21",
+              "A-0086/P23",
+              "A-0084: modell.varianten V6",
+              "A-0085: modell.varianten V3"
+            ],
+            "schluss": "Die Art der Verbindung zur Oberfläche bestimmt Führungsart, Kabel- und Tether-Management-System, Rolle des Leitstands und Sicherheitskonzept."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0084",
+            "A-0085",
+            "A-0086"
+          ]
+        },
+        {
+          "absatz_id": "P9",
+          "text": "Hybride ROV-AUV arbeiten autonom und wechseln bei Bedarf in einen Tether-Betrieb, der die durch die Batterie begrenzte Einsatzzeit verlängert und Daten hoher Bandbreite in Echtzeit überträgt; im ROV-Betrieb führen Bediener anspruchsvolle Handhabungen oder Inspektionen aus. Umgekehrt lässt sich ein ROV ohne Kabel über akustische Kommunikation von der Bodenstation steuern.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt II-C Hybrid Underwater Vehicles, Absatz zu ROV-AUVs (switch to tethered mode to extend operation time; high-bandwidth data in real-time; complex manipulations in ROV mode) und Abschnitt III-A, Absatz zu Fig. 17 (ROV without the tethered cable controlled via UWAC)"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Energiequelle und Leistungsart",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Mit der Verbindung verknüpft ist die Energiequelle. Das AUV trägt die gesamte Energie als Traktionsbatterie an Bord; Fahrt, Leuchten und Nutzlast teilen sich ein Energiebudget, geladen wird zwischen den Tauchgängen. Das ROV hat keinen Speicher an Bord: Die Oberflächenstromversorgung speist es über das Versorgungskabel mit Wechselstrom über Transformatoren oder mit Gleichstrom, für unbegrenzte Einsatzdauer, aber mit größerem System und mehr Personal. Die Unterwasserdrohne kennt beide Lösungen: Bordbatterie mit reinem Datentether oder Speisung über zusätzliche Leiter im dickeren Tether. Die Wahl ändert das Energieversorgungssystem, die Leiter im Kabel- und Tether-Management-System, den Trimm im Auftriebs- und Trimmsystem und die Batterieüberwachung, die bei der Unterwasserdrohne als Batteriewächter zu Assistenz und Sicherheit, beim AUV als Batteriemanagementsystem zum Energieversorgungssystem gehört.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0086/P10",
+              "A-0086/P11",
+              "A-0086/P24",
+              "A-0085/P10",
+              "A-0085/P11",
+              "A-0084/P15",
+              "A-0084/P24",
+              "A-0084: modell.elemente E49 (Batteriewächter unter Assistenz und Sicherheit)",
+              "A-0086: modell.elemente E26 (Batteriemanagementsystem unter Energieversorgungssystem)",
+              "A-0084: modell.varianten V5",
+              "A-0085: modell.varianten V2",
+              "A-0086: modell.varianten V5"
+            ],
+            "schluss": "Bordbatterie oder Speisung von der Oberfläche ist ein Unterscheidungsmerkmal mit Folgen für Energieversorgung, Kabelaufbau, Trimm und Batterieüberwachung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0084",
+            "A-0085",
+            "A-0086"
+          ]
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Die Leistungsart unterscheidet vor allem das ROV. Unterwasserdrohne und AUV sind vollelektrisch, ebenso kleinere und viele Standard-Arbeits-ROV. Schwere Arbeits-ROV sind elektrohydraulisch: In den Neben- und Versorgungssystemen treibt ein Pumpenmotor eine Hydraulikpumpe, deren Drucköl über Servoventile die Thruster und über einen Ventilblock Manipulatoren und Werkzeuge versorgt. Damit kommen Hydraulikaggregat und Ausgleichsbehälter hinzu, das Nutzlastsystem erhält hydraulische statt elektrischer Anschlüsse, und das Energieversorgungssystem muss den Pumpenmotor speisen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0085/P2",
+              "A-0085/P9",
+              "A-0085/P11",
+              "A-0085/P15",
+              "A-0085/P22",
+              "A-0085/P23",
+              "A-0084/P12",
+              "A-0086/P7",
+              "A-0086/P8",
+              "A-0085: modell.varianten V1"
+            ],
+            "schluss": "Die elektrohydraulische Leistungsart tritt nur beim schweren ROV auf und ergänzt Neben- und Versorgungssysteme, Nutzlastanschlüsse und Energiewandlung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0084",
+            "A-0085",
+            "A-0086"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Bauform, Kursführung und Größe",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Unterwasserdrohne und ROV haben meist einen offenen Rahmen mit mehreren, oft vektorierten Thrustern, die Kurs, Tiefe und Lage durch Schubdifferenz einstellen; ein Lenksystem entfällt, die Torpedoform bleibt eine Variante, die bei langsamer Fahrt zu Instabilität neigt. Das AUV nutzt meist die Marschfahrtbauweise mit Torpedorumpf, Heckpropeller und Ruderflossen, die mit der Rudermaschine ein eigenes Lenksystem bilden, aber nur bei Anströmung wirken; in der Schwebebauweise gleicht es mit mehreren Thrustern den ferngesteuerten Fahrzeugen. Die Größe bestimmt das Bergungs- und Landesystem: Die Unterwasserdrohne setzt eine Person vom Ufer oder Kleinboot aus, das schwere ROV braucht Winde, A-Rahmen oder Kran, das AUV reicht vom Aussetzen von Hand über Kran oder Heckrampe bis zur Unterwasser-Andockstation.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0084/P2",
+              "A-0084/P4",
+              "A-0084/P6",
+              "A-0084/P10",
+              "A-0085/P4",
+              "A-0085/P8",
+              "A-0085/P27",
+              "A-0085/P28",
+              "A-0086/P3",
+              "A-0086/P8",
+              "A-0086/P9",
+              "A-0086/P25",
+              "A-0086/P26",
+              "A-0084: modell.varianten V1",
+              "A-0085: modell.varianten V4",
+              "A-0086: modell.varianten V1, V4, V8"
+            ],
+            "schluss": "Offener Rahmen mit Schubsteuerung oder Torpedorumpf mit Ruderflossen entscheidet über das Lenksystem, die Größe über das Bergungs- und Landesystem."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0084",
+            "A-0085",
+            "A-0086"
+          ]
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Eine Übersichtsarbeit unterscheidet große, mittlere und kleine ROV und AUV. Große ROV übernehmen schwere Arbeiten meist in der Tiefsee, etwa Bergbau und Rohrverlegung, sind teuer, haben aber eine große Nutzlastkapazität; mittlere und kleine ROV tragen meist Kameras, Leuchten und Greifarme für Inspektion und einfache Arbeiten. Große AUV werden wegen hoher Kosten und strenger Anforderungen an die Systemstabilität meist militärisch eingesetzt, mittlere und kleine AUV vor allem zivil, etwa für Vermessung, Umweltüberwachung und Inspektion.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt II-A Large / Medium / Small ROVs und Abschnitt II-B Large / Medium / Small AUVs (Einsatz großer AUV im Militär, Aufzählung der Anwendungen mittlerer und kleiner AUV)"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Unbemannte Unterwasserfahrzeuge teilen ein Grundmodell aus zehn Hauptsystemen mit druckfester Fahrzeugstruktur, ausgetrimmtem Auftrieb, schubgesteuertem Antrieb, Koppelnavigation und dem Leitstand als einziger Mensch-Maschine-Schnittstelle. Die Verbindung zur Oberfläche entscheidet über Kabel- und Tether-Management-System, Führungsart und Sicherheitskonzept, die Energiequelle über Energiebudget oder Kabelspeisung, die Leistungsart über das Hydraulikaggregat, Bauform und Größe über Lenksystem und Bergungs- und Landesystem. Wer diese Merkmale festlegt, wählt zugleich die Fahrzeugart: Echtzeitführung mit kleiner Logistik in geringer Tiefe führt zur Unterwasserdrohne, Echtzeitführung in großer Tiefe, bei Strömung oder mit Eingriffsaufgaben zum ROV, großflächige Vermessung ohne Kabel zum AUV.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P5",
+              "P7",
+              "P8",
+              "P10",
+              "P11",
+              "P12",
+              "A-0084/P33",
+              "A-0085/P29",
+              "A-0086/P27"
+            ],
+            "schluss": "Ein gemeinsames Grundmodell mit vier strukturändernden Merkmalen beschreibt das Taxon und leitet die Wahl der Fahrzeugart an."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": [
+            "A-0084",
+            "A-0085",
+            "A-0086"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P15",
+          "text": "In SysML bildet ein abstrakter Block `Unbemanntes Unterwasserfahrzeug` den Grundblock mit den zehn gemeinsamen Hauptsystemen. Nach der Verbindung zur Oberfläche spezialisiert ihn ein abstrakter Block `Kabelgeführtes Unterwasserfahrzeug` mit Kabel- und Tether-Management-System, den wiederum `Unterwasserdrohne` mit Kabeltrommel und Funkboje und `Ferngesteuertes Unterwasserfahrzeug` mit Versorgungskabel, Tether-Management-Einheit, Bergungs- und Landesystem und optionalem Hydraulikaggregat spezialisieren; `Autonomes Unterwasserfahrzeug` ergänzt Lenksystem, Bergungs- und Landesystem, Notfallüberwachung und Abwurfgewicht. Energiequelle und Leistungsart werden als Varianten mit eigenen Teilbäumen geführt, etwa `Energieversorgungssystem → Bordenergiespeicher → Traktionsbatterie` gegenüber `Energieversorgungssystem → Oberflächenstromversorgung`.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P8",
+              "P10",
+              "P11",
+              "P12",
+              "A-0084/P34",
+              "A-0085/P30",
+              "A-0086/P28",
+              "A-0084/P15",
+              "A-0085/P11",
+              "A-0086/P6",
+              "A-0086/P23"
+            ],
+            "schluss": "Ein abstrakter Grundblock mit einer Zwischenebene nach der Verbindung zur Oberfläche bildet die drei Kindartikel ohne widersprüchliche Vererbung ab."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0084",
+            "A-0085",
+            "A-0086"
+          ]
+        },
+        {
+          "absatz_id": "P16",
+          "text": "Wiederverwendbare Teilmodelle sind das Druckgehäuse mit Kabeldurchführungen, Auftriebskörper und Ballastgewichte, der Thrusterantrieb mit Motorregler, die Navigationssensorik und die Leckageüberwachung. Ports bilden mechanische, elektrische, hydraulische, informationstechnische und akustische Schnittstellen ab; Block Definition Diagrams zeigen die Spezialisierung, Internal Block Diagrams die Flüsse. Uneinheitlich zugeordnet sind die Kamera (Unterwasserdrohne und ROV: Beleuchtung und Sicht; AUV: Nutzlastsystem), die Ortungsbake (ROV: Assistenz und Sicherheit; AUV: Bergungs- und Landesystem) und die Batterieüberwachung (Unterwasserdrohne: Batteriewächter unter Assistenz und Sicherheit; AUV: Batteriemanagementsystem unter dem Energieversorgungssystem); das Grundmodell sollte alle drei einheitlich führen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P7",
+              "A-0084/P34",
+              "A-0085/P30",
+              "A-0086/P28",
+              "A-0084: modell.elemente E52 (Kamera unter Beleuchtung und Sicht)",
+              "A-0085: modell.elemente E67 (Kamerasystem unter Beleuchtung und Sicht) und E63 (Ortungsbake unter Assistenz und Sicherheit)",
+              "A-0086: modell.elemente E38 (Kamera unter Nutzlastsystem) und E66 (Ortungsbake unter Bergungs- und Landesystem) sowie E26 (Batteriemanagementsystem unter Energieversorgungssystem)",
+              "A-0084: modell.elemente E49 (Batteriewächter unter Assistenz und Sicherheit)"
+            ],
+            "schluss": "Die gemeinsamen Teilbäume lassen sich als Teilmodelle des Grundblocks wiederverwenden; Kamera, Ortungsbake und Batterieüberwachung brauchen eine einheitliche Zuordnung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0084",
+            "A-0085",
+            "A-0086"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Unbemanntes Unterwasserfahrzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P3",
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P12"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P10"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E4",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P11",
+          "P12"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E5",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P10",
+          "P11"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E6",
+        "name": "Leitstand",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P8"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E7",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P11"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E8",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E9",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P7",
+          "P8"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E10",
+        "name": "Assistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P8",
+          "P10"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E11",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E12",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P11"
+        ],
+        "kategorie": "nebensysteme"
+      },
+      {
+        "id": "E13",
+        "name": "Kabel- und Tether-Management-System",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P8",
+          "P10",
+          "P15"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E14",
+        "name": "Bergungs- und Landesystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P12",
+          "P15"
+        ],
+        "kategorie": "sonstig"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P11"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P12"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E4",
+          "E9"
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E8",
+          "E5"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P10"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Hydraulische Leistung bereitstellen",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E9",
+          "E13"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P10"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Mission abbrechen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrzeugumgebung ausleuchten",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Messdaten erfassen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Objekte handhaben",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Tether ausgeben und einholen",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Fahrzeug aussetzen und bergen",
+        "ausgefuehrt_von": [
+          "E14"
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E5",
+        "nach": "E8",
+        "art": "elektrisch",
+        "medium": "Bordspannung aus Traktionsbatterie oder Energiewandlung",
+        "absatz_ids": [
+          "P7",
+          "P10"
+        ],
+        "schnittstelle": "Einspeisung Stromverteiler"
+      },
+      {
+        "id": "S2",
+        "von": "E8",
+        "nach": "E4",
+        "art": "elektrisch",
+        "medium": "Antriebsenergie für die Motorregler",
+        "absatz_ids": [
+          "P5",
+          "P7"
+        ],
+        "schnittstelle": "Abgang Motorregler"
+      },
+      {
+        "id": "S3",
+        "von": "E8",
+        "nach": "E7",
+        "art": "elektrisch",
+        "medium": "Versorgung der Nutzlast",
+        "absatz_ids": [
+          "P7",
+          "P11"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      },
+      {
+        "id": "S4",
+        "von": "E9",
+        "nach": "E4",
+        "art": "information",
+        "medium": "Schubsollwerte",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Sollwertschnittstelle Motorregler beziehungsweise Servoventile"
+      },
+      {
+        "id": "S5",
+        "von": "E4",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Thrusterbefestigung am Rahmen oder Rumpf"
+      },
+      {
+        "id": "S6",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Auftriebs- und Gewichtskraft",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Befestigung von Auftriebskörpern und Ballastgewichten"
+      },
+      {
+        "id": "S7",
+        "von": "E6",
+        "nach": "E13",
+        "art": "information",
+        "medium": "Steuerbefehle (Unterwasserdrohne, ROV)",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Tether-Schnittstelle am Leitstand"
+      },
+      {
+        "id": "S8",
+        "von": "E13",
+        "nach": "E9",
+        "art": "information",
+        "medium": "Steuerbefehle (Unterwasserdrohne, ROV)",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Kabeldurchführung des Tethers"
+      },
+      {
+        "id": "S9",
+        "von": "E9",
+        "nach": "E6",
+        "art": "information",
+        "medium": "Video und Zustandsdaten, beim AUV akustische Statusmeldungen",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ],
+        "schnittstelle": "Tether beziehungsweise akustische Verbindung"
+      },
+      {
+        "id": "S10",
+        "von": "E10",
+        "nach": "E9",
+        "art": "information",
+        "medium": "Leck- und Fehlermeldungen",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Sensoranschluss Fahrzeugmanagement"
+      },
+      {
+        "id": "S11",
+        "von": "E13",
+        "nach": "E5",
+        "art": "elektrisch",
+        "medium": "Energie von der Oberflächenstromversorgung (ROV, Unterwasserdrohne mit Speisung von der Oberfläche)",
+        "absatz_ids": [
+          "P10"
+        ],
+        "schnittstelle": "Leistungsleiter in Tether oder Versorgungskabel"
+      },
+      {
+        "id": "S12",
+        "von": "E12",
+        "nach": "E4",
+        "art": "hydraulisch",
+        "medium": "Drucköl (elektrohydraulisches ROV)",
+        "absatz_ids": [
+          "P11"
+        ],
+        "schnittstelle": "Servoventile der Thruster"
+      },
+      {
+        "id": "S13",
+        "von": "E14",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Hebelast beim Aussetzen und Bergen",
+        "absatz_ids": [
+          "P12"
+        ],
+        "schnittstelle": "Hebepunkt"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "In keinem Kindartikel vorhanden: Verzögert wird durch Schubumkehr und Wasserwiderstand, ein Festhalten entfällt bei frei schwimmenden Fahrzeugen."
+      },
+      {
+        "kategorie": "thermomanagement",
+        "grund": "In keinem Kindartikel eigenes Hauptsystem: Die Abwärme geht passiv über Druckgehäuse, ölgefüllte Gehäuse und Rahmen an das umgebende Wasser."
+      },
+      {
+        "kategorie": "lenkung",
+        "grund": "Kein gemeinsames Hauptsystem: Nur das AUV in Marschfahrtbauweise hat ein Lenksystem mit Ruderflossen; es gehört zur Spezialisierung Autonomes Unterwasserfahrzeug (Variante V4)."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E13",
+        "bezeichnung": "Verbindung zur Oberfläche und Führungsart",
+        "alternativen": [
+          "Dünner, neutral auftreibender Tether mit Kabeltrommel, Führung in Echtzeit durch einen Piloten",
+          "Lasttragendes Versorgungskabel mit Tether-Management-Einheit, Führung aus einem Kontrollraum",
+          "Keine Kabelverbindung, Ausführung eines Missionsplans mit akustischer Überwachung"
+        ],
+        "auswahlkriterien": [
+          "Bedarf an Echtzeitführung und Videobandbreite gegenüber Flächenleistung ohne Kabel",
+          "Einsatztiefe, Strömung und Seegang",
+          "Personal- und Logistikaufwand an der Oberfläche",
+          "Kindartikel: dünner Tether bei der Unterwasserdrohne, Versorgungskabel beim ROV, keine Verbindung beim AUV"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E9",
+            "beschreibung": "Mit Kabel überträgt die Fahrzeugsteuerung Befehle und Video über den Tether; ohne Kabel führt das Fahrzeugmanagement den Missionsplan selbst aus und kommuniziert akustisch."
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Ohne Kabel ist eine unabhängige Notfallüberwachung mit Missionsabbruch nötig."
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Fahrpult mit Bedien- und Anzeigeelementen gegenüber Missionsplanungsplatz mit Datenauslesung nach der Bergung."
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Beim ROV trägt das Versorgungskabel die Hebelast und braucht Winde mit Schleifring."
+          }
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E5",
+        "bezeichnung": "Energiequelle",
+        "alternativen": [
+          "Traktionsbatterie an Bord",
+          "Oberflächenstromversorgung über Tether oder Versorgungskabel"
+        ],
+        "auswahlkriterien": [
+          "Geforderte Einsatzdauer ohne Unterbrechung",
+          "Leistungsbedarf von Antrieb, Leuchten und Nutzlast",
+          "Zulässiger Kabeldurchmesser und Kabelwiderstand",
+          "Kindartikel: Batterie beim AUV, Oberflächenspeisung beim ROV, beide Lösungen bei der Unterwasserdrohne"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E13",
+            "beschreibung": "Oberflächenspeisung verlangt Leistungsleiter und einen dickeren Tether oder ein Versorgungskabel."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Die Batteriemasse muss ausgetrimmt werden oder entfällt."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Bei Batteriebetrieb kommen Batteriemanagementsystem beziehungsweise Batteriewächter hinzu."
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Batteriemeldungen gehen in die Zustandsüberwachung ein."
+          }
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E4",
+        "bezeichnung": "Leistungsart von Antrieb und Werkzeugen",
+        "alternativen": [
+          "Vollelektrisch mit Motorreglern",
+          "Elektrohydraulisch mit Hydraulikaggregat und Servoventilen"
+        ],
+        "auswahlkriterien": [
+          "Leistungs- und Kraftbedarf von Thrustern, Manipulatoren und Werkzeugen",
+          "Fahrzeuggröße und Eingriffsaufgabe",
+          "Kindartikel: elektrohydraulisch nur beim schweren Arbeits-ROV, vollelektrisch bei Unterwasserdrohne, AUV und kleineren ROV"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E12",
+            "beschreibung": "Hydraulikaggregat mit Pumpenmotor, Hydraulikpumpe und Ausgleichsbehälter sowie Ventilblock kommen hinzu."
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Manipulatoren und Werkzeuge werden hydraulisch statt elektrisch angeschlossen."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Die Energiewandlung muss einen großen Pumpenmotor speisen."
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E2",
+        "bezeichnung": "Bauform und Kursführung",
+        "alternativen": [
+          "Offener Rahmen mit mehreren Thrustern und Kursführung durch Schubdifferenz",
+          "Torpedorumpf mit Heckpropeller und Ruderflossen"
+        ],
+        "auswahlkriterien": [
+          "Anteil von Streckenfahrt gegenüber Schweben und Positionshalten",
+          "Anbauraum für Nutzlast",
+          "Kindartikel: offener Rahmen überwiegend bei Unterwasserdrohne und ROV und in der Schwebebauweise des AUV, Torpedorumpf in der Marschfahrtbauweise des AUV"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Schubdifferenz übernimmt die Kursführung im Antriebssystem; beim Torpedorumpf treibt ein Hauptantrieb den Heckpropeller und ein eigenes Lenksystem mit Ruderflossen kommt hinzu."
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Offener Rahmen erleichtert Nutzlastanbau, der Torpedorumpf verlangt integrierte oder wechselbare Nutzlastsektionen."
+          }
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E14",
+        "bezeichnung": "Aussetz- und Bergeverfahren",
+        "alternativen": [
+          "Von Hand vom Ufer oder Kleinboot",
+          "Hebezeug mit Winde, A-Rahmen oder Kran beziehungsweise Heckrampe auf dem Schiff",
+          "Unterwasser-Andockstation"
+        ],
+        "auswahlkriterien": [
+          "Fahrzeugmasse und Größe",
+          "Verfügbare Plattform an der Oberfläche",
+          "Kindartikel: Handaussetzen bei Unterwasserdrohne und kleinem AUV, Hebezeug beim schweren ROV und großen AUV, Andockstation nur beim AUV"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Hebepunkt, Landekufen oder Andockmittel an der Fahrzeugstruktur."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Beim ROV speichert die Windentrommel das Versorgungskabel."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Eine Andockstation verlangt eine Ladeschnittstelle am Fahrzeug."
+          }
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E2",
+        "bezeichnung": "Druckaufnahme",
+        "alternativen": [
+          "Druckgehäuse bei Atmosphärendruck mit Kabeldurchführungen",
+          "Ölgefüllte, druckkompensierte Unterbringung im Wasser"
+        ],
+        "auswahlkriterien": [
+          "Einsatztiefe",
+          "Masse und Auftriebsbedarf",
+          "Wartungszugang",
+          "Kindartikel: beide Lösungen bei ROV und AUV, Druckgehäuse bei der Unterwasserdrohne"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Bei Druckkompensation ersetzt mehr Auftriebsmaterial den Auftrieb des Druckgehäuses."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Druckfeste Steckverbinder oder druckausgeglichene Leitungsübergänge statt Kabeldurchführungen."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Beim AUV Batterie im Druckgehäuse oder druckfeste, ölgefüllte Batterie."
+          }
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Muss das Fahrzeug während des Einsatzes in Echtzeit von einem Piloten geführt werden, oder genügt eine vorab geplante Mission mit Überwachung von der Oberfläche?",
+        "element_ids": [
+          "E1",
+          "E13",
+          "E9"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet zwischen ferngesteuerter Fahrzeugart (Unterwasserdrohne oder ROV) und AUV und damit über das Kabel- und Tether-Management-System.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Wie lange muss ein einzelner Einsatz ohne Unterbrechung dauern, und darf dafür eine Kabelverbindung zur Oberfläche bestehen?",
+        "element_ids": [
+          "E5",
+          "E13"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängt ab, ob eine Traktionsbatterie an Bord oder eine Oberflächenstromversorgung über das Kabel vorgesehen wird.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Soll das Fahrzeug Manipulatoren oder Werkzeuge mit hohen Kräften betreiben, oder beschränkt sich die Aufgabe auf Beobachtung und Messung?",
+        "element_ids": [
+          "E4",
+          "E7",
+          "E12"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet über vollelektrische oder elektrohydraulische Leistungsart und damit über das Hydraulikaggregat; bei hohen Kräften kommt nur das Arbeits-ROV in Frage.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Überwiegen lange Streckenfahrten über große Flächen oder Schweben und Positionshalten an einem Objekt?",
+        "element_ids": [
+          "E2",
+          "E4"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängt ab, ob ein offener Rahmen mit Thrustern oder ein Torpedorumpf mit Ruderflossen und eigenem Lenksystem gewählt wird.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Von welcher Plattform wird das Fahrzeug ausgesetzt und geborgen: vom Ufer oder Kleinboot, von einem Schiff mit Hebezeug oder über eine Unterwasser-Andockstation?",
+        "element_ids": [
+          "E14",
+          "E2"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Die Antwort legt das Bergungs- und Landesystem, den Hebepunkt und gegebenenfalls Ladeschnittstelle und Andockmittel fest.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Welche Datenmenge muss während des Tauchgangs an die Oberfläche übertragen werden, und welche darf an Bord gespeichert und nach der Bergung ausgelesen werden?",
+        "element_ids": [
+          "E9",
+          "E6"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängt ab, ob ein Tether für Video in Echtzeit nötig ist oder eine akustische Verbindung mit Datenspeicher an Bord genügt.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "In welcher Tiefe, bei welcher Strömung und welchem Seegang soll das Fahrzeug arbeiten, und genügt eine Person mit Kleinboot oder steht ein Schiff mit Hebezeug und Bedienmannschaft zur Verfügung?",
+        "element_ids": [
+          "E1",
+          "E13",
+          "E14"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet zwischen tragbarer Unterwasserdrohne mit dünnem Tether und schiffsgestütztem ROV mit Versorgungskabel, Tether-Management und Bergungs- und Landesystem.",
+        "variante_ids": [
+          "V1",
+          "V5"
+        ]
+      },
+      {
+        "id": "K8",
+        "frage": "Welche größte Einsatztiefe muss das Fahrzeug erreichen?",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängt ab, ob die Elektronik im Druckgehäuse bei Atmosphärendruck oder ölgefüllt und druckkompensiert untergebracht wird und welcher Auftriebswerkstoff nötig ist.",
+        "variante_ids": [
+          "V6"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "thema": "Tauchtiefe und Druckfestigkeit",
+        "kenngroessen": [
+          "Einsatztiefe",
+          "Druckfestigkeit der Gehäuse",
+          "Restauftrieb"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E5"
+        ],
+        "thema": "Einsatzdauer und Energiebudget",
+        "kenngroessen": [
+          "Einsatzdauer je Tauchgang",
+          "Energieinhalt der Traktionsbatterie",
+          "Übertragbare Leistung über das Kabel"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E13",
+          "E9"
+        ],
+        "thema": "Einsatzradius und Datenverbindung",
+        "kenngroessen": [
+          "Tether- beziehungsweise Kabellänge",
+          "Datenrate zur Oberfläche",
+          "Reichweite der akustischen Verbindung"
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E9"
+        ],
+        "thema": "Navigationsgenauigkeit",
+        "kenngroessen": [
+          "Positionsfehler je Fahrtstrecke",
+          "Tiefenmessgenauigkeit"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Taxonomie: Die englischsprachige Enzyklopädie (Q1) verwendet „underwater drones“ als Synonym für alle unbemannten Unterwasserfahrzeuge, der Kindartikel A-0084 „Unterwasserdrohne“ dagegen eng für Micro- und Mini-ROV; A-0084 und A-0085 grenzen sich nur über Größe und Logistik ab. Klärung im Inventar, ob die Bezeichnung von A-0084 präzisiert wird (etwa tragbares Micro- und Mini-ROV).",
+    "Taxonomie: Unterwassergleiter mit Auftriebsantrieb, hybride ROV-AUV, drahtlos (akustisch) gesteuerte ROV, geschleppte Systeme und bionische Unterwasserfahrzeuge sind durch keinen Kindartikel abgedeckt (Q4, Abschnitte II-C und II-D; A-0086 schließt Gleiter aus). Klärung im Inventar, ob eigene Artikel vorgesehen sind.",
+    "Widerspruch zwischen Kindartikeln (Zuordnung): Kamera unter Beleuchtung und Sicht (A-0084 E52, A-0085 E67) gegenüber Nutzlastsystem (A-0086 E38); die Zuordnungsliste der Glossarausgabe nennt nur das Kamera-Monitor-System. Glossarklärung erforderlich.",
+    "Widerspruch zwischen Kindartikeln (Zuordnung): Ortungsbake unter Assistenz und Sicherheit (A-0085 E63) gegenüber Bergungs- und Landesystem (A-0086 E66); bildgebendes Sonar unter Nutzlastsystem (A-0084 E29) gegenüber Umfeldsensorik unter Assistenz und Sicherheit (A-0085 E59). Glossarklärung erforderlich.",
+    "Widerspruch zwischen Kindartikeln (Zuordnung): Batterieüberwachung als Batteriewächter unter Assistenz und Sicherheit (A-0084 E49) gegenüber Batteriemanagementsystem unter Energieversorgungssystem (A-0086 E26). Glossarklärung erforderlich.",
+    "Recherche: Unmanned Undersea Vehicle Master Plan der US Navy (Größenklassen unbemannter Unterwasserfahrzeuge); der Abruf über navy.mil und apps.dtic.mil wurde in diesem Lauf abgelehnt. Suchbegriffe: UUV Master Plan 2004 vehicle classes man-portable heavyweight large.",
+    "Recherche: National Research Council, Undersea Vehicles and National Needs (Tabelle zur Abgrenzung von ROV und AUV); der Abruf über nap.nationalacademies.org wurde in diesem Lauf abgelehnt.",
+    "Recherche: Regelwerke oder Klassifikationsvorschriften für unbemannte Unterwasserfahrzeuge mit Geltungsbereich (Suchbegriffe: classification rules unmanned underwater vehicles; IMCA remotely operated vehicle guidance; Klassifikationsregeln Unterwasserfahrzeuge), um Anforderungsthemen mit Regelwerken zu belegen."
+  ]
+}

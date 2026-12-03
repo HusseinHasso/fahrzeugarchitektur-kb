@@ -1,0 +1,998 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0161",
+  "artikeltyp": "uebersicht",
+  "titel": "Luftfahrzeuge",
+  "betrachtungsumfang": "Übersicht über die Luftfahrzeuge (Gruppe Luftfahrzeuge, Recherchepfad Luftfahrzeuge), das heißt Fahrzeuge, die sich durch Reaktionen der Luft in der Atmosphäre halten, mit den fünf Kindartikeln Leichter als Luft (A-0162), Schwerer als Luft (A-0165), Ultraleichtfluggeräte (A-0169), Unbemannte Luftfahrzeuge (A-0171) und Sonderluftfahrzeuge (A-0173), alle selbst Übersichten: gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Die Antriebsarten der Kindartikel (ohne eigenen Vortrieb, Kraftstoff mit Verbrennungsmotor, Turbine oder Strahltriebwerk, batterieelektrisch, turboelektrisch, Brennstoffzelle, solarelektrisch, kabelgebunden über Tether) werden nur vergleichend behandelt; ihre Energiespeicher und Energiewandler sind in den Kindartikeln und deren Blattartikeln modelliert oder dort ausgeschlossen und gehören nicht zum Modell dieser Übersicht. Begriffe nach der Verordnung (EU) 2018/1139 (EU, Zivilluftfahrt) und § 1 Abs. 2 LuftVG (Deutschland). Raketen und Raumfahrzeuge, Luftkissenfahrzeuge und Flugmodelle nur zur Abgrenzung; Gleitschirme ohne Motor, Flugschrauber, Schwingenflugzeuge, unbemannte Hubschrauber, unbemannte Freiballone, Solarballone, Ballonbündel, Hebeballone und personentragende unbemannte Luftfahrzeuge deckt kein Kindartikel ab; Heißluft-, Hybrid- und ferngesteuerte Luftschiffe erscheinen nur als Unterscheidungsmerkmal in A-0162.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0162",
+    "A-0165",
+    "A-0169",
+    "A-0171",
+    "A-0173"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit (Ursprungsfassung, deutsche Sprachfassung)",
+      "urheber": "Europäisches Parlament und Rat der Europäischen Union",
+      "stand": "2018-07-04",
+      "url": "http://publications.europa.eu/resource/celex/32018R1139.DEU.xhtml",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Luftverkehrsgesetz (LuftVG), § 1 (Textwiedergabe)",
+      "urheber": "Bundesrepublik Deutschland; Wiedergabe buzer.de",
+      "stand": "§ 1 in der Fassung des Vierzehnten Gesetzes zur Änderung des Luftverkehrsgesetzes vom 8. Mai 2012",
+      "url": "https://www.buzer.de/1_LuftVG.htm",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Luftfahrzeug",
+      "urheber": "Wikipedia, die freie Enzyklopädie (deutschsprachig)",
+      "stand": null,
+      "url": "https://de.wikipedia.org/wiki/Luftfahrzeug",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Luftfahrzeugklasse",
+      "urheber": "Wikipedia, die freie Enzyklopädie (deutschsprachig)",
+      "stand": null,
+      "url": "https://de.wikipedia.org/wiki/Luftfahrzeugklasse",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Aircraft",
+      "urheber": "Wikipedia, the free encyclopedia (englischsprachig)",
+      "stand": null,
+      "url": "https://en.wikipedia.org/wiki/Aircraft",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "In der Europäischen Union bezeichnet die Verordnung (EU) 2018/1139 als Luftfahrzeug jede Maschine, die sich aufgrund von Reaktionen der Luft, mit Ausnahme von Reaktionen der Luft gegenüber der Erdoberfläche, in der Atmosphäre halten kann; ein unbemanntes Luftfahrzeug wird ohne einen an Bord befindlichen Piloten autonom oder ferngesteuert betrieben oder ist dafür konstruiert. Das deutsche Luftverkehrsgesetz (§ 1 Abs. 2 LuftVG, Geltungsbereich Deutschland) zählt Flugzeuge, Drehflügler, Luftschiffe, Segelflugzeuge, Motorsegler, Frei- und Fesselballone, Rettungsfallschirme, Flugmodelle, Luftsportgeräte und sonstige Geräte auf, die in Höhen von mehr als dreißig Metern über Grund oder Wasser betrieben werden können. Raumfahrzeuge, Raketen und ähnliche Flugkörper gelten als Luftfahrzeuge, solange sie sich im Luftraum befinden, ebenso unbemannte Fluggeräte einschließlich ihrer Kontrollstation, die nicht zu Zwecken des Sports oder der Freizeitgestaltung betrieben werden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Artikel 3 Nr. 28 („Luftfahrzeug“) und Nr. 30 („unbemanntes Luftfahrzeug“)"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "§ 1 Abs. 2 Satz 1 Nr. 1 bis 11, Satz 2 und Satz 3"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Nach der deutschsprachigen Enzyklopädie ist Luftfahrzeug der Oberbegriff für Fahrzeuge, die hauptsächlich und beabsichtigt im Luftraum unterwegs sind. Luftfahrzeuge leichter als Luft schweben durch statischen Auftrieb, solche schwerer als Luft fliegen mit dynamischem Auftrieb, jeweils ohne oder mit Kraftantrieb; Raketen nutzen keines von beiden. Die englischsprachige Enzyklopädie nennt die Gruppen Aerostaten und Aerodyne: Aerostaten tragen sich ohne Vorwärtsbewegung durch Gaszellen mit Traggas oder Heißluft und steuern ihre Höhe über ihr Gewicht, Aerodyne brauchen Anströmung an Tragfläche oder Rotor oder nach unten gerichteten Triebwerksschub und steuern die Höhe mit Steuerflächen oder über die Geschwindigkeit. Luftfahrzeugklassen gruppieren nach Konstruktions- und Funktionsweise und unterscheiden sich je Staat; die Schweiz und Österreich trennen zusätzlich nach eigenem Antrieb, Österreich führt unbemannte Luftfahrzeuge als eigene Art.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Einleitung; Abschnitt Systematik"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitte Heavier-than-air, Aerostats und Aerodynes"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Einleitung; Abschnitte Schweiz und Österreich"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "In dieser Wissensbasis gliedern sich die Luftfahrzeuge in fünf Kindartikel, die selbst Übersichten sind: Leichter als Luft mit Ballonen und Luftschiff, Schwerer als Luft mit Starrflüglern, Drehflüglern und Mischformen, Ultraleichtfluggeräte mit Ultraleichtflugzeug, Motorschirm und Hängegleiter, Unbemannte Luftfahrzeuge mit den Drohnen sowie Sonderluftfahrzeuge mit Flugauto und Solarflugzeug. Die ersten beiden Zweige trennt das Auftriebsprinzip; die übrigen drei schneiden quer dazu nach Zulassungsklasse, Besatzung oder abweichendem Grundprinzip, und ihre beschriebenen Fahrzeugarten tragen sich aerodynamisch. Raketen führt die Wissensbasis bei den Raumfahrzeugen; Gleitschirme ohne Motor, Flugschrauber, Schwingenflugzeuge, unbemannte Hubschrauber, unbemannte Freiballone, Solarballone, Ballonbündel, Hebeballone und personentragende unbemannte Luftfahrzeuge beschreibt kein Kindartikel; Heißluft-, Hybrid- und ferngesteuerte Luftschiffe erscheinen im Kindartikel Leichter als Luft nur als Unterscheidungsmerkmal. Ihre Hauptsysteme sind mechanisch, elektrisch, stofflich, thermisch und informationstechnisch gekoppelt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0162/P3",
+              "A-0165/P3",
+              "A-0169/P5",
+              "A-0171/P3",
+              "A-0173/P4",
+              "A-0173/P8"
+            ],
+            "schluss": "Die fünf Kindartikel teilen das Taxon in zwei Zweige nach dem Auftriebsprinzip und drei quer dazu liegende Zweige, deren beschriebene Fahrzeugarten aerodynamisch getragen werden; die genannten Bauarten bleiben nach den Abgrenzungen der Kindartikel unbeschrieben oder erscheinen nur als Unterscheidungsmerkmal."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0162",
+            "A-0165",
+            "A-0169",
+            "A-0171",
+            "A-0173"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Kern aller Luftfahrzeuge",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Der Vergleich der fünf Grundmodelle ergibt einen schmalen gemeinsamen Kern. Fahrzeugsteuerung und Information, Energieversorgungssystem sowie Beleuchtung und Sicht stehen in jedem Grundmodell; nur dem Gas-Freiballon und dem unbeleuchteten gasgefüllten Werbeballon fehlt das Energieversorgungssystem, dem Hängegleiter fehlen Energieversorgungssystem und Beleuchtung und Sicht. Tragende Struktur, Bedienraum und Sicherheitssystem besetzen ebenfalls alle Zweige, aber unter wechselnden Glossarnamen: Fahrzeugstruktur und Fahrwerk oder, ohne Fahrwerk bei Ballon und Drohne, Fahrzeugstruktur; Cockpit oder Leitstand; Fahrerassistenz und Sicherheit oder Assistenz und Sicherheit. Das Auftriebs- und Trimmsystem führen vier Zweige als eigenes Hauptsystem, nur die Drohnen verteilen den Auftrieb auf Fahrzeugstruktur und Antriebssystem. Antriebssystem, Lenksystem, Nutzlastsystem sowie Elektrik und Elektronik sind verbreitet, fehlen aber etwa beim Freiballon oder Hängegleiter; Bremssystem, Thermomanagement sowie Neben- und Versorgungssysteme gehören in mindestens zwei Zweigen nicht zum Grundmodell.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0162/P4",
+              "A-0162/P6",
+              "A-0162/P12",
+              "A-0165/P5",
+              "A-0169/P6",
+              "A-0169/P11",
+              "A-0171/P6",
+              "A-0171/P14",
+              "A-0173/P5"
+            ],
+            "schluss": "Nur Fahrzeugsteuerung und Information, Energieversorgungssystem und Beleuchtung und Sicht stehen unter gleichem Namen in allen fünf Grundmodellen; Struktur, Bedienraum und Sicherheitssystem sind überall besetzt, aber verschieden benannt; das Auftriebs- und Trimmsystem fehlt nur im Grundmodell der Drohnen."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [
+            "A-0162",
+            "A-0165",
+            "A-0169",
+            "A-0171",
+            "A-0173"
+          ]
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Gemeinsam ist allen Zweigen der Wirkzusammenhang um den Auftrieb. Ein Auftriebserzeuger trägt das ganze Gewicht und leitet die Luftkraft über einen eng begrenzten Anschluss in die Fahrzeugstruktur und Fahrwerk: die Hülle über Lastgeschirr oder Verbindungsstruktur beim Aerostaten, die Tragfläche über den Flügelanschluss, den Rotor über den Rotormast, Kappe oder Drachenflügel über Aufhängung oder Hauptgestell, die Hubrotoren der Drohne über die Antriebsaufnahme. Verbrauch, Ballast und Zuladung verschieben Auftriebsbilanz oder Schwerpunkt; das Auftriebs- und Trimmsystem gleicht sie aus, beim Aerostaten über Brenner, Ventile, Ballast oder Ballonette, beim bemannten Aerodyn über Trimmung und Schwerpunktlage; die Drohnen gleichen ohne dieses Hauptsystem über Flugregler und Schubverteilung des Antriebssystems aus. Fahrzeugsteuerung und Information überwacht den Fahrzeugzustand, bestimmt die Position und überträgt Daten, Beleuchtung und Sicht gibt, außer beim Hängegleiter, Lichtsignale ab und macht das Fahrzeug kenntlich; das Energieversorgungssystem speist beide mit elektrischer Energie, wo sie Strom brauchen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0162/P5",
+              "A-0162/P15",
+              "A-0165/P4",
+              "A-0165/P6",
+              "A-0169/P6",
+              "A-0169/P7",
+              "A-0169/P11",
+              "A-0171/P6",
+              "A-0173/P5",
+              "A-0173/P6"
+            ],
+            "schluss": "In allen Zweigen leitet ein Auftriebserzeuger das Gewicht über einen Lastanschluss in die Struktur; Massenänderungen werden in allen Zweigen außer den Drohnen im Auftriebs- und Trimmsystem ausgeglichen, bei den Drohnen über Flugregler und Antriebssystem. Fahrzeugsteuerung und Information erfüllt überall dieselben Grundfunktionen, Beleuchtung und Sicht in allen Grundmodellen mit diesem Hauptsystem (nicht beim Hängegleiter)."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": [
+            "A-0162",
+            "A-0165",
+            "A-0169",
+            "A-0171",
+            "A-0173"
+          ]
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Zwei Auslegungsmuster ziehen sich zusätzlich durch das Taxon. Die Masse koppelt alle Hauptsysteme, weil Insassen, Nutzlast, Energieträger und Sicherheitsausrüstung um dieselbe Reserve konkurrieren; bei Ultraleichtfluggeräten, Flugauto und Solarflugzeug ist dieses Budget besonders knapp, bei Mischformen begrenzt die Schwebeflugleistung die Zuladung. Und jeder Zweig sieht ein Ausfallkonzept vor: Starrflügler gleiten weiter, Drehflügler landen in Autorotation, Ultraleichtfluggeräte und Sonderluftfahrzeuge führen ein Rettungsgerät oder einen Rettungsfallschirm, unbemannte Luftfahrzeuge eine Ausfallsicherung mit Rückkehr, Landung oder Flugbeendigung, Aerostaten eine Notentleerung der Hülle, die bei größeren Fesselballonen nach US-Vorschrift selbsttätig auslösen muss.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0162/P13",
+              "A-0165/P6",
+              "A-0165/P11",
+              "A-0169/P7",
+              "A-0169/P8",
+              "A-0171/P10",
+              "A-0171/P15",
+              "A-0173/P6"
+            ],
+            "schluss": "Alle Kindartikel beschreiben ein Massenbudget, das die Hauptsysteme koppelt, und eine Reaktion auf Ausfälle, die je Zweig in Auslegung oder Sicherheitssystem liegt."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0162",
+            "A-0165",
+            "A-0169",
+            "A-0171",
+            "A-0173"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Auftriebsprinzip und Auftriebserzeuger",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Erstes und taxonbildendes Merkmal ist das Auftriebsprinzip. Aerostaten tragen sich mit Heißluft oder Traggas ohne Vortriebsleistung, der Heißluftballon aber mit Heizleistung aus mitgeführtem Brennstoff; das Auftriebs- und Trimmsystem wird zum prägenden Hauptsystem, und Hülle, Brenner oder Ballonett bestimmen Struktur, Energieversorgungssystem sowie Neben- und Versorgungssysteme. Aerodyne brauchen dauernd Anströmung: an der starren Tragfläche von Starrflügler, Dreiachser, Flugauto und Solarflugzeug, am Drachenflügel oder an der Gleitschirmkappe der Ultraleichtfluggeräte, am Rotor des Drehflüglers, an Hubrotoren oder Tragflügel der Drohnen und an den Hub- und Schuberzeugern der Mischformen. Die Wahl legt Lastanschluss, Steuerprinzip des Lenksystems und Leistungsbedarf fest: Schweben gelingt mit Rotor, Hubrotoren oder Hub- und Schuberzeugern nur mit dauernder Antriebsleistung, die Tragfläche verlangt eine Mindestgeschwindigkeit, und der Tragschrauber trägt mit frei drehendem Rotor, kann aber nicht schweben.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "Q5",
+              "A-0162/P7",
+              "A-0162/P8",
+              "A-0165/P9",
+              "A-0165/P11",
+              "A-0169/P10",
+              "A-0171/P8",
+              "A-0173/P5"
+            ],
+            "schluss": "Das Auftriebsprinzip trennt Aerostaten, deren Auftriebs- und Trimmsystem ohne Vortriebsleistung trägt, von Aerodynen, deren Auftriebserzeuger Anströmung braucht und damit Lastanschluss, Steuerprinzip und Leistungsbedarf bestimmt."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0162",
+            "A-0165",
+            "A-0169",
+            "A-0171",
+            "A-0173"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Vortrieb und Energiequelle",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Zweites Merkmal sind Vortrieb und Energiequelle. Ohne eigenen Vortrieb fahren Frei- und Fesselballone und segeln Segelflugzeug und Hängegleiter; sie nutzen Wind oder Aufwind und brauchen Starthilfe durch Winde, Schlepp oder Fußstart. Angetriebene Fahrzeugarten vom Luftschiff über Starr- und Drehflügler bis zum Flugauto speichern die Energie überwiegend als Kraftstoff für Verbrennungsmotor, Turbine oder Strahltriebwerk. Batterieelektrische Antriebe behandeln die Drohnen als Grundfall sowie Ultraleichtflugzeug, Motorschirm, VTOL-Flugzeug und das Klapptriebwerk des Segelflugzeugs, Brennstoffzellensysteme Drohnen und Solarflugzeug, die Energiegewinnung im Flug nur das Solarflugzeug, die Antriebsenergie über einen Tether nur der kabelgebundene Multicopter. Ballone ohne Vortrieb brauchen Energie nur für Brenner und Geräte, aus Gerätebatterien, Bordnetzbatterie, Bordstromaggregat oder, auch beim Fesselballon, über Leiter im Halteseil vom Boden. Elektrische Antriebe ergänzen das Energieversorgungssystem um eine Traktionsbatterie und das Thermomanagement um deren Temperierung, Turbinen liefern Zapfluft für Heizung, Kabinendruck oder Vereisungsschutz.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0162/P6",
+              "A-0162/P7",
+              "A-0162/P15",
+              "A-0165/P11",
+              "A-0165/P12",
+              "A-0169/P11",
+              "A-0171/P10",
+              "A-0173/P9"
+            ],
+            "schluss": "Vortrieb und Energiequelle verteilen sich ungleich über die Zweige; Kraftstoff ist die verbreitete Lösung, elektrische, Brennstoffzellen-, Solar- und Tether-Antriebe beschränken sich auf die genannten Fahrzeugarten und verändern Energieversorgungssystem und Thermomanagement; Ballone ohne Vortrieb speichern Energie nur für Brenner und Geräte oder beziehen Bordenergie vom Boden."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0162",
+            "A-0165",
+            "A-0169",
+            "A-0171",
+            "A-0173"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Besatzung und Führung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Drittes Merkmal ist, wer das Luftfahrzeug führt. Die beschriebenen Fahrzeugarten schwerer als Luft und die Ultraleichtfluggeräte sind bemannt und werden aus dem Cockpit geführt, bei Ultraleichtfluggeräten aus Sitz oder Gurtzeug ohne Flugregelung. Drohnen, das große Aerostat und das unbemannte Solarflugzeug ersetzen das Cockpit durch einen Leitstand oder eine Bodenkontrollstation, die den Flugbetrieb von außen leitet; Fahrzeugsteuerung und Information erhält eine Datenverbindung zum Boden und bei gelenkten Fahrzeugen eine Bordautomatik, und das Sicherheitssystem muss ohne Besatzung auf Verbindungsverlust reagieren. Mit steigendem Autonomiegrad wandert Verantwortung vom Leitstand in die Bordautomatik, und eine Umfelderfassung ersetzt das Ausweichen durch den Fernpiloten. Beim Passagier-Fesselballon teilen sich Ballonführer an Bord und Winde am Boden die Führung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0162/P10",
+              "A-0165/P7",
+              "A-0169/P7",
+              "A-0171/P5",
+              "A-0171/P12",
+              "A-0173/P10"
+            ],
+            "schluss": "Ohne Führung an Bord tritt in allen betroffenen Zweigen ein Leitstand an die Stelle des Cockpits, und Fahrzeugsteuerung und Information sowie das Sicherheitssystem übernehmen Datenverbindung, Automatik und Ausfallreaktion."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0162",
+            "A-0165",
+            "A-0169",
+            "A-0171",
+            "A-0173"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Rechtsrahmen und Zulassungsweg",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Viertes Merkmal ist der Rechtsrahmen, der je Rechtsraum verschieden an Masse, Sitzzahl, Mindestgeschwindigkeit, Besatzung, Betriebsart oder Bauvorschrift anknüpft. Ultraleichtfluggeräte sind über solche Grenzwerte definiert, die Massenbudget, Tragwerksgröße, Sitzzahl, Rettungsgerät und Kraftstoffvorrat festlegen. Unbemannte Luftfahrzeuge ordnet in der Europäischen Union die Betriebskategorie ein, die Leitstand, Ausfallsicherung und Nutzlast zugleich beschränkt. Sonderluftfahrzeuge fliegen als Einzelstücke oder Prototypen ohne Musterzulassung in einer beschränkten Zulassungsform, in den USA etwa mit experimentellem Lufttüchtigkeitszeugnis; wird eine Musterzulassung angestrebt, stammen ihre Anforderungen aus Flugzeugvorschriften, bei Straßenfähigkeit zusätzlich aus Kraftfahrzeugrecht und für neuartige Bestandteile aus Sonderanforderungen. Der Rechtsrahmen ändert die Hauptsysteme selten grundsätzlich, bestimmt aber Grenzwerte und Herkunft ihrer Anforderungen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0169/P5",
+              "A-0169/P8",
+              "A-0169/P13",
+              "A-0171/P12",
+              "A-0171/P15",
+              "A-0173/P7"
+            ],
+            "schluss": "Der Rechtsrahmen knüpft in den Zweigen an unterschiedliche Merkmale an und legt vor allem Grenzwerte und Herkunft der Anforderungen fest, nicht die Hauptsystemstruktur."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0169",
+            "A-0171",
+            "A-0173"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Luftfahrzeuge teilen damit ein Grundmodell um Auftriebserzeuger und Lastpfad und unterscheiden sich in Auftriebsprinzip, Vortrieb und Energiequelle, Besatzung und Führung sowie Rechtsrahmen. Für die Wahl des Kindartikels ist zuerst zu prüfen, ob die Aufgabe ein abweichendes Grundprinzip wie Straßenfähigkeit oder Energiegewinnung im Flug verlangt; dann beginnt die Modellierung bei den Sonderluftfahrzeugen. Sonst führt langes Verweilen ohne Vortriebsleistung zu Leichter als Luft, das auch das vom Leitstand geführte große Aerostat beschreibt, obwohl die unbemannten Luftfahrzeuge unbemannte Ballone zu ihrem Taxon zählen; unbemannte Freiballone beschreibt keiner der beiden. Ein Aerodyn ohne Person an Bord gehört zu den unbemannten Luftfahrzeugen, ein bemanntes für ein oder zwei Insassen mit Tragflügel, geringer Masse und vereinfachter Zulassung zu den Ultraleichtfluggeräten, jedes andere bemannte Aerodyn zu Schwerer als Luft.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P7",
+              "A-0162/P3",
+              "A-0162/P10",
+              "A-0162/P11",
+              "A-0165/P16",
+              "A-0169/P14",
+              "A-0171/P3",
+              "A-0171/P13",
+              "A-0173/P10",
+              "A-0173/P11"
+            ],
+            "schluss": "Die Wahlregeln der Kindartikel lassen sich zu einer Folge zusammensetzen: abweichendes Grundprinzip, dann Auftriebsprinzip, dann Besatzung, dann Masse- und Zulassungsklasse."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0162",
+            "A-0165",
+            "A-0169",
+            "A-0171",
+            "A-0173"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "In SysML bildet ein abstrakter Block Luftfahrzeug den Grundblock. Einziger Pflichtteil ist Fahrzeugstruktur und Fahrwerk mit optionalem Fahrwerk; Fahrzeugsteuerung und Information, Energieversorgungssystem, Beleuchtung und Sicht sowie das Auftriebs- und Trimmsystem, das die Drohnen nicht belegen, erhalten eine Multiplizität ab null. Alle Spezialisierungen außer dem Unbemannten Luftfahrzeugsystem machen Fahrzeugsteuerung und Information verbindlich. Bedienraum und Sicherheitssystem sind abstrakte Teile, die die Spezialisierungen als Cockpit oder Leitstand und als Fahrerassistenz und Sicherheit oder Assistenz und Sicherheit festlegen. Antriebssystem, Lenksystem, Nutzlastsystem, Elektrik und Elektronik, Bremssystem, Thermomanagement, Neben- und Versorgungssysteme sowie Bergungs- und Landesystem sind optionale Teile. Die Grundblöcke der Kindartikel spezialisieren ihn, etwa Luftfahrzeug → Luftfahrzeug schwerer als Luft → Drehflügler → Auftriebs- und Trimmsystem → Rotor → Rotorkopf, Luftfahrzeug → Luftfahrzeug leichter als Luft → Ballon → Fesselballon → Kabel- und Tether-Management-System → Winde und Luftfahrzeug → Unbemanntes Luftfahrzeugsystem → Drohne → Antriebssystem → Hubantrieb → Hubmotoren.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "A-0162/P12",
+              "A-0165/P17",
+              "A-0169/P15",
+              "A-0171/P5",
+              "A-0171/P14",
+              "A-0173/P12"
+            ],
+            "schluss": "Ein Grundblock mit Fahrzeugstruktur und Fahrwerk als einzigem Pflichtteil, optionalen und abstrakten Teilen nimmt die Grundblöcke aller fünf Kindartikel als Spezialisierungen auf, ohne einem Kindartikel zu widersprechen, weil jede Spezialisierung optionale Teile verbindlich machen kann und das Unbemannte Luftfahrzeugsystem Fahrzeugsteuerung und Information optional lässt."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0162",
+            "A-0165",
+            "A-0169",
+            "A-0171",
+            "A-0173"
+          ]
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Auftriebsprinzip, Energiequelle und Besatzung werden Variationspunkte des Grundblocks, der Rechtsrahmen ein Paket aus Anforderungen und Constraint-Blöcken je Rechtsraum, das quer zu den Spezialisierungen an Masse, Sitzzahl, Mindestgeschwindigkeit oder Betriebskategorie bindet. Taxonweit wiederverwendbar sind der Lastport vom Auftriebserzeuger zur Struktur mit Ausprägungen für Hülle, Flügel, Rotor und Hubantrieb, Auftriebsbilanz und Schwerpunktrechnung als parametrische Modelle, das Teilmodell Rettung und Ausfallsicherung, die Datenverbindung zwischen Leitstand und Fahrzeugsteuerung und Information sowie Kraftstoff- und Batterieanschluss des Antriebs. Blockdefinitionsdiagramme zeigen die Spezialisierung, interne Blockdiagramme Last-, Energie- und Datenflüsse, Zustandsdiagramme die Flugphasen bis zu Rettung, Notlandung oder Flugbeendigung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0162/P13",
+              "A-0165/P18",
+              "A-0169/P15",
+              "A-0169/P16",
+              "A-0171/P15",
+              "A-0173/P13"
+            ],
+            "schluss": "Die in den Kindartikeln genannten wiederverwendbaren Teilmodelle lassen sich zu taxonweiten Teilmodellen verallgemeinern, die am Grundblock Luftfahrzeug hängen."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0162",
+            "A-0165",
+            "A-0169",
+            "A-0171",
+            "A-0173"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Luftfahrzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P11",
+          "P12"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur und Fahrwerk",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P12"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P7",
+          "P12"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E4",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P8",
+          "P12"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E5",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P9",
+          "P12"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E6",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P12"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P7"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P9"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Fahrzeug kenntlich machen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Luftkraft und Gewichtskraft",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Lastanschluss des Auftriebserzeugers (Lastgeschirr, Flügelanschluss, Rotormast, Aufhängung oder Antriebsaufnahme)"
+      },
+      {
+        "id": "S2",
+        "von": "E4",
+        "nach": "E5",
+        "art": "elektrisch",
+        "medium": "Bordstrom",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Bordstromanschluss von Instrumenten, Funk und Bordautomatik"
+      },
+      {
+        "id": "S3",
+        "von": "E4",
+        "nach": "E6",
+        "art": "elektrisch",
+        "medium": "Bordstrom",
+        "absatz_ids": [
+          "P5"
+        ],
+        "schnittstelle": "Leuchtenanschluss"
+      },
+      {
+        "id": "S4",
+        "von": "E4",
+        "nach": "E3",
+        "art": "stoff",
+        "medium": "Brennstoff für den Brenner (Heißluft-Aerostaten)",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Brennstoffanschluss am Brenner"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "antrieb",
+        "grund": "Nicht gemeinsam: Freiballon, Fesselballon ohne Bordstromaggregat und Hängegleiter haben kein Antriebssystem; es ist optionaler Teil des Grundblocks und Gegenstand des Unterscheidungsmerkmals Vortrieb und Energiequelle (P8, P12)."
+      },
+      {
+        "kategorie": "lenkung",
+        "grund": "Nicht gemeinsam: Ballone haben kein Lenksystem, Multicopter lenken über das Antriebssystem; optionaler Teil des Grundblocks (P4, P12)."
+      },
+      {
+        "kategorie": "bremse",
+        "grund": "Nicht gemeinsam: fehlt im Grundmodell der Luftfahrzeuge leichter als Luft und der Drohnen sowie beim Motorschirm; optionaler Teil (P4, P12)."
+      },
+      {
+        "kategorie": "bedienraum",
+        "grund": "Kein eigenes Element im Grundmodell: Der Bedienraum heißt je nach Besatzung Cockpit oder Leitstand; er erscheint als abstrakter Teil, den die Spezialisierungen festlegen (P4, P9, P12)."
+      },
+      {
+        "kategorie": "aufbau_nutzlast",
+        "grund": "Nicht gemeinsam: Freiballon und Segelflugzeug führen kein Nutzlastsystem; optionaler Teil (P4, P12)."
+      },
+      {
+        "kategorie": "elektrik_elektronik",
+        "grund": "Nicht gemeinsam: Freiballon und Hängegleiter haben kein Bordnetz; optionaler Teil (P4, P12)."
+      },
+      {
+        "kategorie": "assistenz_sicherheit",
+        "grund": "Kein eigenes Element im Grundmodell: Das Sicherheitssystem heißt mit Führung an Bord Fahrerassistenz und Sicherheit, ohne sie Assistenz und Sicherheit; abstrakter Teil, den die Spezialisierungen festlegen (P4, P9, P12)."
+      },
+      {
+        "kategorie": "thermomanagement",
+        "grund": "Nicht gemeinsam: gehört im Grundmodell der Luftfahrzeuge leichter als Luft nur zum Luftschiff und fehlt im Grundmodell der Ultraleichtfluggeräte; optionaler Teil (P4, P12)."
+      },
+      {
+        "kategorie": "nebensysteme",
+        "grund": "Nicht gemeinsam: fehlt im Grundmodell der Ultraleichtfluggeräte und der Drohnen; optionaler Teil (P4, P12)."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E3",
+        "bezeichnung": "Auftriebsprinzip und Auftriebserzeuger",
+        "alternativen": [
+          "Aerostatischer Auftrieb mit Heißluft oder Traggas in einer Hülle",
+          "Aerodynamischer Auftrieb an starrer Tragfläche",
+          "Aerodynamischer Auftrieb an Drachenflügel oder Gleitschirmkappe",
+          "Aerodynamischer Auftrieb am Rotor, angetrieben oder frei drehend",
+          "Angetriebene Hubrotoren oder Hub- und Schuberzeuger, mit oder ohne Tragflügel für den Reiseflug"
+        ],
+        "auswahlkriterien": [
+          "Langes Verweilen oder Schweben ohne Vortriebsleistung (Leichter als Luft)",
+          "Schwebeflug und Senkrechtstart mit Antriebsleistung (Drehflügler und Mischformen bei Schwerer als Luft, Multicopter und hybride Senkrechtstarter bei Unbemannte Luftfahrzeuge)",
+          "Reisegeschwindigkeit, Reichweite und Startlauf (Starrflügler bei Schwerer als Luft, Dreiachser bei Ultraleichtfluggeräte, Flugauto und Solarflugzeug bei Sonderluftfahrzeuge, Flächendrohne)",
+          "Tragbarkeit, Fußstart und geringe Masse (Motorschirm und Hängegleiter bei Ultraleichtfluggeräte)"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Der Lastanschluss wechselt zwischen Lastgeschirr oder Verbindungsstruktur, Flügelanschluss, Rotormast, Aufhängung oder Hauptgestell und Antriebsaufnahme; ein Fahrwerk entfällt bei Ballon, Drohne und Fußstart."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Aerostaten brauchen keine Energie zum Tragen, Heißluft aber Brennstoff; Rotor, Hubrotoren und Hub- und Schuberzeuger verlangen im Schwebeflug dauernd Antriebsenergie."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Hüllensensorik beim Aerostaten, Flugregler mit Stabilisierung bei Hubrotoren und Mischformen, Steuermischer oder Flugsteuerungsrechner für den Übergang."
+          }
+        ],
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E4",
+        "bezeichnung": "Vortrieb und Energiequelle",
+        "alternativen": [
+          "Ohne eigenen Vortrieb mit Wind, Aufwind oder Starthilfe",
+          "Mitgeführter Kraftstoff für Verbrennungsmotor, Turbine oder Strahltriebwerk",
+          "Traktionsbatterie mit elektrischem Antrieb",
+          "Brennstoffzellensystem mit Wasserstoffspeicher",
+          "Energiegewinnung im Flug mit Solarzellenfeld und Nachtenergiespeicher",
+          "Energiezufuhr vom Boden über einen Tether"
+        ],
+        "auswahlkriterien": [
+          "Freie Fahrt oder Segelflug ohne Antrieb (Freiballon und Fesselballon bei Leichter als Luft, Segelflugzeug bei Schwerer als Luft, Hängegleiter bei Ultraleichtfluggeräte)",
+          "Reichweite und Flugdauer mit nachtankbarem Energieträger (Luftschiff, Starr- und Drehflügler, Flugauto)",
+          "Elektrischer Antrieb als Grundfall oder Variante (Drohnen bei Unbemannte Luftfahrzeuge, Ultraleichtflugzeug und Motorschirm bei Ultraleichtfluggeräte, VTOL-Flugzeug und Klapptriebwerk bei Schwerer als Luft)",
+          "Flugdauer über Tag und Nacht ohne Landung (Solarflugzeug bei Sonderluftfahrzeuge)",
+          "Ortsfester Dauerbetrieb (kabelgebundener Multicopter bei Unbemannte Luftfahrzeuge; Bordenergie beim Fesselballon bei Leichter als Luft)"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Kraftstoffverbrauch verschiebt Auftriebsbilanz oder Schwerpunkt, beim Luftschiff über Ballonette auszugleichen; Batterie und Tether ändern die Masse im Flug nicht."
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Motorträger, Triebwerksaufhängung oder Brandschott bei Verbrennungsantrieben, Solarzellen auf der Struktur beim Solarflugzeug, Tetheranschluss beim kabelgebundenen Multicopter."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Energiemanagement nach Ladezustand und Solarleistung beim Solarflugzeug, Betriebsarten mit Freigabebedingungen."
+          }
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E1",
+        "bezeichnung": "Besatzung und Führung",
+        "alternativen": [
+          "Bemannt mit Führung aus dem Cockpit",
+          "Bemannt mit Ballonführer an Bord und Winde am Boden",
+          "Unbemannt mit Fernpilot an Leitstand oder Bodenkontrollstation",
+          "Automatisiert oder autonom mit Überwachung oder ohne Eingriffsmöglichkeit des Fernpiloten"
+        ],
+        "auswahlkriterien": [
+          "Beförderung von Personen oder Mission ohne Personen an Bord (Drohnen bei Unbemannte Luftfahrzeuge, großes Aerostat bei Leichter als Luft, unbemanntes Solarflugzeug bei Sonderluftfahrzeuge)",
+          "Betrieb in oder außerhalb direkter Sicht",
+          "Risiko für Besatzung und Dritte sowie Flugdauer"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E5",
+            "beschreibung": "Datenverbindung zum Leitstand und, bei gelenkten Fahrzeugen, Bordautomatik, die das Fluggerät zwischen den Eingriffen führt."
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Kamera mit Videoverbindung ersetzt die Sicht aus dem Cockpit."
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Ohne Insassen entfallen Sitz- und Rückhalteanschlüsse; die Struktur nimmt Missionsausrüstung auf."
+          }
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E1",
+        "bezeichnung": "Rechtsrahmen und Zulassungsweg",
+        "alternativen": [
+          "Musterzulassung nach bestehenden Bauvorschriften",
+          "Vereinfachte oder zulassungsfreie Klasse über Masse-, Sitz- und Geschwindigkeitsgrenzen",
+          "Einordnung in eine Betriebskategorie für unbemannte Luftfahrzeuge",
+          "Beschränkte Zulassungsform für Einzelstücke und Prototypen mit Sonderanforderungen"
+        ],
+        "auswahlkriterien": [
+          "Rechtsraum des Betriebs",
+          "Sitzzahl, Masse und Mindestgeschwindigkeit (Ultraleichtfluggeräte)",
+          "Abwurf, gefährliche Güter, Startmasse oder Überflug von Menschenansammlungen (Unbemannte Luftfahrzeuge)",
+          "Stückzahl und Neuartigkeit der Bestandteile (Sonderluftfahrzeuge)"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Grenzen der Mindestgeschwindigkeit bestimmen Tragwerksgröße und Flächenbelastung."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Grenzen des Kraftstoffvorrats und das Massenbudget begrenzen den Energievorrat."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Die Betriebskategorie bestimmt Funktionen der Bordautomatik und die Bindung an den Leitstand."
+          }
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Verlangt die Aufgabe Straßenfähigkeit oder Energiegewinnung im Flug, soll das Luftfahrzeug ohne Person an Bord fliegen, und soll es sich aerostatisch oder aerodynamisch tragen?",
+        "element_ids": [
+          "E1"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, welcher Kindartikel und welches Grundmodell den Ausgangspunkt der Modellierung bilden.",
+        "variante_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Muss das Luftfahrzeug schweben, und darf es dafür dauernd Antriebsleistung aufwenden, oder genügt Auftrieb im Vorwärtsflug mit einer Tragfläche?",
+        "element_ids": [
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Auftriebserzeuger, Lastanschluss, Steuerprinzip und Energiebedarf ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Soll das Luftfahrzeug ohne eigenen Antrieb fliegen, und falls nicht, soll die Antriebsenergie als Kraftstoff, in einer Traktionsbatterie, aus einem Brennstoffzellensystem, über ein Solarzellenfeld oder über einen Tether bereitgestellt werden?",
+        "element_ids": [
+          "E4"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Energieversorgungssystem, Thermomanagement und der Ausgleich der Massenänderung im Flug ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Wird das Luftfahrzeug von einer Person an Bord, gemeinsam von Bord und Boden, von einem Fernpiloten am Leitstand oder automatisiert ohne Eingriff geführt?",
+        "element_ids": [
+          "E1",
+          "E5"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Bedienraum, Datenverbindung, Bordautomatik und Ausfallreaktion ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K8",
+        "frage": "Wie soll das Luftfahrzeug auf Ausfall von Antrieb, Auftriebserzeuger oder Datenverbindung reagieren: Gleitflug, Autorotation, Rettungsfallschirm für Insassen oder Gesamtsystem, Rückkehr oder Landung, Flugbeendigung oder Notentleerung der Hülle?",
+        "element_ids": [
+          "E1",
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Sicherheitssystem, Auslegung des Auftriebserzeugers und das Massenbudget für Rettungsgerät ab.",
+        "variante_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "In welchem Rechtsraum und in welcher Zulassungsklasse oder Betriebskategorie soll das Luftfahrzeug betrieben werden?",
+        "element_ids": [
+          "E1"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Massen-, Sitz- und Geschwindigkeitsgrenzen sowie die Herkunft der Anforderungen je Hauptsystem ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Welche Zuladung aus Insassen, Nutzlast und Energieträger muss das Luftfahrzeug tragen, und welcher Teil davon wird im Flug verbraucht oder abgegeben?",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Auslegung des Auftriebserzeugers, Lastanschluss und Trimmung ab."
+      },
+      {
+        "id": "K7",
+        "frage": "Soll das Luftfahrzeug auch bei Nacht betrieben werden?",
+        "element_ids": [
+          "E6"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Leuchten, Bordstrombedarf und Kenntlichmachung ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "thema": "Massenbudget und Schwerpunkt",
+        "kenngroessen": [
+          "Leermasse",
+          "höchstzulässige Startmasse",
+          "Zuladung",
+          "Schwerpunktlage",
+          "Auftriebsreserve"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E4"
+        ],
+        "thema": "Flugdauer und Energievorrat",
+        "kenngroessen": [
+          "Flugdauer",
+          "Reichweite",
+          "nutzbarer Energievorrat"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E6"
+        ],
+        "thema": "Kenntlichmachung",
+        "kenngroessen": [
+          "Sichtbarkeit bei Nacht",
+          "Anordnung der Leuchten"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Glossarklärung: Für Übersichten über Luftfahrzeuge mit und ohne Fahrwerk fehlt ein übergreifender Name der Kategorie struktur_fahrwerk (Fahrzeugstruktur und Fahrwerk, Fahrzeugstruktur), ebenso für bedienraum (Cockpit, Leitstand) und assistenz_sicherheit (Fahrerassistenz und Sicherheit, Assistenz und Sicherheit). Diese Übersicht führt struktur_fahrwerk unter dem Namen der Mehrheit der Kindartikel mit optionalem Fahrwerk und die beiden anderen als abstrakte Teile unter entfallene_kategorien.",
+    "Taxonomie: Das vom Leitstand geführte große Aerostat beschreibt A-0162 (P10, über A-0163); A-0171 zählt unbemannte Fesselballone zu seinem Taxon und führt sie in V1 als durch keinen Artikel beschrieben. Im Inventar Mehrfachzuordnung oder Verweis festlegen.",
+    "Taxonomie: Ultraleichte Tragschrauber und Hubschrauber gelten rechtlich als Ultraleichtfluggeräte (A-0169/P5), stehen aber unter Drehflügler (A-0165); Gleitschirme ohne Motor, Flugschrauber, Schwingenflugzeuge, unbemannte Hubschrauber, ferngesteuerte Luftschiffe und personentragende unbemannte Luftfahrzeuge deckt kein Kindartikel ab. Im Inventar klären, ob Artikel unter Luftfahrzeuge vorgesehen sind.",
+    "Vereinheitlichung Kindartikel: Der Auftrieb liegt bei den Drohnen (A-0171) in Fahrzeugstruktur und Antriebssystem statt im Auftriebs- und Trimmsystem, die Hub- und Schuberzeuger der Mischformen teils im Auftriebs- und Trimmsystem, teils im Antriebssystem (A-0165/P6); Füllen, Festhalten und Notentleerung der Aerostaten sind in A-0162 uneinheitlich zugeordnet. Vor Zusammenführung des Grundblocks Luftfahrzeug angleichen.",
+    "Recherche Norm: ICAO Annex 7 (Aircraft Nationality and Registration Marks) mit der Einteilung der Luftfahrzeuge in Aerostaten und Aerodyne als international gültiger Beleg für P2 und P3; die ICAO-Website lieferte in diesem Lauf nur eine Zugriffssperre. Ebenso ICAO Annex 1 mit den Luftfahrzeugkategorien, die in diesem Lauf nur über Q4 gelesen wurden.",
+    "Recherche Norm: Primärtext von § 1 LuftVG bei gesetze-im-internet.de; der Abruf brach in diesem Lauf ab, gelesen wurde die Textwiedergabe Q2.",
+    "Recherche Fachliteratur: fahrzeugartübergreifender Vergleich von Aerostaten und Aerodynen nach Lastpfad, Leistungsbedarf und Ausfallkonzept (Suchbegriffe: aircraft classification aerostat aerodyne design comparison, Raymer Aircraft Design, Khoury Airship Technology, Austin Unmanned Aircraft Systems), um die aus den Kindartikeln hergeleiteten Absätze P4 bis P10 zu belegen."
+  ]
+}

@@ -1,0 +1,2778 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0089",
+  "artikeltyp": "blatt",
+  "titel": "Freiballon",
+  "betrachtungsumfang": "Generische Referenzarchitektur des bemannten, im Betrieb nicht verankerten Freiballons in den Bauweisen Heißluftballon, Gasballon und Ballon mit Heißluft und nicht brennbarem Traggas (Rozière), vom Sport- und Wettbewerbsballon bis zum Passagierballon mit Abteilkorb, einschließlich der zum Ballon gehörenden Bodenausrüstung für Aufrüsten und Betanken. Der Freiballon hat keinen Antrieb und damit keine Antriebsart; er fährt mit dem Wind. Für den Auftrieb betrachtet werden beim Heißluftballon der Energiespeicher Brennstoffflaschen mit Flüssiggas (Propan) und der Energiewandler Brenner, beim Gasballon das Traggas Wasserstoff oder Helium ohne Energiewandler, beim Rozière-Ballon beides. Ausdrücklich ausgeschlossen sind gefesselte Ballone, Heißluft-Luftschiffe und andere motorgetriebene Luftschiffe, unbemannte Ballone (Wetter-, Stratosphären- und Forschungsballone), Solarballone und Ballonbündel; Verfolgerfahrzeug und Transportanhänger liegen außerhalb der Systemgrenze und erscheinen nur als Schnittstelle.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Balloon Flying Handbook (FAA-H-8083-11B), Chapter 2: Hot Air Balloon Design, Systems, & Theory",
+      "urheber": "U.S. Department of Transportation, Federal Aviation Administration, Flight Standards Service",
+      "stand": "Ausgabe 2024 (ersetzt FAA-H-8083-11A von 2008)",
+      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/Balloon_Flying_Handbook_FAA-H-8083-11B/bfh_chapter_2.pdf",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Title 14 Code of Federal Regulations, Part 31 – Airworthiness Standards: Manned Free Balloons",
+      "urheber": "Federal Aviation Administration; veröffentlicht im Electronic Code of Federal Regulations (eCFR)",
+      "stand": "eCFR-Fassung zum 1. November 2026",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-31",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Verordnung (EU) 2018/395 der Kommission vom 13. März 2018 zur Festlegung detaillierter Vorschriften für den Flugbetrieb mit Ballonen gemäß der Verordnung (EG) Nr. 216/2008 (Anhang II Teil-BOP)",
+      "urheber": "Europäische Kommission; Amtsblatt der Europäischen Union L 71 vom 14.3.2018, abgerufen über EUR-Lex",
+      "stand": "Erstveröffentlichung vom 14.3.2018 (nicht die konsolidierte Fassung)",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32018R0395",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Heißluftballon",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "am Abrufdatum abgerufene Fassung (Quelltext)",
+      "url": "https://de.wikipedia.org/wiki/Hei%C3%9Fluftballon",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Gasballon",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "Revision 271597458 vom 24. Oktober 2026",
+      "url": "https://de.wikipedia.org/wiki/Gasballon",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Nach der Verordnung (EU) 2018/395 über den Flugbetrieb mit Ballonen (Geltungsbereich EU-Mitgliedstaaten, ohne gefesselte Gasballone) ist ein Ballon ein bemanntes, nicht motorgetriebenes Luftfahrzeug leichter als Luft, das ein Gas leichter als Luft oder ein bordseitiger Brenner in der Luft hält; ein Freiballon ist im Betrieb nicht kontinuierlich mit einem festen Punkt verankert. Unterschieden werden Heißluftballon, Gasballon und der Ballon, dessen Auftrieb Heißluft und ein nicht brennbares Gas gemeinsam bewirken (Q3). Nach dem Ballonhandbuch der US-Luftfahrtbehörde FAA fährt ein Ballon mit dem Wind und kann nicht kontrolliert durch die Luft angetrieben werden; als hybride Bauart nennt es den Rozière-Ballon (Q1).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Artikel 1 Absatz 2; Artikel 2 Nummern 1, 2, 4, 5 und 6; Artikel 5"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Physics“, Absätze 1 und 2"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Zweck des Freiballons ist die Beförderung von Pilot und Fahrgästen bei Sport-, Wettbewerbs- und gewerblichen Rundfahrten. Ohne Vortrieb beschränkt sich die Architektur auf Erzeugung und Regelung des statischen Auftriebs, die Lastkette von der Hülle zum Korb sowie Information, Sicherheit, Landung und Bodenbetrieb; die Hauptsysteme sind mechanisch, stofflich, thermisch und informationstechnisch gekoppelt. Für eine Dekomposition, etwa in SysML, wird der Freiballon in Hauptsysteme, Subsysteme und Komponenten zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "Q3 Artikel 2 Nummern 8 und 9 sowie Artikel 3 Absatz 2: Wettbewerbsfahrten, Schaufahrten und gewerblicher Flugbetrieb mit Ballonen",
+              "Q4 Abschnitt „Ballonsport“: Wettbewerbe bis zur Weltmeisterschaft",
+              "Ohne Vortrieb bleiben als technische Aufgaben Auftrieb, Lastübertragung, Information, Sicherheit, Landung und Bodenbetrieb"
+            ],
+            "schluss": "Der Freiballon ist ein Gesamtsystem ohne Antrieb, dessen Hauptsysteme Auftrieb, Lastkette und Begleitfunktionen abdecken und über mechanische, stoffliche, thermische und informationstechnische Schnittstellen gekoppelt sind."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E2",
+      "absaetze": [
+        {
+          "absatz_id": "P3",
+          "text": "Die Hülle eines Heißluftballons besteht nach dem FAA-Handbuch meist aus leichtem, festem Synthetikgewebe wie Ripstop-Nylon oder Dacron, das zu Bahnen zugeschnitten und in senkrechten Reihen, den Hüllenbahnen, vernäht wird. Eingenähte waagerechte und senkrechte Lastbänder laufen bis zur Spitze und sind dort in einen Lastring eingenäht; Seile aus verzinktem Stahl, Edelstahl oder Kevlar übertragen die Korblasten auf die Lastbänder. Die Hüllenschürze am unteren Rand ist feuerfest beschichtet, damit die Flamme die Hülle nicht entzündet (Q1). Im Bereich des Brenners wird das Gewebe häufig durch Aramidgewebe verstärkt (Q4). Beim Gasballon hängt die Gondel an einem Netz von Seilen (Q5).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Envelope“, Absatz 1; Abbildung 2-3"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt „Bauweise – Ballonhülle“"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt „Ballontypen und Einsatzspektrum“, vorletzter Absatz"
+            }
+          ],
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P4",
+          "text": "Die Fahrzeugstruktur hat kein Fahrwerk. Sie gliedert sich in die Hülle mit Hüllenbahnen, Lastbändern, Lastring und Hüllenschürze und die Lastaufhängung mit Tragseilen, Brennerrahmen, Korbrahmen sowie Karabiner und Steckbolzen. Der Auftrieb wirkt als Druckdifferenz auf die Hüllenwand und läuft über Lastbänder und Tragseile in den Brennerrahmen, der den Brenner trägt und über den Korbrahmen den Ballonkorb anschließt. Beim Gasballon trägt das Ballonnetz anstelle der Lastbänder. Sonderformen der Hülle verlangen eine eigene Festigkeitsauslegung. Schnittstellen bestehen thermisch zum Brennersystem an der Hüllenschürze, mechanisch zum Ballonkorb und informationstechnisch zum Temperatursensor in der Hüllenspitze.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P10",
+              "Q1 Abschnitt „Why Do Balloons Fly?“: Auftrieb als Druckunterschied des umgebenden Fluids",
+              "Q1 Abschnitt „Heater System“, Absatz zum Korbaufbau: Stangen und Stahlseile übertragen die Korblast auf die Anschlusspunkte der Hülle und tragen den Brenner; Quick Pins oder Flugzeugbolzen verbinden die Rohre",
+              "Q1 Abschnitt „Special Shape Balloons“: Sonderformen müssen eigens auf Festigkeit ausgelegt werden",
+              "Q1 Abschnitt „Instruments“: Sensor in der Hüllenspitze"
+            ],
+            "schluss": "Die Fahrzeugstruktur besteht aus Hülle und Lastaufhängung; die Lastkette führt von den Hüllenbahnen über Lastbänder oder Ballonnetz und Tragseile in den Brennerrahmen und über den Korbrahmen in den Korb."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Auftriebs- und Trimmsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E13",
+      "absaetze": [
+        {
+          "absatz_id": "P5",
+          "text": "Das Heizsystem besteht nach dem FAA-Handbuch aus einem oder mehreren Propanbrennern, Flaschen mit flüssigem Propan und Brennstoffleitungen; die Brenner erzeugen die Heißluft für den Auftrieb. Das Blaseventil steuert den Brennstofffluss am Brenner: Flüssiges Propan strömt in die Wärmetauscherschlange, verdampft dort ganz oder teilweise und wird beim Austritt von der Zündflamme entzündet, die meist piezoelektrisch gezündet wird. Ein Ersatzsystem erlaubt bei einem Problem am Hauptblaseventil den Betrieb mit verminderter Leistung (Q1). Die US-Bauvorschrift für bemannte Freiballone (14 CFR Part 31, Musterzulassung in den USA) verlangt Abschirmungen, die benachbarte Teile und Insassen vor der Flammenwärme schützen (Q2).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Heater System“, Absätze 1 bis 4 und 6; Abbildungen 2-6 bis 2-8"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "§ 31.1 (a) und § 31.47 (b)"
+            }
+          ],
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Zum Steigen wird die Hüllenluft erwärmt, zum Sinken kühlt sie ab oder entweicht über ein Ventil, das der Innendruck danach wieder schließt. Beim Parachute-Ventil an der Hüllenspitze ist das teilweise Öffnen über eine Leine der übliche Weg zum Abkühlen, andere Bauarten haben ein Kühlventil an der Seite oder oben; Drehventile drehen den Ballon um die Hochachse (Q1, Q4). Der Gasballon steigt durch Abwurf von Sand- oder Wasserballast und sinkt durch Ablassen von Traggas über das Fahrventil (Q5). Für Gasballone verlangt die US-Bauvorschrift ein selbsttätiges Ventil oder einen Füllansatz zum Gasablassen und eine Einrichtung zum dosierten Ballastabwurf (Q2).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Physics“, Absatz zur Höhenänderung; Abschnitt „Envelope“, Absatz 2"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt „Funktionsweise – Steuerung“"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt „Steuerung“"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "§ 31.49 (c) und § 31.51"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Das Auftriebs- und Trimmsystem gliedert sich in das Brennersystem (Brenner, Wärmetauscherschlange, Blaseventil, Zündflamme, Ersatzventil), das Ventilsystem (Parachute-Ventil, Drehventile, Gasventil, Füllansatz, Steuerleinen) sowie Gasfüllung und Ballast (Traggas, Ballastsäcke). Einzige Stellgröße ist die Höhe: Der Pilot öffnet das Blaseventil, die Flamme erwärmt die Hüllenluft, der Auftrieb übersteigt das Gewicht; die Richtung ergibt sich aus Windschichten verschiedener Höhe. Das Auftriebsprinzip ändert die Struktur: Der Heißluftballon braucht Brennersystem und Energieversorgung, der Gasballon Traggas, Ballast und Gasventil, der Rozière-Ballon beides. Ein- oder Mehrfachbrenner bestimmen Redundanz, Brennerrahmen und Bedienelemente.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P5",
+              "P6",
+              "Q4 Abschnitt „Funktionsweise – Steuerung“: Richtungswahl nur über unterschiedliche Windrichtungen in verschiedenen Höhen",
+              "Q1 Abschnitt „Heater System“, Abbildungen 2-6 und 2-7: Einfach- und Doppelbrenner",
+              "Q3 Artikel 2 Nummer 6: Auftrieb durch Kombination von Heißluft und Gas"
+            ],
+            "schluss": "Das Auftriebs- und Trimmsystem besteht aus Brennersystem, Ventilsystem sowie Gasfüllung und Ballast; die Höhe ist die einzige Stellgröße, und das Auftriebsprinzip bestimmt, welche Teilsysteme vorhanden sind."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Energieversorgungssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E29",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Das Propan lagert nach dem FAA-Handbuch in Flaschen aus Aluminium oder Edelstahl im Korb. Ein Steigrohr am Flüssigphasenventil entnimmt flüssiges Propan vom Flaschenboden, Brennstoffschläuche führen es zum Brenner. Die Flaschen haben außerdem ein Füllgrenzventil, eine Füllstandsanzeige mit Schwimmer und ein Überdruckventil. Eine Gasphasen-Zündflamme wird über einen zweiten Schlauch aus einem Ventil oben an der Flasche und einen Druckminderer versorgt, eine Flüssigphasen-Zündflamme über eine Abzweigung am Brenner. Der Flaschendruck hängt von der Temperatur des flüssigen Propans ab, nicht von der Füllmenge (Q1). Nach der US-Bauvorschrift müssen alle Teile eines Brennstoff-Drucksystems dem doppelten höchsten Betriebsdruck standhalten (Q2).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Heater System“, Absätze 4 bis 6; Abschnitt „Fuel Tanks“, Absätze 1 und 2; Abbildungen 2-10 und 2-11"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "§ 31.46"
+            }
+          ],
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P9",
+          "text": "Das Energieversorgungssystem gliedert sich in den Brennstoffspeicher mit Brennstoffflaschen, Flüssigphasenventil, Überdruckventil, Füllstandsanzeige und Steigrohr und die Brennstoffleitungen mit Schläuchen und Druckminderer. Die Flaschen speichern, der Brenner wandelt die Energie; der Vorrat begrenzt die Fahrtdauer, Kälte senkt Flaschendruck und Brennerleistung. Die Art der Zündflammenversorgung ändert Flaschenarmaturen und Schläuche. Beim reinen Gasballon entfällt das System. Schnittstellen sind Brennstoffanschluss am Brenner, Halterung im Ballonkorb und Füllanschluss für die Betankung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P8",
+              "P5",
+              "Q1 Abschnitt „Physics“: längere Fahrt nur mit an Bord mitgeführtem Brennstoff möglich",
+              "Q1 Abbildung 2-11: ausreichende Propantemperatur ist für den Brennerdruck nötig",
+              "Q5 Abschnitt „Steuerung“: Gasballone steuern über Ballast und Gas, ohne Brenner"
+            ],
+            "schluss": "Brennstoffspeicher und Brennstoffleitungen bilden die Energiekette des Heißluftballons; ihr Vorrat und ihre Temperatur bestimmen Fahrtdauer und Brennerleistung, beim Gasballon entfallen sie."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Cockpit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E39",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Bevorzugter Korbwerkstoff ist nach dem FAA-Handbuch Weidengeflecht, das fest, biegsam und verhältnismäßig leicht ist und einen Teil des Landestoßes abfedert; der Korb nimmt Brennstoffflaschen, Instrumente, Pilot und Fahrgäste auf. Untere Rahmenrohre tragen den Boden, am Boden befestigte Eichenkufen versteifen ihn, Seitenwände aus Rattan umschließen Insassen und Ausrüstung, und große Körbe haben gepolsterte Trennwände als Fahrgastabteile (Q1). Statt eines Korbs lässt die US-Bauvorschrift ein Trapez als Gurt oder Sitz zu; vorstehende Teile sind zu polstern (Q2). In der EU braucht der Pilot ein Rückhaltesystem, wenn der Ballon ein getrenntes Pilotenabteil oder Drehventile hat (Q3).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Heater System“, Absätze zum Korb (Wicker, Rahmenrohre, Oak skids, Rattan, Trennwände)"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "§ 31.1 (c)(4) und (5); § 31.59 (b)"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Anhang II, BOP.BAS.320"
+            }
+          ],
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Das Cockpit ist der offene Ballonkorb mit Korbgeflecht, Korbboden und, bei großen Körben, Korbabteilen; hinzu kommen Polsterung, Rückhaltesystem und Bedienelemente wie Brennergriffe und Leinenenden. Die Last von Insassen und Flaschen geht vom Korbboden in den Korbrahmen der Lastaufhängung. Varianten sind Sportkorb, Passagierkorb mit Abteilen und Pilotenabteil sowie Sitz oder Trapez für Einpersonenballone; die Wahl ändert Rückhaltesystem, Flaschenanordnung und Brennerrahmen. Schnittstellen bestehen zur Lastaufhängung, zum Brennersystem, zu den Instrumenten und zur Landehilfeleine.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P10",
+              "P4",
+              "Q1 Abschnitt „Heater System“: Stangen übertragen die Korblast zu den Anschlusspunkten der Hülle",
+              "Q2 § 31.1 (c)(5): Trapez als Gurt oder Sitz",
+              "Annahme ohne Quelle: Sitz oder Trapez vor allem bei Einpersonenballonen"
+            ],
+            "schluss": "Der Ballonkorb ist der Bedienraum und gibt seine Last an den Korbrahmen der Lastaufhängung ab; die Bauart des Insassenträgers ist eine strukturändernde Variante."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E48",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Die US-Bauvorschrift fordert für alle Ballone einen Höhenmesser und eine Steiggeschwindigkeitsanzeige, für Heißluftballone zusätzlich Brennstoffmengen- und Hüllentemperaturanzeige, für Gasballone einen Kompass (Q2). Meist sind Höhenmesser, Variometer und Hüllentemperaturanzeige in einem Instrumentenpaket vereint, das per Kabel oder drahtlos über Funk oder Infrarot mit einem Sensor in der Hüllenspitze verbunden ist; die drahtlose Übertragung kann durch Funkstörungen oder die Brennerfahne beeinträchtigt werden (Q1). In der EU sind unter anderem eine Anzeige der Driftrichtung, eine Funkausrüstung mit Sprechfunk auf der Notfrequenz der Luftfahrt und ein Sekundärradar-Transponder vorgeschrieben (Q3).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "§ 31.85"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Instruments“, Absätze 1 bis 3"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Anhang II, BOP.BAS.315, BOP.BAS.355 und BOP.BAS.360"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Fahrzeugsteuerung und Information gliedert sich in die Fluginstrumente mit Höhenmesser, Variometer, Hüllentemperaturanzeige und Kompass und in Kommunikation und Navigation mit Funkgerät, Transponder und satellitengestützter Navigation. Der Pilot hält mit dem Blaseventil die angezeigte Hüllentemperatur unter der zulässigen Grenze; Höhenmesser und Variometer schließen den Regelkreis der Höhensteuerung. Das Funkgerät verbindet ihn mit Bodenmannschaft und Flugverkehrsdiensten. Als Modellannahme haben die Geräte eigene Batterien. Kabel- oder Funkübertragung der Hüllentemperatur ist eine Variante mit Folgen für die Hülle.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P12",
+              "Q2 § 31.49 (e): Anzeige der Hüllentemperatur mit Markierung der Grenztemperatur",
+              "Q4 Abschnitt „Bauweise – Korb“: Variometer, GNSS, Funkgerät mit Transponder am Korb",
+              "Q1 Abschnitt „Miscellaneous Items“: Funk für die Verbindung zwischen Luft und Boden",
+              "Annahme ohne Quelle: Stromversorgung der Geräte aus eigenen Batterien"
+            ],
+            "schluss": "Fluginstrumente sowie Kommunikation und Navigation liefern die Rückführung für den Höhenregelkreis und die Verbindung nach außen."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrerassistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E58",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "In der EU müssen Ballone eine Bordapotheke und Schutzhandschuhe für jedes Besatzungsmitglied mitführen, alle außer Gasballonen mindestens einen Handfeuerlöscher; Heißluftballone und Ballone mit Heißluft und Gas brauchen zusätzlich eine alternative und unabhängige Zündquelle sowie eine Feuerlöschdecke oder feuerfeste Abdeckung. Über Wasser nach Risikoprüfung und über Gebieten mit erschwertem Such- und Rettungsdienst kommen Überlebensausrüstung und Signalmittel hinzu (Q3). Bei einem Propanleckfeuer löscht nach dem FAA-Handbuch meist das Schließen eines Ventils das Feuer; die Hersteller schreiben meist Schutzhelme vor, besonders bei starkem Wind (Q1).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Anhang II, BOP.BAS.330, BOP.BAS.335, BOP.BAS.340, BOP.BAS.345 und BOP.BAS.350 Buchstaben a und b"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Miscellaneous Items“, Punkte Fire extinguisher und Helmets"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Fahrerassistenz und Sicherheit umfasst die Brandschutzausrüstung mit Handfeuerlöscher und Feuerlöschdecke und die Notausrüstung mit Bordapotheke, alternativer Zündquelle, Schutzhandschuhen und Schutzhelmen. Hauptgefahr ist austretendes Propan; zuerst werden die Flaschenventile geschlossen, der Handfeuerlöscher ergänzt. Erlischt die Zündflamme, zündet die alternative Zündquelle neu. Regelnde Assistenzfunktionen fehlen, beim Gasballon auch die Löschausrüstung. Schnittstellen sind Halterungen im Ballonkorb und Absperrventile der Brennstoffflaschen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P14",
+              "P8",
+              "Q2 § 31.47 (e): Erlöschen und Wiederzünden der Flamme als Prüfinhalt",
+              "Q1 Abschnitt „Miscellaneous Items“: Feuerlöscher am Korb befestigt"
+            ],
+            "schluss": "Brandschutzausrüstung und Notausrüstung bilden die Sicherheitsfunktionen; Brandgefahr geht vom Propan aus und wird zuerst über die Ventile beherrscht."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Beleuchtung und Sicht",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E67",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "In der EU brauchen Ballone im Nachtbetrieb eine Zusammenstoßwarnlichtanlage, eine Beleuchtung der wesentlichen Instrumente und Ausrüstungen und eine Taschenlampe; Heißluftballone dürfen nachts nur starten, wenn ihr Brennstoff für eine Landung bei Tag reicht, und außer im Notfall nicht nachts landen (Q3). Sind Positionsleuchten eingebaut, hängen sie nach der US-Bauvorschrift unter dem Korb und lassen sich einziehen und verstauen; die Außenfläche der Hülle muss kontrastreich gefärbt sein, damit der Ballon auffällt (Q2).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Anhang II, BOP.BAS.185 Buchstabe a und BOP.BAS.310"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "§ 31.65 (a), (c) und (d); § 31.83"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P17",
+          "text": "Beleuchtung und Sicht umfasst Positionsleuchten, Instrumentenbeleuchtung und Taschenlampe. Scheiben, Wischer und Spiegel entfallen, weil der Pilot aus dem offenen Korb direkt sieht; Drehventile richten den Korb für freie Sicht aus. Bei reinem Tagbetrieb bleibt nur die auffällige Hülle. Als Modellannahme werden die Leuchten aus eigenen Batterien gespeist und am Ballonkorb angeschlagen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P16",
+              "P10",
+              "Q4 Abschnitt „Funktionsweise – Steuerung“: Drehventile gewähren dem Piloten freie Sicht in Fahrtrichtung",
+              "Annahme ohne Quelle: Batteriespeisung der Leuchten"
+            ],
+            "schluss": "Beleuchtung und Sicht beschränkt sich auf Nachtausrüstung und Auffälligkeit; Sichteinrichtungen entfallen beim offenen Korb."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Bergungs- und Landesystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E71",
+      "absaetze": [
+        {
+          "absatz_id": "P18",
+          "text": "Jeder Ballon braucht nach der US-Bauvorschrift eine Einrichtung zur Notentleerung der Hülle für eine sichere Notlandung; eine dafür verwendete Reißleine darf sich nicht verheddern, und ihr vom Piloten bedientes Ende ist rot. Ein Schleppseil ist am ausgeworfenen Ende zu versteifen, und Ballone mit brennbarem Traggas brauchen, soweit für die Sicherheit nötig, einen Schutz gegen statische Entladungen (Q2). In der EU führen Heißluftballone eine Landehilfeleine, Gasballone ein Messer und ein Schleppseil aus Naturfaser oder elektrostatisch ableitendem Material mit (Q3). Mit der Landehilfeleine hilft die Bodenmannschaft beim Landen auf engem Raum oder zieht den Ballon an einen besseren Platz zum Entleeren (Q1).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "§ 31.53, § 31.55, § 31.57 (a) und (c), § 31.61"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Anhang II, BOP.BAS.350 Buchstabe b Nummer 4 und Buchstabe c"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Miscellaneous Items“, Punkt Drop line"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P19",
+          "text": "Das Bergungs- und Landesystem umfasst die Entleerungseinrichtung mit Reißbahn und Reißleine des Gasballons und die Landehilfen mit Schleppseil und Landehilfeleine; beim Heißluftballon entleert das ganz geöffnete Parachute-Ventil. Zur Landung leitet der Pilot das Sinken ein; beim Gasballon liegt das Schleppseil auf, entlastet den Ballon und bremst. Nach dem Aufsetzen wird die Hülle entleert, damit sie den Korb nicht schleift. Die Bergung mit Verfolgerfahrzeug und Anhänger liegt außerhalb der Systemgrenze. Schnittstellen bestehen zu Hülle und Ballonkorb.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P18",
+              "P6",
+              "Q1 Abschnitt „Envelope“: Deflationsöffnung an der Hüllenspitze",
+              "Q4 Abschnitt „Ballonwetter“: Gondel kann bei Wind über den Boden geschleift werden",
+              "Q4 Abschnitt „Bauweise – Korb“: Transportanhänger, vom Verfolgerfahrzeug gezogen",
+              "Annahme ohne Quelle: Schleppseil entlastet den Gasballon um sein aufliegendes Gewicht"
+            ],
+            "schluss": "Entleerungseinrichtung und Landehilfen beenden die Fahrt kontrolliert; die Bergung ist eine externe Schnittstelle."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Neben- und Versorgungssysteme",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E78",
+      "absaetze": [
+        {
+          "absatz_id": "P20",
+          "text": "Zur Standard-Bodenausrüstung gehören nach dem FAA-Handbuch ein Füllgebläse, ein Transport- und Verfolgerfahrzeug und Kleinteile wie Zünder, Landehilfeleinen, Handschuhe, Ersatzteile und Helme. Das Füllgebläse zählt zu den gefährlichsten Ausrüstungsteilen. Startsicherungen mit Schnellauslöser halten den Ballon beim Füllen bei Wind zurück; sie sind nicht Teil der Musterzulassung und nach Herstellerangabe an der Ballonstruktur anzuschlagen. Adapter verbinden die Brennstoffflaschen zum Betanken mit der Propanquelle; die Grundbegriffe nennen zudem eine Kronenleine an der Hülle (Q1).",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitte „Support Equipment“, „Inflation Fans“, „Quick/Safety Release“ und „Miscellaneous Items“ (Fueling adapter); Abbildung 2-3"
+            }
+          ],
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P21",
+          "text": "Neben- und Versorgungssysteme umfassen die Aufrüstausrüstung mit Füllgebläse, Kronenleine und Startsicherung sowie den Betankungsadapter. Beim Aufrüsten bläst das Füllgebläse Kaltluft in die Hülle, ein Helfer hält sie an der Kronenleine, dann heizt der Brenner; die Startsicherung hält die Lastaufhängung bis zum Start fest. Den Gasballon befüllt eine Gasversorgung am Startplatz über den Füllansatz. Schnittstellen sind Hüllenöffnung, Anschlagpunkt am Brennerrahmen und Füllanschluss der Flaschen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P20",
+              "Q4 Abschnitt „Bauweise – Korb“: zum Aufbau wird ein Ventilator benötigt",
+              "Q5 Abschnitt „Gasfüllung“: Startplätze mit Wasserstoffversorgung",
+              "Annahme ohne Quelle: Ablauf des Aufrüstens mit Kalt- und Heißfüllung sowie Befüllung des Gasballons über den Füllansatz"
+            ],
+            "schluss": "Die Aufrüstausrüstung und der Betankungsadapter versorgen den Ballon vor der Fahrt mit Luft, Traggas oder Brennstoff und halten ihn bis zum Start."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P22",
+          "text": "Auf oberster Ebene besteht der Freiballon aus Fahrzeugstruktur, Auftriebs- und Trimmsystem, Energieversorgungssystem, Cockpit, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Bergungs- und Landesystem sowie den Neben- und Versorgungssystemen. Antrieb, Lenkung und Bremse entfallen, weil der Ballon mit dem Wind fährt. Kern der Architektur ist der Regelkreis aus Pilot, Brenner oder Ventil und Auftrieb.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P4",
+              "P7",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P17",
+              "P19",
+              "P21"
+            ],
+            "schluss": "Neun Hauptsysteme bilden die oberste Ebene; der Höhenregelkreis verbindet Auftrieb, Energie und Information."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P23",
+          "text": "In SysML bildet der Block `Freiballon` das Gesamtsystem mit den Hauptsystemen als Bestandteilen. Dekompositionspfade sind `Auftriebs- und Trimmsystem → Brennersystem → Wärmetauscherschlange`, `Fahrzeugstruktur → Hülle → Lastbänder`, `Energieversorgungssystem → Brennstoffspeicher → Steigrohr` und `Fahrzeugsteuerung und Information → Fluginstrumente → Hüllentemperaturanzeige`. Ports bilden Brennstoffanschluss, Hüllenöffnung, Anschlagpunkte der Lastaufhängung und Sensoranschluss ab. Blockdefinitions- und interne Blockdiagramme zeigen Struktur und Flüsse, ein Zustandsautomat die Phasen Aufrüsten, Fahrt, Landung und Abrüsten, ein Aktivitätsdiagramm den Höhenregelkreis; das Auftriebsprinzip ist eine Variante des Auftriebs- und Trimmsystems.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P7",
+              "P9",
+              "P13",
+              "P19",
+              "P21",
+              "P22"
+            ],
+            "schluss": "Dekomposition, Schnittstellen, Betriebsphasen und Varianten lassen sich in Blöcke, Ports, Zustände und Varianten überführen."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P24",
+          "text": "Flüssigpropan fließt aus den Brennstoffflaschen über Brennstoffschläuche zu Blaseventil und Wärmetauscherschlange, Propandampf über den Druckminderer zur Zündflamme. Wärme geht vom Brenner in die Hülle, Kaltluft vom Füllgebläse, Traggas über den Füllansatz. Kräfte laufen von den Lastbändern über Tragseile, Brennerrahmen und Korbrahmen zum Korbboden; Startsicherung und Landehilfeleine halten. Steuerleinen und Reißleine übertragen Zugkräfte, Informationen gehen von Temperatursensor, Instrumenten und Navigation ins Cockpit, Löschmittel vom Handfeuerlöscher zur Energieversorgung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P7",
+              "P8",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P17",
+              "P19",
+              "P21"
+            ],
+            "schluss": "Die Flüsse verbinden die in den Hauptsystem-Abschnitten beschriebenen Ursprünge und Ziele."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P25",
+          "text": "Fahrzeuglasten tragen Hüllenbahnen, Lastbänder, Lastring, Ballonnetz, Tragseile, Brennerrahmen, Korbrahmen sowie Karabiner und Steckbolzen. Auftrieb stellen Brenner, Wärmetauscherschlange, Zündflamme, alternative Zündquelle und Traggas bereit; Blaseventil, Ersatzventil, Parachute-Ventil, Drehventile, Gasventil, Ballastsäcke und Schleppseil manövrieren. Brennstoffflaschen speichern Energie; Steigrohr, Flüssigphasenventil, Brennstoffschläuche, Druckminderer und Betankungsadapter fördern Treibstoff. Ballonkorb und Korbabteile nehmen Fahrgäste auf; Korbgeflecht, Korbboden, Polsterung, Rückhaltesystem, Feuerlöschdecke, Bordapotheke, Schutzhandschuhe und Schutzhelme schützen Insassen. Bedienelemente und Steuerleinen erfassen Fahrereingaben. Höhenmesser, Variometer, Hüllentemperaturanzeige, Füllstandsanzeige und Instrumentenbeleuchtung zeigen Fahrerinformationen an, die beiden Anzeigen überwachen zudem den Zustand. Kompass und Navigation bestimmen die Position, Funkgerät und Transponder übertragen Daten. Positionsleuchten und Hüllenbahnen machen kenntlich, die Taschenlampe leuchtet aus, der Handfeuerlöscher fördert Löschmittel; Startsicherung und Landehilfeleine halten fest. Reißbahn, Reißleine und Parachute-Ventil entleeren die Hülle, Füllgebläse, Kronenleine, Brenner und Füllansatz füllen sie.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P5",
+              "P6",
+              "P7",
+              "P8",
+              "P9",
+              "P11",
+              "P13",
+              "P14",
+              "P15",
+              "P16",
+              "P17",
+              "P19",
+              "P21"
+            ],
+            "schluss": "Jede Funktion des Modellblocks ist ausführenden Elementen zugeordnet."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Freiballon",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P2",
+          "P22",
+          "P23"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P22",
+          "P23"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Hülle",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P23"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Hüllenbahnen",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P25"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Lastbänder",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Lastring",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P25"
+        ]
+      },
+      {
+        "id": "E7",
+        "name": "Hüllenschürze",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Ballonnetz",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P25"
+        ]
+      },
+      {
+        "id": "E9",
+        "name": "Lastaufhängung",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P11",
+          "P21",
+          "P23"
+        ]
+      },
+      {
+        "id": "E10",
+        "name": "Tragseile",
+        "typ": "komponente",
+        "eltern_id": "E9",
+        "absatz_ids": [
+          "P4",
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "E11",
+        "name": "Brennerrahmen",
+        "typ": "komponente",
+        "eltern_id": "E9",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P11",
+          "P24"
+        ]
+      },
+      {
+        "id": "E12",
+        "name": "Karabiner und Steckbolzen",
+        "typ": "komponente",
+        "eltern_id": "E9",
+        "absatz_ids": [
+          "P4",
+          "P25"
+        ]
+      },
+      {
+        "id": "E13",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P7",
+          "P22",
+          "P23"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E14",
+        "name": "Brennersystem",
+        "typ": "subsystem",
+        "eltern_id": "E13",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P23"
+        ]
+      },
+      {
+        "id": "E15",
+        "name": "Brenner",
+        "typ": "komponente",
+        "eltern_id": "E14",
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P7",
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "E16",
+        "name": "Wärmetauscherschlange",
+        "typ": "komponente",
+        "eltern_id": "E14",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "E17",
+        "name": "Blaseventil",
+        "typ": "komponente",
+        "eltern_id": "E14",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P13",
+          "P24"
+        ]
+      },
+      {
+        "id": "E18",
+        "name": "Zündflamme",
+        "typ": "komponente",
+        "eltern_id": "E14",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P8",
+          "P24"
+        ]
+      },
+      {
+        "id": "E19",
+        "name": "Ersatzventil",
+        "typ": "komponente",
+        "eltern_id": "E14",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P25"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "Ventilsystem",
+        "typ": "subsystem",
+        "eltern_id": "E13",
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "E21",
+        "name": "Parachute-Ventil",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P19"
+        ]
+      },
+      {
+        "id": "E22",
+        "name": "Drehventile",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P10",
+          "P17"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Gasventil",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P25"
+        ]
+      },
+      {
+        "id": "E24",
+        "name": "Füllansatz",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P21"
+        ]
+      },
+      {
+        "id": "E25",
+        "name": "Steuerleinen",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Gasfüllung und Ballast",
+        "typ": "subsystem",
+        "eltern_id": "E13",
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Traggas",
+        "typ": "komponente",
+        "eltern_id": "E26",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P24"
+        ]
+      },
+      {
+        "id": "E28",
+        "name": "Ballastsäcke",
+        "typ": "komponente",
+        "eltern_id": "E26",
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P25"
+        ]
+      },
+      {
+        "id": "E29",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P22",
+          "P23"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E30",
+        "name": "Brennstoffspeicher",
+        "typ": "subsystem",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P23"
+        ]
+      },
+      {
+        "id": "E31",
+        "name": "Brennstoffflaschen",
+        "typ": "komponente",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P10",
+          "P20",
+          "P24"
+        ]
+      },
+      {
+        "id": "E32",
+        "name": "Flüssigphasenventil",
+        "typ": "komponente",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Überdruckventil",
+        "typ": "komponente",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E34",
+        "name": "Füllstandsanzeige",
+        "typ": "komponente",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P25"
+        ]
+      },
+      {
+        "id": "E35",
+        "name": "Steigrohr",
+        "typ": "komponente",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P23"
+        ]
+      },
+      {
+        "id": "E36",
+        "name": "Brennstoffleitungen",
+        "typ": "subsystem",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P5",
+          "P9"
+        ]
+      },
+      {
+        "id": "E37",
+        "name": "Brennstoffschläuche",
+        "typ": "komponente",
+        "eltern_id": "E36",
+        "absatz_ids": [
+          "P8",
+          "P24"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Druckminderer",
+        "typ": "komponente",
+        "eltern_id": "E36",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P24"
+        ]
+      },
+      {
+        "id": "E39",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P22",
+          "P24"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E40",
+        "name": "Ballonkorb",
+        "typ": "subsystem",
+        "eltern_id": "E39",
+        "absatz_ids": [
+          "P4",
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "E41",
+        "name": "Korbgeflecht",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P25"
+        ]
+      },
+      {
+        "id": "E42",
+        "name": "Korbboden",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P25",
+          "P24"
+        ]
+      },
+      {
+        "id": "E43",
+        "name": "Korbrahmen",
+        "typ": "komponente",
+        "eltern_id": "E9",
+        "absatz_ids": [
+          "P4",
+          "P11",
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "E44",
+        "name": "Korbabteile",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P25"
+        ]
+      },
+      {
+        "id": "E45",
+        "name": "Polsterung",
+        "typ": "komponente",
+        "eltern_id": "E39",
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P25"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "Rückhaltesystem",
+        "typ": "komponente",
+        "eltern_id": "E39",
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P25"
+        ]
+      },
+      {
+        "id": "E47",
+        "name": "Bedienelemente",
+        "typ": "komponente",
+        "eltern_id": "E39",
+        "absatz_ids": [
+          "P7",
+          "P11",
+          "P25"
+        ]
+      },
+      {
+        "id": "E48",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P22",
+          "P23"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E49",
+        "name": "Fluginstrumente",
+        "typ": "subsystem",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P23"
+        ]
+      },
+      {
+        "id": "E50",
+        "name": "Höhenmesser",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P25"
+        ]
+      },
+      {
+        "id": "E51",
+        "name": "Variometer",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P25"
+        ]
+      },
+      {
+        "id": "E52",
+        "name": "Hüllentemperaturanzeige",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P23",
+          "P25"
+        ]
+      },
+      {
+        "id": "E53",
+        "name": "Kompass",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P25"
+        ]
+      },
+      {
+        "id": "E54",
+        "name": "Kommunikation und Navigation",
+        "typ": "subsystem",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "E55",
+        "name": "Funkgerät",
+        "typ": "komponente",
+        "eltern_id": "E54",
+        "absatz_ids": [
+          "P13",
+          "P25"
+        ]
+      },
+      {
+        "id": "E56",
+        "name": "Transponder",
+        "typ": "komponente",
+        "eltern_id": "E54",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P25"
+        ]
+      },
+      {
+        "id": "E57",
+        "name": "Navigation",
+        "typ": "komponente",
+        "eltern_id": "E54",
+        "absatz_ids": [
+          "P13",
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "E58",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P22"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E59",
+        "name": "Brandschutzausrüstung",
+        "typ": "subsystem",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E60",
+        "name": "Handfeuerlöscher",
+        "typ": "komponente",
+        "eltern_id": "E59",
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "E61",
+        "name": "Feuerlöschdecke",
+        "typ": "komponente",
+        "eltern_id": "E59",
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P25"
+        ]
+      },
+      {
+        "id": "E62",
+        "name": "Notausrüstung",
+        "typ": "subsystem",
+        "eltern_id": "E58",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E63",
+        "name": "Bordapotheke",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P25"
+        ]
+      },
+      {
+        "id": "E64",
+        "name": "Alternative Zündquelle",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P25"
+        ]
+      },
+      {
+        "id": "E65",
+        "name": "Schutzhandschuhe",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P25"
+        ]
+      },
+      {
+        "id": "E66",
+        "name": "Schutzhelme",
+        "typ": "komponente",
+        "eltern_id": "E62",
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P25"
+        ]
+      },
+      {
+        "id": "E67",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P22"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E68",
+        "name": "Positionsleuchten",
+        "typ": "komponente",
+        "eltern_id": "E67",
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P25"
+        ]
+      },
+      {
+        "id": "E69",
+        "name": "Instrumentenbeleuchtung",
+        "typ": "komponente",
+        "eltern_id": "E67",
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P25"
+        ]
+      },
+      {
+        "id": "E70",
+        "name": "Taschenlampe",
+        "typ": "komponente",
+        "eltern_id": "E67",
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P25"
+        ]
+      },
+      {
+        "id": "E71",
+        "name": "Bergungs- und Landesystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P22"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E72",
+        "name": "Entleerungseinrichtung",
+        "typ": "subsystem",
+        "eltern_id": "E71",
+        "absatz_ids": [
+          "P18",
+          "P19"
+        ]
+      },
+      {
+        "id": "E73",
+        "name": "Reißbahn",
+        "typ": "komponente",
+        "eltern_id": "E72",
+        "absatz_ids": [
+          "P19",
+          "P25"
+        ]
+      },
+      {
+        "id": "E74",
+        "name": "Reißleine",
+        "typ": "komponente",
+        "eltern_id": "E72",
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "E75",
+        "name": "Landehilfen",
+        "typ": "subsystem",
+        "eltern_id": "E71",
+        "absatz_ids": [
+          "P18",
+          "P19"
+        ]
+      },
+      {
+        "id": "E76",
+        "name": "Schleppseil",
+        "typ": "komponente",
+        "eltern_id": "E75",
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P25"
+        ]
+      },
+      {
+        "id": "E77",
+        "name": "Landehilfeleine",
+        "typ": "komponente",
+        "eltern_id": "E75",
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "E78",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P20",
+          "P21",
+          "P22"
+        ],
+        "kategorie": "nebensysteme"
+      },
+      {
+        "id": "E79",
+        "name": "Aufrüstausrüstung",
+        "typ": "subsystem",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P20",
+          "P21"
+        ]
+      },
+      {
+        "id": "E80",
+        "name": "Füllgebläse",
+        "typ": "komponente",
+        "eltern_id": "E79",
+        "absatz_ids": [
+          "P20",
+          "P21",
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "E81",
+        "name": "Kronenleine",
+        "typ": "komponente",
+        "eltern_id": "E79",
+        "absatz_ids": [
+          "P20",
+          "P21",
+          "P25"
+        ]
+      },
+      {
+        "id": "E82",
+        "name": "Startsicherung",
+        "typ": "komponente",
+        "eltern_id": "E79",
+        "absatz_ids": [
+          "P20",
+          "P21",
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "E83",
+        "name": "Betankungsadapter",
+        "typ": "komponente",
+        "eltern_id": "E78",
+        "absatz_ids": [
+          "P20",
+          "P21",
+          "P25"
+        ]
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E4",
+          "E5",
+          "E6",
+          "E8",
+          "E10",
+          "E11",
+          "E12",
+          "E43"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P11",
+          "P25"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E15",
+          "E16",
+          "E18",
+          "E27",
+          "E64"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P15",
+          "P25"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E17",
+          "E19",
+          "E21",
+          "E22",
+          "E23",
+          "E28",
+          "E76"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P19",
+          "P25"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E31"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P25"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Treibstoff fördern",
+        "ausgefuehrt_von": [
+          "E32",
+          "E35",
+          "E37",
+          "E38",
+          "E83"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P21",
+          "P25"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrgäste aufnehmen",
+        "ausgefuehrt_von": [
+          "E40",
+          "E44"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P25"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E41",
+          "E42",
+          "E45",
+          "E46",
+          "E61",
+          "E63",
+          "E65",
+          "E66"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P14",
+          "P15",
+          "P25"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E47",
+          "E25"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P25"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E50",
+          "E51",
+          "E52",
+          "E34",
+          "E69"
+        ],
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P16",
+          "P25"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E52",
+          "E34"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P25"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E53",
+          "E57"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P25"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E55",
+          "E56"
+        ],
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P25"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrzeug kenntlich machen",
+        "ausgefuehrt_von": [
+          "E68",
+          "E4"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P25"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Fahrzeugumgebung ausleuchten",
+        "ausgefuehrt_von": [
+          "E70"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P25"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Löschmittel fördern",
+        "ausgefuehrt_von": [
+          "E60"
+        ],
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P25"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrzeug festhalten",
+        "ausgefuehrt_von": [
+          "E82",
+          "E77"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P20",
+          "P21",
+          "P25"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Hülle entleeren",
+        "ausgefuehrt_von": [
+          "E73",
+          "E74",
+          "E21"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P25"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Hülle füllen",
+        "ausgefuehrt_von": [
+          "E80",
+          "E81",
+          "E15",
+          "E24"
+        ],
+        "absatz_ids": [
+          "P21",
+          "P25"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E35",
+        "nach": "E32",
+        "art": "stoff",
+        "medium": "Flüssigpropan",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "S2",
+        "von": "E32",
+        "nach": "E37",
+        "art": "stoff",
+        "medium": "Flüssigpropan",
+        "absatz_ids": [
+          "P8",
+          "P24"
+        ]
+      },
+      {
+        "id": "S3",
+        "von": "E37",
+        "nach": "E17",
+        "art": "stoff",
+        "medium": "Flüssigpropan",
+        "absatz_ids": [
+          "P8",
+          "P24"
+        ],
+        "schnittstelle": "Brennstoffanschluss am Brenner"
+      },
+      {
+        "id": "S4",
+        "von": "E17",
+        "nach": "E16",
+        "art": "stoff",
+        "medium": "Flüssigpropan",
+        "absatz_ids": [
+          "P5",
+          "P24"
+        ]
+      },
+      {
+        "id": "S5",
+        "von": "E38",
+        "nach": "E18",
+        "art": "stoff",
+        "medium": "Propandampf",
+        "absatz_ids": [
+          "P8",
+          "P24"
+        ],
+        "schnittstelle": "Zündflammenanschluss am Brenner"
+      },
+      {
+        "id": "S6",
+        "von": "E15",
+        "nach": "E3",
+        "art": "thermisch",
+        "medium": "Heißluft",
+        "absatz_ids": [
+          "P4",
+          "P24"
+        ],
+        "schnittstelle": "Hüllenöffnung mit Hüllenschürze"
+      },
+      {
+        "id": "S7",
+        "von": "E5",
+        "nach": "E10",
+        "art": "mechanisch",
+        "medium": "Auftriebskraft",
+        "absatz_ids": [
+          "P4",
+          "P24"
+        ]
+      },
+      {
+        "id": "S8",
+        "von": "E10",
+        "nach": "E11",
+        "art": "mechanisch",
+        "medium": "Auftriebskraft",
+        "absatz_ids": [
+          "P4",
+          "P24"
+        ]
+      },
+      {
+        "id": "S9",
+        "von": "E11",
+        "nach": "E43",
+        "art": "mechanisch",
+        "medium": "Tragkraft",
+        "absatz_ids": [
+          "P4",
+          "P11",
+          "P24"
+        ],
+        "schnittstelle": "Anschlusspunkte am Ballonkorb"
+      },
+      {
+        "id": "S10",
+        "von": "E47",
+        "nach": "E17",
+        "art": "mechanisch",
+        "medium": "Betätigungskraft",
+        "absatz_ids": [
+          "P11",
+          "P24"
+        ],
+        "schnittstelle": "Brennergriff"
+      },
+      {
+        "id": "S11",
+        "von": "E25",
+        "nach": "E21",
+        "art": "mechanisch",
+        "medium": "Zugkraft",
+        "absatz_ids": [
+          "P6",
+          "P24"
+        ]
+      },
+      {
+        "id": "S12",
+        "von": "E3",
+        "nach": "E52",
+        "art": "information",
+        "medium": "Hüllentemperatur",
+        "absatz_ids": [
+          "P12",
+          "P24"
+        ],
+        "schnittstelle": "Temperatursensor in der Hüllenspitze mit Kabel- oder Funkstrecke"
+      },
+      {
+        "id": "S13",
+        "von": "E49",
+        "nach": "E47",
+        "art": "information",
+        "medium": "Höhe, Steigrate und Hüllentemperatur",
+        "absatz_ids": [
+          "P13",
+          "P24"
+        ],
+        "schnittstelle": "Instrumentenpaket im Ballonkorb"
+      },
+      {
+        "id": "S14",
+        "von": "E57",
+        "nach": "E40",
+        "art": "information",
+        "medium": "Position",
+        "absatz_ids": [
+          "P13",
+          "P24"
+        ],
+        "schnittstelle": "Anzeige im Ballonkorb"
+      },
+      {
+        "id": "S15",
+        "von": "E80",
+        "nach": "E3",
+        "art": "stoff",
+        "medium": "Kaltluft",
+        "absatz_ids": [
+          "P21",
+          "P24"
+        ],
+        "schnittstelle": "Hüllenöffnung"
+      },
+      {
+        "id": "S16",
+        "von": "E27",
+        "nach": "E3",
+        "art": "stoff",
+        "medium": "Traggas",
+        "absatz_ids": [
+          "P21",
+          "P24"
+        ],
+        "schnittstelle": "Füllansatz"
+      },
+      {
+        "id": "S17",
+        "von": "E82",
+        "nach": "E11",
+        "art": "mechanisch",
+        "medium": "Haltekraft",
+        "absatz_ids": [
+          "P20",
+          "P21",
+          "P24"
+        ],
+        "schnittstelle": "Anschlagpunkt der Startsicherung am Brennerrahmen"
+      },
+      {
+        "id": "S18",
+        "von": "E83",
+        "nach": "E31",
+        "art": "stoff",
+        "medium": "Propan",
+        "absatz_ids": [
+          "P20",
+          "P21"
+        ],
+        "schnittstelle": "Füllanschluss der Brennstoffflaschen"
+      },
+      {
+        "id": "S19",
+        "von": "E74",
+        "nach": "E73",
+        "art": "mechanisch",
+        "medium": "Zugkraft",
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P24"
+        ]
+      },
+      {
+        "id": "S20",
+        "von": "E77",
+        "nach": "E40",
+        "art": "mechanisch",
+        "medium": "Haltekraft",
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P24"
+        ],
+        "schnittstelle": "Befestigung der Landehilfeleine am Ballonkorb"
+      },
+      {
+        "id": "S21",
+        "von": "E60",
+        "nach": "E29",
+        "art": "stoff",
+        "medium": "Löschmittel",
+        "absatz_ids": [
+          "P15",
+          "P24"
+        ],
+        "schnittstelle": "Brandstelle an Brennstoffflaschen und Schläuchen"
+      },
+      {
+        "id": "S22",
+        "von": "E40",
+        "nach": "E68",
+        "art": "mechanisch",
+        "medium": "Haltekraft",
+        "absatz_ids": [
+          "P16",
+          "P17"
+        ],
+        "schnittstelle": "Leuchtenaufhängung unter dem Korb"
+      },
+      {
+        "id": "S23",
+        "von": "E47",
+        "nach": "E74",
+        "art": "mechanisch",
+        "medium": "Zugkraft",
+        "absatz_ids": [
+          "P11",
+          "P18"
+        ],
+        "schnittstelle": "rotes Bedienende der Reißleine"
+      },
+      {
+        "id": "S24",
+        "von": "E43",
+        "nach": "E42",
+        "art": "mechanisch",
+        "medium": "Tragkraft",
+        "absatz_ids": [
+          "P4",
+          "P11",
+          "P24"
+        ],
+        "schnittstelle": "Rahmenrohre unter dem Korbboden"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "antrieb",
+        "grund": "Der Freiballon hat keinen Vortrieb und fährt mit dem Wind; der Brenner erzeugt Auftrieb, nicht Vortrieb, und gehört zum Auftriebs- und Trimmsystem. Motorgetriebene Heißluft-Luftschiffe sind ausgeschlossen."
+      },
+      {
+        "kategorie": "lenkung",
+        "grund": "Keine Lenkorgane; die Fahrtrichtung ergibt sich aus der Wahl von Windschichten über die Höhe (Funktion „Fahrzeug manövrieren“ im Auftriebs- und Trimmsystem). Drehventile drehen nur um die Hochachse."
+      },
+      {
+        "kategorie": "bremse",
+        "grund": "Kein Rad- oder Bodenkontakt in Fahrt; Sinken und Landung werden über Brenner, Ventile, Ballast, Schleppseil und Entleerungseinrichtung beherrscht, das Festhalten am Boden über Startsicherung und Landehilfeleine."
+      },
+      {
+        "kategorie": "aufbau_nutzlast",
+        "grund": "Die Nutzlast sind die Insassen im Ballonkorb, der als Cockpit modelliert ist; wissenschaftliche Nutzlasten betreffen nur unbemannte Ballone, die ausgeschlossen sind."
+      },
+      {
+        "kategorie": "elektrik_elektronik",
+        "grund": "Kein fahrzeugweites Bordnetz; Instrumente, Funkgerät, Transponder und Leuchten werden als Modellannahme aus eigenen Batterien gespeist, die Zündung erfolgt piezoelektrisch oder mit Funkenzünder."
+      },
+      {
+        "kategorie": "thermomanagement",
+        "grund": "Wärme ist beim Heißluftballon das Auftriebsmedium und wird im Auftriebs- und Trimmsystem erzeugt und über die Hüllentemperaturanzeige überwacht; Kühl- oder Klimakreisläufe gibt es nicht. Die Brennstofftemperatur ist eine Kenngröße der Energieversorgung."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E13",
+        "bezeichnung": "Auftriebsprinzip",
+        "alternativen": [
+          "Heißluft, erzeugt durch Brennersystem mit Propan",
+          "Traggas Wasserstoff oder Helium mit Ballast und Gasventil",
+          "Heißluft und nicht brennbares Traggas gemeinsam (Rozière-Ballon)"
+        ],
+        "auswahlkriterien": [
+          "Fahrtdauer",
+          "Kosten und Verfügbarkeit des Traggases",
+          "Brennbarkeit des Traggases",
+          "Infrastruktur am Startplatz",
+          "Nutzlast je Hüllenvolumen",
+          "Betriebszweck wie Rundfahrt, Wettbewerb oder Rekordfahrt"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E29",
+            "beschreibung": "Energieversorgungssystem mit Brennstoffflaschen nur bei Heißluft und Rozière, beim Gasballon entfällt es."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Beim Gasballon trägt das Ballonnetz anstelle der Lastbänder."
+          },
+          {
+            "element_id": "E76",
+            "beschreibung": "Schleppseil und Messer sind beim Gasballon mitzuführen."
+          },
+          {
+            "element_id": "E73",
+            "beschreibung": "Reißbahn mit Reißleine zur Entleerung beim Gasballon, beim Heißluftballon übernimmt das Parachute-Ventil."
+          },
+          {
+            "element_id": "E60",
+            "beschreibung": "Handfeuerlöscher und Feuerlöschdecke für Heißluftballone vorgeschrieben, nicht für Gasballone."
+          },
+          {
+            "element_id": "E52",
+            "beschreibung": "Hüllentemperaturanzeige beim Heißluftballon, Kompass beim Gasballon vorgeschrieben."
+          },
+          {
+            "element_id": "E80",
+            "beschreibung": "Füllgebläse nur bei Heißluft; der Gasballon wird aus einer Gasversorgung über den Füllansatz befüllt."
+          }
+        ],
+        "absatz_ids": [
+          "P1",
+          "P6",
+          "P7",
+          "P9",
+          "P14",
+          "P18",
+          "P21"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E14",
+        "bezeichnung": "Brenneranordnung",
+        "alternativen": [
+          "Einfachbrenner",
+          "Doppelbrenner",
+          "Mehrfachbrenner mit drei oder mehr Brennereinheiten"
+        ],
+        "auswahlkriterien": [
+          "Redundanz bei Störung einer Brennereinheit",
+          "Heizleistung im Verhältnis zur Hüllengröße",
+          "Masse",
+          "Bedienaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E11",
+            "beschreibung": "Größe und Aufhängung des Brennerrahmens."
+          },
+          {
+            "element_id": "E37",
+            "beschreibung": "Zahl der Brennstoffschläuche und Anschlüsse."
+          },
+          {
+            "element_id": "E47",
+            "beschreibung": "Zahl der Brennergriffe und Ventilbedienungen."
+          },
+          {
+            "element_id": "E31",
+            "beschreibung": "Zahl und Anordnung der angeschlossenen Brennstoffflaschen."
+          }
+        ],
+        "absatz_ids": [
+          "P5",
+          "P7"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E36",
+        "bezeichnung": "Versorgung der Zündflamme",
+        "alternativen": [
+          "Flüssigphasen-Zündflamme mit Abzweigung, Verdampfer und Regler am Brenner",
+          "Gasphasen-Zündflamme mit eigenem Schlauch, Gasphasenventil an der Flasche und Druckminderer"
+        ],
+        "auswahlkriterien": [
+          "Zahl der Schläuche und Anschlüsse",
+          "Betriebssicherheit der Zündflamme",
+          "Armaturen der Brennstoffflaschen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E31",
+            "beschreibung": "Brennstoffflaschen brauchen bei Gasphasenversorgung ein zusätzliches Gasphasenventil oben an der Flasche."
+          },
+          {
+            "element_id": "E18",
+            "beschreibung": "Zündflamme mit eigenem Verdampfer und Regler oder mit Gasphasenzufuhr."
+          },
+          {
+            "element_id": "E38",
+            "beschreibung": "Druckminderer in der eigenen Zündflammenleitung oder als Regler am Brenner."
+          }
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E40",
+        "bezeichnung": "Bauart des Insassenträgers",
+        "alternativen": [
+          "Sportkorb ohne Unterteilung",
+          "Passagierkorb mit Korbabteilen und getrenntem Pilotenabteil",
+          "Sitz oder Trapez"
+        ],
+        "auswahlkriterien": [
+          "Zahl der Insassen",
+          "gewerblicher oder privater Betrieb",
+          "Masse und Transportvolumen",
+          "Insassenschutz bei der Landung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E46",
+            "beschreibung": "Rückhaltesystem für den Piloten in der EU bei getrenntem Pilotenabteil vorgeschrieben."
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Brennerrahmen und Anschlusspunkte folgen Korbgröße und Bauart."
+          },
+          {
+            "element_id": "E31",
+            "beschreibung": "Anordnung der Brennstoffflaschen im Korb oder am Sitz."
+          }
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E21",
+        "bezeichnung": "Öffnungseinrichtung an der Hüllenspitze",
+        "alternativen": [
+          "Parachute-Ventil zum Abkühlen und Entleeren",
+          "Deflationspaneel mit gesondertem Kühlventil an der Seite oder oben"
+        ],
+        "auswahlkriterien": [
+          "Dosierbarkeit des Abkühlens",
+          "Schnelligkeit der Entleerung nach der Landung",
+          "Bedienung über Leinen",
+          "Wartungsaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E25",
+            "beschreibung": "Zahl und Führung der Steuerleinen."
+          },
+          {
+            "element_id": "E47",
+            "beschreibung": "Leinenenden und Kennzeichnung am Korb."
+          },
+          {
+            "element_id": "E72",
+            "beschreibung": "Entleerung über das Ventil oder über ein eigenes Deflationspaneel."
+          }
+        ],
+        "absatz_ids": [
+          "P6",
+          "P19"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E49",
+        "bezeichnung": "Übertragung der Hüllentemperatur",
+        "alternativen": [
+          "Kabelverbindung vom Sensor in der Hüllenspitze zum Instrumentenpaket",
+          "Drahtlose Übertragung über Funk oder Infrarot"
+        ],
+        "auswahlkriterien": [
+          "Zuverlässigkeit bei Funkstörungen und Brennerfahne",
+          "Aufwand beim Auslegen und Aufrüsten",
+          "Kabelführung in der Hülle"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Kabelführung entlang der Hülle nur bei Kabelverbindung."
+          },
+          {
+            "element_id": "E52",
+            "beschreibung": "Empfänger in der Hüllentemperaturanzeige bei drahtloser Übertragung."
+          }
+        ],
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll der Ballon mit Heißluft, mit Traggas oder mit einer Kombination aus Heißluft und nicht brennbarem Traggas fahren?",
+        "element_ids": [
+          "E13",
+          "E29"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Energieversorgung, Lastaufhängung, Landehilfen und Sicherheitsausrüstung ab.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Wie viele unabhängige Brennereinheiten soll das Brennersystem besitzen?",
+        "element_ids": [
+          "E14",
+          "E11"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Redundanz, Brennerrahmen, Schläuche und Bedienelemente ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Soll die Hülle Drehventile erhalten?",
+        "element_ids": [
+          "E22",
+          "E46"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Steuerleinen und in der EU die Pflicht zu einem Rückhaltesystem für den Piloten ab."
+      },
+      {
+        "id": "K4",
+        "frage": "Soll die Hülle die klassische Tropfenform haben oder eine Sonderform darstellen?",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Festigkeitsauslegung, Hüllenmasse und Fahrverhalten ab."
+      },
+      {
+        "id": "K5",
+        "frage": "Soll die Zündflamme aus der Flüssigphase am Brenner oder über eine eigene Gasphasenleitung versorgt werden?",
+        "element_ids": [
+          "E36",
+          "E18"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Flaschenarmaturen, Schläuche und Druckminderer ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Bei welchen niedrigsten Außentemperaturen und für welche Fahrtdauer ohne Nachtanken soll der Ballon einsetzbar sein?",
+        "element_ids": [
+          "E29",
+          "E31"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Zahl und Größe der Brennstoffflaschen und die Sicherung des Flaschendrucks ab."
+      },
+      {
+        "id": "K7",
+        "frage": "Wie viele Personen soll der Ballonkorb aufnehmen, und soll der Pilot ein getrenntes Abteil erhalten?",
+        "element_ids": [
+          "E39",
+          "E40",
+          "E46"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Korbgröße, Korbabteile, Rückhaltesystem und Hüllenvolumen ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K8",
+        "frage": "Soll die Hüllentemperatur über ein Kabel in der Hülle oder drahtlos zum Instrumentenpaket übertragen werden?",
+        "element_ids": [
+          "E49",
+          "E52"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Kabelführung in der Hülle und Störfestigkeit der Anzeige ab.",
+        "variante_ids": [
+          "V6"
+        ]
+      },
+      {
+        "id": "K9",
+        "frage": "In welchen Ländern und Lufträumen soll der Ballon fahren?",
+        "element_ids": [
+          "E48",
+          "E55",
+          "E56"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Funkausrüstung, Transponderfunktionen und Höhenanzeige ab."
+      },
+      {
+        "id": "K10",
+        "frage": "Sind Fahrten über Wasser oder über Gebieten mit erschwerter Suche und Rettung vorgesehen?",
+        "element_ids": [
+          "E58",
+          "E62"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Überlebensausrüstung und Signalmittel in der Notausrüstung ab."
+      },
+      {
+        "id": "K11",
+        "frage": "Soll der Ballon auch nachts starten oder fahren?",
+        "element_ids": [
+          "E67",
+          "E68"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Zusammenstoßwarnlicht, Instrumentenbeleuchtung und Brennstoffreserve für eine Landung bei Tag ab."
+      },
+      {
+        "id": "K12",
+        "frage": "Soll die Hülle über ein Parachute-Ventil oder über ein Deflationspaneel mit gesondertem Kühlventil entleert werden?",
+        "element_ids": [
+          "E71",
+          "E21",
+          "E72"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Steuerleinen, Bedienung am Korb und Ablauf der Landung ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K13",
+        "frage": "Gehören Füllgebläse, Startsicherung und Betankungsadapter zum Lieferumfang des Ballons oder zur Ausrüstung des Betreibers?",
+        "element_ids": [
+          "E78",
+          "E82",
+          "E83"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Systemgrenze und Schnittstellenanforderungen an Anschlagpunkt und Füllanschluss ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2",
+          "E3",
+          "E9"
+        ],
+        "thema": "Festigkeit von Hülle und Lastaufhängung",
+        "kenngroessen": [
+          "Grenzlastvielfaches im Flug",
+          "Sicherheitsfaktor der Hülle",
+          "Sicherheitsfaktor von Seilen und Anschlüssen",
+          "Bemessungshöchstmasse",
+          "angenommene Insassenmasse",
+          "Auffälligkeit der Hüllenfarbe"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR Part 31 (Musterzulassung bemannter Freiballone, Geltungsbereich USA)",
+            "quellen_id": "Q2",
+            "fundstelle": "§§ 31.21, 31.23, 31.25, 31.27 und 31.83"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E13",
+          "E14",
+          "E20"
+        ],
+        "thema": "Steig- und Sinkverhalten",
+        "kenngroessen": [
+          "Steigrate nach dem Start",
+          "höchste Sinkgeschwindigkeit nach Einzelfehler",
+          "Höhenverlust bis zum Abfangen",
+          "Ausdauer des Brennersystems",
+          "Gasabblaserate des Gasventils"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR Part 31 (Musterzulassung bemannter Freiballone, Geltungsbereich USA)",
+            "quellen_id": "Q2",
+            "fundstelle": "§§ 31.17, 31.19, 31.47 und 31.49"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E29",
+          "E30",
+          "E36"
+        ],
+        "thema": "Brennstoffvorrat und Druckfestigkeit",
+        "kenngroessen": [
+          "nutzbare Brennstoffmenge",
+          "Reserve für die Landung",
+          "Prüfdruck des Drucksystems",
+          "Ansprechdruck des Überdruckventils",
+          "Brennstofftemperatur"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR Part 31 (Musterzulassung bemannter Freiballone, Geltungsbereich USA)",
+            "quellen_id": "Q2",
+            "fundstelle": "§§ 31.45 und 31.46"
+          },
+          {
+            "bezeichnung": "Verordnung (EU) 2018/395, Teil-BOP (Flugbetrieb mit Ballonen, Geltungsbereich EU-Mitgliedstaaten, ohne gefesselte Gasballone)",
+            "quellen_id": "Q3",
+            "fundstelle": "Anhang II, BOP.BAS.165"
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E39",
+          "E40",
+          "E46"
+        ],
+        "thema": "Insassenschutz im Ballonkorb",
+        "kenngroessen": [
+          "Fallprüfung des Korbs",
+          "Polsterung vorstehender Teile",
+          "Zahl der Insassen",
+          "Rückhaltesystem des Piloten"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR Part 31 (Musterzulassung bemannter Freiballone, Geltungsbereich USA)",
+            "quellen_id": "Q2",
+            "fundstelle": "§§ 31.27 (c), 31.59 und 31.63"
+          },
+          {
+            "bezeichnung": "Verordnung (EU) 2018/395, Teil-BOP (Flugbetrieb mit Ballonen, Geltungsbereich EU-Mitgliedstaaten, ohne gefesselte Gasballone)",
+            "quellen_id": "Q3",
+            "fundstelle": "Anhang II, BOP.BAS.175 und BOP.BAS.320"
+          }
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E48",
+          "E49",
+          "E54"
+        ],
+        "thema": "Instrumentierung und Kommunikation",
+        "kenngroessen": [
+          "Anzeige der Höhe",
+          "Anzeige der Steiggeschwindigkeit",
+          "Grenztemperatur der Hülle",
+          "Anzeige der Brennstoffmenge",
+          "Notfrequenz des Funkgeräts",
+          "Transponderfunktionen"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR Part 31 (Musterzulassung bemannter Freiballone, Geltungsbereich USA)",
+            "quellen_id": "Q2",
+            "fundstelle": "§§ 31.49 (e) und 31.85"
+          },
+          {
+            "bezeichnung": "Verordnung (EU) 2018/395, Teil-BOP (Flugbetrieb mit Ballonen, Geltungsbereich EU-Mitgliedstaaten, ohne gefesselte Gasballone)",
+            "quellen_id": "Q3",
+            "fundstelle": "Anhang II, BOP.BAS.315, BOP.BAS.355 und BOP.BAS.360"
+          }
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E58",
+          "E59",
+          "E62"
+        ],
+        "thema": "Not- und Brandschutzausrüstung",
+        "kenngroessen": [
+          "Zahl der Handfeuerlöscher",
+          "Zugänglichkeit der Notausrüstung",
+          "Haltbarkeit der Bordapotheke",
+          "Überlebensausrüstung je Fahrtgebiet"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Verordnung (EU) 2018/395, Teil-BOP (Flugbetrieb mit Ballonen, Geltungsbereich EU-Mitgliedstaaten, ohne gefesselte Gasballone)",
+            "quellen_id": "Q3",
+            "fundstelle": "Anhang II, BOP.BAS.300 Buchstabe e, BOP.BAS.330 bis BOP.BAS.350"
+          }
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E67",
+          "E68"
+        ],
+        "thema": "Nachtbetrieb und Kenntlichkeit",
+        "kenngroessen": [
+          "Lichtstärke der Positionsleuchten",
+          "horizontale Rundumabdeckung",
+          "Blinkfrequenz",
+          "Abstand der Leuchten unter dem Korb",
+          "Beleuchtung der Instrumente"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR Part 31 (Musterzulassung bemannter Freiballone, Geltungsbereich USA)",
+            "quellen_id": "Q2",
+            "fundstelle": "§ 31.65"
+          },
+          {
+            "bezeichnung": "Verordnung (EU) 2018/395, Teil-BOP (Flugbetrieb mit Ballonen, Geltungsbereich EU-Mitgliedstaaten, ohne gefesselte Gasballone)",
+            "quellen_id": "Q3",
+            "fundstelle": "Anhang II, BOP.BAS.185 und BOP.BAS.310"
+          }
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E71",
+          "E72",
+          "E75"
+        ],
+        "thema": "Notentleerung und Landung",
+        "kenngroessen": [
+          "Betätigungskraft der Reißleine",
+          "Länge der Reißleine",
+          "Länge von Schleppseil und Landehilfeleine",
+          "elektrostatische Ableitfähigkeit des Schleppseils"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR Part 31 (Musterzulassung bemannter Freiballone, Geltungsbereich USA)",
+            "quellen_id": "Q2",
+            "fundstelle": "§§ 31.53, 31.55, 31.57 und 31.61"
+          },
+          {
+            "bezeichnung": "Verordnung (EU) 2018/395, Teil-BOP (Flugbetrieb mit Ballonen, Geltungsbereich EU-Mitgliedstaaten, ohne gefesselte Gasballone)",
+            "quellen_id": "Q3",
+            "fundstelle": "Anhang II, BOP.BAS.350 Buchstaben b und c"
+          }
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E78",
+          "E79",
+          "E83"
+        ],
+        "thema": "Bodenhandhabung und Betankung",
+        "kenngroessen": [
+          "Haltekraft der Startsicherung",
+          "Luftfördermenge des Füllgebläses",
+          "Schutz gegen Blattbruch und Steinschlag",
+          "Kompatibilität des Betankungsadapters"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Glossarvorschlag: Hülle entleeren (Funktion für Reißbahn, Reißleine und Parachute-Ventil; keine gelistete Funktion beschreibt das Entleeren einer Ballonhülle bei Landung oder Notlandung).",
+    "Glossarvorschlag: Hülle füllen (Funktion für Füllgebläse, Kronenleine, Brenner und Füllansatz beim Aufrüsten; keine gelistete Funktion deckt das Füllen der Hülle mit Kaltluft, Heißluft oder Traggas ab).",
+    "Abweichung von der Zuordnungsliste: Kraftstofftank und Kraftstoffanlage erscheinen als Brennstoffflaschen und Brennstoffleitungen (Flüssiggas für den Brenner); Leuchten und Signalleuchten erscheinen als Positionsleuchten. Achse, Räder, Federung, Türen, Getriebe, Bremsen, Lenkung, Bordnetz, Bussysteme und Kühlkreisläufe besitzt der Freiballon nicht. Rahmen erscheint als Korbrahmen in der Lastaufhängung der Fahrzeugstruktur.",
+    "Recherche: EASA Certification Specifications CS-31HB (Heißluftballone) und CS-31GB (Gasballone), Geltungsbereich EU, als europäische Bauvorschrift für Hülle, Brenner, Brennstoffflaschen, Instrumente und Entleerungseinrichtung; in diesem Lauf nicht abgerufen.",
+    "Recherche: konsolidierte Fassung der Verordnung (EU) 2018/395 auf EUR-Lex; gelesen wurde nur die Erstveröffentlichung vom 14.3.2018, spätere Änderungen insbesondere an BOP.BAS.315 und BOP.BAS.360 (Transponder) sind zu prüfen.",
+    "Recherche: Luftverkehrsgesetz § 1 Absatz 2 (Luftfahrzeugklassen Frei- und Fesselballone) auf gesetze-im-internet.de für den deutschen Rechtsrahmen; Abruf in diesem Lauf abgebrochen.",
+    "Recherche: Wikipedia-Artikel „Rozière-Ballon“ (Abruf wegen Ratenbegrenzung gescheitert) und Fachliteratur zum Aufbau von Rozière-Ballonen (Suchbegriffe: Rozière balloon helium cell hot air cone design), um Variante V1 strukturell zu belegen.",
+    "Recherche: weitere Kapitel des FAA Balloon Flying Handbook zu Landung und Entleerung sowie Quellen zur Schleppseillandung von Gasballonen (Suchbegriffe: gas balloon trail rope landing, Schlepptau Gasballon Landung), um P19 zu belegen.",
+    "Recherche: Quellen zur Stromversorgung von Instrumenten, Funkgerät, Transponder und Positionsleuchten im Ballon (Suchbegriffe: balloon transponder battery pack, balloon instrument power supply), um die Modellannahme eigener Gerätebatterien in P13 und P17 zu belegen.",
+    "Recherche: Quellen zur Sicherung des Flaschendrucks bei Kälte (Suchbegriffe: balloon propane nitrogen pressurisation, balloon cylinder heating jacket), um mögliche Varianten der Brennstoffversorgung zu P9 zu belegen.",
+    "Recherche: Quellen zum Ablauf des Aufrüstens mit Kalt- und Heißfüllung und zur Befüllung von Gasballonen über den Füllansatz (Suchbegriffe: hot air balloon cold inflation crown line, gas balloon inflation appendix), um P21 zu belegen."
+  ]
+}

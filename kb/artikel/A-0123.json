@@ -1,0 +1,2408 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0123",
+  "artikeltyp": "blatt",
+  "titel": "Tauchfähige Drohne",
+  "betrachtungsumfang": "Generische Referenzarchitektur der unbemannten tauchfähigen Drohne (unbemanntes Luft-Unterwasser-Fahrzeug), die fliegt, ins Wasser eintaucht, unter Wasser fährt, wieder austaucht und erneut startet, mit Schwerpunkt auf kleinen batterieelektrischen Drehflüglern (Multirotoren) und Hinweisen auf Starr-, Klapp- und Hybridflügler, einschließlich Leitstand. Betrachtete Antriebsart: batterieelektrisch (Energiespeicher Traktionsbatterie, Wandler Traktionsmaschinen mit Motorreglern, die Luftpropeller und gegebenenfalls Thruster antreiben). Ausgeschlossen sind hybride Antriebe mit Verbrennungsmotor oder Strahltriebwerk, Gas- und Reaktionsstrahlantriebe für den Wasseraustritt, Schlagflügler im Mikromaßstab, bemannte Tauchflugzeuge, schwimmfähige Drohnen ohne Tauchfähigkeit sowie ferngesteuerte Unterwasserdrohnen ohne Flugfähigkeit (eigener Artikel).",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Unmanned Aerial Underwater Vehicles: Research Progress and Prospects",
+      "urheber": "Hangyu Zhou, Weiqiang Hu, Zhaoyu Wei, Yuehui Teng, Liyang Dong (Shanghai Jiao Tong University u. a.)",
+      "stand": "Applied Sciences 2025, 15(22), 11868, doi:10.3390/app152211868",
+      "url": "https://www.mdpi.com/2076-3417/15/22/11868",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "fachliteratur"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Demonstration of an Aerial and Submersible Vehicle Capable of Flight and Underwater Navigation with Seamless Air-Water Transition",
+      "urheber": "Marco Moreno Maia, Parth Soni, F. Javier Diez-Garias (Rutgers University)",
+      "stand": "arXiv:1507.01932, 2015",
+      "url": "https://arxiv.org/pdf/1507.01932",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "fachliteratur"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Modeling and control of a low-cost multirotor hybrid aerial underwater vehicle",
+      "urheber": "RenKai Wang, ZhiGang Shang",
+      "stand": "arXiv:2507.03869v1, 5. Juli 2025",
+      "url": "https://arxiv.org/pdf/2507.03869",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "fachliteratur"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Durchführungsverordnung (EU) 2019/947 der Kommission vom 24. Mai 2019 über die Vorschriften und Verfahren für den Betrieb unbemannter Luftfahrzeuge",
+      "urheber": "Europäische Kommission",
+      "stand": "ABl. L 152 vom 11.6.2019, S. 45 (Ursprungsfassung)",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32019R0947",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Remotely operated underwater vehicle",
+      "urheber": "Wikipedia (englischsprachig)",
+      "stand": "Revision 1386118142",
+      "url": "https://en.wikipedia.org/wiki/Remotely_operated_underwater_vehicle",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Eine tauchfähige Drohne, in der Fachliteratur unbemanntes Luft-Unterwasser-Fahrzeug (UAUV) oder hybrides Luft-Unterwasser-Fahrzeug (HAUV) genannt, kann in der Luft und unter Wasser eingesetzt werden und ins Wasser ein- und wieder austauchen. Genannte Anwendungen sind Such- und Rettungseinsätze, Gewässerüberwachung, die Inspektion von Brücken, Dämmen und Offshore-Plattformen sowie Meeresbeobachtung. Die Prototypen stammen überwiegend von Hochschulen und Forschungseinrichtungen; von den 33 in einer Übersicht von 2025 ausgewerteten Prototypen hatte keiner die praktische Anwendung erreicht.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abstract; Abschnitt 1 „Introduction“, Absatz 1; Abschnitt 2 „Research Progress“, Absatz 1; Abschnitt 5 „Conclusions“, Absatz 1"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt I „Introduction“, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Nach der Antriebskonfiguration unterscheidet die Literatur Drehflügler, Starrflügler, Klappflügler, Hybridflügler und Schlagflügler. Drehflügler sind am häufigsten, weil sie ausgereifte Drohnentechnik nutzen; Nutzlast und Ausdauer sind aber begrenzt, da ihr Antrieb das Gewicht tragen muss. Klappflügler falten die Flügel unter Wasser ein, Hybridflügler verbinden Rotoren für den Senkrechtstart mit Tragflügeln. Starrflügler eignen sich, wenn der Einsatz vorwiegend schnell in der Luft stattfindet; sind beide Medien gleichwertig und ist Senkrechtstart gefordert, Hybrid-, Dreh- oder Schlagflügler.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt 2, Absatz 1; Abschnitt 2.1, Absatz 2; Abschnitt 2.2, Absatz 1; Abschnitt 2.3, Absatz 1; Abschnitt 2.4, Absätze 2 und 3; Abschnitt 3.1.1, Absatz 2 (Figure 9)"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Die Hauptschwierigkeit ist der Mediumwechsel: Wasser hat etwa die 800-fache Dichte und die 50-fache Viskosität von Luft. Fliegen verlangt Auftrieb und Schub für das Gewicht, Schwimmen nahezu neutralen Auftrieb und Schub; ein tauchfähiges Fahrzeug muss beide Bedingungen erfüllen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt I „Introduction“, Absatz 1"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abstract; Abschnitt II „Mechanics of Locomotion“, Absatz 3"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P4",
+          "text": "Dieser Artikel beschreibt die batterieelektrische tauchfähige Drohne mit Schwerpunkt auf dem Drehflügler einschließlich Leitstand. Ihre Hauptsysteme sind über mechanische, elektrische, informationstechnische und Stoffschnittstellen sowie über Auftriebskräfte gekoppelt; die Dekomposition führt vom Gesamtsystem über Hauptsysteme und Subsysteme zu den Komponenten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P3",
+              "Q4 (Art. 2 Nr. 1: das unbemannte Luftfahrzeugsystem umfasst die Ausrüstung für die Fernsteuerung)",
+              "Ballastwasser und Wasserproben werden als Stoff zwischen Elementen bewegt"
+            ],
+            "schluss": "Gesamtsystem aus Fluggerät und Leitstand mit mechanischen, elektrischen, informationstechnischen, Stoff- und Auftriebsschnittstellen."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E2",
+      "absaetze": [
+        {
+          "absatz_id": "P5",
+          "text": "Ein einfacher Drehflügler entsteht aus einem kleinen Quadrokopter, indem Batterie- und Elektronikraum abgedichtet, wasserfeste bürstenlose Motoren eingesetzt und Gewicht und Auftrieb mit Auftriebsmaterial oder Gegengewichten abgeglichen werden. Beim Rutgers-Prototyp nehmen ein oder mehrere Druckbehälter entlang der senkrechten Mittelachse die wasserempfindlichen Komponenten auf. Ein Prototyp der Johns Hopkins University mit korrosionsbeständigem Verbundrumpf und Korrosionsschutzbeschichtung an den Motoren blieb zwei Monate ohne Korrosion unter Wasser.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt 2.1 „Rotary-Wing UAUVs“, Absatz 2; Abschnitt 2.1.1 „Quad Rotors“, Absatz 1"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Appendix A, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Verkleidung und Flügel umschließen großes Volumen und werden flutbar ausgeführt; abgedichtete Räume schützen die Elektronik, erhöhen aber den Auftrieb. Für den Austritt aus dem Wasser unterscheidet die Literatur Gleit-, Rotor- und Zugstart, für den Eintritt Gleitlandung, Rotorlandung und Sturzflug. Dreh- und Hybridflügler nutzen meist Rotorstart und Rotorlandung, die einfachste und ausgereifteste Art; Zugstart und Sturzflug verbessern die Eignung bei hohem Seegang. Beim Sturzflug wirkt die Aufpralllast vor allem auf Bug und Flügel.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt 3.1.2 „Variable Buoyancy System“, Absatz 2; Abschnitt 3.2.1 „Water Entry and Exit Modes“, Absätze 1, 3, 4 und 6; Abschnitt 3.2.2, Punkt (2)"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Die Fahrzeugstruktur gliedert sich in den Rumpf mit Druckbehälter, flutbarer Verkleidung und Kabeldurchführung sowie die Ausleger, an deren Enden die Antriebseinheiten sitzen. Die Ausleger leiten den Schub in den Rumpf, unter Wasser kommen Auftrieb und Wasserwiderstand hinzu. Jede Leitung zu außen liegenden Motoren, Leuchten oder Sensoren führt durch eine Kabeldurchführung, die Dichtstelle und Schwachpunkt zugleich ist.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P6",
+              "Q2 (Appendix A: Rotoren an Auslegern, Druckbehälter auf der Mittelachse)",
+              "Ein abgedichteter Behälter braucht für jede Leitung nach außen eine Dichtstelle"
+            ],
+            "schluss": "Rumpf mit Druckbehälter, flutbarer Verkleidung und Kabeldurchführung sowie Ausleger als Lastpfad für den Schub."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Auftriebs- und Trimmsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E9",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Zum Tauchen müssen Gewicht und Auftrieb nahe beieinanderliegen. Beim Rutgers-Prototyp war quasi-neutraler Auftrieb eine strikte Vorgabe: Ein passend bemessener Auftriebsbehälter nimmt die meisten Komponenten auf, denn jedes überschüssige Volumen erhöht das Gewicht und damit den Auftriebsbedarf im Flug. Reichen abgedichtete und flutbare Räume nicht aus, kommt eine eigene Auftriebsregeleinrichtung hinzu, die mit variabler Masse (Ballasttank), variablem Volumen (Öl- oder Luftblase) oder bionisch arbeitet; sie verbessert die Senkrechtbewegung, ist aber aufwendig und verbraucht mehr Energie.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt 3.1.2 „Variable Buoyancy System“, Absätze 1, 2 und 5"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt V „Quasi-neutrally buoyant requirements“"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P9",
+          "text": "Ein Drehflügler der University of Auckland nimmt Wasser in einen Ballasttank auf, neigt sich dabei um 90° und fährt mit waagerecht schiebenden Rotoren schneller und wendiger unter Wasser.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt 2.1.1 „Quad Rotors“, Absatz 2"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P10",
+          "text": "Das Auftriebs- und Trimmsystem besteht aus Auftriebskörpern, Ballastgewicht und gegebenenfalls der Auftriebsregeleinrichtung mit Ballasttank und Ballastpumpe. Auftriebskörper und Ballastgewicht gleichen das Gewicht von Struktur, Batterie und Nutzlast gegen die Verdrängung ab und legen die Schwimmlage fest. Die Ballastpumpe erhält Strom vom Stromverteiler und Stellbefehle vom Fahrzeugmanagement. Jede Massenänderung erfordert einen neuen Trimm, jedes Zusatzvolumen erhöht den Schubbedarf im Flug.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P8",
+              "P9",
+              "P5 (Abgleich mit Auftriebsmaterial oder Gegengewichten)",
+              "Archimedisches Prinzip: Auftrieb gleich Gewicht des verdrängten Wassers",
+              "Eine Pumpe braucht elektrische Energie und einen Stellbefehl"
+            ],
+            "schluss": "Auftriebskörper, Ballastgewicht und optionale Auftriebsregeleinrichtung stellen Restauftrieb und Schwimmlage ein und koppeln an Energie, Steuerung und Antrieb."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Antriebssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E15",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Der Rutgers-Prototyp ist ein Achtrotor mit vier Auslegern, an denen je zwei gegenläufige Rotoren auf einer Achse sitzen. Dieselben Luftpropeller erzeugen in der Luft bei senkrechter Lage Auftrieb und Schub, unter Wasser bei waagerechter Lage Schub; Nicken, Rollen und Gieren entstehen durch unterschiedliche Leistung der Ausleger. Beim Durchgang durch die Oberfläche verlangsamen die Propeller an der Grenzfläche kurz, der Übergang dauert unter zwei Sekunden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt III (Fig. 3 und Absätze zur Übergangsfolge); Abschnitt IV, Absätze zum horizontalen Unterwassermodus; Appendix A, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P12",
+          "text": "Luftpropeller drehen schneller und sind größer als Unterwasserpropeller; diese arbeiten nicht in Luft, Luftpropeller unter Wasser nur mit geringerer Wirkung. Als Lösungen nennt die Literatur getrennte Luft- und Unterwasserpropeller, am verbreitetsten, aber für Struktur und Masse am schwierigsten, ferner nur Luftpropeller, gegebenenfalls mit Untersetzungsgetriebe, einen Universalpropeller, etwa als Mantelpropeller, und unter Wasser selbsttätig faltende Propeller.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt 3.3.1 „Propulsion“, Absätze 1 bis 5"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Das Antriebssystem gliedert sich in die Antriebseinheiten an den Auslegern und die Motorregler. Jede Antriebseinheit besteht aus Traktionsmaschine und Luftpropeller, bei getrennten Antrieben ergänzt um einen Thruster. Die Motorregler setzen Gleichstrom aus dem Stromverteiler nach den Stellwerten des Fahrzeugmanagements in Drehzahl um; da der Schub bei gleicher Drehzahl von der Dichte des Mediums abhängt, werden Drehzahlbereich und Regelung je Medium umgeschaltet. Kursänderung und Verzögerung entstehen durch Schubdifferenz und Schubumkehr.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P11",
+              "P12",
+              "P5 (bürstenlose Motoren)",
+              "Q3 (Abschnitt II-E: Propellerschub hängt von der Dichte des Mediums ab)",
+              "Ein bürstenloser Motor braucht einen Motorregler"
+            ],
+            "schluss": "Antriebseinheiten aus Traktionsmaschine, Luftpropeller und optionalem Thruster, angesteuert über Motorregler mit medienabhängiger Regelung; Lenk- und Bremsfunktion über Schub."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Energieversorgungssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E21",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Die meisten erprobten Prototypen nutzen Batterien. Diese erreichen nicht die Energiedichte thermischer Kraftstoffe, wegen des einfacheren Aufbaus ist die spezifische Energie des elektrischen Antriebssystems insgesamt aber gleichwertig. Für hohe Flugleistung schlägt die Literatur ein Hybridsystem vor, bei dem ein Motor nur den Flug unterstützt, denn ein unter Wasser arbeitender Motor bräuchte mitgeführten Oxidator und dynamische Dichtungen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt 3.3.2 „Hybrid Power System“, Absätze 1 bis 3"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Das Energieversorgungssystem besteht aus Traktionsbatterie, Gleichspannungswandler und Ladeeinrichtung. Die Traktionsbatterie liegt im Druckbehälter und speist über Hauptschalter und Stromverteiler die Motorregler, der Gleichspannungswandler versorgt Steuerung, Sensoren und Kommunikation. Geladen wird zwischen Einsätzen über die Ladeeinrichtung oder durch Batterietausch, der den Druckbehälter öffnet. Batteriemasse und Batterievolumen gehen in Schubbedarf und Auftriebsbilanz ein.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P14",
+              "P5 (abgedichteter Batterieraum)",
+              "P8",
+              "Rechner und Sensoren brauchen eine niedrigere Spannung als die Traktionsmaschinen"
+            ],
+            "schluss": "Batterie im Druckbehälter, Wandler für Kleinspannung, Laden zwischen den Einsätzen; Batterie koppelt an Schub- und Auftriebsbilanz."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Leitstand",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E25",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "Für den Betrieb unbemannter Luftfahrzeugsysteme, also eines unbemannten Luftfahrzeugs samt Ausrüstung für dessen Fernsteuerung, unterscheidet die Durchführungsverordnung (EU) 2019/947 in der EU die Kategorien „offen“, „speziell“ und „zulassungspflichtig“. In der offenen Kategorie liegt die höchstzulässige Startmasse unter 25 kg, der Fernpilot hält das Luftfahrzeug in direkter Sicht, sofern weder Follow-me-Modus noch Beobachter genutzt werden, und es bleibt außer beim Überfliegen von Hindernissen innerhalb von 120 m Abstand zur Erdoberfläche.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Art. 2 Nr. 1; Art. 3; Art. 4 Abs. 1 Buchst. b, d und e"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P17",
+          "text": "Der Leitstand besteht aus Bedienelementen, Anzeigeelementen und dem Bodenstationsrechner. Die Bedienelemente erfassen die Eingaben des Fernpiloten, der Bodenstationsrechner sendet Steuerbefehle über die Kommunikationseinheit an das Fahrzeugmanagement und zeigt Kamerabild und Zustandsdaten auf den Anzeigeelementen. Für die Flugphase gilt der Leitstand in der EU als Teil des unbemannten Luftfahrzeugsystems. Getaucht führt der Fernpilot je nach Variante über Tether oder Unterwassermodem weiter oder überwacht nur einen vorab geplanten Abschnitt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P16",
+              "P23",
+              "Ohne Person an Bord laufen alle Eingaben und Rückmeldungen über eine Station außerhalb des Fahrzeugs"
+            ],
+            "schluss": "Leitstand aus Bedienelementen, Anzeigeelementen und Bodenstationsrechner; die Verbindung unter Wasser hängt von der gewählten Kommunikationsanbindung ab."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Nutzlastsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E29",
+      "absaetze": [
+        {
+          "absatz_id": "P18",
+          "text": "Ein Drehflügler des Georgia Institute of Technology mit Auftriebsregelung entnahm in einem nachgestellten Einsatz Wasserproben in vorgegebener Tiefe und war bei senkrechten Wassersäulen deutlich schneller als herkömmliche autonome Unterwasserfahrzeuge. Tauchfähige Drohnen können Probennahmegeräte leichter machen, Proben tiefer entnehmen und Sensoren genauer absetzen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt 2.1.1 „Quad Rotors“, Absatz 2; Abschnitt 4.1.1 „Rapid Detection and Sampling“, Absatz 2"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P19",
+          "text": "Das Nutzlastsystem umfasst je nach Mission Messsonde, Wasserprobennehmer und Absetzvorrichtung. Die Messsonde erfasst Umweltparameter entlang des Tauchprofils, der Wasserprobennehmer füllt in Zieltiefe Probenbehälter, die Absetzvorrichtung gibt Sensoren frei. Jede Nutzlast hängt an Fahrzeugstruktur, Stromverteiler und Fahrzeugmanagement; Proben und ausgesetzte Sensoren verschieben Masse und Auftrieb, die das Auftriebs- und Trimmsystem ausgleicht.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P18",
+              "P10",
+              "Archimedisches Prinzip: aufgenommenes Wasser oder abgegebene Sensoren ändern Masse und Verdrängung"
+            ],
+            "schluss": "Messsonde, Wasserprobennehmer und Absetzvorrichtung mit mechanischer, elektrischer und datentechnischer Anbindung und Rückwirkung auf den Trimm."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Elektrik und Elektronik",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E33",
+      "absaetze": [
+        {
+          "absatz_id": "P20",
+          "text": "Beim kostengünstigen Prototyp von Wang und Shang, abgeleitet von einem FPV-Quadrokopter, wurde die Flugsteuerplatine mit wasserfestem Silikon überzogen, um Kurzschlüsse zu verhindern.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt IV „Prototype Design and Experiments“, Absatz 2"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P21",
+          "text": "Die Elektrik und Elektronik umfasst Hauptschalter, Stromverteiler und Leitungssatz. Der Hauptschalter trennt die Traktionsbatterie, der Stromverteiler speist Motorregler, Ballastpumpe, Gleichspannungswandler, Leuchten und Nutzlast, der Leitungssatz verbindet sie im Druckbehälter und über die Kabeldurchführungen nach außen. Alternativ zum trockenen Druckbehälter werden Baugruppen beschichtet oder vergossen und nass betrieben.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P20",
+              "P5 (abgedichteter Elektronikraum)",
+              "P7",
+              "Wasser an spannungsführenden Teilen verursacht Kurzschlüsse"
+            ],
+            "schluss": "Bordnetz aus Hauptschalter, Stromverteiler und Leitungssatz; Schutz gegen Wasser durch Druckbehälter oder Beschichtung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E37",
+      "absaetze": [
+        {
+          "absatz_id": "P22",
+          "text": "Meist nutzen tauchfähige Drohnen getrennte Regelungen: ausgereifte Flugsteuerungen in der Luft, vorprogrammierte Unterwassersteuerungen im Wasser und oft eigene Regler für Ein- und Austauchen. Wang und Shang unterscheiden Luft-, Wasser- und Übergangszone; in Luft und Wasser regeln kaskadierte PID-Regler Position und Lage, in der Übergangszone ein Gleitregimeregler Höhe und Lage, und umgeschaltet wird erst, wenn Lagewinkel und Drehraten in zulässigen Grenzen liegen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt 3.4 „Control Systems“, Absatz 2"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt II-A „Fluid Zone Definition“; Abschnitt III „Control Strategy“, Absatz 1; Abschnitt III-A, Umschaltbedingungen Gleichungen (34) und (35)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P23",
+          "text": "Funkwellen werden im Wasser schnell absorbiert; ferngesteuerte Unterwasserfahrzeuge nutzen daher meist ein Kabel für Energie, Video und Daten, und auch der Rutgers-Prototyp war im Becken für die Telemetrie per Kabel angebunden. Akustische Unterwasserkommunikation bietet 1 bis 100 kbit/s bei großer Reichweite, optische etwa 10 Mbit/s auf höchstens 100 m.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt „Description“, Absatz 1"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt IV, Fig. 5 und Absatz zum Vergleich von Simulation und Versuch"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt 3.4.1 „Optimization of Underwater Controllers“, Absatz 4"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P24",
+          "text": "Die Fahrzeugsteuerung und Information gliedert sich in das Fahrzeugmanagement, die Navigationssensorik mit Inertialmesseinheit, Tiefensensor und Satellitennavigationsempfänger sowie die Kommunikationseinheit mit Funkmodul und Unterwassermodem. Das Fahrzeugmanagement erkennt aus Tiefe und Lage die Zone, wählt den Regler und gibt Stellwerte an Motorregler und Ballastpumpe. Satellitenortung und Funkmodul arbeiten nur über Wasser; getaucht stützt sich die Ortung auf Inertialmesseinheit und Tiefensensor, die Verbindung auf Unterwassermodem oder Tether.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P22",
+              "P23",
+              "Satellitennavigation und Funkverbindung beruhen auf Funkwellen, die im Wasser absorbiert werden",
+              "Die Zonenumschaltung braucht Höhe beziehungsweise Tiefe und Lage als Messgrößen"
+            ],
+            "schluss": "Fahrzeugmanagement mit Navigationssensorik und zweigeteilter Kommunikationseinheit; Ortung und Verbindung wechseln mit dem Medium."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Assistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E46",
+      "absaetze": [
+        {
+          "absatz_id": "P25",
+          "text": "Die Durchführungsverordnung (EU) 2019/947 definiert Geo-Sensibilisierung als Funktion, die anhand von Daten der Mitgliedstaaten eine drohende Verletzung von Luftraumgrenzen erkennt und den Fernpiloten warnt; geografische UAS-Gebiete sind behördlich festgelegte Luftraumteile, in denen UAS-Betrieb ermöglicht, eingeschränkt oder ausgeschlossen wird.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Art. 2 Nr. 4 und Nr. 15"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P26",
+          "text": "Assistenz und Sicherheit umfasst Leckagesensor, Ausfallsicherung und Geo-Sensibilisierung. Der Leckagesensor meldet Wasser im Druckbehälter; die Ausfallsicherung überwacht zudem Verbindung und Ladezustand und wählt Auftauchen, Warten an der Oberfläche oder Rückflug. Da die Funkverbindung beim Tauchen planmäßig abreißt, muss sie diesen Zustand von einer Störung unterscheiden.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P25",
+              "P23",
+              "P21",
+              "Analogieschluss von ferngesteuerten Unterwasserdrohnen, deren Steuerungen bei Leck, Verbindungs- oder Batterieproblemen Ausfallreaktionen auslösen"
+            ],
+            "schluss": "Leckagesensor, Ausfallsicherung und Geo-Sensibilisierung mit medienabhängiger Bewertung des Verbindungsverlusts."
+          },
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Beleuchtung und Sicht",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E50",
+      "absaetze": [
+        {
+          "absatz_id": "P27",
+          "text": "Beleuchtung und Sicht umfasst Kamera, Unterwasserleuchten und Signalleuchten. Die Kamera liefert dem Fernpiloten das Bild außerhalb direkter Sicht und unter Wasser, Unterwasserleuchten hellen das Bildfeld in trübem Wasser auf, Signalleuchten machen das Fahrzeug in der Luft und an der Oberfläche erkennbar. Unter Wasser begrenzt die Bandbreite der Verbindung die Bildübertragung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P16 (Betrieb in direkter Sicht als Regelfall der offenen Kategorie)",
+              "P23 (Bandbreite der Unterwasserkommunikation)",
+              "Licht wird im Wasser gestreut und absorbiert"
+            ],
+            "schluss": "Kamera, Unterwasserleuchten und Signalleuchten bilden die Sicht- und Erkennbarkeitskette zum Leitstand."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P28",
+          "text": "Architekturell ist die tauchfähige Drohne damit ein Gesamtsystem aus Fahrzeugstruktur, Auftriebs- und Trimmsystem, Antriebssystem, Energieversorgungssystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit sowie Beleuchtung und Sicht. Lenkung und Verzögerung übernimmt der Antrieb, die Wärme geht passiv an Luft und Wasser. Kennzeichnend ist die enge Kopplung von Masse, Auftrieb und Schub über beide Medien.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "P10",
+              "P13",
+              "P15",
+              "P17",
+              "P19",
+              "P21",
+              "P24",
+              "P26",
+              "P27",
+              "P3",
+              "Ein kleines Gehäuse in Wasser oder Propellerstrom gibt Wärme über die Wand ab"
+            ],
+            "schluss": "Zehn gekoppelte Hauptsysteme; Lenk-, Brems- und Thermomanagementfunktionen ohne eigenes Hauptsystem."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P29",
+          "text": "In SysML bildet der Block `Tauchfähige Drohne` das Gesamtsystem mit den Hauptsystemen als Bestandteilen. Dekompositionspfade sind `Tauchfähige Drohne → Antriebssystem → Antriebseinheit → Traktionsmaschine`, `Tauchfähige Drohne → Auftriebs- und Trimmsystem → Auftriebsregeleinrichtung → Ballastpumpe`, `Tauchfähige Drohne → Fahrzeugstruktur → Rumpf → Kabeldurchführung` und `Tauchfähige Drohne → Fahrzeugsteuerung und Information → Navigationssensorik → Tiefensensor`. Ports bilden elektrische, mechanische, Stoff- und Datenschnittstellen ab, etwa Funkstrecke und Unterwasserverbindung zum Leitstand. Block Definition und Internal Block Diagrams zeigen die Struktur, ein Zustandsautomat die Zonen Luft, Übergang und Wasser, Aktivitätsdiagramme den Missionsablauf.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "P10",
+              "P13",
+              "P22",
+              "P24",
+              "SysML trennt Struktur (Blöcke, Ports) und Verhalten (Zustände, Aktivitäten)"
+            ],
+            "schluss": "Mehrstufige Pfade bis zu Komponenten; die Zonenumschaltung als Zustandsautomat."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P30",
+          "text": "Die Traktionsbatterie speist über Hauptschalter und Stromverteiler Motorregler, Ballastpumpe, Gleichspannungswandler, Leuchten und Nutzlast; die Ladeeinrichtung lädt sie. Motorregler treiben die Traktionsmaschinen, deren Luftpropeller Schub in die Ausleger leiten; Auftriebskörper wirken auf den Rumpf, die Ballastpumpe fördert Ballastwasser in den Ballasttank. Bedienelemente geben Eingaben an den Bodenstationsrechner, der über Funkmodul oder Unterwassermodem mit dem Fahrzeugmanagement verkehrt; Sensoren, Kamera, Messsonde, Leckagesensor und Ausfallsicherung liefern Daten, das Fahrzeugmanagement Stellwerte an Motorregler, Ballastpumpe und Nutzlast.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P10",
+              "P13",
+              "P15",
+              "P17",
+              "P19",
+              "P21",
+              "P24",
+              "P26",
+              "Jeder Fluss braucht Ursprung und Ziel"
+            ],
+            "schluss": "Energie-, Kraft-, Stoff- und Datenflüsse nach dem Modellblock."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P31",
+          "text": "Rumpf und Ausleger tragen die Fahrzeuglasten, die Korrosionsschutzbeschichtung verhindert Korrosion. Auftriebskörper und Auftriebsregeleinrichtung stellen Auftrieb bereit, Ballastgewicht und Auftriebsregeleinrichtung trimmen das Fahrzeug. Die Traktionsbatterie speichert Energie, die Ladeeinrichtung lädt sie; Hauptschalter, Stromverteiler, Leitungssatz und Gleichspannungswandler verteilen elektrische Energie. Traktionsmaschinen erzeugen Antriebsleistung, Luftpropeller und Thruster bewegen das Fahrzeug fort; Motorregler und Fahrzeugmanagement manövrieren es, Fahrzeugmanagement und Inertialmesseinheit stabilisieren es, Fahrzeugmanagement und Antriebseinheiten führen den Mediumwechsel durch. Bedienelemente erfassen Fahrereingaben, Anzeigeelemente zeigen Fahrerinformationen an, der Bodenstationsrechner leitet den Flugbetrieb. Funkmodul und Unterwassermodem übertragen Daten, die Navigationssensorik bestimmt die Fahrzeugposition. Leckagesensor und Ausfallsicherung überwachen den Fahrzeugzustand, die Ausfallsicherung kann die Mission abbrechen, die Geo-Sensibilisierung überwacht Luftraumgrenzen. Die Messsonde misst Umweltparameter, der Wasserprobennehmer entnimmt Wasserproben, die Absetzvorrichtung setzt Nutzlast aus. Die Kamera stellt die Fahrersicht sicher, Unterwasserleuchten leuchten die Fahrzeugumgebung aus, Signalleuchten geben Lichtsignale ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "P10",
+              "P13",
+              "P15",
+              "P17",
+              "P19",
+              "P21",
+              "P24",
+              "P26",
+              "P27",
+              "Jede Funktion braucht ein ausführendes Element"
+            ],
+            "schluss": "Vollständige Zuordnung aller Funktionen des Modellblocks zu Systemen und Komponenten."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Tauchfähige Drohne",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P4",
+          "P28"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "kategorie": "struktur_fahrwerk",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "E3",
+        "name": "Rumpf",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Druckbehälter",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P5",
+          "P7"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Flutbare Verkleidung",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Kabeldurchführung",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P7"
+        ]
+      },
+      {
+        "id": "E7",
+        "name": "Ausleger",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P7",
+          "P11"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Korrosionsschutzbeschichtung",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "E9",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "kategorie": "sonstig",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "E10",
+        "name": "Auftriebskörper",
+        "typ": "komponente",
+        "eltern_id": "E9",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E11",
+        "name": "Ballastgewicht",
+        "typ": "komponente",
+        "eltern_id": "E9",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E12",
+        "name": "Auftriebsregeleinrichtung",
+        "typ": "subsystem",
+        "eltern_id": "E9",
+        "absatz_ids": [
+          "P8",
+          "P10"
+        ]
+      },
+      {
+        "id": "E13",
+        "name": "Ballasttank",
+        "typ": "komponente",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "E14",
+        "name": "Ballastpumpe",
+        "typ": "komponente",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "E15",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "kategorie": "antrieb",
+        "absatz_ids": [
+          "P11",
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "E16",
+        "name": "Antriebseinheit",
+        "typ": "subsystem",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E17",
+        "name": "Traktionsmaschine",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E18",
+        "name": "Luftpropeller",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P11",
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "E19",
+        "name": "Thruster",
+        "typ": "komponente",
+        "eltern_id": "E16",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "Motorregler",
+        "typ": "komponente",
+        "eltern_id": "E15",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E21",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "kategorie": "energieversorgung",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E22",
+        "name": "Traktionsbatterie",
+        "typ": "komponente",
+        "eltern_id": "E21",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Gleichspannungswandler",
+        "typ": "komponente",
+        "eltern_id": "E21",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E24",
+        "name": "Ladeeinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E21",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E25",
+        "name": "Leitstand",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "kategorie": "bedienraum",
+        "absatz_ids": [
+          "P16",
+          "P17"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Bedienelemente",
+        "typ": "komponente",
+        "eltern_id": "E25",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Anzeigeelemente",
+        "typ": "komponente",
+        "eltern_id": "E25",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E28",
+        "name": "Bodenstationsrechner",
+        "typ": "komponente",
+        "eltern_id": "E25",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E29",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "kategorie": "aufbau_nutzlast",
+        "absatz_ids": [
+          "P18",
+          "P19"
+        ]
+      },
+      {
+        "id": "E30",
+        "name": "Messsonde",
+        "typ": "komponente",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E31",
+        "name": "Wasserprobennehmer",
+        "typ": "komponente",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E32",
+        "name": "Absetzvorrichtung",
+        "typ": "komponente",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "kategorie": "elektrik_elektronik",
+        "absatz_ids": [
+          "P20",
+          "P21"
+        ]
+      },
+      {
+        "id": "E34",
+        "name": "Hauptschalter",
+        "typ": "komponente",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E35",
+        "name": "Stromverteiler",
+        "typ": "komponente",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E36",
+        "name": "Leitungssatz",
+        "typ": "komponente",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E37",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "kategorie": "steuerung_information",
+        "absatz_ids": [
+          "P22",
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Fahrzeugmanagement",
+        "typ": "komponente",
+        "eltern_id": "E37",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E39",
+        "name": "Navigationssensorik",
+        "typ": "subsystem",
+        "eltern_id": "E37",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E40",
+        "name": "Inertialmesseinheit",
+        "typ": "komponente",
+        "eltern_id": "E39",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E41",
+        "name": "Tiefensensor",
+        "typ": "komponente",
+        "eltern_id": "E39",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E42",
+        "name": "Satellitennavigationsempfänger",
+        "typ": "komponente",
+        "eltern_id": "E39",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E43",
+        "name": "Kommunikationseinheit",
+        "typ": "subsystem",
+        "eltern_id": "E37",
+        "absatz_ids": [
+          "P17",
+          "P24"
+        ]
+      },
+      {
+        "id": "E44",
+        "name": "Funkmodul",
+        "typ": "komponente",
+        "eltern_id": "E43",
+        "absatz_ids": [
+          "P24"
+        ]
+      },
+      {
+        "id": "E45",
+        "name": "Unterwassermodem",
+        "typ": "komponente",
+        "eltern_id": "E43",
+        "absatz_ids": [
+          "P17",
+          "P24"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "Assistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "kategorie": "assistenz_sicherheit",
+        "absatz_ids": [
+          "P25",
+          "P26"
+        ]
+      },
+      {
+        "id": "E47",
+        "name": "Leckagesensor",
+        "typ": "komponente",
+        "eltern_id": "E46",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E48",
+        "name": "Ausfallsicherung",
+        "typ": "komponente",
+        "eltern_id": "E46",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E49",
+        "name": "Geo-Sensibilisierung",
+        "typ": "komponente",
+        "eltern_id": "E46",
+        "absatz_ids": [
+          "P25",
+          "P26"
+        ]
+      },
+      {
+        "id": "E50",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "kategorie": "beleuchtung_sicht",
+        "absatz_ids": [
+          "P27"
+        ]
+      },
+      {
+        "id": "E51",
+        "name": "Kamera",
+        "typ": "komponente",
+        "eltern_id": "E50",
+        "absatz_ids": [
+          "P27"
+        ]
+      },
+      {
+        "id": "E52",
+        "name": "Unterwasserleuchten",
+        "typ": "komponente",
+        "eltern_id": "E50",
+        "absatz_ids": [
+          "P27"
+        ]
+      },
+      {
+        "id": "E53",
+        "name": "Signalleuchten",
+        "typ": "komponente",
+        "eltern_id": "E50",
+        "absatz_ids": [
+          "P27"
+        ]
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E7"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P31"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Korrosion verhindern",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P31"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E10",
+          "E12"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P31"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E11",
+          "E12"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P31"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E22"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P31"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Traktionsbatterie laden",
+        "ausgefuehrt_von": [
+          "E24"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P31"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E34",
+          "E35",
+          "E36",
+          "E23"
+        ],
+        "absatz_ids": [
+          "P21",
+          "P31"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E17"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P31"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E18",
+          "E19"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P13",
+          "P31"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E20",
+          "E38"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P31"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E38",
+          "E40"
+        ],
+        "absatz_ids": [
+          "P22",
+          "P24",
+          "P31"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Mediumwechsel durchführen",
+        "ausgefuehrt_von": [
+          "E38",
+          "E16"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P22",
+          "P24",
+          "P31"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E26"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P31"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E27"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P31"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Flugbetrieb leiten",
+        "ausgefuehrt_von": [
+          "E28"
+        ],
+        "absatz_ids": [
+          "P17",
+          "P31"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E44",
+          "E45"
+        ],
+        "absatz_ids": [
+          "P24",
+          "P31"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E39"
+        ],
+        "absatz_ids": [
+          "P24",
+          "P31"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E47",
+          "E48"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P31"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Mission abbrechen",
+        "ausgefuehrt_von": [
+          "E48"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P31"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Luftraumgrenzen überwachen",
+        "ausgefuehrt_von": [
+          "E49"
+        ],
+        "absatz_ids": [
+          "P25",
+          "P26",
+          "P31"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Umweltparameter messen",
+        "ausgefuehrt_von": [
+          "E30"
+        ],
+        "absatz_ids": [
+          "P19",
+          "P31"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Wasserproben entnehmen",
+        "ausgefuehrt_von": [
+          "E31"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P31"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Nutzlast aussetzen",
+        "ausgefuehrt_von": [
+          "E32"
+        ],
+        "absatz_ids": [
+          "P19",
+          "P31"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E51"
+        ],
+        "absatz_ids": [
+          "P27",
+          "P31"
+        ]
+      },
+      {
+        "id": "F25",
+        "name": "Fahrzeugumgebung ausleuchten",
+        "ausgefuehrt_von": [
+          "E52"
+        ],
+        "absatz_ids": [
+          "P27",
+          "P31"
+        ]
+      },
+      {
+        "id": "F26",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E53"
+        ],
+        "absatz_ids": [
+          "P27",
+          "P31"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E22",
+        "nach": "E34",
+        "art": "elektrisch",
+        "medium": "Gleichstrom (Batteriespannung)",
+        "absatz_ids": [
+          "P15",
+          "P30"
+        ],
+        "schnittstelle": "Batterieanschluss"
+      },
+      {
+        "id": "S2",
+        "von": "E34",
+        "nach": "E35",
+        "art": "elektrisch",
+        "medium": "Gleichstrom (geschaltet)",
+        "absatz_ids": [
+          "P21",
+          "P30"
+        ]
+      },
+      {
+        "id": "S3",
+        "von": "E35",
+        "nach": "E20",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P13",
+          "P30"
+        ],
+        "schnittstelle": "Leistungsabgang Antrieb"
+      },
+      {
+        "id": "S4",
+        "von": "E20",
+        "nach": "E17",
+        "art": "elektrisch",
+        "medium": "Drehstrom",
+        "absatz_ids": [
+          "P13",
+          "P30"
+        ]
+      },
+      {
+        "id": "S5",
+        "von": "E17",
+        "nach": "E18",
+        "art": "mechanisch",
+        "medium": "Drehmoment",
+        "absatz_ids": [
+          "P13",
+          "P30"
+        ]
+      },
+      {
+        "id": "S6",
+        "von": "E18",
+        "nach": "E7",
+        "art": "mechanisch",
+        "medium": "Schub",
+        "absatz_ids": [
+          "P7",
+          "P30"
+        ],
+        "schnittstelle": "Motorhalterung am Ausleger"
+      },
+      {
+        "id": "S7",
+        "von": "E35",
+        "nach": "E23",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P21",
+          "P30"
+        ],
+        "schnittstelle": "Versorgungsabgang Wandler"
+      },
+      {
+        "id": "S8",
+        "von": "E23",
+        "nach": "E38",
+        "art": "elektrisch",
+        "medium": "Gleichstrom (Kleinspannung)",
+        "absatz_ids": [
+          "P15",
+          "P30"
+        ],
+        "schnittstelle": "Versorgung Steuerung"
+      },
+      {
+        "id": "S9",
+        "von": "E35",
+        "nach": "E14",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P10",
+          "P21",
+          "P30"
+        ],
+        "schnittstelle": "Versorgungsabgang Ballastpumpe"
+      },
+      {
+        "id": "S10",
+        "von": "E14",
+        "nach": "E13",
+        "art": "stoff",
+        "medium": "Ballastwasser",
+        "absatz_ids": [
+          "P8",
+          "P10",
+          "P30"
+        ]
+      },
+      {
+        "id": "S11",
+        "von": "E10",
+        "nach": "E3",
+        "art": "sonstige",
+        "medium": "Auftriebskraft",
+        "absatz_ids": [
+          "P10",
+          "P30"
+        ],
+        "schnittstelle": "Befestigung Auftriebskörper"
+      },
+      {
+        "id": "S12",
+        "von": "E26",
+        "nach": "E28",
+        "art": "information",
+        "medium": "Fahrereingaben",
+        "absatz_ids": [
+          "P17",
+          "P30"
+        ]
+      },
+      {
+        "id": "S13",
+        "von": "E28",
+        "nach": "E44",
+        "art": "information",
+        "medium": "Steuerbefehle (Funk)",
+        "absatz_ids": [
+          "P17",
+          "P30"
+        ],
+        "schnittstelle": "Funkstrecke"
+      },
+      {
+        "id": "S14",
+        "von": "E44",
+        "nach": "E38",
+        "art": "information",
+        "medium": "Steuerbefehle",
+        "absatz_ids": [
+          "P24",
+          "P30"
+        ]
+      },
+      {
+        "id": "S15",
+        "von": "E38",
+        "nach": "E20",
+        "art": "information",
+        "medium": "Drehzahlstellwerte",
+        "absatz_ids": [
+          "P13",
+          "P24",
+          "P30"
+        ],
+        "schnittstelle": "Stellwertschnittstelle Motorregler"
+      },
+      {
+        "id": "S16",
+        "von": "E40",
+        "nach": "E38",
+        "art": "information",
+        "medium": "Lage und Drehraten",
+        "absatz_ids": [
+          "P24",
+          "P30"
+        ]
+      },
+      {
+        "id": "S17",
+        "von": "E41",
+        "nach": "E38",
+        "art": "information",
+        "medium": "Tiefe",
+        "absatz_ids": [
+          "P24",
+          "P30"
+        ]
+      },
+      {
+        "id": "S18",
+        "von": "E42",
+        "nach": "E38",
+        "art": "information",
+        "medium": "Position",
+        "absatz_ids": [
+          "P24",
+          "P30"
+        ]
+      },
+      {
+        "id": "S19",
+        "von": "E51",
+        "nach": "E44",
+        "art": "information",
+        "medium": "Videosignal",
+        "absatz_ids": [
+          "P27",
+          "P30"
+        ],
+        "schnittstelle": "Videoschnittstelle"
+      },
+      {
+        "id": "S20",
+        "von": "E44",
+        "nach": "E28",
+        "art": "information",
+        "medium": "Video und Zustandsdaten (Funk)",
+        "absatz_ids": [
+          "P17",
+          "P30"
+        ],
+        "schnittstelle": "Funkstrecke"
+      },
+      {
+        "id": "S21",
+        "von": "E28",
+        "nach": "E27",
+        "art": "information",
+        "medium": "Anzeigedaten",
+        "absatz_ids": [
+          "P17",
+          "P30"
+        ]
+      },
+      {
+        "id": "S22",
+        "von": "E45",
+        "nach": "E28",
+        "art": "information",
+        "medium": "Telemetrie unter Wasser (akustisch, optisch oder über Tether)",
+        "absatz_ids": [
+          "P17",
+          "P23",
+          "P30"
+        ],
+        "schnittstelle": "Unterwasserverbindung"
+      },
+      {
+        "id": "S23",
+        "von": "E47",
+        "nach": "E48",
+        "art": "information",
+        "medium": "Leckmeldung",
+        "absatz_ids": [
+          "P26",
+          "P30"
+        ]
+      },
+      {
+        "id": "S24",
+        "von": "E48",
+        "nach": "E38",
+        "art": "information",
+        "medium": "Ausfallreaktion",
+        "absatz_ids": [
+          "P26",
+          "P30"
+        ],
+        "schnittstelle": "Sicherheitsschnittstelle Fahrzeugmanagement"
+      },
+      {
+        "id": "S25",
+        "von": "E30",
+        "nach": "E38",
+        "art": "information",
+        "medium": "Messdaten",
+        "absatz_ids": [
+          "P19",
+          "P30"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      },
+      {
+        "id": "S26",
+        "von": "E38",
+        "nach": "E14",
+        "art": "information",
+        "medium": "Stellbefehl Auftrieb",
+        "absatz_ids": [
+          "P10",
+          "P24",
+          "P30"
+        ],
+        "schnittstelle": "Stellwertschnittstelle Ballastpumpe"
+      },
+      {
+        "id": "S27",
+        "von": "E35",
+        "nach": "E52",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P21",
+          "P30"
+        ],
+        "schnittstelle": "Versorgungsabgang Leuchten"
+      },
+      {
+        "id": "S28",
+        "von": "E35",
+        "nach": "E53",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P21",
+          "P30"
+        ],
+        "schnittstelle": "Versorgungsabgang Leuchten"
+      },
+      {
+        "id": "S29",
+        "von": "E24",
+        "nach": "E22",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P15",
+          "P30"
+        ]
+      },
+      {
+        "id": "S30",
+        "von": "E35",
+        "nach": "E30",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P19",
+          "P21",
+          "P30"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      },
+      {
+        "id": "S31",
+        "von": "E49",
+        "nach": "E28",
+        "art": "information",
+        "medium": "Warnung Luftraumgrenze",
+        "absatz_ids": [
+          "P25",
+          "P26"
+        ],
+        "schnittstelle": "Funkstrecke"
+      },
+      {
+        "id": "S32",
+        "von": "E38",
+        "nach": "E31",
+        "art": "information",
+        "medium": "Auslösebefehl Probenahme",
+        "absatz_ids": [
+          "P19",
+          "P30"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      },
+      {
+        "id": "S33",
+        "von": "E38",
+        "nach": "E32",
+        "art": "information",
+        "medium": "Auslösebefehl Absetzen",
+        "absatz_ids": [
+          "P19",
+          "P30"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "lenkung",
+        "grund": "Keine Lenkanlage beim betrachteten Drehflügler; Kursänderungen entstehen durch Schubdifferenz der Antriebseinheiten, gesteuert vom Fahrzeugmanagement (Funktion „Fahrzeug manövrieren“). Ruderflächen von Starr- und Hybridflüglern sind als Variante genannt, aber nicht modelliert."
+      },
+      {
+        "kategorie": "bremse",
+        "grund": "Keine Bremsanlage; Verzögerung durch Schubumkehr und Luft- beziehungsweise Wasserwiderstand, ein Festhalten entfällt beim frei fliegenden oder schwimmenden Fahrzeug."
+      },
+      {
+        "kategorie": "thermomanagement",
+        "grund": "Keine eigenständige Baugruppe; die Abwärme von Elektronik, Motoren und Batterie geht passiv über Druckbehälter und Motoren an Wasser oder Propellerstrom (Fahrzeugstruktur)."
+      },
+      {
+        "kategorie": "nebensysteme",
+        "grund": "Keine Hilfsaggregate an Bord; Dichtheitsprüfgeräte und Batterietausch gehören zur Bodenausrüstung außerhalb der Systemgrenze, die Ballastpumpe ist dem Auftriebs- und Trimmsystem zugeordnet."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E2",
+        "bezeichnung": "Grundkonfiguration (Bauform)",
+        "alternativen": [
+          "Drehflügler (Multirotor)",
+          "Starrflügler",
+          "Klappflügler",
+          "Hybridflügler (Rotoren mit Tragflügeln)",
+          "Schlagflügler"
+        ],
+        "auswahlkriterien": [
+          "Hauptmedium des Einsatzes",
+          "Geforderte Fluggeschwindigkeit",
+          "Senkrechtstart und Schwebeflug",
+          "Nutzlast und Ausdauer",
+          "Entwicklungs- und Herstellaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E15",
+            "beschreibung": "Drehflügler erzeugen Auftrieb und Vortrieb mit Rotoren, Starr- und Klappflügler nutzen Zug- oder Druckpropeller mit Tragflügeln, Hybridflügler beides."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Tragflügel müssen flutbar ausgeführt oder eingefaltet werden; Auftriebshaushalt und Bedarf an Auftriebsregelung ändern sich."
+          },
+          {
+            "element_id": "E37",
+            "beschreibung": "Starr- und Hybridflügler brauchen Ruderflächen und eigene Regelgesetze unter Wasser, Drehflügler steuern über Schubdifferenz."
+          },
+          {
+            "element_id": "E21",
+            "beschreibung": "Der Schwebeflug des Drehflüglers begrenzt Ausdauer und Nutzlast stärker als der Tragflügelflug."
+          }
+        ],
+        "absatz_ids": [
+          "P2",
+          "P7"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E15",
+        "bezeichnung": "Antriebskonzept für Luft und Wasser",
+        "alternativen": [
+          "Gemeinsame Luftpropeller für beide Medien",
+          "Getrennte Luftpropeller und Thruster",
+          "Luftpropeller mit Untersetzungsgetriebe für den Unterwasserbetrieb",
+          "Universalpropeller, etwa als Mantelpropeller",
+          "Unter Wasser selbsttätig faltende Propeller"
+        ],
+        "auswahlkriterien": [
+          "Geforderte Unterwassergeschwindigkeit und Tauchzeit",
+          "Flugleistung",
+          "Masse und Bauraum",
+          "Mechanische Komplexität und Zuverlässigkeit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Zusätzliche Thruster oder Getriebe belegen Ausleger und Rumpf und erhöhen die Masse."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Mehrmasse und Zusatzvolumen verschieben die Auftriebsbilanz."
+          },
+          {
+            "element_id": "E21",
+            "beschreibung": "Der Wirkungsgrad unter Wasser bestimmt die erreichbare Tauchzeit je Batterieladung."
+          },
+          {
+            "element_id": "E37",
+            "beschreibung": "Getrennte Antriebe verlangen eigene Ansteuerung und Regelung je Medium."
+          }
+        ],
+        "absatz_ids": [
+          "P11",
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E9",
+        "bezeichnung": "Auftriebsregelung",
+        "alternativen": [
+          "Feste Austrimmung mit Auftriebskörpern und Ballastgewicht",
+          "Aktive Auftriebsregelung mit variabler Masse (Ballasttank und Ballastpumpe)",
+          "Variables Volumen (Öl- oder Luftblase)"
+        ],
+        "auswahlkriterien": [
+          "Tiefenwechsel und Schweben in wechselnden Tiefen",
+          "Massenänderung durch Nutzlast im Einsatz",
+          "Energiebedarf",
+          "Bauraum und Komplexität"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Ballasttank und Pumpe brauchen Bauraum und zusätzliche Durchführungen im Rumpf."
+          },
+          {
+            "element_id": "E33",
+            "beschreibung": "Der Stromverteiler erhält einen Abgang für die Ballastpumpe."
+          },
+          {
+            "element_id": "E37",
+            "beschreibung": "Das Fahrzeugmanagement regelt die Tiefe auch über den Auftrieb statt nur über Schub."
+          },
+          {
+            "element_id": "E15",
+            "beschreibung": "Aktive Auftriebsregelung entlastet die Antriebseinheiten bei der Senkrechtbewegung unter Wasser."
+          }
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E37",
+        "bezeichnung": "Kommunikationsanbindung unter Wasser",
+        "alternativen": [
+          "Funk nur über Wasser mit selbsttätigem Unterwasserabschnitt",
+          "Tether zum Leitstand",
+          "Akustisches Unterwassermodem",
+          "Optisches Unterwassermodem"
+        ],
+        "auswahlkriterien": [
+          "Echtzeitführung unter Wasser",
+          "Bandbreite für Video",
+          "Reichweite unter Wasser",
+          "Bewegungsfreiheit und Flugfähigkeit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E25",
+            "beschreibung": "Der Leitstand braucht Tether-Schnittstelle oder Modemgegenstelle, sonst nur Missionsplanung und Überwachung."
+          },
+          {
+            "element_id": "E46",
+            "beschreibung": "Die Ausfallsicherung bewertet Verbindungsverlust je nach Anbindung als planmäßig oder als Störung."
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Ein Tether erfordert Anschluss und Durchführung am Rumpf und behindert den Flug."
+          },
+          {
+            "element_id": "E50",
+            "beschreibung": "Die Bandbreite bestimmt, ob das Kamerabild unter Wasser übertragen oder nur aufgezeichnet wird."
+          }
+        ],
+        "absatz_ids": [
+          "P17",
+          "P23",
+          "P24"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E2",
+        "bezeichnung": "Ein- und Austauchart",
+        "alternativen": [
+          "Rotorstart und Rotorlandung",
+          "Gleitstart und Gleitlandung",
+          "Zugstart",
+          "Sturzflug-Eintauchen"
+        ],
+        "auswahlkriterien": [
+          "Seegang im Einsatzgebiet",
+          "Bauform",
+          "Schubreserve der Propeller",
+          "Strukturbelastung beim Eintauchen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E15",
+            "beschreibung": "Rotorstart braucht mehrere Rotoren mit mittlerem Schubverhältnis, Zugstart wenige Zugpropeller mit höchstem Schubverhältnis."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Gleitstart verlangt eine starke Auftriebsänderung, Rotor- und Zugstart nur das Freilegen der Propeller."
+          },
+          {
+            "element_id": "E37",
+            "beschreibung": "Jede Art verlangt eine eigene Übergangsregelung und Umschaltlogik."
+          }
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll die Drohne vorwiegend schnell in der Luft Strecke zurücklegen oder in Luft und Wasser gleichermaßen schweben und manövrieren?",
+        "element_ids": [
+          "E2",
+          "E15"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt die Wahl zwischen Dreh-, Starr-, Klapp- und Hybridflügler ab und damit Antriebsanordnung, Auftriebshaushalt und Regelung.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Muss die Drohne auch bei Seegang ein- und austauchen, oder genügen ruhige Gewässer mit Start und Landung von der Wasseroberfläche?",
+        "element_ids": [
+          "E2",
+          "E15",
+          "E37"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Eintauchart, Aufprallfestigkeit von Bug und Flügeln und die Robustheit der Übergangsregelung ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Genügt unter Wasser eine langsame Fahrt mit den Luftpropellern, oder werden Unterwassergeschwindigkeit und Tauchzeit gefordert, die eigene Thruster oder ein Untersetzungsgetriebe rechtfertigen?",
+        "element_ids": [
+          "E15"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Aufbau der Antriebseinheiten, Masse und Energiebedarf ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Muss die Drohne unter Wasser in wechselnden Tiefen schweben oder Proben und Sensoren aufnehmen und abgeben, sodass der Auftrieb im Einsatz verstellbar sein muss?",
+        "element_ids": [
+          "E9",
+          "E29"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob feste Austrimmung genügt oder eine Auftriebsregeleinrichtung mit Pumpe nötig ist.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Wie teilt sich die geforderte Einsatzdauer auf Flugphase, Tauchphase und Mediumwechsel auf, und wird zwischen Einsätzen geladen oder die Batterie getauscht?",
+        "element_ids": [
+          "E21"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Batteriegröße, Ladeeinrichtung und die Zugänglichkeit des Druckbehälters ab."
+      },
+      {
+        "id": "K6",
+        "frage": "Muss der Fernpilot die Drohne auch getaucht in Echtzeit führen, oder darf sie Unterwasserabschnitte selbsttätig nach Plan abfahren?",
+        "element_ids": [
+          "E25",
+          "E37"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Kommunikationsanbindung, Leitstandsfunktionen und Autonomiegrad des Fahrzeugmanagements ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Soll die Flugphase in der offenen Kategorie in direkter Sicht des Fernpiloten stattfinden, oder ist ein genehmigungspflichtiger Betrieb außerhalb direkter Sicht vorgesehen?",
+        "element_ids": [
+          "E25",
+          "E50"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen zulässige Startmasse, Sichtsysteme, Funkreichweite und die Nachweise für den Betrieb ab."
+      },
+      {
+        "id": "K8",
+        "frage": "Welche Messgrößen und Proben sind in welchen Tiefen zu erfassen, und müssen Sensoren im Wasser ausgesetzt werden?",
+        "element_ids": [
+          "E29"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Auswahl der Nutzlast, Nutzlastmasse und Trimmbedarf ab."
+      },
+      {
+        "id": "K9",
+        "frage": "Soll die Elektronik vollständig im trockenen Druckbehälter liegen, oder dürfen beschichtete oder vergossene Baugruppen nass betrieben werden?",
+        "element_ids": [
+          "E33",
+          "E2"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Anzahl der Kabeldurchführungen, Größe des Druckbehälters und Auftriebsbilanz ab."
+      },
+      {
+        "id": "K10",
+        "frage": "Wie genau muss die Position unter Wasser bekannt sein, wenn keine Satellitenortung verfügbar ist?",
+        "element_ids": [
+          "E37"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängt ab, ob Koppelnavigation aus Inertialmesseinheit und Tiefensensor genügt oder akustische Ortung oder ein Tether nötig wird.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K11",
+        "frage": "Wie soll die Drohne bei Leckage, Verbindungsverlust oder niedrigem Ladezustand unter Wasser reagieren: auftauchen, an der Oberfläche warten oder zur Basis zurückfliegen?",
+        "element_ids": [
+          "E46",
+          "E9"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Logik der Ausfallsicherung, Restauftrieb und Energiereserve ab."
+      },
+      {
+        "id": "K12",
+        "frage": "Bei welcher Sichtweite und Helligkeit unter Wasser muss das Kamerabild noch zur Führung und Inspektion taugen?",
+        "element_ids": [
+          "E50"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Kameraempfindlichkeit, Leuchtenleistung und Energiebedarf ab."
+      },
+      {
+        "id": "K13",
+        "frage": "Wird die Drohne in Salz- oder Süßwasser eingesetzt, und wie lange verbleibt sie zwischen zwei Wartungen im Wasser?",
+        "element_ids": [
+          "E2"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Werkstoffwahl, Korrosionsschutzbeschichtung und Wartungskonzept ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2"
+        ],
+        "thema": "Tauchtiefe, Dichtheit und Aufprallfestigkeit",
+        "kenngroessen": [
+          "Zulässige Einsatztiefe",
+          "Dichtheit von Druckbehälter und Kabeldurchführungen",
+          "Zulässige Eintauchgeschwindigkeit",
+          "Aufpralllast an Bug und Flügeln"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E2"
+        ],
+        "thema": "Korrosionsbeständigkeit",
+        "kenngroessen": [
+          "Verweildauer im Wasser",
+          "Salzgehalt des Einsatzgewässers",
+          "Wartungsintervall"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E9"
+        ],
+        "thema": "Auftriebsbilanz und Trimm",
+        "kenngroessen": [
+          "Restauftrieb",
+          "Schwimmlage",
+          "Stellbereich des Auftriebs",
+          "Stellgeschwindigkeit des Auftriebs"
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E15"
+        ],
+        "thema": "Flug- und Unterwasserleistung",
+        "kenngroessen": [
+          "Schub in Luft",
+          "Schub unter Wasser",
+          "Fluggeschwindigkeit",
+          "Unterwassergeschwindigkeit",
+          "Dauer des Mediumwechsels"
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E21"
+        ],
+        "thema": "Einsatzdauer und Energie",
+        "kenngroessen": [
+          "Flugzeit",
+          "Tauchzeit",
+          "Batteriekapazität",
+          "Ladezeit oder Tauschzeit"
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E25"
+        ],
+        "thema": "Fernsteuerung und Betriebskategorie",
+        "kenngroessen": [
+          "Höchstzulässige Startmasse",
+          "Funkreichweite",
+          "Höhe über Grund",
+          "Bildverzögerung am Leitstand"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Durchführungsverordnung (EU) 2019/947, Betriebskategorien für unbemannte Luftfahrzeugsysteme (EU-Mitgliedstaaten)",
+            "quellen_id": "Q4",
+            "fundstelle": "Art. 3; Art. 4 Abs. 1 Buchst. b, d und e"
+          }
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E29"
+        ],
+        "thema": "Messung und Probenahme",
+        "kenngroessen": [
+          "Probenvolumen",
+          "Probentiefe",
+          "Messgenauigkeit der Sonde",
+          "Nutzlastmasse"
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E33"
+        ],
+        "thema": "Elektrische Sicherheit unter Wasser",
+        "kenngroessen": [
+          "Schutz gegen Wassereintritt",
+          "Abschaltzeit bei Kurzschluss",
+          "Anzahl der Kabeldurchführungen"
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E37"
+        ],
+        "thema": "Navigation, Regelung und Kommunikation",
+        "kenngroessen": [
+          "Positionsgenauigkeit unter Wasser",
+          "Lageabweichung beim Mediumwechsel",
+          "Datenrate unter Wasser",
+          "Reichweite der Unterwasserverbindung"
+        ]
+      },
+      {
+        "id": "R10",
+        "element_ids": [
+          "E46"
+        ],
+        "thema": "Ausfallverhalten und Luftraumgrenzen",
+        "kenngroessen": [
+          "Reaktionszeit der Ausfallsicherung",
+          "Erkennungszeit bei Leckage",
+          "Warnzeit vor Verletzung einer Luftraumgrenze"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Durchführungsverordnung (EU) 2019/947, Begriffe Geo-Sensibilisierung und geografisches UAS-Gebiet (EU-Mitgliedstaaten)",
+            "quellen_id": "Q4",
+            "fundstelle": "Art. 2 Nr. 4 und Nr. 15"
+          }
+        ]
+      },
+      {
+        "id": "R11",
+        "element_ids": [
+          "E50"
+        ],
+        "thema": "Sicht und Erkennbarkeit",
+        "kenngroessen": [
+          "Kameraempfindlichkeit",
+          "Leuchtstärke unter Wasser",
+          "Sichtbarkeit der Signalleuchten"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Glossarvorschlag: Funktion „Mediumwechsel durchführen“ (Übergang zwischen Luft und Wasser in beide Richtungen mit medienabhängiger Schub- und Reglerumschaltung; nicht synonym mit „Fahrzeug manövrieren“ oder „Fahrzeug stabilisieren“, die innerhalb eines Mediums wirken).",
+    "Abweichung von der Zuordnungsliste: Der Thruster (antrieb) erscheint nur als optionaler Unterwasserantrieb in der Antriebseinheit; die Traktionsmaschine ist der bürstenlose Motor der Antriebseinheit. Getriebe, Differenzial, Gelenkwelle, Antriebswelle, Abgasanlage, Abgasnachbehandlung, Verbrennungsmotor und Triebwerk entfallen (batterieelektrischer Betrachtungsumfang; Untersetzungsgetriebe nur als Variante). Kraftstofftank, Wasserstoff- und Brennstoffzellenkomponenten, Generator und Starterbatterie (energieversorgung) entfallen. Rahmen, Achse, Federung, Radaufhängung, Räder und Reifen, Türen und Karosserie (struktur_fahrwerk) entfallen mangels Fahrwerk und Fahrgastzelle. Lenkrad, Lenksäule, Lenkgetriebe (lenkung) sowie Betriebsbremse und Feststellbremse (bremse) entfallen. Sitze und Rückhaltesysteme (bedienraum) entfallen am Leitstand. Kühlkreislauf und Kühler (thermomanagement) entfallen bei passiver Wärmeabgabe.",
+    "Recherche: Übersichtsarbeiten Zeng et al., „Review of hybrid aerial underwater vehicle: Cross-domain mobility and transitions control“ (Ocean Engineering, 2022) und Yao et al., „Review of hybrid aquatic-aerial vehicle (HAAV)“ (Progress in Aerospace Sciences, 2023) in diesem Lauf nicht abgerufen (nicht frei zugänglich); zur Absicherung von P22 und P24 nachholen.",
+    "Recherche: Quelle zu aktiver Auftriebsregelung bei Drehflüglern, etwa Alzu'bi et al., „Loon Copter: Implementation of a hybrid unmanned aquatic–aerial quadcopter with active buoyancy control“ (Journal of Field Robotics, 2018), um P10 zu belegen.",
+    "Recherche: Quelle zu Leckerkennung und Ausfallreaktionen tauchfähiger Drohnen (Suchbegriffe: hybrid aerial underwater vehicle failsafe leak detection, HAUV fault handling), um den Analogieschluss in P26 zu ersetzen.",
+    "Recherche: Unterwasserortung und Navigation kleiner tauchfähiger Drohnen (Suchbegriffe: HAUV underwater localization, aerial-aquatic drone dead reckoning acoustic positioning), um P24 zu belegen.",
+    "Recherche: Rechtsrahmen für die Unterwasser- und Oberflächenphase (Betrieb auf Bundeswasserstraßen, in Häfen und Schutzgebieten; Suchbegriffe: Unterwasserdrohne Genehmigung Wasserstraße, Kennzeichnung unbemannter Wasserfahrzeuge) sowie Delegierte Verordnung (EU) 2019/945 zu den UAS-Klassen in diesem Lauf nicht abgerufen; als Regelwerke nachholen.",
+    "Recherche: Konsolidierte Fassung der Durchführungsverordnung (EU) 2019/947 mit späteren Änderungen prüfen; in diesem Lauf wurde die Ursprungsfassung gelesen."
+  ]
+}

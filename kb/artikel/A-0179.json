@@ -1,0 +1,1307 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0179",
+  "artikeltyp": "uebersicht",
+  "titel": "Transport und Aufenthalt",
+  "betrachtungsumfang": "Übersicht über die bemannten Raumfahrzeuge für Transport und Aufenthalt mit den Kindartikeln Raumkapsel (A-0110), Raumfähre (A-0111) und Raumstation (A-0112): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Die Antriebsarten der Kindartikel (chemischer Flüssigkeitsantrieb einschließlich kryogenem Hauptantrieb der Raumfähre, Feststofftriebwerke des Rettungssystems, elektrischer Hall-Antrieb der Raumstation) und die Bordstromquellen (Solargenerator mit Batterie, Brennstoffzellensystem) werden nur vergleichend behandelt; ihre Energiespeicher und Energiewandler sind in den Kindartikeln modelliert. Begriffsabgrenzung nach deutsch- und englischsprachiger Enzyklopädie und nach der NASA-Verfahrensvorschrift NPR 8705.2C (Geltungsbereich: von der NASA entwickelte bemannte Raumfahrtsysteme für NASA-Missionen). Trägerraketen, Raumgleiter, Lander und Raumfrachter nur zur Abgrenzung (Nachbartaxa); suborbitale bemannte Fahrzeuge, Raumflugzeuge und Raumanzüge sind durch keinen Kindartikel abgedeckt.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0110",
+    "A-0111",
+    "A-0112"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Raumschiff (Weiterleitung von Raumfahrzeug)",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "Fassung vom Abrufdatum (Quelltext über action=raw gelesen)",
+      "url": "https://de.wikipedia.org/wiki/Raumschiff",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Human spaceflight",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "oldid 1389035537",
+      "url": "https://en.wikipedia.org/w/index.php?title=Human_spaceflight&oldid=1389035537",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "NPR 8705.2C Human-Rating Requirements for Space Systems (Updated w/Change 2)",
+      "urheber": "NASA, Office of Safety and Mission Assurance (NODIS Library)",
+      "stand": "Gültig ab 10. Juli 2017, mit Change 2",
+      "url": "https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPR&c=8705&s=2C",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Als Raumfahrzeuge bezeichnet die deutschsprachige Enzyklopädie Fahrzeuge, die zur Fortbewegung im Weltraum geschaffen wurden, hauptsächlich für die Fortbewegung außerhalb der Erdatmosphäre konstruiert sind und auf technischem Wege Bahnänderungen vornehmen können. Zu den bemannten Raumfahrzeugen zählt sie die wiederverwendbaren Raumfähren und Raumflugzeuge sowie die nur bedingt wiederverwendbaren Raumkapseln; nur sehr eingeschränkt manövrierfähige unbemannte Raumsonden, Raumstationen und Satelliten ordnet sie eher den übergeordneten Raumflugkörpern zu, obwohl auch diese mit eigenem Antrieb Bahnkorrekturen vornehmen können. Nach der englischsprachigen Enzyklopädie ist bemannte Raumfahrt Raumfahrt mit Besatzung oder Passagieren an Bord; das Raumfahrzeug wird oft von der Besatzung selbst, aber auch vom Boden aus oder autonom geführt. Seit dem 2. November 2000 halten sich ständig Menschen auf der Internationalen Raumstation auf.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung; Abschnitt Einteilung, Absätze 1 und 3"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung, Absatz 1"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Für bemannte Raumfahrtsysteme, die die NASA entwickelt und für ihre bemannten Missionen einsetzt, verlangt die NASA-Verfahrensvorschrift NPR 8705.2C eine Zertifizierung der Menschentauglichkeit; für andere bemannte Systeme gilt sie nur, wenn gesonderte Anforderungen oder Vereinbarungen dies festlegen, und die ISS und das Raumschiff Sojus sind von dieser Zertifizierung ausgenommen. Ein bemanntes Raumfahrtsystem umfasst danach alle Elemente, die die Besatzung während der Mission bewohnt und die ihr Lebenserhaltungsfunktionen bereitstellen, sowie alle währenddessen physisch angekoppelten Elemente; als Beispiele nennt die Vorschrift Raumfahrzeuge mit ihren Trägerraketen, planetare Basen, Oberflächenfahrzeuge mit Lebenserhaltung und Raumanzüge. Ein menschentaugliches System berücksichtigt menschliche Bedürfnisse, nutzt menschliche Fähigkeiten, beherrscht Gefahren und kann die Besatzung so weit wie praktisch möglich aus Gefahrenlagen retten; dem Überleben der Besatzung dienen etwa Abbruch, Ausstieg, sichere Zuflucht, Notausstieg und Rettung.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Preface, P.1 c, P.2 b mit Note 1 und Note 2, P.2 c; Appendix A, Definitionen Crewed Space System, Human-Rated Space System und Crew/Passenger Survival"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "In dieser Wissensbasis fasst das Taxon Transport und Aufenthalt drei Kindartikel zusammen: die Raumkapsel mit Servicemodul und Rettungssystem einschließlich ihrer unbemannten Frachtversion, die geflügelte oder als Tragrumpf ausgeführte Raumfähre mit Pistenlandung, bemannt oder unbemannt, und die bemannte Raumstation in der Erdumlaufbahn. Kapsel und Fähre befördern Besatzung und Nutzlast zwischen Erdboden und Umlaufbahn, die Station dient dem Aufenthalt und wird von solchen Fahrzeugen angeflogen. Die Station gehört zum Taxon, weil sie ein bewohntes Element mit Lebenserhaltung im Sinne der Vorschrift ist; die Enzyklopädie zählt unter den bemannten Raumfahrzeugen nur Raumfähren, Raumflugzeuge und Raumkapseln auf. Trägerraketen, Raumgleiter, Lander und Raumfrachter behandeln Nachbartaxa. Der Raumgleiter, eingeordnet unter den Trägerfahrzeugen sowie den Raum-Luft-Fahrzeugen, überschneidet sich in Bauweise und Landeprinzip mit der Raumfähre; diese Übersicht betrachtet geflügelte und Tragrumpf-Fahrzeuge unter dem Gesichtspunkt Transport von Besatzung und Nutzlast als Raumfähre. Suborbitale bemannte Fahrzeuge deckt kein Kindartikel ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Inventar A-0179: Kindartikel A-0110, A-0111, A-0112",
+              "A-0110/P2",
+              "A-0111/P3",
+              "A-0112/P1",
+              "A-0112/P3",
+              "Betrachtungsumfang A-0110: Frachtversion eingeschlossen, suborbitale Kapseln und Raumflugzeuge ausgeschlossen",
+              "Betrachtungsumfang A-0111: bemannt oder unbemannt, suborbitale Raumflugzeuge ausgeschlossen",
+              "Inventar: Trägerrakete, Raumgleiter, Lander und Raumfrachter in den Taxa Trägerfahrzeuge, Landefahrzeuge und Versorgungsfahrzeuge",
+              "Inventar: Raumgleiter in den Taxa Trägerfahrzeuge sowie Raum-Luft-Fahrzeuge, wiederverwendbar, geflügelt oder Auftriebskörper, Gleitflug und Pistenlandung, bemannt oder unbemannt"
+            ],
+            "schluss": "Das Taxon umfasst Raumkapsel, Raumfähre und Raumstation; die Station gehört als bewohntes Element mit Lebenserhaltung dazu, suborbitale bemannte Fahrzeuge sind nicht abgedeckt. Der Raumgleiter überschneidet sich mit der Raumfähre; geflügelte und Tragrumpf-Fahrzeuge für den Transport von Besatzung und Nutzlast ordnet die Übersicht der Raumfähre zu."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0110",
+            "A-0111",
+            "A-0112"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Kern und Wirkketten",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Nach der deutschsprachigen Enzyklopädie besteht jedes Raumfahrzeug aus einer Primärstruktur, in die die Subsysteme integriert sind: die Energieversorgung mit Solarzellen und Akkumulatoren, das Temperatursteuersystem, das Bordrechensystem für Steuerung und Datenmanagement und, weil die Bahnänderung sein Hauptmerkmal ist, ein Antriebssystem für Lage- und Bahnregelung. Bemannte Raumfahrzeuge besitzen zusätzlich ein Lebenserhaltungssystem und werden mit erhöhter Zuverlässigkeit und Fehlertoleranz ausgelegt, etwa durch Redundanz sowie Sicherungs- und Überwachungssysteme für risikoreiche Momente wie Start, Landung und Kopplung. Die englischsprachige Enzyklopädie nennt als Gefahrenquellen der Raumfahrt die lebensfeindliche Umgebung und mögliche Gerätefehler; Atemluft und Trinkwasser stellt das Lebenserhaltungssystem des Raumfahrzeugs bereit.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Aufbau und Technik, Absätze 1 und 2"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Safety concerns, Einleitung und Unterabschnitt Life support"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Der Vergleich der drei Grundmodelle bestätigt diesen Kern und erweitert ihn. Elf Hauptsysteme führen alle drei Kindartikel: Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Besatzungsraum, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme; nur die Raumfähre nennt das erste wegen ihres Fahrwerks Fahrzeugstruktur und Fahrwerk. Ein Lenksystem führen Raumfähre und Raumstation, ein Bremssystem nur die Raumfähre. Fahrzeugartspezifisch kommen bei der Raumkapsel das Bergungs- und Landesystem, bei der Raumfähre das Auftriebs- und Trimmsystem und das Stufentrennsystem hinzu.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "A-0110/P31",
+              "A-0111/P34",
+              "A-0112/P29",
+              "Entfallene Kategorien A-0110: lenkung, bremse",
+              "Entfallene Kategorien A-0112: bremse"
+            ],
+            "schluss": "Elf Hauptsysteme sind allen drei Fahrzeugarten gemeinsam; Lenksystem, Bremssystem und die Hauptsysteme der Kategorie sonstig sind fahrzeugartabhängig."
+          },
+          "sicherheit": "hoch",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": [
+            "A-0110",
+            "A-0111",
+            "A-0112"
+          ]
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Auch die Wirkketten gleichen sich. Das Energieversorgungssystem speichert Treibstoff für das Antriebssystem, dessen Triebwerke auf Befehl der Fahrzeugsteuerung und Information Bahn und Lage ändern und ihren Schub in die Fahrzeugstruktur leiten; Bordstrom gelangt über Elektrik und Elektronik zu den Verbrauchern. Gase und Wasser fließen aus Vorräten oder Aufbereitung in den Besatzungsraum, Kabinen- und Geräteabwärme sammelt das Thermomanagement und strahlt sie über Radiatoren ab. Jede der drei Fahrzeugarten besitzt redundante, fehlertolerante Bordrechner, eine Navigation mit Sternsensoren und Inertial- oder Drehratensensorik, Funkverbindungen zum Boden, Fenster und Außenkameras für Annäherung und Kopplung sowie eine Kopplungsschnittstelle, über die Besatzung und Fracht zwischen Fahrzeugen wechseln, bei der Raumfähre als einbaubares Andockmodul.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "A-0110/P33",
+              "A-0111/P36",
+              "A-0112/P31",
+              "A-0110/P17",
+              "A-0110/P19",
+              "A-0111/P22",
+              "A-0111/P23",
+              "A-0112/P19",
+              "A-0112/P20",
+              "A-0110/P14",
+              "A-0111/P18",
+              "A-0112/P5",
+              "A-0110/P23",
+              "A-0111/P26",
+              "A-0112/P23"
+            ],
+            "schluss": "Treibstoff-, Schub-, Strom-, Gas-, Wasser- und Wärmeflüsse sowie redundante Bordrechner, Navigation, Funk, Sicht für die Kopplung und eine Kopplungsschnittstelle sind allen drei Fahrzeugarten gemeinsam."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": [
+            "A-0110",
+            "A-0111",
+            "A-0112"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Lebenserhaltung und Überleben der Besatzung",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Unterschiedlich zugeordnet ist die Lebenserhaltung: Kapsel und Fähre führen das Lebenserhaltungssystem im Besatzungsraum und beziehen Sauerstoff und Stickstoff aus Vorräten der Neben- und Versorgungssysteme, die Fähre ihren Sauerstoff aus den Reaktandenspeichern der Energieversorgung; die Station legt Atmosphären- und Wasseraufbereitung in die Neben- und Versorgungssysteme. Ebenso liegt die Kopplungsschnittstelle bei Kapsel und Fähre im Nutzlastsystem, bei der Station in der Fahrzeugstruktur. Fahrerassistenz und Sicherheit stellt überall Fähigkeiten zum Überleben der Besatzung bereit und meldet Warnungen an die Anzeigeelemente, aber mit verschiedenen Mitteln: Die Kapsel trägt ein Rettungssystem für den Abbruch, die Fähre Ausstiegssystem und Rettungskugeln, die Station Brandschutz, Druckverlustüberwachung und Strahlenschutzbereich und nutzt angekoppelte Rückkehrfahrzeuge als Zuflucht und Rückweg.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P2",
+              "A-0110/P11",
+              "A-0110/P28",
+              "A-0111/P11",
+              "A-0111/P17",
+              "A-0111/P31",
+              "A-0112/P14",
+              "A-0112/P28",
+              "A-0110/P14",
+              "A-0111/P19",
+              "A-0112/P5",
+              "A-0110/P21",
+              "A-0110/P22",
+              "A-0111/P25",
+              "A-0112/P21",
+              "A-0112/P22"
+            ],
+            "schluss": "Lebenserhaltung und Kopplungsschnittstelle sind in allen drei Fahrzeugarten vorhanden, aber verschiedenen Hauptsystemen zugeordnet; die Überlebensfähigkeiten der Besatzung liegen stets bei Fahrerassistenz und Sicherheit, mit fahrzeugartspezifischen Mitteln."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": [
+            "A-0110",
+            "A-0111",
+            "A-0112"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Aufgabe: Transport oder Aufenthalt",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Das erste Merkmal ist die Aufgabe. Raumkapsel und Raumfähre sind Transportfahrzeuge, die den Wiedereintritt überstehen und landen; die Raumstation bleibt dauerhaft in der Umlaufbahn. Rückkehrfähigkeit verlangt einen Thermalschutz, den die Kapsel als Hitzeschild in der Fahrzeugstruktur und die Fähre als Hitzeschutzsystem im Thermomanagement führt, sowie Landemittel. Die Station braucht stattdessen Bahnhaltung gegen den Luftwiderstand, Kopplungsschnittstellen für Aufbau und Versorgung und Nutzlastplätze mit Strom, Daten und Kühlung; ob ihre Lebenserhaltung offen oder regenerativ arbeitet, ist eine eigene Wahl. Ihre Besatzung erreicht und verlässt sie mit den Transportfahrzeugen. Kapsel und Fähre haben zudem unbemannte Ausführungen ohne Besatzungsarbeitsplatz oder Lebenserhaltung, die Station ist im Kindartikel stets bemannt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "Q2: Abschnitt Equipment hazards, Absatz 1 (Energieabbau als Wärme beim Wiedereintritt)",
+              "A-0110/P1",
+              "A-0111/P1",
+              "A-0112/P1",
+              "A-0110/P5",
+              "A-0111/P29",
+              "A-0110/P30",
+              "A-0111/P5",
+              "A-0112/P9",
+              "A-0112/P16",
+              "A-0112/P28",
+              "A-0110/P11",
+              "A-0111/P17",
+              "Betrachtungsumfang A-0112: unbemannte Plattformen ausgeschlossen"
+            ],
+            "schluss": "Die Aufgabe trennt die rückkehrfähigen Transportfahrzeuge mit Thermalschutz und Landemitteln von der im Orbit verbleibenden Station mit Bahnhaltung, Kopplungsschnittstellen und Nutzlastplätzen."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0110",
+            "A-0111",
+            "A-0112"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Rückkehr- und Landeprinzip",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Das zweite Merkmal trennt die beiden Transportfahrzeuge. Die Raumkapsel kehrt als stumpfer Rückkehrkörper ballistisch oder mit Auftrieb aus Schwerpunktversatz zurück und geht an Fallschirmen auf dem Wasser oder an Land nieder, an Land gedämpft durch Landetriebwerke oder Airbags. Sie besitzt deshalb ein Bergungs- und Landesystem, aber weder Lenksystem noch Bremssystem, weil Triebwerke Lage und Bahn ändern und Fallschirme verzögern. Die Raumfähre gleitet mit Deltaflügel oder Tragrumpf antriebslos zu einer Piste; dafür braucht sie das Auftriebs- und Trimmsystem, ein Lenksystem mit Steuerflächen und Bugradlenkung, ein Bremssystem mit Radbremsen und Bremsschirm, ein Fahrwerk, Stellenergie für die Stellantriebe und eine Anflug- und Landenavigation. Ein Rettungsturm über dem Fahrzeug kommt nur bei der Kapsel in Frage; die Fähre setzt auf Ausstieg oder Schleudersitze.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0110/P18",
+              "A-0110/P29",
+              "A-0110/P30",
+              "Entfallene Kategorien A-0110: lenkung, bremse",
+              "A-0111/P5",
+              "A-0111/P7",
+              "A-0111/P13",
+              "A-0111/P15",
+              "A-0111/P23",
+              "A-0111/P31",
+              "A-0111/P38",
+              "A-0110/P20",
+              "A-0111/P24",
+              "Q2: Abschnitt Equipment hazards, Unterabschnitt Launch, Absätze 1 und 2"
+            ],
+            "schluss": "Die Kapsel landet an Fallschirmen und braucht ein Bergungs- und Landesystem ohne Lenk- und Bremssystem; die Fähre landet im Gleitflug und braucht Auftriebs- und Trimmsystem, Lenksystem, Bremssystem, Fahrwerk und Landenavigation."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0110",
+            "A-0111"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Modulaufteilung und Trennstellen",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Das dritte Merkmal ist die Gliederung in Module. Die Kapsel trennt vor dem Wiedereintritt Servicemodul und gegebenenfalls Orbitalmodul oder Trunk ab; über die Modultrennstelle laufen bis dahin Strom, Daten, Gase, Wasser und Wärme, danach braucht die Kapsel eigene Batterien, Vorräte und eine eigene Wärmesenke. Die Fähre ist in der Bauweise mit Hauptantrieb ein einteiliges Fahrzeug, das nur den Außentank über das Stufentrennsystem abwirft. Die Station entsteht monolithisch oder wächst modular im Orbit; modular braucht jede Modulfuge eine Kopplungsschnittstelle mit Strom- und Datenkupplung, und der Manipulator wird zum Montagewerkzeug. Die Trennstellen bestimmen, welche Hauptsysteme Leitungen über Modulgrenzen führen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0110/P4",
+              "A-0110/P5",
+              "A-0110/P26",
+              "A-0110/P28",
+              "A-0110/P31",
+              "A-0111/P32",
+              "A-0111/P33",
+              "A-0112/P4",
+              "A-0112/P5"
+            ],
+            "schluss": "Kapsel, Fähre und Station unterscheiden sich in Zahl und Art ihrer Trennstellen; davon hängen Versorgungskupplungen, eigene Vorräte der Kapsel und Kopplungsschnittstellen der Station ab."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0110",
+            "A-0111",
+            "A-0112"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Bordstrom und Lagesteuerung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Das vierte Merkmal betrifft Bordstrom und Lagesteuerung. Kapsel und Station erzeugen Strom in den Grundmodellen der Kindartikel mit einem Solargenerator und überbrücken Schattenphasen mit Batterien. Die Stromquelle ist bei Kapseln keine Typfrage: Brennstoffzellen sind bei kurzen bis mittleren Missionen ebenso denkbar wie reine Batterieversorgung. Die Fähre nutzt ein Brennstoffzellensystem, dessen Reaktanden die Missionsdauer begrenzen und dessen Produktwasser die Trinkwasseranlage speist; nur kleine unbemannte Raumgleiter weichen auf Solargenerator und Pufferbatterie aus. Die Lage ändert die Kapsel allein mit Lageregelungstriebwerken, die Fähre im Orbit mit Triebwerken und in dichterer Luft mit Steuerflächen, die Station bevorzugt mit Steuermomentkreiseln oder Reaktionsrädern, die Triebwerke entsättigen. Die Bahn hält die Station mit eigenen chemischen oder elektrischen Triebwerken oder mit denen angekoppelter Fahrzeuge.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0110/P8",
+              "A-0110/P9",
+              "A-0112/P7",
+              "A-0112/P8",
+              "A-0111/P10",
+              "A-0111/P11",
+              "A-0111/P39",
+              "A-0110/P7",
+              "Entfallene Kategorien A-0110: lenkung",
+              "A-0111/P13",
+              "A-0112/P11",
+              "A-0112/P12",
+              "A-0112/P10",
+              "Betrachtungsumfang A-0110: elektrische Energie aus Solargenerator und Bordnetzbatterie",
+              "Funktionsprinzip: Brennstoffzellen und Batterien liefern Bordstrom unabhängig von der Sonneneinstrahlung, begrenzt durch mitgeführte Reaktanden oder gespeicherte Ladung"
+            ],
+            "schluss": "Bordstromquelle und Aktorik der Lage- und Bahnregelung unterscheiden sich je Fahrzeugart und verändern Energieversorgungssystem, Lenksystem, Antriebssystem und Thermomanagement. Die Bordstromquelle der Kapsel ist eine Entwurfswahl, kein Merkmal der Fahrzeugart."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0110",
+            "A-0111",
+            "A-0112"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Transport und Aufenthalt teilt damit ein Grundmodell aus elf Hauptsystemen, das Lenksystem, Bremssystem und fahrzeugartspezifische Hauptsysteme ergänzen. Die Fahrzeugart wählt man in zwei Schritten: Soll das Fahrzeug dauerhaft in der Umlaufbahn bleiben und Besatzung über lange Zeit beherbergen, ist es eine Raumstation. Soll es Besatzung und Nutzlast zur Erde zurückbringen, entscheidet das Landeprinzip: Niedergehen an Fallschirmen, mit oder ohne Landetriebwerke oder Airbags, führt zur Raumkapsel, Gleitflug zu einer Piste zur Raumfähre (zur Überschneidung mit dem Raumgleiter siehe Einleitung). Eine Rückkehr mit reiner Bremsraketenlandung deckt kein Kindartikel ab. Eine an der Station angekoppelte Kapsel bleibt ein eigenes Fahrzeug, das über die gemeinsame Kopplungsschnittstelle verbunden ist.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P8",
+              "P9",
+              "A-0110/P1",
+              "A-0111/P1",
+              "A-0112/P1",
+              "A-0112/P3",
+              "A-0112/P22",
+              "P3",
+              "Q1: Abschnitt Aufbau und Technik, Absatz 3 (Landung mit Bremsraketen als Landeprinzip künftiger Raumfahrzeuge)"
+            ],
+            "schluss": "Verbleib im Orbit führt zur Raumstation, Rückkehr mit Fallschirmlandung zur Raumkapsel, Rückkehr im Gleitflug zur Raumfähre; gekoppelte Fahrzeuge bleiben getrennte Systeme. Eine reine Bremsraketenlandung liegt außerhalb des Taxons."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": [
+            "A-0110",
+            "A-0111",
+            "A-0112"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "In SysML bildet ein abstrakter Block Bemanntes Raumfahrzeug den Grundblock mit den elf gemeinsamen Hauptsystemen als Teilen und einem optionalen Lenksystem. Ein abstrakter Block Rückkehrfähiges Raumfahrzeug fasst Kapsel und Fähre mit Thermalschutz und Landemitteln zusammen. Die Spezialisierung Raumkapsel ergänzt das Bergungs- und Landesystem, die Raumfähre Auftriebs- und Trimmsystem, Lenksystem, Bremssystem und Stufentrennsystem, die Raumstation das Lenksystem für die Lageregelung und Kopplungsschnittstellen an den Modulfugen. Pfade sind etwa Bemanntes Raumfahrzeug → Raumkapsel → Fahrzeugstruktur → Thermalschutzsystem → Hitzeschild, Bemanntes Raumfahrzeug → Raumfähre → Lenksystem → Aerodynamische Steuerung → Elevons und Bemanntes Raumfahrzeug → Raumstation → Neben- und Versorgungssysteme → Wasseraufbereitung → Urinaufbereiter.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P8",
+              "P9",
+              "A-0110/P32",
+              "A-0111/P35",
+              "A-0112/P30",
+              "A-0110/P5",
+              "A-0111/P13",
+              "A-0112/P28"
+            ],
+            "schluss": "Ein abstrakter Grundblock mit elf Pflichtteilen und einem Zwischenblock für rückkehrfähige Fahrzeuge trägt die drei Spezialisierungen; die Pfade setzen sich in den Zerlegungen der Kindartikel fort."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0110",
+            "A-0111",
+            "A-0112"
+          ]
+        },
+        {
+          "absatz_id": "P14",
+          "text": "Wiederverwendbare Teilmodelle sind die Lebenserhaltung mit Atemluftaufbereitung, Druckregelung, Gasvorräten und Wasserversorgung, der Solargenerator mit Batterie und Stromverteiler, die Lage- und Bahnregelung mit Stern- und Inertialsensorik, die aktive und passive Thermalkontrolle mit Kühlkreislauf und Radiatoren sowie redundante Bordrechner. Als Schnittstellenmuster dient die Kopplungsschnittstelle mit Ports für Kopplungslasten, druckfesten Übergang, Strom, Daten und Fluide; ein externer Block Kopplungspartner steht für das jeweils andere Fahrzeug. Blockdefinitionsdiagramme zeigen Grundblock und Spezialisierungen, interne Blockdiagramme die Flüsse über Modultrennstelle und Kopplungsschnittstelle, Zustandsdiagramme die Phasen Start, Orbitflug, gekoppelt, Wiedereintritt und Landung, bei der Raumstation Erdschatten und Kopplung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P7",
+              "P10",
+              "A-0110/P10",
+              "A-0110/P11",
+              "A-0110/P12",
+              "A-0110/P26",
+              "A-0111/P29",
+              "A-0112/P6",
+              "A-0112/P8",
+              "A-0112/P26",
+              "A-0112/P30"
+            ],
+            "schluss": "Teilmodelle, die in allen drei Kindartikeln in ähnlicher Zerlegung vorkommen, und die Kopplungsschnittstelle als gemeinsames Schnittstellenmuster lassen sich taxonweit wiederverwenden."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0110",
+            "A-0111",
+            "A-0112"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Bemanntes Raumfahrzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P3",
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P8",
+          "P10"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P11"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E4",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P11"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E5",
+        "name": "Besatzungsraum",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P7"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E6",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P8"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E7",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E8",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E9",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E10",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E11",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P8"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E12",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P7"
+        ],
+        "kategorie": "nebensysteme"
+      },
+      {
+        "id": "E13",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P9",
+          "P11"
+        ],
+        "kategorie": "lenkung"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P11"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P11"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E7",
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Flugbahn automatisch halten",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P11"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E8",
+          "E9"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P7"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Atemluft aufbereiten",
+        "ausgefuehrt_von": [
+          "E5",
+          "E12"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P7"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Frischwasser bereitstellen",
+        "ausgefuehrt_von": [
+          "E5",
+          "E12"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P7"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E5",
+          "E9"
+        ],
+        "absatz_ids": [
+          "P2",
+          "P7"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Flug abbrechen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P7",
+          "P9"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrzeuge kuppeln",
+        "ausgefuehrt_von": [
+          "E6",
+          "E2"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7",
+          "P10"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P6"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Eintrittswärme abschirmen",
+        "ausgefuehrt_von": [
+          "E2",
+          "E11"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Module trennen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E4",
+        "nach": "E3",
+        "art": "stoff",
+        "medium": "Treibstoff",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Treibstoffleitung zu den Triebwerken"
+      },
+      {
+        "id": "S2",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Triebwerksbefestigung"
+      },
+      {
+        "id": "S3",
+        "von": "E4",
+        "nach": "E7",
+        "art": "elektrisch",
+        "medium": "Bordstrom aus Solargenerator, Batterie oder Brennstoffzellensystem",
+        "absatz_ids": [
+          "P6",
+          "P11"
+        ],
+        "schnittstelle": "Einspeisung in Stromverteiler oder Leistungsregel- und Verteilereinheit"
+      },
+      {
+        "id": "S4",
+        "von": "E8",
+        "nach": "E3",
+        "art": "information",
+        "medium": "Zünd- und Stellbefehle",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Fahrzeugbus"
+      },
+      {
+        "id": "S5",
+        "von": "E12",
+        "nach": "E5",
+        "art": "stoff",
+        "medium": "Sauerstoff, Stickstoff und Wasser",
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ],
+        "schnittstelle": "Gas- und Wasserleitungen der Lebenserhaltung"
+      },
+      {
+        "id": "S6",
+        "von": "E5",
+        "nach": "E11",
+        "art": "thermisch",
+        "medium": "Kabinen- und Geräteabwärme",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Kabinenwärmetauscher und Kühlkreislauf"
+      },
+      {
+        "id": "S7",
+        "von": "E8",
+        "nach": "E13",
+        "art": "information",
+        "medium": "Stellbefehle für die Lage",
+        "absatz_ids": [
+          "P11"
+        ],
+        "schnittstelle": "Fahrzeugbus"
+      },
+      {
+        "id": "S8",
+        "von": "E9",
+        "nach": "E5",
+        "art": "information",
+        "medium": "Warnungen",
+        "absatz_ids": [
+          "P7"
+        ],
+        "schnittstelle": "Anzeigeelemente"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "Nicht im gemeinsamen Grundmodell: Ein Bremssystem besitzt nur die Raumfähre für das Ausrollen auf der Piste; Raumkapsel und Raumstation führen keines. Es erscheint als Teil der Spezialisierung Raumfähre (siehe Unterscheidungsmerkmal Rückkehr- und Landeprinzip und Modellierungsbezug)."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E1",
+        "bezeichnung": "Aufgabe im Taxon: Transport oder Aufenthalt",
+        "alternativen": [
+          "Rückkehrfähiges Transportfahrzeug zwischen Erdboden und Umlaufbahn",
+          "Dauerhaft in der Umlaufbahn verbleibendes Fahrzeug für den Aufenthalt der Besatzung"
+        ],
+        "auswahlkriterien": [
+          "Rückkehr von Besatzung und Nutzlast zur Erde erforderlich (Raumkapsel, Raumfähre) oder langer Aufenthalt im Orbit (Raumstation)",
+          "Verfügbarkeit anderer Fahrzeuge für Anreise, Versorgung und Rückkehr der Besatzung",
+          "Bemannter oder unbemannter Betrieb: unbemannte Ausführungen gibt es bei Raumkapsel und Raumfähre"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Rückkehrfähige Fahrzeuge brauchen Thermalschutz und Landemittel, die Raumstation Kopplungsschnittstellen und Meteoroiden- und Trümmerschutz für den Daueraufenthalt."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Transportfahrzeuge brauchen eine Bremszündung zum Verlassen der Umlaufbahn, die Raumstation Bahnhaltung gegen den Luftwiderstand."
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Die Raumstation führt Experimentregale und Außenplattformen mit Strom, Daten und Kühlung, Transportfahrzeuge Frachtstauraum oder Nutzlastbucht."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Transportfahrzeuge tragen eigene Rettungsmittel, die Raumstation nutzt angekoppelte Rückkehrfahrzeuge als Zuflucht und Rückweg."
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Bei der Raumstation liegt die Atmosphären- und Wasseraufbereitung in den Neben- und Versorgungssystemen, bei den Transportfahrzeugen überwiegen Vorräte."
+          }
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E2",
+        "bezeichnung": "Rückkehr- und Landeprinzip",
+        "alternativen": [
+          "Stumpfer Rückkehrkörper mit Fallschirmen, Wasserung oder Landung an Land mit Landetriebwerken oder Airbags",
+          "Gleitflug mit Deltaflügel oder Tragrumpf und Landung auf einer Piste"
+        ],
+        "auswahlkriterien": [
+          "Wiederverwendbarkeit und Landegenauigkeit: Pistenlandung bei der Raumfähre, Fallschirmlandung bei der Raumkapsel",
+          "Querreichweite und Steuerbarkeit beim Wiedereintritt",
+          "Möglichkeit eines Rettungsturms über dem Fahrzeug, die nur die Raumkapsel bietet"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E13",
+            "beschreibung": "Nur der Gleiter braucht ein Lenksystem mit Steuerflächen und Bugradlenkung; die Raumkapsel steuert mit Triebwerken."
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Bei der Raumfähre liegt das Hitzeschutzsystem im Thermomanagement, bei der Raumkapsel der Hitzeschild in der Fahrzeugstruktur."
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Die Raumkapsel erhält ein Bergungs- und Landesystem, die Raumfähre Auftriebs- und Trimmsystem, Bremssystem und Stufentrennsystem."
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Die Raumfähre braucht Stellenergie für Steuerflächen, Fahrwerk und Bremsen, hydraulisch oder elektromechanisch."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Der Gleiter braucht Anflug- und Landenavigation für einen einzigen Landeversuch, die Raumkapsel Höhendaten für die Fallschirmauslösung."
+          }
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E2",
+        "bezeichnung": "Modulaufteilung und Trennstellen",
+        "alternativen": [
+          "Rückkehrkapsel mit abtrennbarem Servicemodul und gegebenenfalls Orbitalmodul oder Trunk",
+          "Einteiliges Fahrzeug, das nur den Außentank abwirft",
+          "Monolithische oder im Orbit modular wachsende Station"
+        ],
+        "auswahlkriterien": [
+          "Masse und Fläche des Thermalschutzes, der nur den rückkehrenden Teil umschließen muss (Raumkapsel)",
+          "Wiederverwendung des ganzen Fahrzeugs (Raumfähre)",
+          "Größe, Erweiterbarkeit und Startkapazität (Raumstation)"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Solarflügel, Treibstoff- und Gasvorräte liegen bei der Raumkapsel überwiegend im Servicemodul; die Kapsel braucht danach eigene Batterien und Vorräte."
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Radiatoren am abgetrennten Servicemodul erzwingen eine eigene Wärmesenke der Raumkapsel für die Rückkehr."
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Versorgungskupplung an der Modultrennstelle der Raumkapsel, Strom- und Datenkupplungen an jeder Modulfuge der modularen Raumstation."
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Bei der modularen Raumstation wird der Manipulator zum Montagewerkzeug."
+          }
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E4",
+        "bezeichnung": "Bordstromquelle",
+        "alternativen": [
+          "Solargenerator mit Batterie für Schattenphasen",
+          "Brennstoffzellensystem mit mitgeführten Reaktanden"
+        ],
+        "auswahlkriterien": [
+          "Missionsdauer ohne Versorgung: mitgeführte Reaktanden begrenzen sie (Grundmodell Raumfähre), ein Solargenerator nicht (Grundmodelle Raumkapsel und Raumstation)",
+          "Bedarf an Produktwasser für die Trinkwasserversorgung",
+          "Bauraum für Solarflügel und ihre Nachführung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E12",
+            "beschreibung": "Mit Brennstoffzellen liefert die Energieversorgung Trinkwasser und Kabinensauerstoff; ohne sie muss Wasser aus Vorräten oder Aufbereitung kommen."
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Wärmelast und Anordnung der Radiatoren ändern sich mit der Stromquelle."
+          },
+          {
+            "element_id": "E8",
+            "beschreibung": "Ein Solargenerator verlangt die Ausrichtung der Solarflügel und eine Lageführung zur Sonne."
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E13",
+        "bezeichnung": "Aktorik der Lagesteuerung",
+        "alternativen": [
+          "Lageregelungstriebwerke allein ohne Lenksystem",
+          "Triebwerke im Orbit und aerodynamische Steuerflächen in der Atmosphäre",
+          "Steuermomentkreisel oder Reaktionsräder mit Entsättigung durch Triebwerke"
+        ],
+        "auswahlkriterien": [
+          "Flug in der Atmosphäre mit Auftrieb (Raumfähre) oder nur im Raum und beim Wiedereintritt (Raumkapsel)",
+          "Treibstoffverbrauch und Störung der Mikrogravitation bei langem Aufenthalt (Raumstation)",
+          "Verfügbare elektrische Leistung für Drallgeräte"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Ohne Lenksystem übernehmen Lageregelungstriebwerke die gesamte Lagesteuerung; bei Drallgeräten entsättigen sie nur noch."
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Drallgeräte verbrauchen Strom statt Treibstoff."
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Aerodynamische Steuerflächen brauchen Stellenergie aus Hydraulik oder Bordnetz."
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Fahrzeug Besatzung und Nutzlast zwischen Erdboden und Umlaufbahn befördern und zurückbringen, oder soll es dauerhaft in der Umlaufbahn bleiben und Besatzung über lange Zeit beherbergen?",
+        "element_ids": [
+          "E1"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob Raumkapsel oder Raumfähre einerseits oder Raumstation andererseits das Grundmodell spezialisiert und ob Thermalschutz und Landemittel oder Bahnhaltung und Kopplungsschnittstellen für den Aufbau nötig sind.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Soll das zurückkehrende Fahrzeug an Fallschirmen auf dem Wasser oder an Land niedergehen oder im Gleitflug auf einer Piste landen?",
+        "element_ids": [
+          "E1",
+          "E2",
+          "E13"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet zwischen Raumkapsel und Raumfähre und damit über Bergungs- und Landesystem oder Auftriebs- und Trimmsystem, Lenksystem, Bremssystem und Fahrwerk. Eine Landung allein mit Bremsraketen fällt aus dem Taxon heraus.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welche Module oder Tanks sollen während der Mission abgetrennt werden, und welche Strom-, Daten-, Fluid- und Wärmeleitungen müssen bis dahin über die Trennstelle laufen?",
+        "element_ids": [
+          "E2",
+          "E7",
+          "E12"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Versorgungskupplungen, eigene Vorräte und Wärmesenke des zurückkehrenden Teils sowie die Ports an den Modulfugen ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Wie lange soll das Fahrzeug ohne Versorgung im Orbit betrieben werden, und soll der Bordstrom aus mitgeführten Reaktanden oder aus einem Solargenerator mit Batterie kommen?",
+        "element_ids": [
+          "E4"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Energieversorgungssystem, Trinkwasserversorgung und Radiatorfläche ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Soll die Lage im Orbit allein mit Triebwerken oder mit Drallgeräten gehalten werden, und muss das Fahrzeug in der Atmosphäre mit Steuerflächen gesteuert werden?",
+        "element_ids": [
+          "E13",
+          "E3"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob ein Lenksystem modelliert wird und wie sich Treibstoff- und Strombedarf zwischen Antriebssystem und Energieversorgungssystem verteilen.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Welche Fähigkeiten zum Überleben der Besatzung, also Abbruch, Ausstieg, sichere Zuflucht oder ein angekoppeltes Rückkehrfahrzeug, muss das Fahrzeug in jeder Missionsphase selbst bereitstellen?",
+        "element_ids": [
+          "E9"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Rettungssystem, Ausstiegsmittel und die dauerhafte Belegung von Kopplungsschnittstellen durch Rückkehrfahrzeuge ab.",
+        "variante_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Sollen Besuchsfahrzeuge selbsttätig nach der internationalen Andocknorm koppeln, mit einem Manipulator angelegt werden oder beides können?",
+        "element_ids": [
+          "E6",
+          "E2"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Kopplungsadapter oder Anlegemechanismus, Manipulator und die Sicht auf den Annäherungsbereich ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E5",
+          "E12"
+        ],
+        "thema": "Lebenserhaltung und Kabinenatmosphäre",
+        "kenngroessen": [
+          "Besatzungszahl",
+          "Missionsdauer ohne Versorgung",
+          "Kabinendruck",
+          "Sauerstoffpartialdruck",
+          "Kohlendioxidkonzentration",
+          "Trinkwasserbedarf je Person"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E9"
+        ],
+        "thema": "Überleben der Besatzung",
+        "kenngroessen": [
+          "Abbruchfähigkeit je Missionsphase",
+          "Fehlertoleranz kritischer Systeme",
+          "Zeit bis zum Notausstieg",
+          "Dauer der sicheren Zuflucht"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "NPR 8705.2C Human-Rating Requirements for Space Systems (NASA; von der NASA entwickelte bemannte Raumfahrtsysteme für NASA-Missionen, ISS und Sojus ausgenommen)",
+            "quellen_id": "Q3",
+            "fundstelle": "Preface, P.1 c und P.2 b, c; Appendix A, Definitionen Crew/Passenger Survival und Safe Haven"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E6",
+          "E2"
+        ],
+        "thema": "Kopplungsschnittstelle",
+        "kenngroessen": [
+          "Kopplungslasten",
+          "Durchgangsweite des Transfertunnels",
+          "Dichtheit",
+          "übertragene Medien"
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E2",
+          "E11"
+        ],
+        "thema": "Thermalschutz beim Wiedereintritt",
+        "kenngroessen": [
+          "Spitzenaufheizung",
+          "Gesamtwärmelast",
+          "Wiederverwendbarkeit des Thermalschutzes",
+          "Spitzenverzögerung"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Vereinheitlichung Kindartikel: Die Lebenserhaltung liegt in A-0110 und A-0111 im Besatzungsraum, in A-0112 in den Neben- und Versorgungssystemen; die Kopplungsschnittstelle in A-0110 und A-0111 im Nutzlastsystem, in A-0112 in der Fahrzeugstruktur; der Thermalschutz in A-0110 in der Fahrzeugstruktur, in A-0111 im Thermomanagement. Vor dem Zusammenführen des Grundmodells angleichen.",
+    "Glossarklärung: Für die Kategorie struktur_fahrwerk führt die Übersicht den Namen Fahrzeugstruktur (Raumkapsel, Raumstation ohne Fahrwerk); die Raumfähre verwendet Fahrzeugstruktur und Fahrwerk. Der Name des Gesamtsystems Bemanntes Raumfahrzeug ist kein Glossarname, sondern Blockname des Grundblocks.",
+    "Glossarklärung: Für die unbemannten Ausführungen von Raumkapsel und Raumfähre wäre für assistenz_sicherheit „Assistenz und Sicherheit (ohne Fahrer an Bord)“ zu verwenden; die Übersicht folgt mit Fahrerassistenz und Sicherheit den bemannten Grundversionen.",
+    "Taxonomie: Suborbitale bemannte Fahrzeuge (Kapseln und Raumflugzeuge, Q2 Abschnitt Passenger travel via spacecraft) und als Raumschiff genutzte Oberstufen deckt kein Kindartikel ab; im Inventar klären, ob ein Artikel unter Transport und Aufenthalt vorgesehen ist.",
+    "Recherche Fachliteratur: vergleichende Systematik bemannter Raumfahrzeuge (Suchbegriffe: Human Spaceflight Mission Analysis and Design; Messerschmid Raumfahrtsysteme; crewed spacecraft subsystem comparison capsule spaceplane station), um die aus den Kindartikeln hergeleiteten Absätze P5 bis P11 zu belegen.",
+    "Recherche Norm: NASA-STD-3001 Band 2 (Kabinenatmosphäre, Habitabilität) und NASA-STD-8719.29 (technische Anforderungen an die Menschentauglichkeit), beide in Q3 P.4 als anzuwendende Dokumente genannt, als Regelwerke zu R1 und R2; in diesem Lauf nicht abgerufen.",
+    "Recherche Norm: International Docking System Standard (Schnittstellendefinition, Revision E) als Regelwerk zu R3; in diesem Lauf nicht abgerufen.",
+    "Kindartikel A-0110: Brennstoffzellen- und reine Batterieversorgung (Apollo, Gemini, Wostok) als Variante der Energieversorgung prüfen; Suchbegriff Apollo CSM electrical power system fuel cells.",
+    "Taxonomie: Überschneidung von A-0109 Raumgleiter und A-0111 Raumfähre (gleiche Bauweisen und Beispiele) im Inventar klären und die Abgrenzung festlegen."
+  ]
+}

@@ -1,0 +1,1361 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0172",
+  "artikeltyp": "uebersicht",
+  "titel": "Drohnen",
+  "betrachtungsumfang": "Übersicht über zivile Drohnen, das heißt unbemannte Luftfahrzeugsysteme schwerer als Luft aus Fluggerät und Leitstand, mit den Kindartikeln Multicopter (A-0102), Flächendrohne (A-0103) und Lieferdrohne (A-0104): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Die Kindartikel gliedern teils nach der Bauweise (Multicopter, Flächendrohne), teils nach der Aufgabe (Lieferdrohne in den Bauweisen Multicopter, Starrflügler und hybrider Senkrechtstarter). Antriebsarten werden nur vergleichend behandelt; ihre Energiespeicher und Energiewandler sind in den Kindartikeln modelliert: batterieelektrisch (alle drei), kabelgebunden über Tether, hybrid mit Verbrennungsmotor und Generator sowie Brennstoffzelle (A-0102), verbrennungsmotorisch (A-0103). Begriffsabgrenzung nach deutschsprachiger und englischsprachiger Enzyklopädie und nach den Informationen des Luftfahrt-Bundesamts zu den in der EU geltenden Verordnungen (EU) 2019/947 und 2019/945; weitere Regelwerke stehen in den Kindartikeln. Nicht abgedeckt sind unbemannte Hubschrauber, unbemannte Ballone und Luftschiffe, Flugmodelle für Sport und Freizeit, bewaffnete Drohnen und Loitering Munitions, große MALE- und HALE-Drohnen, personentragende Multicopter sowie Strahl- und Solarantriebe.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0102",
+    "A-0103",
+    "A-0104"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Unbemanntes Luftfahrzeug",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "oldid 272460092",
+      "url": "https://de.wikipedia.org/w/index.php?title=Unbemanntes_Luftfahrzeug&oldid=272460092",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Unmanned aerial vehicle",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "oldid 1389099615",
+      "url": "https://en.wikipedia.org/w/index.php?title=Unmanned_aerial_vehicle&oldid=1389099615",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Drohnen – Allgemeine Informationen",
+      "urheber": "Luftfahrt-Bundesamt, Referat B5",
+      "stand": "Fassung vom Abrufdatum",
+      "url": "https://www.lba.de/DE/Drohnen/Allgemeine_Informationen/Allgemeine_Informationen_node.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Drohnen – Marktüberwachung: C-klassifizierte UAS",
+      "urheber": "Luftfahrt-Bundesamt",
+      "stand": "Fassung vom Abrufdatum",
+      "url": "https://www.lba.de/DE/Drohnen/Marktueberwachung/C_klassifizierte_UAS/C_klassifizierte_UAS_node.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Nach der deutschsprachigen Enzyklopädie ist ein unbemanntes Luftfahrzeug oder eine Drohne ein Luftfahrzeug ohne an Bord befindliche Besatzung, das ferngesteuert, entlang eines vorprogrammierten Flugwegs oder vollständig autonom gesteuert und navigiert wird. Die Begriffe bezeichnen nur das Flugobjekt; dazu zählen unbemannte Flugzeuge, viele Multicopter, einige Hubschrauber und Leichter-als-Luft-Fahrzeuge wie Forschungs- und Wetterballons. Der Begriff unbemanntes Luftfahrzeugsystem (UAS) schließt alle Teile des Gesamtsystems wie Steuerelemente und Bodenstationen ein. Flugmodelle zu Sport- oder Freizeitzwecken grenzt das deutsche Luftverkehrsgesetz von den UAS ab; die ICAO rechnet sie nicht zu den UAV.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung; Abschnitt Klassifizierung und Terminologie, Unterabschnitte Abgrenzung zu Flugmodellen, UAV/UA und Drohne, UAS"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Nach dem Luftfahrt-Bundesamt gelten in der EU seit dem 31.12.2020 für den Betrieb unbemannter Luftfahrzeugsysteme die Durchführungsverordnung (EU) 2019/947 und die Delegierte Verordnung (EU) 2019/945. Als UAS gilt danach ein unbemanntes Luftfahrzeug mit der Ausrüstung für dessen Fernsteuerung; der Begriff des unbemannten Luftfahrzeugs schließt sämtliche ferngesteuerten Flugmodelle ein. Seit dem 01.01.2024 dürfen UAS, die für die offene Kategorie oder ein Standardszenario bestimmt sind, in der EU nur mit Klassenidentifikationskennzeichen C0 bis C6, CE-Kennzeichen und Seriennummer in Verkehr gebracht werden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Einleitender Absatz zum Gültigkeitsbeginn, Abschnitte Begriffsdefinition und Rechtliche Informationen"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt Allgemeines, erster Absatz"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "In dieser Wissensbasis umfasst das Taxon Drohnen zivile unbemannte Luftfahrzeugsysteme schwerer als Luft, jeweils mit Fluggerät und Leitstand. Zwei Kindartikel gliedern nach der Auftriebserzeugung: der Multicopter mit mehreren drehzahlgesteuerten Hubrotoren und die Flächendrohne mit starrem Tragflügel, der Auftrieb nur im Vorwärtsflug liefert. Der dritte gliedert nach der Aufgabe: Die Lieferdrohne befördert leichte Güter im automatisierten, batterieelektrischen Zustellflug und kommt als Multicopter, Starrflügler oder hybrider Senkrechtstarter vor; sie überschneidet sich daher mit beiden anderen. Nicht abgedeckt sind unbemannte Hubschrauber, Ballone und Luftschiffe, Flugmodelle, bewaffnete Drohnen und große Langstreckendrohnen. Die Hauptsysteme sind mechanisch, elektrisch, thermisch und informationstechnisch, bei Verbrennungsmotor auch stofflich gekoppelt; Fluggerät und Leitstand verbindet in der Regel nur Funk.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "Inventar A-0172: Recherchepfad Luftfahrzeuge → Unbemannte Luftfahrzeuge → Drohnen, Kindartikel A-0102, A-0103, A-0104",
+              "A-0102/P1",
+              "A-0102/P2",
+              "A-0103/P2",
+              "A-0103/P3",
+              "A-0104/P2",
+              "A-0104/P4",
+              "Betrachtungsumfang A-0102: personentragende Multicopter, Quadplanes, Hubschrauber und militärische Wirkmittel nicht betrachtet",
+              "Betrachtungsumfang A-0103: MALE- und HALE-Drohnen, bewaffnete Drohnen, Hubschrauberdrohnen und Flugmodelle nicht betrachtet",
+              "Betrachtungsumfang A-0104: Bauweisen Multicopter, Starrflügler und hybrider Senkrechtstarter, nur batterieelektrisch",
+              "A-0102/P25: beim kabelgebundenen Multicopter kann das Tether auch Daten übertragen"
+            ],
+            "schluss": "Das Taxon umfasst zivile unbemannte Luftfahrzeugsysteme schwerer als Luft; zwei Kindartikel sind nach der Bauweise, einer nach der Aufgabe abgegrenzt, sodass sich die Lieferdrohne mit beiden anderen überschneidet. Unbemannte Drehflügler mit Taumelscheibe und Leichter-als-Luft-Drohnen deckt kein Kindartikel ab."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0102",
+            "A-0103",
+            "A-0104"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Grundmodell des unbemannten Luftfahrzeugsystems",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Nach der englischsprachigen Enzyklopädie haben bemannte und unbemannte Luftfahrzeuge gleicher Art meist ähnliche physische Komponenten; Ausnahmen sind Cockpit und Umweltkontroll- oder Lebenserhaltungssysteme. Kleine zivile UAV ohne lebenswichtige Systeme können aus leichteren, weniger robusten Werkstoffen gebaut werden. Bei Fernsteuerung ersetzen fast immer Kamera und Videoverbindung die Cockpitfenster und funkübertragene digitale Befehle die Bedienelemente im Cockpit. Die Steuerhardware, Flugregler oder Autopilot genannt, vereint meist Hauptprozessor, Ausfallsicherungsprozessor, Beschleunigungsmesser, Gyroskope, Magnetometer und Barometer in einem Modul. Über Funk werden Steuerbefehle, Video und weitere Daten ausgetauscht.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Design (einleitende Absätze); Unterabschnitte Computer control systems und Communications"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Der Vergleich ergibt einen Kern aus zehn Hauptsystemen, den alle drei Kindartikel mit denselben Glossarnamen führen: Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Beleuchtung und Sicht sowie Bergungs- und Landesystem. Bremssystem und Neben- und Versorgungssysteme entfallen überall: Verzögert wird über Schub, Drehzahl oder Luftwiderstand, Radbremsen einer Fahrwerksvariante sind nicht betrachtet, und es gibt keine Druckluft- oder Hydraulikverbraucher. Das Lenksystem gehört nur zu Flügelbauweisen: Die Flächendrohne führt es stets, die Lieferdrohne bei Starrflügler und Senkrechtstarter; der Multicopter lenkt über Drehzahlunterschiede. Ein eigenes Thermomanagement haben Multicopter und Lieferdrohne, die Flächendrohne kühlt durch Fahrtwind und Propellerstrahl. Das Kabel- und Tether-Management-System führt nur der Multicopter.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0102/P28",
+              "A-0103/P32",
+              "A-0104/P34",
+              "A-0102 modell.entfallene_kategorien: lenkung, bremse, nebensysteme",
+              "A-0103 modell.entfallene_kategorien: bremse (Radbremsen der Fahrwerksvariante nicht betrachtet), thermomanagement, nebensysteme",
+              "A-0104 modell.entfallene_kategorien: bremse, nebensysteme",
+              "A-0103/P8",
+              "A-0104/P12",
+              "A-0102/P22",
+              "A-0104/P31",
+              "A-0102/P25"
+            ],
+            "schluss": "Zehn Hauptsysteme sind allen drei Kindartikeln gemeinsam; Lenksystem und Thermomanagement führen je zwei, das Kabel- und Tether-Management-System nur der Multicopter; Bremssystem und Neben- und Versorgungssysteme entfallen in allen. Die Prämisse A-0104/P31 ist dort nur gering gesichert."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [
+            "A-0102",
+            "A-0103",
+            "A-0104"
+          ]
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Auch der innere Aufbau stimmt weitgehend überein. Der Leitstand am Boden umfasst Bedienelemente, Anzeigeelemente, einen Rechner für Missionsplanung und Telemetrie sowie Bodenfunk; kleinen Systemen genügen Handsender und Tablet. Über die Funkverbindung erreicht er die Datenverbindung der Fahrzeugsteuerung und Information, deren Flugregler mit Inertialmesseinheit, GNSS-Empfänger und Barometer, ergänzt um Magnetometer oder Fahrtmesser, den Flugzustand schätzt, das Fluggerät stabilisiert und die Motorregler sowie gegebenenfalls Ruderstellantriebe ansteuert. Assistenz und Sicherheit umfasst überall Ausfallsicherung, Fernidentifizierung und Geo-Sensibilisierung und wirkt über den Flugregler. Elektrik und Elektronik verteilt die Batteriespannung über Stromverteiler, Leitungssatz und Bussystem; Beleuchtung und Sicht bündelt Leuchten zur Erkennbarkeit und eine Kamera für die Sicht des Piloten. Im batterieelektrischen Grundfall speichert die Traktionsbatterie die Energie, ein Gleichspannungswandler versorgt die Bordelektronik, die Ladeeinrichtung steht am Boden.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "A-0102/P9",
+              "A-0102/P11",
+              "A-0102/P15",
+              "A-0102/P17",
+              "A-0102/P19",
+              "A-0102/P21",
+              "A-0103/P11",
+              "A-0103/P15",
+              "A-0103/P19",
+              "A-0103/P22",
+              "A-0103/P25",
+              "A-0103/P27",
+              "A-0104/P11",
+              "A-0104/P15",
+              "A-0104/P20",
+              "A-0104/P23",
+              "A-0104/P26",
+              "A-0104/P29"
+            ],
+            "schluss": "Leitstand mit Bodenfunk, Flugregler mit Inertialnavigation, Sicherheitsfunktionen, Stromverteilung, Leuchten mit Pilotenkamera und batterieelektrische Grundversorgung sind allen drei Kindartikeln gemeinsam; die Navigationssensorik weicht nur in Magnetometer und Fahrtmesser ab. Die Prämissen A-0103/P11 und A-0103/P19 sind dort nur gering gesichert."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0102",
+            "A-0103",
+            "A-0104"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Auftriebserzeugung und Bauweise",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Nach der englischsprachigen Enzyklopädie werden UAV meist um ihre Nutzlast und ihre Bodenausrüstung herum ausgelegt, was zu einer großen Vielfalt an Zellen- und Motoranordnungen führt. Für den konventionellen Flug sind Nurflügel und Blended-Wing-Body verbreitet; größere Typen mit wechselnder Nutzlast haben eher einen Rumpf mit Leitwerk. Für Senkrechtflug und Schweben ist bei kleineren UAV der leitwerkslose Quadrocopter mit relativ einfacher Regelung üblich, bei größeren, bei denen Redundanz Vorrang hat, sind Multirotoren mit sechs oder mehr Rotoren häufiger.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Design, Unterabschnitt Aircraft configuration"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Das erste und weitreichendste Merkmal ist die Auftriebserzeugung. Beim Multicopter liefern die Hubrotoren Auftrieb, Vortrieb und Steuerung zugleich; die Fahrzeugstruktur besteht aus Zentralrahmen und Auslegern, ein Lenksystem entfällt, und das Bergungs- und Landesystem besteht im Wesentlichen aus dem Landegestell, weil senkrecht gestartet und gelandet wird. Bei der Flächendrohne trägt der Tragflügel nur im Vorwärtsflug: Die Fahrzeugstruktur gliedert sich in Rumpf, Tragflügel und Leitwerk, das Antriebssystem liefert nur Vortrieb, das Lenksystem stellt Ruderflächen über Rudermaschinen, und das Bergungs- und Landesystem braucht je nach Verfahren Startkatapult, Fahrwerk, Bergungsfallschirm oder Fangnetz; ohne Hubantrieb scheidet Schweben als Ausfallreaktion aus. Der hybride Senkrechtstarter, bei der Lieferdrohne eine Grundbauweise und bei der Flächendrohne eine Variante, verbindet Hub- und Vortriebsantrieb; der Flugregler übergibt die Lenkung zwischen Hubmotoren und Steuerflächen, die zusätzliche Masse mindert die Nutzlast.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "A-0102/P1",
+              "A-0102/P4",
+              "A-0102/P7",
+              "A-0102/P26",
+              "A-0103/P6",
+              "A-0103/P8",
+              "A-0103/P9",
+              "A-0103/P13",
+              "A-0103/P25",
+              "A-0103/P31",
+              "A-0104/P6",
+              "A-0104/P7",
+              "A-0104/P9",
+              "A-0104/P12",
+              "A-0104/P33"
+            ],
+            "schluss": "Die Auftriebserzeugung unterscheidet Multicopter und Flächendrohne und bestimmt die Bauweise der Lieferdrohne; sie ändert Fahrzeugstruktur, Antriebssystem, Lenksystem, Bergungs- und Landesystem sowie die Ausfallreaktionen in Assistenz und Sicherheit. Die Prämisse A-0104/P33 ist dort nur gering gesichert."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0102",
+            "A-0103",
+            "A-0104"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Energieversorgungsart",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Nach der englischsprachigen Enzyklopädie lassen sich UAV nach ihrer Energiequelle in batterieelektrische, verbrennungsmotorische, hybride, mit Wasserstoff-Brennstoffzellen und solar betriebene einteilen; die Energiequelle prägt Flugdauer, Reichweite und Umweltwirkung. Batterieelektrische UAV sind leise und wartungsarm, aber in der Flugzeit möglicherweise begrenzt, kraftstoffbetriebene fliegen oft länger, sind aber lauter und wartungsintensiver. Für große Reichweiten bleiben Verbrennungsmotoren und Strahltriebwerke im Einsatz, bei kürzeren Missionen hat sich der elektrische Antrieb fast vollständig durchgesetzt; kleine Drohnen nutzen meist Lithium-Polymer-Akkus.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Classification types, Unterabschnitt Power sources; Abschnitt Design, Unterabschnitt Propulsion"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P10",
+          "text": "Das zweite Merkmal ist die Energieversorgungsart. Die Lieferdrohne ist auf den batterieelektrischen Antrieb festgelegt. Die Flächendrohne kann alternativ einen Verbrennungsmotor tragen, der den Propeller direkt antreibt; das Energieversorgungssystem erhält dann Kraftstofftank, Generator und eine Bordnetzbatterie, die einen Motorausfall überbrückt. Der Multicopter behält stets elektrische Hubmotoren und wechselt nur die Energiequelle: Tether aus der Bodenstromversorgung, Verbrennungsmotor mit Generator aus dem Kraftstofftank oder Brennstoffzellensystem aus dem Wasserstofftank. Mit der Energieversorgungsart ändern sich die Wandler im Antriebssystem, die Wärmeabfuhr im Thermomanagement, die stofflichen Flüsse und die Bodenausrüstung zwischen Ladeeinrichtung, Betankung und Tetherwinde. Strahl- und Solarantriebe behandelt kein Kindartikel.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "Betrachtungsumfang A-0102: batterieelektrisch, kabelgebunden, hybrid und Brennstoffzelle",
+              "A-0102/P7",
+              "A-0102/P9",
+              "A-0102/P22",
+              "A-0102/P25",
+              "Betrachtungsumfang A-0103: batterieelektrisch und verbrennungsmotorisch; Strahltriebwerke, Brennstoffzellen-, Solar- und Hybridantriebe nicht betrachtet",
+              "A-0103/P8",
+              "A-0103/P11",
+              "Betrachtungsumfang A-0104: nur batterieelektrisch",
+              "A-0104/P10",
+              "A-0104/P11",
+              "Funktionsprinzip: Ein Kraftstoff- oder Wasserstoffspeicher muss am Boden befüllt werden"
+            ],
+            "schluss": "Die Energieversorgungsart unterscheidet die Kindartikel und ändert Energieversorgungssystem, Antriebssystem, Thermomanagement und Bodenausrüstung; beim Multicopter bleibt der Hubantrieb in allen Varianten elektrisch. Die Prämisse A-0103/P11 ist dort nur gering gesichert."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0102",
+            "A-0103",
+            "A-0104"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Aufgabe und Nutzlast",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Das dritte Merkmal ist die Aufgabe des Nutzlastsystems. Multicopter und Flächendrohne tragen vor allem Sensornutzlast für Beobachtung, Vermessung und Inspektion, etwa Kamera mit Kamerakardan, Multispektralkamera oder Lidar, angebunden über eine Schnittstelle für Halterung, Strom und Daten; der Multicopter kann stattdessen eine Ausbringeinrichtung zum Abwerfen oder Versprühen tragen. Die Lieferdrohne trägt eine Transportnutzlast aus Lastaufnahme mit Transportbehälter, Absetzeinrichtung mit Seilwinde oder Lastfallschirm und einer Abholstation am Lieferknoten. Daraus folgen Behältertemperierung im Thermomanagement, Pendeldämpfung im Flugregler und eine Start- und Landeplattform mit Ladekontakten im Bergungs- und Landesystem. Abwurf und Ausbringen führen in der EU aus der offenen in die spezielle Betriebskategorie.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0102/P12",
+              "A-0102/P13",
+              "A-0103/P16",
+              "A-0103/P17",
+              "A-0104/P16",
+              "A-0104/P17",
+              "A-0104/P18",
+              "A-0104/P31",
+              "A-0104/P33"
+            ],
+            "schluss": "Sensornutzlast kennzeichnet Multicopter und Flächendrohne, Transportnutzlast die Lieferdrohne; die Transportaufgabe ändert Thermomanagement, Fahrzeugsteuerung und Information sowie Bergungs- und Landesystem, Abwurf und Ausbringen die Betriebskategorie. Die Prämissen A-0104/P31 und A-0104/P33 sind dort nur gering gesichert."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0102",
+            "A-0103",
+            "A-0104"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Führungsart und Datenverbindung",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Das vierte Merkmal sind Führungsart und Datenverbindung. Der Multicopter wird manuell in Sichtweite, nach Videobild oder im Wegpunktflug geführt; kleinen Geräten genügt eine Handfernsteuerung. Die Flächendrohne nutzt Fernsteuersender und Bodenkontrollstation und überträgt Steuerbefehle, Telemetrie und Video getrennt oder über eine gemeinsame Breitbandverbindung, per direktem Funk, Mobilfunk oder Satellit; die Flugbeendigung läuft im Flugregler oder in einem unabhängigen System. Die Lieferdrohne fliegt automatisiert, auch außerhalb der Sichtweite, ein Pilot überwacht mehrere Drohnen, die Telematikeinheit meldet über Mobilfunk oder Satellit, und der Fernsteuerempfänger kann entfallen. Dafür ergänzt sie die Umfeldsensorik um Radarsensor und Luftverkehrserkennung für ein Erkennungs- und Ausweichsystem. Mit dem Automatisierungsgrad wachsen die Anforderungen an Datenverbindung, Ausfallsicherung und Umfeldsensorik.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0102/P10",
+              "A-0102/P11",
+              "A-0102/P17",
+              "A-0103/P15",
+              "A-0103/P21",
+              "A-0103/P22",
+              "A-0103/P25",
+              "A-0104/P14",
+              "A-0104/P15",
+              "A-0104/P23",
+              "A-0104/P25",
+              "A-0104/P26"
+            ],
+            "schluss": "Die Führungsart reicht von der manuellen Fernsteuerung des Multicopters bis zum automatisierten Flottenbetrieb der Lieferdrohne; sie ändert Leitstand, Datenverbindung der Fahrzeugsteuerung und Information sowie Ausfallsicherung und Umfeldsensorik in Assistenz und Sicherheit."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0102",
+            "A-0103",
+            "A-0104"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Drohnen teilen damit ein Grundmodell aus zehn Hauptsystemen um Flugregler, Funkverbindung zum Leitstand und batterieelektrische Energieversorgung; Lenksystem und Thermomanagement führen nur zwei der drei Kindartikel, Bremssystem und Neben- und Versorgungssysteme entfallen. Auftriebserzeugung, Energieversorgungsart, Aufgabe des Nutzlastsystems sowie Führungsart und Datenverbindung unterscheiden die Kindartikel. Für die Wahl gilt: Schweben, senkrechter Start und kurze Strecken führen zum Multicopter, lange Flugdauer und Strecken mit Start- und Bergungseinrichtungen zur Flächendrohne, die Zustellung von Gütern zur Lieferdrohne, deren Bauweise anschließend nach Entfernung, Gelände, Nutzlastart und Umweltbedingungen gewählt wird.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P6",
+              "P8",
+              "P10",
+              "P11",
+              "P12",
+              "A-0102/P1",
+              "A-0103/P2",
+              "A-0104/P6"
+            ],
+            "schluss": "Ein Grundmodell mit vier Unterscheidungsmerkmalen deckt alle drei Kindartikel ab; Flugprofil und Aufgabe bestimmen die Fahrzeugart."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0102",
+            "A-0103",
+            "A-0104"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "In SysML bildet ein abstrakter Block `Drohne` den Grundblock mit den zehn gemeinsamen Hauptsystemen als Teilen; Lenksystem und Thermomanagement werden als optionale Teile geführt. `Multicopter` und `Flächendrohne` spezialisieren ihn nach der Auftriebserzeugung, der Multicopter ergänzt das Kabel- und Tether-Management-System. Die `Lieferdrohne` spezialisiert ihn nach der Aufgabe und erhält die Bauweise als Variationspunkt, sodass sie Teilbäume von Multicopter und Flächendrohne wiederverwendet. Typische Pfade sind `Multicopter → Antriebssystem → Hubantrieb → Hubmotoren`, `Flächendrohne → Bergungs- und Landesystem → Bergungsmittel → Bergungsfallschirm` und `Lieferdrohne → Nutzlastsystem → Absetzeinrichtung → Seilwinde`.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P8",
+              "P13",
+              "A-0102/P29",
+              "A-0103/P33",
+              "A-0104/P35"
+            ],
+            "schluss": "Generalisierung über einen abstrakten Grundblock mit optionalen Teilen und einer Spezialisierung nach der Aufgabe bildet die Überschneidung der Kindartikel ab."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0102",
+            "A-0103",
+            "A-0104"
+          ]
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Wiederverwendbare Teilmodelle sind die Navigation mit Inertialmesseinheit, GNSS-Empfänger und Barometer, der Bordenergiespeicher mit Traktionsbatterie, der Hubantrieb mit einer Multiplizität gleich der Rotorzahl, die Ausfallsicherung mit ihren Reaktionen und der Leitstand mit Bedienplatz und Bodenstation. Ports bilden Batterieanschluss, Motorsteuersignal, Nutzlastschnittstelle und die Steuer- und Kontrollfunkverbindung ab; Blockdefinitionsdiagramme zeigen die Zerlegung, interne Blockdiagramme die Leistungs- und Signalpfade, Zustandsdiagramme Flugmodi und Ausfallreaktionen. Zuvor sind abweichende Bezeichnungen der Kindartikel anzugleichen, etwa Bodenkontrollrechner und Bodenrechner, Rudermaschinen und Stellservos, Signalleuchten und Positionsleuchten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P6",
+              "P12",
+              "A-0102/P29",
+              "A-0103/P33",
+              "A-0104/P35",
+              "A-0102/P11",
+              "A-0103/P15",
+              "A-0103/P13",
+              "A-0104/P12",
+              "A-0103/P27",
+              "A-0104/P29"
+            ],
+            "schluss": "Navigation, Bordenergiespeicher, Hubantrieb, Ausfallsicherung und Leitstand lassen sich einmal modellieren und in allen Spezialisierungen wiederverwenden, sofern die Bezeichnungen angeglichen sind."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0102",
+            "A-0103",
+            "A-0104"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Drohne",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P3",
+          "P13",
+          "P14"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8",
+          "P10"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E4",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P10"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E5",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E6",
+        "name": "Leitstand",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P12"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E7",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P11"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E8",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E9",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P12"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E10",
+        "name": "Assistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P12"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E11",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E12",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P10",
+          "P11"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E13",
+        "name": "Bergungs- und Landesystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P8",
+          "P11"
+        ],
+        "kategorie": "sonstig"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E2",
+          "E3"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P10"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E5",
+          "E3",
+          "E9"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P8"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P10"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Traktionsbatterie laden",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Flugbetrieb leiten",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P12"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E9",
+          "E8"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P12"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E9",
+          "E10"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Flug abbrechen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P12"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Luftraumgrenzen überwachen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Fahrzeug kenntlich machen",
+        "ausgefuehrt_von": [
+          "E10",
+          "E11"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Fahrzeugumfeld erfassen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Messdaten erfassen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F25",
+        "name": "Nutzlast aussetzen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F26",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P11"
+        ]
+      },
+      {
+        "id": "F27",
+        "name": "Fahrzeug aussetzen und bergen",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F28",
+        "name": "Fahrzeug abstützen",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E4",
+        "nach": "E8",
+        "art": "elektrisch",
+        "medium": "Batteriespannung aus der Traktionsbatterie, alternativ aus Generator, Brennstoffzellensystem oder Tether",
+        "absatz_ids": [
+          "P6",
+          "P10"
+        ],
+        "schnittstelle": "Batterieanschluss am Stromverteiler"
+      },
+      {
+        "id": "S2",
+        "von": "E8",
+        "nach": "E3",
+        "art": "elektrisch",
+        "medium": "Versorgung der Motorregler",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Versorgungsabgang des Stromverteilers zu den Motorreglern"
+      },
+      {
+        "id": "S3",
+        "von": "E4",
+        "nach": "E3",
+        "art": "stoff",
+        "medium": "Kraftstoff für den Verbrennungsmotor",
+        "absatz_ids": [
+          "P10"
+        ],
+        "schnittstelle": "Kraftstoffzulauf"
+      },
+      {
+        "id": "S4",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub der Hub- oder Vortriebspropeller",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Motorhalterung an Ausleger oder Rumpf"
+      },
+      {
+        "id": "S5",
+        "von": "E9",
+        "nach": "E3",
+        "art": "information",
+        "medium": "Drehzahl- und Schubsollwerte",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ],
+        "schnittstelle": "Motorsteuersignal"
+      },
+      {
+        "id": "S6",
+        "von": "E9",
+        "nach": "E5",
+        "art": "information",
+        "medium": "Ruderbefehle",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ],
+        "schnittstelle": "Stellausgänge des Flugreglers"
+      },
+      {
+        "id": "S7",
+        "von": "E6",
+        "nach": "E9",
+        "art": "information",
+        "medium": "Steuerbefehle und Missionsdaten",
+        "absatz_ids": [
+          "P6",
+          "P12"
+        ],
+        "schnittstelle": "Steuer- und Kontrollfunkverbindung"
+      },
+      {
+        "id": "S8",
+        "von": "E9",
+        "nach": "E6",
+        "art": "information",
+        "medium": "Telemetrie und Videobild",
+        "absatz_ids": [
+          "P6",
+          "P12"
+        ],
+        "schnittstelle": "Steuer- und Kontrollfunkverbindung"
+      },
+      {
+        "id": "S9",
+        "von": "E10",
+        "nach": "E9",
+        "art": "information",
+        "medium": "Rückkehr-, Lande- oder Abbruchbefehl der Ausfallsicherung",
+        "absatz_ids": [
+          "P6",
+          "P12"
+        ],
+        "schnittstelle": "Schnittstelle Ausfallsicherung zum Flugregler"
+      },
+      {
+        "id": "S10",
+        "von": "E7",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Gewichtskraft der Nutzlast",
+        "absatz_ids": [
+          "P11"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      },
+      {
+        "id": "S11",
+        "von": "E8",
+        "nach": "E11",
+        "art": "elektrisch",
+        "medium": "Strom für die Leuchten",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Versorgungsabgang des Stromverteilers"
+      },
+      {
+        "id": "S12",
+        "von": "E3",
+        "nach": "E12",
+        "art": "thermisch",
+        "medium": "Verlustwärme von Motoren und Motorreglern",
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ]
+      },
+      {
+        "id": "S13",
+        "von": "E13",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Landestöße und Startimpuls",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Aufnahme von Landegestell, Fahrwerk oder Startkatapult"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "In keinem Kindartikel vorhanden: Verzögert wird über Schub, Drehzahl oder Luftwiderstand; Radbremsen einer Fahrwerksvariante der Flächendrohne sind nicht betrachtet (A-0102, A-0103, A-0104, jeweils entfallene Kategorien)."
+      },
+      {
+        "kategorie": "nebensysteme",
+        "grund": "In keinem Kindartikel vorhanden: keine Druckluft-, Hydraulik- oder Unterdruckversorgung und keine Nebenabtriebe; Bodenausrüstung und Seilwinde gehören zu anderen Hauptsystemen."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E2",
+        "bezeichnung": "Auftriebserzeugung und Bauweise",
+        "alternativen": [
+          "Multicopter mit drehzahlgesteuerten Hubrotoren",
+          "Starrflügler mit Auftrieb am Tragflügel im Vorwärtsflug",
+          "Hybrider Senkrechtstarter mit Hub- und Vortriebsantrieb oder schwenkbaren Motoren"
+        ],
+        "auswahlkriterien": [
+          "Schwebeflug und senkrechter Start ohne Einrichtungen am Boden (Multicopter, Lieferdrohne als Multicopter)",
+          "Flugdauer, Reisegeschwindigkeit und Strecke bei verfügbaren Start- und Bergungseinrichtungen (Flächendrohne, Lieferdrohne als Starrflügler)",
+          "Entfernung, Gelände, Nutzlastart und Umweltbedingungen bei der Wahl der Bauweise der Lieferdrohne",
+          "Masse- und Nutzlasteinbuße durch den zusätzlichen Hubantrieb (QuadPlane-Variante der Flächendrohne, hybride Lieferdrohne)"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Hubantrieb je Rotor beim Multicopter, nur Vortriebsantrieb beim Starrflügler, beide beim hybriden Senkrechtstarter."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Lenksystem mit Ruderflächen nur bei Flügelbauweisen; beim Multicopter entfällt es."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Landegestell beim Senkrechtstart; Startkatapult, Fahrwerk, Bergungsfallschirm oder Fangnetz beim Starrflügler."
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Schweben als Ausfallreaktion nur mit Hubantrieb."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Beim hybriden Senkrechtstarter übergibt der Flugregler die Lenkung zwischen Hubmotoren und Steuerflächen."
+          }
+        ],
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E4",
+        "bezeichnung": "Energieversorgungsart",
+        "alternativen": [
+          "Batterieelektrisch mit Traktionsbatterie",
+          "Verbrennungsmotor mit Kraftstofftank",
+          "Hybrid mit Verbrennungsmotor, Generator und elektrischem Hubantrieb",
+          "Brennstoffzellensystem mit Wasserstofftank",
+          "Kabelgebunden über Tether aus der Bodenstromversorgung"
+        ],
+        "auswahlkriterien": [
+          "Flugdauer und Reichweite gegenüber Lärm, Wartung und Masse",
+          "Abdeckung durch die Kindartikel: Lieferdrohne nur batterieelektrisch, Flächendrohne batterieelektrisch oder verbrennungsmotorisch, Multicopter batterieelektrisch, kabelgebunden, hybrid oder mit Brennstoffzelle",
+          "Einsatzradius bei kabelgebundenem Betrieb mit stationärer Überwachungsaufgabe"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Verbrennungsmotor als Propellerantrieb bei der Flächendrohne oder als Generatorantrieb beim hybriden Multicopter."
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Zusätzliche Wärmeabfuhr bei Verbrennungsmotor und Brennstoffzelle."
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Bodenausrüstung wechselt zwischen Ladeeinrichtung, Betankung und Tetherwinde mit Bodenstromversorgung."
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Tank, Generator oder Tetheranschluss verändern Masse und Schwerpunktlage der Struktur."
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E7",
+        "bezeichnung": "Aufgabe und Nutzlastart",
+        "alternativen": [
+          "Sensornutzlast für Beobachtung, Vermessung und Inspektion",
+          "Transportnutzlast mit Lastaufnahme, Absetzeinrichtung und Abholstation",
+          "Ausbringeinrichtung zum Abwerfen oder Versprühen"
+        ],
+        "auswahlkriterien": [
+          "Missionszweck: Datengewinnung (Multicopter, Flächendrohne) oder Güterzustellung (Lieferdrohne)",
+          "Übergabeart am Zielort: Landung, Abseilen oder Abwurf am Lastfallschirm",
+          "Temperaturempfindlichkeit der Fracht",
+          "Zulässige Betriebskategorie bei Abwurf und Ausbringen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E12",
+            "beschreibung": "Behältertemperierung bei temperaturempfindlicher Fracht der Lieferdrohne."
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Pendeldämpfung im Flugregler beim Abseilen; Kamerakardan erhält Sollwinkel vom Flugregler."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Start- und Landeplattform mit Ladekontakten und Anbindung an die Abholstation am Lieferknoten."
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Abwurf und Ausbringen führen in die spezielle Betriebskategorie mit erweiterten Sicherheitsanforderungen."
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E9",
+        "bezeichnung": "Führungsart und Übertragungsweg der Datenverbindung",
+        "alternativen": [
+          "Manuelle Fernsteuerung in Sichtweite",
+          "Steuerung nach Videobild",
+          "Automatisierter Wegpunkt- oder Zustellflug mit Überwachung mehrerer Fluggeräte durch einen Piloten",
+          "Direkter Funk zum Leitstand",
+          "Mobilfunk- oder Satellitenverbindung"
+        ],
+        "auswahlkriterien": [
+          "Flug in oder außerhalb der Sichtweite",
+          "Zahl der Fluggeräte je Pilot im Flottenbetrieb (Lieferdrohne)",
+          "Netzabdeckung und Reichweite der Funkverbindung",
+          "Getrennte oder gemeinsame Verbindung für Steuerbefehle, Telemetrie und Video (Flächendrohne)"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E6",
+            "beschreibung": "Handfernsteuerung bei manueller Führung, Bodenkontrollstation oder zentraler Leitstand im Flottenbetrieb."
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Ausfallsicherung für Netzlücken, unabhängige Flugbeendigung sowie Radarsensor und Luftverkehrserkennung für ein Erkennungs- und Ausweichsystem."
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Pilotenkamera für Steuerung nach Videobild oder Abwärtskamera für die Zustellzone."
+          }
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll die Drohne vor allem schweben und senkrecht starten und landen, lange Strecken im Vorwärtsflug mit Start- und Bergungseinrichtungen zurücklegen oder Güter zustellen?",
+        "element_ids": [
+          "E1"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob Multicopter, Flächendrohne oder Lieferdrohne den Grundblock spezialisiert und ob Lenksystem und Thermomanagement im Modell vorkommen.",
+        "variante_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Welche Bauweise soll die Lieferdrohne erhalten, Multicopter, Starrflügler oder hybrider Senkrechtstarter, gemessen an Entfernung, Gelände und Nutzlastart der Zustellaufgabe?",
+        "element_ids": [
+          "E2",
+          "E3",
+          "E13"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort legt fest, welche Teilbäume von Multicopter und Flächendrohne die Lieferdrohne übernimmt und ob Startkatapult und Fangeinrichtung nötig sind.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welche Flugdauer und welcher Einsatzradius werden verlangt, und ist ein Betrieb mit Kraftstoff, Wasserstoff oder Tether zulässig oder ist das Fluggerät batterieelektrisch auszulegen?",
+        "element_ids": [
+          "E4",
+          "E3"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Energiespeicher und Wandler, die Wärmeabfuhr und die Bodenausrüstung ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Soll die Nutzlast Daten erfassen, Güter am Ziel übergeben oder Material ausbringen, und wie wird am Zielort übergeben?",
+        "element_ids": [
+          "E7"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Die Antwort bestimmt Nutzlastschnittstelle, Absetzeinrichtung, Behältertemperierung und die Betriebskategorie.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Wird die Drohne in Sichtweite manuell geführt oder automatisiert außerhalb der Sichtweite betrieben, und über welchen Übertragungsweg soll die Datenverbindung laufen?",
+        "element_ids": [
+          "E9",
+          "E6",
+          "E10"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Leitstandskonzept, Datenverbindung, Ausfallsicherung und Umfang der Umfeldsensorik ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E1"
+        ],
+        "thema": "Betriebskategorie und Klassenzuordnung",
+        "kenngroessen": [
+          "Betriebskategorie",
+          "Klassenidentifikationskennzeichen",
+          "Höchstzulässige Startmasse",
+          "Sichtweitenbetrieb"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Durchführungsverordnung (EU) 2019/947 (EU, Betrieb unbemannter Luftfahrzeugsysteme, gültig seit 31.12.2020)",
+            "quellen_id": "Q3",
+            "fundstelle": "Einleitender Absatz zum Gültigkeitsbeginn und Abschnitt Rechtliche Informationen"
+          },
+          {
+            "bezeichnung": "Delegierte Verordnung (EU) 2019/945 (EU, Anforderungen an UAS für die offene Kategorie und Standardszenarien, Klassen C0 bis C6)",
+            "quellen_id": "Q4",
+            "fundstelle": "Abschnitt Allgemeines"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E4",
+          "E3"
+        ],
+        "thema": "Flugdauer und Reichweite",
+        "kenngroessen": [
+          "Flugdauer",
+          "Reichweite",
+          "Nutzlastmasse",
+          "Nachladedauer"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E9",
+          "E10"
+        ],
+        "thema": "Datenverbindung und Ausfallverhalten",
+        "kenngroessen": [
+          "Reichweite der Datenverbindung",
+          "Latenz",
+          "Reaktion bei Verbindungsverlust"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Taxonomie: Unbemannte Hubschrauber, unbemannte Ballone und Luftschiffe (Q1 zählt sie zu den unbemannten Luftfahrzeugen), große MALE- und HALE-Drohnen, Flächendrohnen mit Brennstoffzellen-, Hybrid-, Solar- oder Strahlantrieb sowie bewaffnete Drohnen deckt kein Kindartikel ab; im Inventar klären, ob Artikel unter Drohnen oder Unbemannte Luftfahrzeuge vorgesehen sind.",
+    "Taxonomie: Die Lieferdrohne (A-0104) ist nach der Aufgabe abgegrenzt und überschneidet sich mit Multicopter (A-0102) und Flächendrohne (A-0103), obwohl A-0102 die Lieferdrohne als eigenen Anwendungsfall ausschließt und A-0103 den Senkrechtstarter nur als Variante behandelt; im Inventar als Mehrfachzuordnung oder Spezialisierung festlegen.",
+    "Vereinheitlichung Kindartikel: Bezeichnungen angleichen, bevor das Grundmodell zusammengeführt wird: Bodenkontrollrechner (A-0102, A-0104) gegenüber Bodenrechner (A-0103), Bedienplatz und Bodenstation (A-0102, A-0104) gegenüber Fernsteuersender und Bodenkontrollstation (A-0103), Rudermaschinen (A-0103) gegenüber Stellservos (A-0104), Signalleuchten (A-0103) gegenüber Positionsleuchten (A-0102, A-0104), Fernidentifizierung (A-0103) gegenüber Fernidentifizierungssender (A-0102, A-0104) sowie FPV-Kamera, Pilotenkamera und Abwärtskamera.",
+    "Vereinheitlichung Kindartikel: Das Thermomanagement ist in A-0103 als entfallene Kategorie geführt, in A-0102 und A-0104 als Hauptsystem mit vergleichbarer Luftkühlung von Motoren und Motorreglern; bei der nächsten Revision klären, ob die Flächendrohne ebenfalls ein Thermomanagement mit Batterietemperierung führen soll.",
+    "Recherche Norm: Wortlaut der Durchführungsverordnung (EU) 2019/947 (Artikel 2, Begriffsbestimmungen) und der konsolidierten Delegierten Verordnung (EU) 2019/945 auf EUR-Lex; in diesem Lauf lieferte EUR-Lex nur eine Zugangsprüfung, die Regelwerke sind daher nur über das Luftfahrt-Bundesamt (Q3, Q4) belegt.",
+    "Recherche Norm: ICAO-Definition von UAS und Abgrenzung der Flugmodelle (Suchbegriffe: ICAO Circular 328 Unmanned Aircraft Systems, ICAO Annex 2 remotely piloted aircraft), die Q1 nur zitiert.",
+    "Recherche Fachliteratur: bauweisenübergreifender Vergleich unbemannter Luftfahrzeugsysteme (etwa R. Austin: Unmanned Aircraft Systems – UAVS Design, Development and Deployment; Suchbegriffe: fixed-wing versus multirotor UAV comparison endurance hover, hybrid VTOL UAV configuration review), um die aus den Kindartikeln hergeleiteten Absätze P5, P6, P8 und P10 bis P12 zu belegen."
+  ]
+}

@@ -1,0 +1,1514 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0151",
+  "artikeltyp": "uebersicht",
+  "titel": "Sport- und Freizeitfahrzeuge",
+  "betrachtungsumfang": "Übersicht über die Sport- und Freizeitfahrzeuge unter den Oberflächen-Wasserfahrzeugen mit den Kindartikeln Segelboot (A-0065), Motorboot (A-0066), Yacht (A-0067) und Jetski (A-0068): gemeinsame Architektur, Unterscheidungsmerkmale und gemeinsames Grundmodell auf Hauptsystemebene. Antriebsarten wie in den Kindartikeln: Windantrieb über das Rigg ohne bordseitigen Energiespeicher (Segelboot, Yacht), Verbrennungsmotor mit Benzin oder Diesel (Energiespeicher Kraftstofftank, Energiewandler Verbrennungsmotor; alle Kindartikel, beim Jetski Ottomotor) und batterieelektrischer Antrieb (Energiespeicher Traktionsbatterie, Energiewandler Traktionsmaschine; nur Motorboot und Jetski); ihre Speicher und Wandler sind in den Kindartikeln modelliert. Hybrid-, Brennstoffzellen- und Wasserstoffantriebe werden nicht betrachtet. Regelwerke für die EU (Richtlinie 2013/53/EU) und die USA (33 CFR Part 175) belegt, weitere in den Kindartikeln. Kanus, Kajaks, Ruderboote und Schlauchboote (Kleine Wasserfahrzeuge), Fahrgastschiffe, Tragflügelboote, Luftkissenfahrzeuge, Hausboote und gewerblich betriebene Großyachten nur zur Abgrenzung.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0065",
+    "A-0066",
+    "A-0067",
+    "A-0068"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Richtlinie 2013/53/EU des Europäischen Parlaments und des Rates vom 20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG (deutsche Fassung)",
+      "urheber": "Europäisches Parlament und Rat der Europäischen Union; Amtsblatt der EU, Bereitstellung über das Amt für Veröffentlichungen",
+      "stand": "Amtsblattfassung, ABl. L 354 (2013), S. 90",
+      "url": "http://publications.europa.eu/resource/cellar/68dca22c-76d8-11e3-b889-01aa75ed71a1.0004.05/DOC_1",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Code of Federal Regulations, Title 33, Part 175 – Equipment Requirements, § 175.1 Applicability und § 175.3 Definitions",
+      "urheber": "United States; eCFR",
+      "stand": "Fassung vom 1. Januar 2025",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2025-01-01/title-33.xml?part=175&section=175.3",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Sportboot",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "oldid 269459223",
+      "url": "https://de.wikipedia.org/w/index.php?title=Sportboot&oldid=269459223",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Die Richtlinie 2013/53/EU, die in der EU für Sportboote und Wassermotorräder gilt, fasst beide als Wasserfahrzeuge zusammen. Ein Sportboot ist jedes Wasserfahrzeug für Sport- und Freizeitzwecke mit 2,5 m bis 24 m Rumpflänge, unabhängig von der Antriebsart und ohne Wassermotorräder. Ein Wassermotorrad ist ein Wasserfahrzeug für Sport- und Freizeitzwecke unter 4 m Rumpflänge mit Strahlpumpenantrieb als Hauptantriebsquelle, dessen Fahrer nicht in, sondern auf dem Rumpf sitzen, stehen oder knien. Von den Anforderungen an Entwurf und Bau ausgenommen sind unter anderem Rennboote, rein muskelkraftgetriebene Kanus und Kajaks, Surfbretter, Fahrzeuge zur gewerblichen Fahrgastbeförderung mit Mannschaft, Tauchfahrzeuge, Luftkissenfahrzeuge, Tragflügelboote und Amphibienfahrzeuge.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Artikel 2 Absatz 2 Buchstabe a Ziffern i bis iv, viii bis xi und xiii; Artikel 3 Nummern 1 bis 3"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "In den USA ist ein recreational vessel nach 33 CFR § 175.3 jedes Wasserfahrzeug, das vorwiegend zum Vergnügen gebaut oder betrieben oder dafür vermietet oder verchartert wird, ausgenommen Fahrzeuge der gewerblichen Fahrgastbeförderung; Part 175 gilt für Boote auf Gewässern unter US-Hoheitsgewalt und für Boote in US-Eigentum auf hoher See. Nach der deutschsprachigen Enzyklopädie, die die Lage in Deutschland darstellt, ist ein Sportboot ein Wasserfahrzeug für Sport- oder Erholungszwecke; Segelyachten und Schlauchboote mit oder ohne Außenbordmotor gehören dazu, und Sportboote müssen den Kollisionsverhütungsregeln zu Navigationslichtern und Schallanlagen genügen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "§ 175.1 Applicability; § 175.3 Definitions, Begriff Recreational vessel"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Einleitung mit Bildunterschriften, Absätze 1 und 3"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "In dieser Wissensbasis umfasst das Taxon vier Kindartikel: das Segelboot von der Jolle bis zur Segelyacht, das Motorboot vom offenen Boot bis zur Motoryacht in Einrumpfbauweise, die Yacht als bewohnbares Segel- oder Motorfahrzeug mit Deck und Kajüte und den Jetski. Segelboot, Motorboot und Yacht sind Sportboote im Sinne der Sportbootrichtlinie, der Jetski ist ihr Wassermotorrad. Die Kindartikel überlappen, weil Segelyacht und Motoryacht sowohl im Yachtartikel als auch bei Segelboot und Motorboot vorkommen. Schlauchboote und muskelkraftgetriebene Boote stehen bei den kleinen Wasserfahrzeugen, Tragflügelboote und Luftkissenfahrzeuge bei den schwimmenden Sonderfahrzeugen, gewerbliche Fahrgastschiffe bei den Fahrgastschiffen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Inventar A-0151: Kindartikel A-0065, A-0066, A-0067, A-0068",
+              "A-0065/P1",
+              "A-0065/P2",
+              "A-0066/P1",
+              "A-0067/P1",
+              "A-0067/P2",
+              "A-0068/P1",
+              "Betrachtungsumfang A-0065: Jollen bis gewichtsstabile Segelyachten mit Wohnraum",
+              "Betrachtungsumfang A-0066: offenes Boot bis Motoryacht, Einrumpfbauweise",
+              "Inventar: Kanu, Kajak, Ruderboot und Schlauchboot unter Kleine Wasserfahrzeuge; Tragflügelboot und Luftkissenfahrzeug unter Schwimmende Sonderfahrzeuge; Fahrgastschiffe eigenes Taxon"
+            ],
+            "schluss": "Das Taxon umfasst drei Sportboot-Fahrzeugarten und das Wassermotorrad; Yachten liegen in der Schnittmenge von Segelboot, Motorboot und Yacht, kleine und gewerbliche Wasserfahrzeuge liegen in Nachbartaxa."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Kern aller Sport- und Freizeitfahrzeuge",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Alle vier Grundmodelle beschreiben Wasserfahrzeuge ohne Fahrwerk, deren Fahrzeugstruktur aus Rumpf und Deck oder Bootskörper die Fahrzeuglasten trägt und über den Auftrieb ins Wasser leitet. Zwölf Hauptsysteme führen alle vier: Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Lenksystem, einen Bedienraum, Aufbau und Ladung, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Fahrerassistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement sowie Neben- und Versorgungssysteme. Gleich aufgebaut sind auch mehrere Teilsysteme: beim Verbrennungsmotor der Kraftstofftank als Energiespeicher, Starterbatterie und motorgetriebener Generator, ein Niedervolt-Bordnetz mit Stromverteiler und Sicherungen, eine Motorkühlung mit Außenwasser als Wärmesenke und eine Einrichtung, die Bilgewasser lenzt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0065/P3",
+              "A-0065/P32",
+              "A-0066/P2",
+              "A-0066/P32",
+              "A-0067/P33",
+              "A-0068/P2",
+              "A-0068/P26",
+              "A-0065/P5",
+              "A-0066/P5",
+              "A-0067/P5",
+              "A-0068/P4",
+              "A-0065/P13",
+              "A-0066/P13",
+              "A-0067/P14",
+              "A-0068/P8",
+              "A-0065/P21",
+              "A-0066/P21",
+              "A-0067/P22",
+              "A-0068/P17",
+              "A-0065/P29",
+              "A-0066/P28",
+              "A-0066/P29",
+              "A-0067/P30",
+              "A-0068/P23",
+              "A-0065/P31",
+              "A-0066/P31",
+              "A-0067/P32",
+              "A-0068/P25"
+            ],
+            "schluss": "Zwölf Hauptsysteme und die Grundbausteine von Kraftstoff-, Batterie-, Bordnetz-, Kühl- und Lenzanlage sind allen vier Fahrzeugarten gemeinsam."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Der Bedienraum trägt nach den Glossarvorgaben drei Namen: Cockpit bei Segelboot und Yacht, Fahrgastraum beim Motorboot und Fahrerplatz beim Jetski. Überall bündelt er Bedienelemente und Anzeigeelemente des Steuerstands, beim Jetski am Lenker. Das Auftriebs- und Trimmsystem führen Segelboot, Motorboot und Yacht als eigenes Hauptsystem; es stellt über den Rumpfauftrieb hinaus Auftrieb, Stabilität und Fahrlage ein, etwa mit Ballastkiel, Auftriebskörpern oder Trimmklappen. Der Jetski verteilt diese Aufgaben: Seine Auftriebskörper gehören zur Fahrzeugstruktur, seine Trimmeinrichtung neigt die Lenkdüse des Lenksystems.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "Glossarvorgaben bedienraum: Fahrgastraum (Motorboote), Fahrerplatz (Wassermotorräder), Cockpit (Segelboote, Yachten)",
+              "A-0065/P17",
+              "A-0066/P17",
+              "A-0067/P18",
+              "A-0068/P14",
+              "A-0065/P7",
+              "A-0066/P8",
+              "A-0067/P9",
+              "A-0068/P4",
+              "A-0068/P10"
+            ],
+            "schluss": "Der Bedienraum ist gemeinsam, aber unterschiedlich benannt; das Auftriebs- und Trimmsystem fehlt nur dem Jetski, dessen Auftriebs- und Trimmfunktionen in Fahrzeugstruktur und Lenksystem liegen."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Ein Bremssystem fehlt Segelboot, Motorboot und Yacht: Sie verzögern über Wasserwiderstand, Rückwärtsschub des Wendegetriebes oder Schubumkehr, unter Segeln über verringerte Segelkraft, und die Ankeranlage der Neben- und Versorgungssysteme hält sie fest. Nur der Jetski führt ein Bremssystem mit einer Umkehrklappe, die den Wasserstrahl umlenkt und keiner echten Bremse entspricht; festgehalten wird er über Festmacheösen der Fahrzeugstruktur. Die Schubumkehrklappen des Wasserstrahlantriebs beim Motorboot stehen dagegen im Antriebssystem. Für das gemeinsame Grundmodell wird vorgeschlagen, kein Bremssystem zu führen und Fahrzeug verzögern dem Antriebssystem zuzuordnen; die Spezialisierung Jetski ergänzt das Bremssystem und übernimmt die Funktion dorthin.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0065/P32",
+              "A-0066/P10",
+              "A-0066/P11",
+              "A-0067/P33",
+              "A-0068/P11",
+              "A-0068/P12",
+              "A-0068/P4",
+              "A-0065/P31",
+              "A-0066/P31",
+              "A-0067/P32",
+              "Entfallene Kategorie bremse in A-0065, A-0066 und A-0067"
+            ],
+            "schluss": "Vorschlag: Da Verzögern bei drei von vier Fahrzeugarten eine Funktion des Antriebssystems ist, wird Fahrzeug verzögern im Grundmodell dem Antriebssystem zugeordnet und das Bremssystem nur in der Spezialisierung Jetski geführt."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Die Anforderungen der Richtlinie 2013/53/EU (EU) an Entwurf und Bau gelten überwiegend für alle Wasserfahrzeuge, also Sportboote und Wassermotorräder: Auslegung nach einer Entwurfskategorie aus Windstärke und signifikanter Wellenhöhe, ausreichende Festigkeit, Stabilität, Freibord und Auftrieb für Entwurfskategorie und Höchstlast, Schwimmfähigkeit vollschlagender Fahrzeuge unter 6 m Länge, Schutz vor Überbordfallen mit Wiedereinstiegsmitteln, Mittel zum Lenzen, Halterungen zum Ankern, Vertäuen und Schleppen, ein belüfteter Motorraum sowie Kraftstoff- und Elektriksysteme mit geringer Brandgefahr. Nur für Sportboote gelten Rundumsicht vom Hauptsteuerstand, Stauplätze für Rettungsmittel, Löschvorrichtungen, Notsteuervorrichtungen für Segel-Sportboote und einmotorige Sportboote mit Fernsteuerung und Toiletten nur mit Auffangbehälter oder Abwasserbehandlung, nur für Wassermotorräder die automatische Abschaltung oder Kreisfahrt bei Fahrerverlust.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Artikel 3 Nummer 1; Anhang I Teil A Nummern 1, 2.3, 2.4, 3.1 bis 3.3, 3.5, 3.7, 3.9, 5.1.2, 5.1.5, 5.2.1, 5.3, 5.4.2, 5.6.2 und 5.8"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Daraus ergibt sich eine gemeinsame Anforderungsbasis des Grundmodells: Entwurfskategorie und Höchstlast wirken bei allen vier Fahrzeugarten auf Fahrzeugstruktur, Auftrieb und Aufbau und Ladung, Lenzen und Ankern auf die Neben- und Versorgungssysteme. Die Motorraumbelüftung führen Motorboot und Jetski dort, Segelboot und Yacht im Thermomanagement. Die Unterschiede zwischen Sportboot und Wassermotorrad treffen Fahrerassistenz und Sicherheit, Lenksystem und Bedienraum; die Kindartikel bilden sie mit Rettungsmitteln, Stauplatz der Rettungsinsel und Notsteuerung bei den Sportbooten und mit Notstoppschalter und Reißleine oder Selbstkreiseinrichtung beim Jetski ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "A-0065/P24",
+              "A-0065/P25",
+              "A-0065/P14",
+              "A-0066/P14",
+              "A-0066/P16",
+              "A-0066/P24",
+              "A-0067/P15",
+              "A-0067/P25",
+              "A-0068/P19",
+              "A-0068/P20",
+              "A-0068/P13",
+              "A-0065/P29",
+              "A-0067/P30",
+              "A-0066/P31",
+              "A-0068/P25"
+            ],
+            "schluss": "Die gemeinsame Rechtsgrundlage stützt den gemeinsamen Kern; die Sonderregeln für Sportboote und Wassermotorräder verorten die Unterschiede in Sicherheit, Lenkung und Bedienraum."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Vortriebsprinzip",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Am stärksten strukturändernd ist das Vortriebsprinzip. Segelboot und Segelyacht gewinnen den Vortrieb aus der Windkraft auf die Segel und der Gegenkraft am Lateralplan; ihr Antriebssystem besteht aus Besegelung mit Rigg und einem verbrennungsmotorischen Hilfsantrieb, der beim Segelboot auch fehlen kann. Motorboot und Motoryacht treiben über Wendegetriebe und Welle oder Z-Antrieb einen Propeller, die Motoryacht auch über Pod-Antrieb, das Motorboot alternativ eine Wasserstrahlpumpe; der Außenbordmotor bündelt den Antrieb am Heck. Der Jetski treibt seine Strahlpumpe ohne Kupplung und Getriebe. Mit dem Prinzip ändern sich die Krafteinleitung in die Fahrzeugstruktur über Mastfuß und Püttings, Wellendurchführung, Heckspiegel oder Pumpeneinlauf und die Lichterführung von Beleuchtung und Sicht, die Segel- und Maschinenfahrt unterscheidet.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0065/P8",
+              "A-0065/P9",
+              "A-0065/P10",
+              "A-0065/P11",
+              "A-0065/P5",
+              "A-0065/P27",
+              "A-0066/P5",
+              "A-0066/P9",
+              "A-0066/P10",
+              "A-0066/P11",
+              "A-0067/P10",
+              "A-0067/P11",
+              "A-0067/P12",
+              "A-0067/P37",
+              "A-0067/P28",
+              "A-0068/P4",
+              "A-0068/P5",
+              "A-0068/P6"
+            ],
+            "schluss": "Wind-, Propeller- oder Strahlantrieb ist die Grundentscheidung des Taxons und ändert Antriebssystem, Krafteinleitung in die Struktur und Lichterführung."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Stabilitätsprinzip",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Das zweite Merkmal ist das Stabilitätsprinzip, das den Inhalt des Auftriebs- und Trimmsystems bestimmt. Kielboot und Segelyacht sind gewichtsstabil: Ein Ballastkiel erzeugt das aufrichtende Moment gegen den Segeldruck und leitet es über Kielverbindung oder Kielbolzen in den Rumpf; Hubkiel, Kippkiel und Wasserballast brauchen Stellantriebe oder Pumpen. Jollen und Mehrrumpfboote sind formstabil und kommen ohne Ballastkiel aus. Gleitende Motorboote und Motoryachten werden mit steigender Geschwindigkeit dynamisch getragen und stellen ihre Fahrlage mit Powertrimm, Trimmklappen oder Trimmstufen ein. Verdrängende Motorboote und Motoryachten werden statisch getragen und brauchen keine Trimmeinrichtung. Beim Jetski sind Kentern und Aufrichten erwartete Betriebsereignisse; Auftriebskörper halten ihn schwimmfähig, Ansaugung, Abgasweg und Kraftstoffanlage bleiben in jeder Lage dicht, die Schmierung arbeitet lageunabhängig.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0065/P4",
+              "A-0065/P6",
+              "A-0065/P7",
+              "A-0066/P4",
+              "A-0066/P6",
+              "A-0066/P8",
+              "A-0067/P7",
+              "A-0067/P8",
+              "A-0067/P9",
+              "A-0067/P32",
+              "A-0068/P3",
+              "A-0068/P4",
+              "A-0068/P6",
+              "A-0068/P8",
+              "A-0066/P3",
+              "A-0067/P6"
+            ],
+            "schluss": "Gewichts-, Form-, statische oder dynamische Stabilität und die Kenterfestigkeit des Jetskis bestimmen Auftriebs- und Trimmsystem, Strukturanbindung und die Lageunabhängigkeit der Versorgung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Kopplung von Lenkung und Schub",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Das dritte Merkmal ist die Kopplung von Lenkung und Schub. Segelboot und Yacht lenken mit einer Ruderanlage aus Ruderblatt und Ruderschaft über Pinne oder Steuerrad; die Querkraft entsteht aus der Fahrt durchs Wasser, unabhängig vom Motor. Beim Motorboot mit Außenborder oder Z-Antrieb und bei der Motoryacht mit Pod-Antrieb lenkt der geschwenkte Antrieb, beim Jetski die Lenkdüse; ohne Schub ist die Lenkwirkung eingeschränkt oder fast verloren. Daraus folgt beim Jetski die Lenkunterstützung bei Gaswegnahme, mechanisch über Seitenruder oder elektronisch über eine kurze Drehzahlanhebung durch das Motorsteuergerät der Fahrzeugsteuerung und Information. Unabhängig vom Lenkprinzip brauchen Segel-Sportboote und einmotorige Sportboote mit fernbedienter Steuerung eine Notsteuerung für den Ausfall der Fernsteuerung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0065/P14",
+              "A-0065/P15",
+              "A-0067/P15",
+              "A-0067/P16",
+              "A-0066/P14",
+              "A-0066/P15",
+              "A-0067/P37",
+              "A-0068/P9",
+              "A-0068/P10",
+              "A-0068/P18",
+              "P7"
+            ],
+            "schluss": "Ein vom Antrieb unabhängiges Ruder, ein schwenkbarer Antrieb oder eine Lenkdüse bestimmen, wie eng Lenksystem, Antriebssystem und Fahrzeugsteuerung gekoppelt sind; die Notsteuerung sichert unabhängig davon den Ausfall einer Fernsteuerung ab."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Ausbaustufe und Wohnfunktion",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Das vierte Merkmal ist die Ausbaustufe von Aufbau und Ladung. Der Jetski bietet nur Staufach, Schleppvorrichtung und Heckplattform auf einem offenen Fahrerplatz ohne Bordwand und Schutzraum. Offene Jollen und offene Motorboote haben eine Plicht, aber keinen Wohnraum. Kajütboot, Segelboot mit Wohnraum und die Yacht haben Kojen, Pantry und Nasszelle. Erst mit dem Wohnraum kommen in den Neben- und Versorgungssystemen Frischwasser-, Gas- und Abwasseranlage hinzu, im Thermomanagement die Innenraumheizung, in Fahrerassistenz und Sicherheit der Fluchtweg und im Energieversorgungssystem meist ein Landstromanschluss; Masse und Lage der Einrichtung wirken auf Auftrieb und Trimm.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0068/P13",
+              "A-0068/P16",
+              "A-0065/P17",
+              "A-0065/P19",
+              "A-0065/P31",
+              "A-0066/P18",
+              "A-0066/P19",
+              "A-0066/P31",
+              "A-0067/P1",
+              "A-0067/P20",
+              "A-0067/P25",
+              "A-0067/P30",
+              "A-0067/P32",
+              "Variante V5 in A-0066 (Bootstyp und Ausbaustufe)"
+            ],
+            "schluss": "Die Wohnfunktion ist das Merkmal, das die meisten Versorgungs- und Sicherheitssysteme hinzufügt; sie trennt Jetski und offene Boote von Kajütbooten und Yachten."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Energieträger",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Das fünfte Merkmal ist der Energieträger des Hauptantriebs, für den die Kindartikel unterschiedliche Betrachtungsumfänge haben. Motorboot und Jetski führen neben dem Verbrennungsmotor mit Kraftstofftank einen batterieelektrischen Antrieb mit Traktionsbatterie, Umrichter, Traktionsmaschine, Gleichspannungswandler und Ladeeinrichtung; im Thermomanagement kommt eine Batterietemperierung hinzu, beim Jetski entfallen Abgasanlage und Generator. Segelboot und Yacht schließen elektrische Antriebe aus; ihr Segelantrieb nutzt den Wind ohne bordseitigen Speicher, das Bordnetz hängt an Generator, Solarmodul oder Windgenerator. Benzin und Diesel unterscheiden sich in Tankanordnung, Motorraumlöschung und Motorraumbelüftung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0066/P12",
+              "A-0066/P13",
+              "A-0066/P29",
+              "A-0068/P8",
+              "A-0068/P30",
+              "A-0068/P23",
+              "Variante V1 in A-0068 (Antriebsart)",
+              "Betrachtungsumfang A-0065 und A-0067: elektrische und hybride Antriebe ausgeschlossen, Windantrieb ohne bordseitigen Energiespeicher",
+              "A-0065/P12",
+              "A-0065/P13",
+              "A-0067/P13",
+              "A-0067/P14",
+              "A-0066/P24",
+              "A-0067/P12",
+              "A-0067/P30"
+            ],
+            "schluss": "Batterieelektrische Antriebe verändern Energieversorgung, Antrieb und Thermomanagement nur in den Kindartikeln Motorboot und Jetski; Benzin oder Diesel ändern Tank, Brandschutz und Belüftung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Sport- und Freizeitfahrzeuge teilen ein Grundmodell aus zwölf Hauptsystemen, ergänzt um das Auftriebs- und Trimmsystem bei den Sportbooten und das Bremssystem beim Jetski. Die Wahl der Fahrzeugart folgt in erster Linie aus Vortrieb, Fahrerposition und Wohnfunktion: Ein Strahlpumpenantrieb mit dem Fahrer auf dem Rumpf führt zum Jetski, Wind ohne Wohnraum, also Jolle oder offenes Kielboot, zum Segelboot, Propeller- oder Strahlantrieb ohne Wohnraum zum Motorboot. Für Segel- und Motorfahrzeuge mit Wohnraum unter Deck überlappen Segelboot und Motorboot mit der Yacht; solange die Abgrenzung im Inventar offen ist, wird die Yacht gewählt, wenn die Wohn- und Versorgungssysteme im Vordergrund stehen, sonst Segelboot oder Motorboot mit der Ausbaustufe Wohnraum.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P5",
+              "P6",
+              "P9",
+              "P10",
+              "P11",
+              "P12",
+              "P13",
+              "P3",
+              "Betrachtungsumfang A-0065: Jollen bis gewichtsstabile Segelyachten mit Wohnraum",
+              "Betrachtungsumfang A-0066: offenes Boot bis Motoryacht"
+            ],
+            "schluss": "Gemeinsamer Kern plus wenige strukturändernde Merkmale erlauben, die Fahrzeugart aus drei Grundentscheidungen abzuleiten, mit einer offenen Überlappung bei Fahrzeugen mit Wohnraum."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P15",
+          "text": "In SysML bildet ein abstrakter Block Sport- und Freizeitfahrzeug den Grundblock mit den zwölf gemeinsamen Hauptsystemen als Teilen und dem Auftriebs- und Trimmsystem als optionalem Teil. Die Kindartikel spezialisieren ihn: Segelboot und Yacht ergänzen das Antriebssystem um den Segelantrieb mit Rigg, das Motorboot um Kraftübertragung und Vortriebsorgan, der Jetski um die Strahlpumpe und das Bremssystem. Der Bedienraum, im Grundblock als Cockpit geführt, wird beim Motorboot als Fahrgastraum und beim Jetski als Fahrerplatz redefiniert. Gemeinsame Ports sind Rumpfdurchbrüche, Festmachpunkte, Kraftstoffzulauf und Bordnetzanschluss; die Zustandsdiagramme der Kindartikel unterscheiden Segel-, Maschinen- und Ankerbetrieb, Verdränger- und Gleitfahrt oder Vorwärts, Neutral, Rückwärts und Notstopp.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P5",
+              "P6",
+              "A-0065/P33",
+              "A-0066/P33",
+              "A-0067/P34",
+              "A-0068/P27",
+              "A-0065/P9",
+              "A-0066/P11",
+              "A-0068/P6"
+            ],
+            "schluss": "Ein abstrakter Grundblock mit optionalem Auftriebs- und Trimmsystem und redefiniertem Bedienraum trägt alle vier Kindartikel."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        },
+        {
+          "absatz_id": "P16",
+          "text": "Wiederverwendbar sind Teilmodelle, die die Kindartikel nahezu gleich zerlegen: der Maschinen- oder Hilfsantrieb aus Verbrennungsmotor, Wendegetriebe, Antriebswelle und Propeller bei Segelboot, Motorboot und Yacht, die Kraftstoffanlage, der Batteriespeicher aus Starter- und Bordnetzbatterie, das Niedervolt-Bordnetz, die Motorkühlung mit Seewasserpumpe und Wärmetauscher, die Lichterführung sowie Lenz-, Anker-, Frischwasser-, Gas- und Abwasseranlage. Segelantrieb und Ballastsystem teilen Segelboot und Yacht, Powertrimm und Trimmklappen Motorboot und Motoryacht, den batterieelektrischen Antriebsstrang Motorboot und Jetski.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0065/P11",
+              "A-0066/P11",
+              "A-0067/P12",
+              "A-0065/P13",
+              "A-0066/P13",
+              "A-0067/P14",
+              "A-0065/P21",
+              "A-0066/P21",
+              "A-0067/P22",
+              "A-0068/P17",
+              "A-0065/P29",
+              "A-0066/P29",
+              "A-0067/P30",
+              "A-0065/P27",
+              "A-0066/P27",
+              "A-0067/P28",
+              "A-0065/P31",
+              "A-0066/P31",
+              "A-0067/P32",
+              "A-0065/P7",
+              "A-0067/P9",
+              "A-0066/P8",
+              "A-0068/P30"
+            ],
+            "schluss": "Diese Teilmodelle können als Bibliotheksblöcke einmal modelliert und in mehreren Spezialisierungen verwendet werden."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0065",
+            "A-0066",
+            "A-0067",
+            "A-0068"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Sport- und Freizeitfahrzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P3",
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P9",
+          "P10"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P10",
+          "P15"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E4",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P9",
+          "P13"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E5",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P12",
+          "P13"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E6",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P11"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E7",
+        "name": "Cockpit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P15"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E8",
+        "name": "Aufbau und Ladung",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P12"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E9",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P7"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E10",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P11"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E11",
+        "name": "Fahrerassistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P8",
+          "P12"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E12",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P9"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E13",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P8",
+          "P13"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E14",
+        "name": "Neben- und Versorgungssysteme",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P4",
+          "P6",
+          "P8",
+          "P12"
+        ],
+        "kategorie": "nebensysteme"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E2",
+          "E3"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P5",
+          "P10"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Fahrzeug verzögern",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E5"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P13"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Schlafplätze bereitstellen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Insassen schützen",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Bilgewasser lenzen",
+        "ausgefuehrt_von": [
+          "E14"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P8"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Fahrzeug festhalten",
+        "ausgefuehrt_von": [
+          "E14",
+          "E2"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E5",
+        "nach": "E4",
+        "art": "stoff",
+        "medium": "Kraftstoff",
+        "absatz_ids": [
+          "P4",
+          "P13"
+        ],
+        "schnittstelle": "Kraftstoffzulauf zum Verbrennungsmotor"
+      },
+      {
+        "id": "S2",
+        "von": "E5",
+        "nach": "E4",
+        "art": "elektrisch",
+        "medium": "Traktionsstrom (Motorboot, Jetski)",
+        "absatz_ids": [
+          "P13"
+        ],
+        "schnittstelle": "Anschluss des Umrichters an die Traktionsbatterie"
+      },
+      {
+        "id": "S3",
+        "von": "E4",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub und Segelkraft",
+        "absatz_ids": [
+          "P9"
+        ],
+        "schnittstelle": "Mastfuß und Püttings, Wellendurchführung, Heckspiegel oder Pumpeneinlauf"
+      },
+      {
+        "id": "S4",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "aufrichtendes Moment des Ballastkiels",
+        "absatz_ids": [
+          "P10"
+        ],
+        "schnittstelle": "Kielverbindung oder Kielbolzen"
+      },
+      {
+        "id": "S5",
+        "von": "E6",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Ruderquerkraft",
+        "absatz_ids": [
+          "P11"
+        ],
+        "schnittstelle": "Ruderlager"
+      },
+      {
+        "id": "S6",
+        "von": "E6",
+        "nach": "E4",
+        "art": "mechanisch",
+        "medium": "Schwenkbewegung von Antrieb oder Lenkdüse",
+        "absatz_ids": [
+          "P11"
+        ],
+        "schnittstelle": "Schwenklagerung des Antriebs oder der Lenkdüse"
+      },
+      {
+        "id": "S7",
+        "von": "E5",
+        "nach": "E9",
+        "art": "elektrisch",
+        "medium": "Niedervoltstrom",
+        "absatz_ids": [
+          "P4"
+        ],
+        "schnittstelle": "Bordnetzanschluss"
+      },
+      {
+        "id": "S8",
+        "von": "E4",
+        "nach": "E13",
+        "art": "thermisch",
+        "medium": "Motorabwärme",
+        "absatz_ids": [
+          "P4"
+        ],
+        "schnittstelle": "Kühlwasser- oder Kühlmittelanschluss des Motors"
+      },
+      {
+        "id": "S9",
+        "von": "E7",
+        "nach": "E10",
+        "art": "information",
+        "medium": "Fahrereingaben",
+        "absatz_ids": [
+          "P5",
+          "P11"
+        ],
+        "schnittstelle": "Bedienelemente des Steuerstands"
+      },
+      {
+        "id": "S10",
+        "von": "E10",
+        "nach": "E4",
+        "art": "information",
+        "medium": "Drehzahl- und Stellvorgaben",
+        "absatz_ids": [
+          "P11"
+        ],
+        "schnittstelle": "Motorsteuergerät oder Fernschaltung"
+      },
+      {
+        "id": "S11",
+        "von": "E11",
+        "nach": "E10",
+        "art": "information",
+        "medium": "Notstoppsignal",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Notstoppschalter"
+      },
+      {
+        "id": "S12",
+        "von": "E14",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Ankerkraft",
+        "absatz_ids": [
+          "P6"
+        ],
+        "schnittstelle": "Festmacherbeschläge"
+      },
+      {
+        "id": "S13",
+        "von": "E8",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Gewichtskraft von Einrichtung und Zuladung",
+        "absatz_ids": [
+          "P12"
+        ],
+        "schnittstelle": "Befestigung der Einrichtung im Rumpf"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "Nicht im gemeinsamen Grundmodell: Nur der Jetski (A-0068) führt ein Bremssystem mit Umkehrklappe; Segelboot (A-0065), Motorboot (A-0066) und Yacht (A-0067) lassen es begründet entfallen und verzögern über das Antriebssystem. Das Bremssystem gehört in die Spezialisierung Jetski."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E4",
+        "bezeichnung": "Vortriebsprinzip",
+        "alternativen": [
+          "Windantrieb über Besegelung und Rigg mit optionalem verbrennungsmotorischem Hilfsantrieb",
+          "Propellerantrieb über Wellenanlage, Z-Antrieb, Pod-Antrieb oder Außenbordmotor",
+          "Strahlpumpenantrieb"
+        ],
+        "auswahlkriterien": [
+          "Windantrieb: Segelboot und Segelyacht",
+          "Propellerantrieb: Motorboot und Motoryacht; Strahlpumpe: Jetski, beim Motorboot als Alternative",
+          "Reisegeschwindigkeit und Reichweite",
+          "Flachwasserbetrieb und Gefährdung von Personen im Wasser"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Krafteinleitung über Mastfuß und Püttings, Wellendurchführung, Heckspiegel oder Pumpeneinlauf"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Ruderanlage beim Segelantrieb und bei der Wellenanlage, geschwenkter Antrieb oder Lenkdüse sonst"
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Lichterführung für Segel- und Maschinenfahrt oder nur für Maschinenfahrt"
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Segelantrieb verlangt aufrichtendes Moment aus Ballast oder Formstabilität"
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Motorkühlung entfällt beim Segelboot ohne Motor"
+          }
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E3",
+        "bezeichnung": "Stabilitätsprinzip",
+        "alternativen": [
+          "gewichtsstabil mit Ballastkiel",
+          "formstabil als Jolle oder Mehrrumpfboot",
+          "dynamisch getragener Gleiter mit Trimmeinrichtung",
+          "Verdränger mit statischem Auftrieb, formstabil durch den Einrumpf",
+          "Auftriebskörper mit Aufrichten nach dem Kentern"
+        ],
+        "auswahlkriterien": [
+          "Ballastkiel: Kielboot und Segelyacht",
+          "Formstabilität: Jolle, Mehrrumpfboote",
+          "Gleiter oder Halbgleiter mit Trimmeinrichtung: Motorboot und Motoryacht; Verdränger: langsame Motorboote und größere Motoryachten; Auftriebskörper: Jetski",
+          "Tiefgang, Kentersicherheit und Geschwindigkeit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Kielverbindung oder Kielbolzen, zwei Rümpfe mit Brückendeck oder Rumpfboden für Gleitfahrt"
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Hydraulikaggregat für Hub- oder Kippkiel"
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Energiebedarf von Ballastpumpe, Kipphydraulik oder Trimmpumpe"
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Fluchtweg in Kopflage bei kenterungsanfälligen bewohnbaren Mehrrumpfbooten"
+          },
+          {
+            "element_id": "E4",
+            "beschreibung": "Ansaugung, Abgasweg und Schmierung lageunabhängig beim Jetski"
+          }
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E6",
+        "bezeichnung": "Lenkprinzip",
+        "alternativen": [
+          "Ruderanlage unabhängig vom Antrieb",
+          "schwenkbarer Antrieb (Außenbordmotor, Z-Antrieb, Pod-Antrieb)",
+          "schwenkbare Lenkdüse des Wasserstrahls"
+        ],
+        "auswahlkriterien": [
+          "Ruderanlage: Segelboot, Yacht, Motorboot mit Wellenanlage",
+          "Schwenkbarer Antrieb: Motorboot, Motoryacht; Lenkdüse: Jetski",
+          "Steuerfähigkeit ohne Schub",
+          "Steuerkräfte und Lage des Steuerstands"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Lenkwirkung hängt beim schwenkbaren Antrieb und bei der Lenkdüse am Schub"
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Motorsteuergerät koordiniert beim Jetski Drehzahl, Lenkunterstützung und Umkehrklappe"
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Pinne, Steuerrad mit Schubhebel oder Lenker als Eingabe"
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Ruderkoker und Ruderlager oder Lagerung des schwenkbaren Antriebs"
+          }
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E8",
+        "bezeichnung": "Ausbaustufe von Aufbau und Ladung",
+        "alternativen": [
+          "offener Fahrerplatz ohne Bordwand",
+          "offene Plicht ohne Wohnraum",
+          "Wohnraum mit Kojen, Pantry und Nasszelle"
+        ],
+        "auswahlkriterien": [
+          "Offener Fahrerplatz: Jetski",
+          "Offene Plicht: Jolle, offenes Motorboot",
+          "Wohnraum: Segelboot mit Wohnraum, Kajütboot und Motoryacht, jede Yacht",
+          "Aufenthaltsdauer an Bord und Personenzahl"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E14",
+            "beschreibung": "Frischwasser-, Gas- und Abwasseranlage nur mit Wohnraum"
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Innenraumheizung kommt mit dem Wohnraum hinzu"
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Fluchtweg für bewohnbare Boote"
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Landstromanschluss meist bei bewohnbaren Booten"
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Masse und Lage der Einrichtung wirken auf Auftrieb und Trimm"
+          }
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E5",
+        "bezeichnung": "Energieträger des Hauptantriebs",
+        "alternativen": [
+          "Benzin",
+          "Diesel",
+          "batterieelektrisch mit Traktionsbatterie",
+          "Wind ohne bordseitigen Energiespeicher"
+        ],
+        "auswahlkriterien": [
+          "Batterieelektrisch nur in den Kindartikeln Motorboot und Jetski betrachtet",
+          "Wind: Segelboot und Segelyacht",
+          "Brand- und Explosionsschutz",
+          "Reichweite, Einsatzdauer und Lademöglichkeit am Liegeplatz"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Verbrennungsmotor mit Abgasanlage oder Traktionsmaschine mit Umrichter"
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Batterietemperierung beim batterieelektrischen Antrieb"
+          },
+          {
+            "element_id": "E11",
+            "beschreibung": "Feuerlöschanlage im Benzinmotorraum"
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Motorraumlüfter bei eingebautem Benzinmotor"
+          }
+        ],
+        "absatz_ids": [
+          "P13"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Fahrzeug unter Segeln, mit Propeller- oder Strahlantrieb aus einem Rumpf mit Bordwand oder als Wassermotorrad mit dem Fahrer auf dem Rumpf betrieben werden, und sollen Personen an Bord übernachten, und stehen Wohn- und Versorgungssysteme oder Fahr- und Segeleigenschaften im Vordergrund?",
+        "element_ids": [
+          "E1",
+          "E4",
+          "E8"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet, ob Segelboot, Motorboot, Yacht oder Jetski den Grundblock spezialisiert; bei Fahrzeugen mit Wohnraum entscheidet der Vorrang der Wohnfunktion zwischen Yacht und Segel- oder Motorboot.",
+        "variante_ids": [
+          "V1",
+          "V4"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Soll die Stabilität über einen Ballastkiel, über die Formstabilität einer Jolle oder eines Mehrrumpfboots, über die dynamische Tragwirkung eines Gleiters, über den statischen Auftrieb eines Verdrängers oder über Auftriebskörper mit Aufrichten nach dem Kentern erreicht werden?",
+        "element_ids": [
+          "E3",
+          "E2"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Inhalt des Auftriebs- und Trimmsystems, Strukturanbindung und Energiebedarf von Stellantrieben ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Muss das Fahrzeug auch ohne Schub lenkbar bleiben, etwa über ein vom Antrieb unabhängiges Ruder oder eine Lenkunterstützung bei Gaswegnahme?",
+        "element_ids": [
+          "E6",
+          "E4",
+          "E10"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängt ab, ob Ruderanlage, schwenkbarer Antrieb oder Lenkdüse gewählt und wie eng sie mit der Fahrzeugsteuerung gekoppelt werden.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Welche Ausbaustufe ist vorgesehen: offener Fahrerplatz, offene Plicht oder Wohnraum mit Kojen, Pantry und Nasszelle?",
+        "element_ids": [
+          "E8",
+          "E14",
+          "E13",
+          "E11"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Frischwasser-, Gas- und Abwasseranlage, Heizung, Fluchtweg und Landstromanschluss ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Mit welchem Energieträger soll der Hauptantrieb arbeiten, und gibt es am Liegeplatz eine Lademöglichkeit?",
+        "element_ids": [
+          "E5",
+          "E4",
+          "E13"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Energiespeicher, Antriebsmaschine, Batterietemperierung und Brandschutz ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Für welche Entwurfskategorie und welche Höchstlast soll das Fahrzeug ausgelegt werden?",
+        "element_ids": [
+          "E2",
+          "E3",
+          "E8"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Festigkeit, Stabilität, Freibord, Auftrieb und zulässige Zuladung ab."
+      },
+      {
+        "id": "K7",
+        "frage": "Sollen Verzögern und Rückwärtsfahrt im Modell dem Antriebssystem oder wie beim Jetski einem eigenen Bremssystem zugeordnet werden?",
+        "element_ids": [
+          "E4",
+          "E1"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängt ab, ob Umkehrklappe oder Wendegetriebe als Teil des Antriebs oder als eigenes Hauptsystem mit eigener Schnittstelle zur Fahrzeugsteuerung modelliert werden."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E1"
+        ],
+        "thema": "Einstufung als Sportboot oder Wassermotorrad",
+        "kenngroessen": [
+          "Rumpflänge",
+          "Hauptantriebsquelle",
+          "Fahrerposition",
+          "Nutzungszweck"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Richtlinie 2013/53/EU über Sportboote und Wassermotorräder (EU, Sportboote mit Rumpflänge von 2,5 m bis 24 m und Wassermotorräder unter 4 m Rumpflänge, jeweils für Sport- und Freizeitzwecke)",
+            "quellen_id": "Q1",
+            "fundstelle": "Artikel 2 und Artikel 3 Nummern 1 bis 3"
+          },
+          {
+            "bezeichnung": "33 CFR Part 175 (USA, Boote auf Gewässern unter US-Hoheitsgewalt und Boote in US-Eigentum auf hoher See)",
+            "quellen_id": "Q2",
+            "fundstelle": "§ 175.1; § 175.3, Begriff Recreational vessel"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E2",
+          "E3",
+          "E8"
+        ],
+        "thema": "Seetüchtigkeit nach Entwurfskategorie",
+        "kenngroessen": [
+          "Entwurfskategorie",
+          "vom Hersteller empfohlene Höchstlast",
+          "Stabilität",
+          "Freibord",
+          "Auftrieb",
+          "Schwimmfähigkeit im überfluteten Zustand"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Richtlinie 2013/53/EU über Sportboote und Wassermotorräder (EU, Sportboote mit Rumpflänge von 2,5 m bis 24 m und Wassermotorräder unter 4 m Rumpflänge, jeweils für Sport- und Freizeitzwecke)",
+            "quellen_id": "Q1",
+            "fundstelle": "Anhang I Teil A Nummern 1, 3.1 bis 3.3 und 3.6"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E11",
+          "E7",
+          "E6"
+        ],
+        "thema": "Personenschutz und Sicherung bei Fahrerverlust",
+        "kenngroessen": [
+          "Wiedereinstiegsmöglichkeit",
+          "Stauplatz für Rettungsmittel",
+          "Abschaltung oder Kreisfahrt bei Fahrerverlust",
+          "Not-Aus bei Pinnensteuerung",
+          "Notsteuerfähigkeit"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Richtlinie 2013/53/EU über Sportboote und Wassermotorräder (EU, Sportboote mit Rumpflänge von 2,5 m bis 24 m und Wassermotorräder unter 4 m Rumpflänge, jeweils für Sport- und Freizeitzwecke)",
+            "quellen_id": "Q1",
+            "fundstelle": "Anhang I Teil A Nummern 2.3, 3.7, 5.1.5, 5.1.6 und 5.4.2"
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E12"
+        ],
+        "thema": "Navigationslichter und Schallsignale",
+        "kenngroessen": [
+          "Lichterkombination je Betriebszustand",
+          "Schallsignalanlage"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Richtlinie 2013/53/EU über Sportboote und Wassermotorräder (EU, Sportboote mit Rumpflänge von 2,5 m bis 24 m und Wassermotorräder unter 4 m Rumpflänge, jeweils für Sport- und Freizeitzwecke), mit Verweis auf die Kollisionsverhütungsregeln von 1972 und CEVNI",
+            "quellen_id": "Q1",
+            "fundstelle": "Anhang I Teil A Nummer 5.7"
+          }
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E4"
+        ],
+        "thema": "Abgas- und Geräuschemissionen der Antriebsmotoren",
+        "kenngroessen": [
+          "Abgasemissionen (Kohlenmonoxid, Kohlenwasserstoffe, Stickoxide, Partikel)",
+          "Geräuschemission",
+          "Motorkennzeichnung"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Richtlinie 2013/53/EU über Sportboote und Wassermotorräder (EU, an- oder eingebaute Antriebsmotoren von Sportbooten und Wassermotorrädern, also Fremd- oder Selbstzündungs-Verbrennungsmotoren; Geräuschemissionen für Sportboote mit Innenbord- oder Z-Antrieb, Wassermotorräder und Außenbordmotoren)",
+            "quellen_id": "Q1",
+            "fundstelle": "Artikel 2 Absatz 1 Buchstaben d und e; Artikel 3 Nummer 5; Anhang I Teile B und C"
+          }
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Taxonomie: Yacht (A-0067) überlappt mit Segelboot (A-0065), das gewichtsstabile Segelyachten mit Wohnraum einschließt, und mit Motorboot (A-0066), das Motoryachten einschließt. Klärung im Inventar, ob die Yacht als eigene Fahrzeugart neben Segel- und Motorboot geführt oder als Ausbaustufe beider abgegrenzt wird.",
+    "Uneinheitliche Betrachtungsumfänge der Kindartikel: batterieelektrische Antriebe in A-0066 und A-0068 betrachtet, in A-0065 und A-0067 ausgeschlossen; Mehrrumpfboote in A-0065 und A-0067 als Variante, in A-0066 ausgeschlossen; Pod-Antriebe in A-0066 ausgeschlossen, in A-0067 (P37) als Variante. Abgleich der Antriebs- und Rumpfvarianten über die Kindartikel erforderlich.",
+    "Widerspruch zwischen Kindartikeln (Zuordnung): Die Umkehrklappe des Wasserstrahls steht beim Jetski im Bremssystem (A-0068/P12), die Schubumkehrklappen des Wasserstrahlantriebs beim Motorboot im Antriebssystem (A-0066/P10, A-0066/P11). Einheitliche Zuordnung im Glossar klären.",
+    "Widerspruch zwischen Kindartikeln (Zuordnung): Motorraumbelüftung beziehungsweise Motorraumlüfter im Thermomanagement (A-0065/P29, A-0067/P30) gegenüber Neben- und Versorgungssystemen (A-0066/P31, A-0068/P25); die Zuordnungsliste der Glossarausgabe nennt sie nicht.",
+    "Uneinheitliche Zuordnung der Auftriebskörper: Auftriebs- und Trimmsystem bei A-0065 und A-0066, Fahrzeugstruktur beim Jetski (A-0068/P4), der kein Auftriebs- und Trimmsystem führt.",
+    "Uneinheitliche Funktionsnamen der Kindartikel für den Ballast: Fahrzeug stabilisieren (A-0065/P35, A-0067/P36) gegenüber Fahrzeug trimmen für Powertrimm und Trimmklappen (A-0066/P35); die Yacht ordnet Trimmklappen Fahrzeug stabilisieren zu. Abgrenzung nach der Glossarregel zu Fahrzeug trimmen prüfen.",
+    "Glossarvorschlag: Regel für den Namen des Bedienraum-Hauptsystems im Grundblock einer Übersicht, deren Kindartikel verschiedene Bedienraumnamen tragen; hier vorläufig Cockpit (Segelboote, Yachten) mit Redefinition als Fahrgastraum (Motorboot) und Fahrerplatz (Jetski).",
+    "Recherche Norm: Messung der Rumpflänge nach der harmonisierten Norm (Suchbegriff: ISO 8666 small craft principal data), um die Abgrenzung Sportboot und Wassermotorrad über die Rumpflänge zu präzisieren.",
+    "Recherche Fachliteratur: vergleichende Darstellung von Segel- und Motorbooten im Yachtentwurf (Suchbegriff: Larsson Eliasson Principles of Yacht Design; Savitsky planing hulls), um P9 und P10 über die Kindartikel hinaus zu belegen.",
+    "Recherche Regelwerk: EUR-Lex lieferte für die Richtlinie 2013/53/EU in diesem Lauf eine leere Antwort; gelesen wurde die deutsche Amtsblattfassung über den Cellar des Amts für Veröffentlichungen. Konsolidierte Fassung auf EUR-Lex prüfen."
+  ]
+}

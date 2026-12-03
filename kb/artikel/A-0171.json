@@ -1,0 +1,1194 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0171",
+  "artikeltyp": "uebersicht",
+  "titel": "Unbemannte Luftfahrzeuge",
+  "betrachtungsumfang": "Übersicht über unbemannte Luftfahrzeuge, das heißt Luftfahrzeuge ohne Besatzung an Bord, die ferngesteuert, automatisiert oder autonom fliegen, zusammen mit der Ausrüstung, mit der sie von außen geführt werden (unbemanntes Luftfahrzeugsystem aus Fluggerät und Leitstand). Einziger Kindartikel ist die Übersicht Drohnen (A-0172: zivile unbemannte Luftfahrzeugsysteme schwerer als Luft mit Multicopter, Flächendrohne und Lieferdrohne). Beschrieben werden die gemeinsame Architektur, die Unterscheidungsmerkmale und das gemeinsame Grundmodell auf Hauptsystemebene. Antriebsarten werden nur vergleichend behandelt; ihre Energiespeicher und Energiewandler sind in den Blattartikeln unter A-0172 modelliert (batterieelektrisch, verbrennungsmotorisch, hybrid mit Generator, Brennstoffzelle, kabelgebunden über Tether). Solarelektrische Antriebe sowie unbemannte Hubschrauber, unbemannte Frei- und Fesselballone und ferngesteuerte Luftschiffe deckt kein Kindartikel ab; sie werden nur als Unterscheidungsmerkmale beschrieben, ihre Energiespeicher und Energiewandler sind ausdrücklich nicht modelliert. Begriffe nach der Verordnung (EU) 2018/1139 und der Durchführungsverordnung (EU) 2019/947 (EU, Zivilluftfahrt ohne hoheitliche Dienste) sowie nach Titel 14 des US-amerikanischen Code of Federal Regulations, Teile 1 und 101 (USA). Nicht abgedeckt sind Flugmodelle für Sport und Freizeit, bewaffnete Drohnen, Flugkörper, große Langstreckendrohnen sowie personentragende unbemannte Luftfahrzeuge einschließlich personentragender Multicopter, obwohl diese nach den Begriffsbestimmungen zum Taxon gehören.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [
+    "A-0172"
+  ],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit",
+      "urheber": "Europäisches Parlament und Rat der Europäischen Union (Amt für Veröffentlichungen der EU)",
+      "stand": "Amtsblatt L 212 vom 22.8.2018, Originalfassung",
+      "url": "http://publications.europa.eu/resource/celex/32018R1139",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Durchführungsverordnung (EU) 2019/947 der Kommission vom 24. Mai 2019 über die Vorschriften und Verfahren für den Betrieb unbemannter Luftfahrzeuge",
+      "urheber": "Europäische Kommission (Amt für Veröffentlichungen der EU)",
+      "stand": "Amtsblatt L 152 vom 11.6.2019, Originalfassung ohne spätere Änderungen",
+      "url": "http://publications.europa.eu/resource/celex/32019R0947",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "14 CFR § 1.1 General definitions",
+      "urheber": "Federal Aviation Administration, Code of Federal Regulations (eCFR, Office of the Federal Register)",
+      "stand": "eCFR, aktuelle Fassung am Abrufdatum",
+      "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-14?part=1&section=1.1",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "14 CFR Part 101 – Moored Balloons, Kites, Amateur Rockets, and Unmanned Free Balloons",
+      "urheber": "Federal Aviation Administration, Code of Federal Regulations (eCFR, Office of the Federal Register)",
+      "stand": "eCFR, aktuelle Fassung am Abrufdatum",
+      "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-14?part=101",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Unmanned aerial vehicle",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "oldid 1389099615",
+      "url": "https://en.wikipedia.org/w/index.php?title=Unmanned_aerial_vehicle&oldid=1389099615",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Nach der Verordnung (EU) 2018/1139, die in der EU gemeinsame Vorschriften für die Zivilluftfahrt festlegt, ist ein Luftfahrzeug jede Maschine, die sich aufgrund von Reaktionen der Luft, ausgenommen Reaktionen gegenüber der Erdoberfläche, in der Atmosphäre halten kann. Ein unbemanntes Luftfahrzeug wird ohne einen an Bord befindlichen Piloten autonom oder ferngesteuert betrieben oder ist dafür konstruiert. Luftfahrzeuge im Dienst von Militär, Zoll, Polizei und ähnlichen hoheitlichen Diensten nimmt die Verordnung aus. Die Durchführungsverordnung (EU) 2019/947 versteht unter einem unbemannten Luftfahrzeugsystem (UAS) ein unbemanntes Luftfahrzeug mit der Ausrüstung für dessen Fernsteuerung. Als Nutzlast gelten dort eingebaute oder angebrachte Ausrüstungen, die nicht dem Betrieb oder der Steuerung des Luftfahrzeugs im Flug dienen und weder zum Flugwerk noch zu Motor oder Propeller gehören.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Artikel 2 Absatz 3 Buchstabe a; Artikel 3 Nummern 28 und 30"
+            },
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Artikel 2 Nummern 1 und 12"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "In den USA definiert Titel 14 des Code of Federal Regulations ein unbemanntes Luftfahrzeug als Luftfahrzeug, das ohne die Möglichkeit eines direkten menschlichen Eingriffs von innerhalb oder auf dem Luftfahrzeug betrieben wird. Das unbemannte Luftfahrzeugsystem umfasst dieses Luftfahrzeug mit den zugehörigen Elementen einschließlich der Kommunikationsverbindungen und der Komponenten, die es steuern. Dieselbe Vorschrift unterscheidet Drehflügler schwerer als Luft, die ihren Auftrieb überwiegend von Rotoren beziehen, lenkbare Luftschiffe leichter als Luft mit Motor und Ballone leichter als Luft ohne Motor, die sich durch Gasauftrieb oder einen mitgeführten Heizer in der Luft halten.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "§ 1.1, Begriffe Unmanned aircraft, Unmanned aircraft system, Rotorcraft, Airship und Balloon"
+            }
+          ],
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P3",
+          "text": "Das Taxon umfasst hier alle Luftfahrzeuge ohne Besatzung an Bord samt der Ausrüstung, mit der sie von außen geführt werden; Gesamtsystem ist daher das unbemannte Luftfahrzeugsystem aus Fluggerät und Leitstand. Der einzige Kindartikel, die Übersicht Drohnen, fasst zivile unbemannte Luftfahrzeugsysteme schwerer als Luft zusammen und gliedert sie in Multicopter, Flächendrohne und Lieferdrohne. Nach beiden Begriffsbestimmungen gehören auch unbemannte Hubschrauber, unbemannte Frei- und Fesselballone sowie ferngesteuerte Luftschiffe zum Taxon; der Kindartikel schließt sie ebenso aus wie Flugmodelle, bewaffnete Drohnen und Loitering Munitions, große Langstreckendrohnen, personentragende Multicopter sowie Strahl- und Solarantriebe. Personentragende unbemannte Luftfahrzeuge gehören zwar zum Taxon, bleiben aber auch hier ausgeschlossen. Die Übersicht stellt die Drohnen deshalb den übrigen, nur als Unterscheidungsmerkmale beschriebenen Zweigen gegenüber.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "Inventar A-0171: einziger Kindartikel A-0172",
+              "A-0172/P3",
+              "A-0172 betrachtungsumfang: Ausschluss von unbemannten Hubschraubern, Ballonen und Luftschiffen, Flugmodellen, bewaffneten Drohnen und Loitering Munitions, großen Langstreckendrohnen, personentragenden Multicoptern sowie Strahl- und Solarantrieben"
+            ],
+            "schluss": "Das Taxon reicht nach den Begriffsbestimmungen über die Drohnen hinaus; der einzige Kindartikel deckt nur den Zweig schwerer als Luft ohne personentragende Fluggeräte ab, und personentragende unbemannte Luftfahrzeuge bleiben auch in der Übersicht ausgeschlossen."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0172"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Gemeinsame Architektur: Kern des unbemannten Luftfahrzeugsystems",
+      "abschnittstyp": "querschnitt",
+      "absaetze": [
+        {
+          "absatz_id": "P4",
+          "text": "Nach der englischsprachigen Enzyklopädie haben bemannte und unbemannte Luftfahrzeuge gleicher Art meist erkennbar ähnliche physische Komponenten; die wesentlichen Ausnahmen sind Cockpit und Umweltkontroll- oder Lebenserhaltungssysteme. Bei Fernsteuerung ersetzen fast immer Kamera und Videoverbindung die Cockpitfenster und funkübertragene digitale Befehle die physischen Bedienelemente. Die ICAO teilt unbemannte Luftfahrzeuge in ferngesteuerte und vollständig autonome ein; dazwischen gibt es Zwischenstufen, etwa ein überwiegend ferngesteuertes Fluggerät mit autonomer Rückkehr zur Basis.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt Design, einleitende Absätze; Abschnitt Classification types, Unterabschnitt Degree of autonomy"
+            }
+          ],
+          "aussagetyp": "loesung",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P5",
+          "text": "Ohne Besatzung braucht jedes unbemannte Luftfahrzeugsystem einen Kern: Der Leitstand, bei einfachen Systemen nur eine Bodenausrüstung, übernimmt die Bedienung und Überwachung aus dem Cockpit und leitet den Flugbetrieb. Das Nutzlastsystem ist vom Flugbetrieb getrennt. Assistenz und Sicherheit reagiert ohne Besatzung auf Ausfälle, etwa von Verbindung, Fluggerät oder Fesselung. Gelenkte Zweige, also Drohnen, unbemannte Hubschrauber und Luftschiffe, ergänzen in der Fahrzeugsteuerung und Information eine Bordautomatik, die das Fluggerät zwischen den Eingriffen des Fernpiloten oder ohne sie führt, außer im vollständig autonomen Betrieb eine Datenverbindung zum Leitstand sowie Elektrik und Elektronik, die Bordrechner, Funk und Nutzlast aus dem Energieversorgungssystem versorgt. Frei- und Fesselballone werden nicht gelenkt; ihre Fahrzeugsteuerung beschränkt sich auf Telemetrie, Nutzlastabtrennung und Flugbeendigung, und ein einfacher Fesselballon kommt ohne Bordautomatik und Datenverbindung aus.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P2",
+              "P4",
+              "P9",
+              "P11",
+              "P12",
+              "A-0172/P6",
+              "Funktionsprinzip: Ohne Besatzung an Bord müssen Bedienung, Überwachung und Ausfallreaktion außerhalb des Fluggeräts oder in einer Bordeinrichtung liegen",
+              "Funktionsprinzip: Nur ein gelenktes Fluggerät braucht eine Bordautomatik, die es zwischen oder ohne Eingriffe des Fernpiloten führt",
+              "Glossarvorgaben: Leitstand für ferngesteuerte Fahrzeuge; Assistenz und Sicherheit ohne Fahrer an Bord"
+            ],
+            "schluss": "Leitstand oder Bodenausrüstung, getrenntes Nutzlastsystem und Ausfallreaktion ohne Besatzung bilden den Kern aller unbemannten Luftfahrzeugsysteme; Bordautomatik, Datenverbindung und elektrische Versorgung gehören zum Kern der gelenkten Zweige, bei Ballonen beschränkt sich die Fahrzeugsteuerung auf Telemetrie, Nutzlastabtrennung und Flugbeendigung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "funktion",
+          "herangezogene_artikel_ids": [
+            "A-0172"
+          ]
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Der Kindartikel führt diesen Kern für die Drohnen als Grundmodell aus zehn Hauptsystemen aus: Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Beleuchtung und Sicht sowie Bergungs- und Landesystem. Lenksystem und Thermomanagement kommen nur in manchen Bauweisen vor, Bremssystem und Neben- und Versorgungssysteme entfallen. Der Flugregler mit Inertialmesseinheit, GNSS-Empfänger und Barometer schätzt den Flugzustand und stabilisiert das Fluggerät, die Ausfallsicherung wirkt über ihn, und Leuchten sowie eine Kamera für die Sicht des Piloten bilden Beleuchtung und Sicht. Die Übersicht übernimmt es für das Taxon; Antriebssystem, Lenksystem und Bergungs- und Landesystem hängen aber vom Auftriebsprinzip ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "A-0172/P5",
+              "A-0172/P6",
+              "A-0172/P13",
+              "A-0172 modell.entfallene_kategorien: bremse, nebensysteme",
+              "P5",
+              "P8"
+            ],
+            "schluss": "Das Grundmodell der Drohnen ist das am besten ausgearbeitete Grundmodell des Taxons; außerhalb der Drohnen sind Antriebssystem, Lenksystem und Bergungs- und Landesystem optional."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0172"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Auftriebsprinzip",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Nach der englischsprachigen Enzyklopädie unterscheidet die ICAO mit eigenen Musterbezeichnern unbemannte Luftfahrzeuge, die Auftrieb nur im Vorwärtsflug erzeugen (flugzeugähnliche Drohnen), von solchen mit Senkrechtflug- und Schwebefähigkeit, die rotierende Blätter für Auftrieb und Bewegung nutzen. Als Stellglieder nennt die Enzyklopädie digitale elektronische Drehzahlsteller für Motoren und Propeller sowie Servomotoren, die vor allem in Flugzeugen und Hubschraubern eingesetzt werden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt Classification types, Unterabschnitt Lift type (FFLO, VFHC); Abschnitt Computer control systems, Unterabschnitt Architecture, Actuators"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Das Auftriebsprinzip ist das erste und weitreichendste Unterscheidungsmerkmal. Aerodynamisch getragene Fluggeräte, also Drohnen und unbemannte Hubschrauber, brauchen dauernd Antriebsleistung. Die Drohnen unterscheiden in diesem Zweig Hubrotoren, Tragflügel und hybride Senkrechtstarter, mit Folgen für Fahrzeugstruktur, Lenksystem und Bergungs- und Landesystem. Der unbemannte Hubschrauber verbindet Schwebefähigkeit mit einem Lenksystem, dessen Servomotoren die Rotorsteuerung verstellen. Aerostatisch getragene Fluggeräte, also Ballone und Luftschiffe, schweben ohne Vortriebsleistung, der Heißluftballon braucht dafür aber Heizleistung: Die Hülle mit dem Traggas wird tragender Teil der Fahrzeugstruktur, ein Auftriebs- und Trimmsystem kommt hinzu, und Antriebssystem und Lenksystem besitzt nur das Luftschiff. Für Ballone gilt das Grundmodell daher nur verkürzt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P2",
+              "P7",
+              "A-0172/P8",
+              "A-0172 modell.varianten V1",
+              "Funktionsprinzip: Aerodynamischer Auftrieb erfordert dauernde Rotor- oder Vortriebsleistung, aerostatischer Auftrieb keinen Vortrieb, beim Ballon mit mitgeführtem Heizer aber Heizleistung",
+              "Glossarvorgaben: Auftriebs- und Trimmsystem (Kategorie sonstig)"
+            ],
+            "schluss": "Das Auftriebsprinzip entscheidet, ob Antriebssystem, Lenksystem und ein Auftriebs- und Trimmsystem zum Modell gehören."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0172"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Antriebs- und Energieversorgungsart",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Nach der englischsprachigen Enzyklopädie lassen sich unbemannte Luftfahrzeuge nach der Energiequelle in batterieelektrische, verbrennungsmotorische, hybride, mit Wasserstoff-Brennstoffzellen und solar betriebene einteilen; solarelektrische Fluggeräte haben Flugzeiten von mehreren Wochen erreicht. Die US-Luftfahrtvorschriften regeln den Betrieb von Fesselballonen und unbemannten Freiballonen in einem eigenen Teil. Ein Fesselballon muss danach eine Einrichtung haben, die ihn automatisch und schnell entleert, wenn er sich von seiner Verankerung losreißt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt Classification types, Unterabschnitt Power sources; Abschnitt Performance considerations, Unterabschnitt Endurance"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "§ 101.1 Applicability, Absatz (a); § 101.19 Rapid deflation device"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P10",
+          "text": "Antriebs- und Energieversorgungsart sind das zweite Merkmal. Bei den Drohnen reicht die Spanne vom batterieelektrischen Grundfall über Verbrennungsmotor und Hybrid mit Generator bis zum Brennstoffzellensystem; mit ihr wechseln Energiespeicher und Wandler im Antriebssystem, die Wärmeabfuhr im Thermomanagement und die Bodenausrüstung am Leitstand. Solarantriebe für sehr lange Flugdauer behandelt kein Kindartikel; sie ergänzen das Energieversorgungssystem um Solarzellen auf der Fahrzeugstruktur und einen Speicher für die Nacht. Ein Gasballon ohne Antrieb braucht Energie nur für Elektronik, Funk und Nutzlast; ein Heißluftballon führt zusätzlich Brennstoff und Brenner zum Erhalt des Auftriebs. Die Fesselung wirkt auftriebsübergreifend: Der kabelgebundene Multicopter bezieht seine Energie über den Tether vom Boden und führt dafür ein Kabel- und Tether-Management-System, für größere Fesselballone verlangt die US-Vorschrift gegen das Losreißen eine selbsttätige Schnellentleerung in Assistenz und Sicherheit.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P9",
+              "P2",
+              "A-0172/P5",
+              "A-0172/P10",
+              "A-0172 modell.varianten V2",
+              "Funktionsprinzip: Solarzellen liefern nur bei Tageslicht Energie, ein Flug über Nacht braucht einen Speicher",
+              "Funktionsprinzip: Ohne Antrieb entfällt der Energiebedarf für den Vortrieb; ein Ballon mit mitgeführtem Heizer braucht Brennstoff für den Auftrieb"
+            ],
+            "schluss": "Die Antriebs- und Energieversorgungsart ändert Energieversorgungssystem, Antriebssystem, Thermomanagement und Bodenausrüstung; die Fesselung ergänzt ein Tether-Management oder, nach der US-Vorschrift für größere Fesselballone, eine Schnellentleerung."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0172"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Unterscheidungsmerkmal Führungsart, Autonomiegrad und Betriebskategorie",
+      "abschnittstyp": "variante",
+      "absaetze": [
+        {
+          "absatz_id": "P11",
+          "text": "Die Durchführungsverordnung (EU) 2019/947 unterscheidet den Betrieb in direkter Sicht, bei dem der Fernpilot ununterbrochen und ohne Hilfsmittel Sichtkontakt hält und Kollisionen vermeiden kann, vom Betrieb außerhalb direkter Sicht; im autonomen Betrieb kann der Fernpilot nicht eingreifen. Geo-Sensibilisierung erkennt eine mögliche Verletzung der Luftraumgrenzen und warnt den Fernpiloten. Der Betrieb ist in die Kategorien offen, speziell und zulassungspflichtig eingeteilt. Offen ist er unter anderem nur bei einer höchstzulässigen Startmasse unter 25 kg, grundsätzlich in direkter Sicht und ohne gefährliche Güter oder Abwurf von Material. Zulassungspflichtig ist er, wenn ein zulassungspflichtiges UAS Menschenansammlungen überfliegt, Menschen befördert oder gefährliche Güter mit hohem Risiko für Dritte transportiert. Für unbemannte Freiballone oberhalb von Nutzlastschwellen, etwa einem Nutzlastpaket über 6 lb, verlangen die US-Vorschriften mindestens zwei unabhängige Abtrennsysteme für die Nutzlast, zwei unabhängige Verfahren zur Beendigung des Flugs der Ballonhülle und einen Radarreflektor.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Artikel 2 Nummern 7, 8, 15 und 17; Artikel 3; Artikel 4 Absatz 1; Artikel 6 Absatz 1"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "§ 101.1 Applicability, Absatz (a)(4); § 101.35 Equipment and marking requirements, Absatz (a)"
+            }
+          ],
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P12",
+          "text": "Das dritte, alle Zweige betreffende Merkmal sind Führungsart und Autonomiegrad. Bei den Drohnen reicht die Spanne von der manuellen Fernsteuerung in Sichtweite bis zum automatisierten Zustellflug außerhalb der Sichtweite, bei dem ein Pilot mehrere Fluggeräte überwacht. Mit dem Autonomiegrad wandert Verantwortung vom Leitstand in die Fahrzeugsteuerung und Information, die Datenverbindung wechselt von direktem Funk zu Mobilfunk oder Satellit, und Assistenz und Sicherheit braucht eine Umfelderfassung, die das Ausweichen durch den Fernpiloten ersetzt. Abwurf, gefährliche Güter, hohe Startmasse oder Flüge über Menschenansammlungen führen aus der offenen Kategorie heraus. Beim Freiballon ohne Lenkmöglichkeit beschränkt sich die Führung auf das Aussetzen der Nutzlast und das Beenden des Flugs; oberhalb der Nutzlastschwellen der US-Vorschrift sind diese Einrichtungen redundant auszulegen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P11",
+              "A-0172/P11",
+              "A-0172/P12",
+              "A-0172 modell.varianten V4",
+              "Funktionsprinzip: Ohne Sichtkontakt des Fernpiloten muss das Fluggerät Kollisionsgefahren selbst erkennen oder gemeldet bekommen"
+            ],
+            "schluss": "Führungsart und Autonomiegrad verschieben Funktionen zwischen Leitstand, Fahrzeugsteuerung und Information sowie Assistenz und Sicherheit und bestimmen die Betriebskategorie."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": [
+            "A-0172"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P13",
+          "text": "Unbemannte Luftfahrzeuge teilen damit einen Kern aus Leitstand oder Bodenausrüstung, Ausfallreaktion in Assistenz und Sicherheit und getrenntem Nutzlastsystem; gelenkte Zweige ergänzen Bordautomatik und Datenverbindung. Streckenflug und Zustellung führen zu den Drohnen, dort zu Multicopter, Flächendrohne oder Lieferdrohne. Für Schweben genügen drehzahlgesteuerte Hubrotoren des Multicopters bei kleiner Nutzlast und kurzer Schwebeflugdauer; größere Nutzlast und längeres Schweben sprechen für den unbemannten Hubschrauber mit mechanisch aufwendigerer, verstellbarer Rotorsteuerung. Lange Verweildauer ohne Vortrieb bei geringem Steuerbedarf führt zum Ballon, gelenktes langes Verweilen zum Luftschiff.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P6",
+              "P8",
+              "P10",
+              "P12",
+              "A-0172/P13",
+              "A-0172/P8",
+              "Funktionsprinzip: Ein Hauptrotor mit verstellbarer Rotorsteuerung trägt im Schwebeflug größere Lasten als mehrere drehzahlgesteuerte Hubrotoren gleicher Antriebsart, verlangt aber eine mechanische Rotorsteuerung"
+            ],
+            "schluss": "Gemeinsamer Kern und drei Unterscheidungsmerkmale führen zur Wahl des Zweigs innerhalb des Taxons; bei verlangtem Schwebeflug entscheiden Nutzlast und Schwebeflugdauer gegenüber der Komplexität der Rotorsteuerung zwischen Multicopter und unbemanntem Hubschrauber."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0172"
+          ]
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "In SysML bildet ein abstrakter Block `Unbemanntes Luftfahrzeugsystem` den Grundblock. Pflichtteile sind Fahrzeugstruktur, Leitstand, Nutzlastsystem sowie Assistenz und Sicherheit. Die übrigen Hauptsysteme sind optional mit Multiplizität ab null, weil ein einfacher Fesselballon ohne Bordelektronik auskommt. Der Block `Drohne` aus dem Kindartikel spezialisiert ihn und macht seine zehn Hauptsysteme verbindlich. Spätere Blöcke für Ballon, Luftschiff und unbemannten Hubschrauber ergänzen ein Auftriebs- und Trimmsystem oder ein Kabel- und Tether-Management-System; die gelenkten machen zudem Fahrzeugsteuerung und Information, Elektrik und Elektronik und Energieversorgungssystem verbindlich. Typische Pfade sind `Drohne → Antriebssystem → Hubantrieb → Hubmotoren`, `Unbemanntes Luftfahrzeugsystem → Leitstand → Bodenfunk` und `Unbemanntes Luftfahrzeugsystem → Assistenz und Sicherheit → Ausfallsicherung → Flugbeendigung`.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P6",
+              "P8",
+              "P10",
+              "A-0172/P14",
+              "A-0172/P15"
+            ],
+            "schluss": "Der Grundblock trägt nur den taxonweiten Kern als Pflichtteile; die übrigen Hauptsysteme sind optional und werden im Block Drohne und in gelenkten Zweigen verbindlich."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0172"
+          ]
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Taxonweit wiederverwendbar sind das Teilmodell der Datenverbindung mit der Steuer- und Kontrollfunkverbindung als Port zwischen Leitstand und Fahrzeugsteuerung und Information, das Teilmodell der Ausfallsicherung mit einem Zustandsdiagramm aus Normalflug, Verbindungsverlust, Rückkehr oder Landung und Flugbeendigung, die Navigation aus Inertialmesseinheit und GNSS-Empfänger sowie die Nutzlastschnittstelle für Halterung, Strom und Daten. Weitere Ports sind Batterieanschluss und Motorsteuersignal. Blockdefinitionsdiagramme zeigen Spezialisierung und Zerlegung, interne Blockdiagramme die Leistungs- und Signalpfade, Anforderungsdiagramme die Bindung an die Betriebskategorie. Die Betriebskategorie ist eine Wertegröße des Grundblocks, da sie Leitstand, Ausfallsicherung und Nutzlast zugleich beschränkt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P11",
+              "P12",
+              "A-0172/P15",
+              "A-0172 modell.fluesse S1, S5, S7, S10"
+            ],
+            "schluss": "Datenverbindung, Ausfallsicherung, Navigation und Nutzlastschnittstelle sind taxonweit wiederverwendbar; die Betriebskategorie bindet mehrere Hauptsysteme."
+          },
+          "sicherheit": "mittel",
+          "aussagetyp": "modellannahme",
+          "herangezogene_artikel_ids": [
+            "A-0172"
+          ]
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Unbemanntes Luftfahrzeugsystem",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P14"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P6",
+          "P8",
+          "P10"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P6",
+          "P8",
+          "P10"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E4",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P10"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E5",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E6",
+        "name": "Leitstand",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P12"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E7",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P1",
+          "P5",
+          "P6"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E8",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E9",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P12"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E10",
+        "name": "Assistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P10",
+          "P12"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E11",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P6"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E12",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P6",
+          "P10"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E13",
+        "name": "Bergungs- und Landesystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ],
+        "kategorie": "sonstig"
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E2"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E2",
+          "E3"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E3"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P10"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E5",
+          "E3"
+        ],
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E4"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E8"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Flugbetrieb leiten",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P12"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E6"
+        ],
+        "absatz_ids": [
+          "P5"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P12"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Flugbahn automatisch halten",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P12"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Flug abbrechen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P11",
+          "P12"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Luftraumgrenzen überwachen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Fahrzeugumfeld erfassen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P12"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E11"
+        ],
+        "absatz_ids": [
+          "P6"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Nutzlast aussetzen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E12"
+        ],
+        "absatz_ids": [
+          "P10"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Fahrzeug aussetzen und bergen",
+        "ausgefuehrt_von": [
+          "E13"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P8"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E4",
+        "nach": "E8",
+        "art": "elektrisch",
+        "medium": "Energie aus Traktionsbatterie, Generator, Brennstoffzellensystem, Solarzellen oder Tether",
+        "absatz_ids": [
+          "P5",
+          "P10"
+        ],
+        "schnittstelle": "Batterieanschluss"
+      },
+      {
+        "id": "S2",
+        "von": "E8",
+        "nach": "E3",
+        "art": "elektrisch",
+        "medium": "Versorgung der elektrischen Antriebe",
+        "absatz_ids": [
+          "P15"
+        ],
+        "schnittstelle": "Versorgungsabgang zu den Motorreglern"
+      },
+      {
+        "id": "S3",
+        "von": "E8",
+        "nach": "E7",
+        "art": "elektrisch",
+        "medium": "Versorgung der Nutzlast",
+        "absatz_ids": [
+          "P5",
+          "P15"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      },
+      {
+        "id": "S4",
+        "von": "E9",
+        "nach": "E3",
+        "art": "information",
+        "medium": "Drehzahl- und Schubsollwerte",
+        "absatz_ids": [
+          "P15"
+        ],
+        "schnittstelle": "Motorsteuersignal"
+      },
+      {
+        "id": "S5",
+        "von": "E9",
+        "nach": "E5",
+        "art": "information",
+        "medium": "Stellbefehle an Servomotoren für Ruder oder Rotorsteuerung",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Stellausgänge der Fahrzeugsteuerung"
+      },
+      {
+        "id": "S6",
+        "von": "E6",
+        "nach": "E9",
+        "art": "information",
+        "medium": "Steuerbefehle und Missionsdaten",
+        "absatz_ids": [
+          "P5",
+          "P15"
+        ],
+        "schnittstelle": "Steuer- und Kontrollfunkverbindung"
+      },
+      {
+        "id": "S7",
+        "von": "E9",
+        "nach": "E6",
+        "art": "information",
+        "medium": "Telemetrie und Videobild",
+        "absatz_ids": [
+          "P5",
+          "P15"
+        ],
+        "schnittstelle": "Steuer- und Kontrollfunkverbindung"
+      },
+      {
+        "id": "S8",
+        "von": "E10",
+        "nach": "E9",
+        "art": "information",
+        "medium": "Rückkehr-, Lande- oder Abbruchbefehl der Ausfallsicherung",
+        "absatz_ids": [
+          "P6",
+          "P15"
+        ],
+        "schnittstelle": "Schnittstelle Ausfallsicherung zur Fahrzeugsteuerung"
+      },
+      {
+        "id": "S9",
+        "von": "E3",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Schub der Rotoren oder Propeller",
+        "absatz_ids": [
+          "P8"
+        ],
+        "schnittstelle": "Antriebsaufnahme an der Fahrzeugstruktur"
+      },
+      {
+        "id": "S10",
+        "von": "E7",
+        "nach": "E2",
+        "art": "mechanisch",
+        "medium": "Gewichtskraft der Nutzlast",
+        "absatz_ids": [
+          "P15"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      },
+      {
+        "id": "S11",
+        "von": "E3",
+        "nach": "E12",
+        "art": "thermisch",
+        "medium": "Verlustwärme von Motoren, Motorreglern oder Brennstoffzellensystem",
+        "absatz_ids": [
+          "P10"
+        ]
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "Im Kindartikel A-0172 entfallen: Verzögert wird über Schub, Drehzahl oder Luftwiderstand; Ballone und Luftschiffe haben ebenfalls kein Bremssystem im Flug."
+      },
+      {
+        "kategorie": "nebensysteme",
+        "grund": "Im Kindartikel A-0172 entfallen: keine Druckluft-, Hydraulik- oder Unterdruckversorgung und keine Nebenabtriebe; Bodenausrüstung gehört zum Leitstand."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E2",
+        "bezeichnung": "Auftriebsprinzip",
+        "alternativen": [
+          "Aerodynamischer Auftrieb mit Hubrotoren, Tragflügel oder beidem (Drohnen)",
+          "Aerodynamischer Auftrieb mit Hauptrotor (unbemannter Hubschrauber, durch keinen Artikel beschrieben)",
+          "Aerostatischer Auftrieb ohne Antrieb (unbemannter Frei- oder Fesselballon, durch keinen Artikel beschrieben)",
+          "Aerostatischer Auftrieb mit Antrieb (ferngesteuertes Luftschiff, durch keinen Artikel beschrieben)"
+        ],
+        "auswahlkriterien": [
+          "Bedarf an Schwebeflug, Senkrechtstart und Positionshaltung",
+          "Bei verlangtem Schwebeflug: Nutzlastmasse und Schwebeflugdauer gegenüber der mechanischen Komplexität der Rotorsteuerung, Multicopter oder unbemannter Hubschrauber (hergeleitet, Sicherheit gering)",
+          "Verweildauer in der Luft gegenüber verfügbarer Antriebsleistung",
+          "Steuerbarkeit gegenüber Wind und Bedarf an gelenktem Flug",
+          "Abdeckung durch Artikel: nur der aerodynamische Zweig der Drohnen ist in einem eigenen Artikel ausgearbeitet"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Dauernd benötigt bei aerodynamischem Auftrieb, nur beim Luftschiff im aerostatischen Zweig, entfällt beim Freiballon."
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Ruderflächen bei Flügelbauweisen, verstellte Rotorsteuerung beim Hubschrauber; entfällt beim Multicopter und beim Ballon."
+          },
+          {
+            "element_id": "E1",
+            "beschreibung": "Aerostatische Zweige ergänzen ein Auftriebs- und Trimmsystem als zusätzliches Hauptsystem."
+          },
+          {
+            "element_id": "E13",
+            "beschreibung": "Landegestell, Startkatapult, Fangnetz oder Bergungsfallschirm bei Drohnen je nach Bauweise; bei Ballonen beschränkt auf die Bergung der Nutzlast."
+          }
+        ],
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E4",
+        "bezeichnung": "Antriebs- und Energieversorgungsart einschließlich Fesselung",
+        "alternativen": [
+          "Batterieelektrisch mit Traktionsbatterie",
+          "Verbrennungsmotor oder Hybrid mit Generator",
+          "Brennstoffzellensystem mit Wasserstoffspeicher",
+          "Solarelektrisch mit Speicher für die Nacht (durch keinen Kindartikel beschrieben)",
+          "Kabelgebunden über Tether vom Boden",
+          "Ohne Antrieb mit Energie nur für Bordelektronik und Nutzlast (Gasballon; der Heißluftballon führt zusätzlich Brennstoff und Brenner für den Auftrieb)"
+        ],
+        "auswahlkriterien": [
+          "Verlangte Flugdauer und Reichweite",
+          "Einsatzradius und Ortsfestigkeit bei gefesseltem Betrieb",
+          "Lärm, Wartungsaufwand und Masse",
+          "Abdeckung: batterieelektrisch, verbrennungsmotorisch, hybrid, Brennstoffzelle und Tether in den Blattartikeln unter dem Drohnenartikel, solarelektrisch und unangetrieben in keinem Artikel"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Wandler wechseln zwischen elektrischen Motoren und Verbrennungsmotor; beim Freiballon entfällt das Antriebssystem."
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Zusätzliche Wärmeabfuhr bei Verbrennungsmotor und Brennstoffzellensystem."
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Bodenausrüstung wechselt zwischen Ladeeinrichtung, Betankung und Tetherwinde mit Bodenstromversorgung."
+          },
+          {
+            "element_id": "E2",
+            "beschreibung": "Solarzellen auf der Fahrzeugstruktur, Tank, Tetheranschluss oder Fesselseil verändern Masse und Lastangriffe."
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Fesselballone brauchen eine selbsttätige Schnellentleerung für den Fall des Losreißens."
+          }
+        ],
+        "absatz_ids": [
+          "P9",
+          "P10"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E9",
+        "bezeichnung": "Führungsart und Autonomiegrad",
+        "alternativen": [
+          "Manuelle Fernsteuerung in direkter Sicht",
+          "Automatisierter Flug außerhalb direkter Sicht mit Überwachung durch einen Fernpiloten",
+          "Autonomer Betrieb ohne Eingriffsmöglichkeit des Fernpiloten",
+          "Ungelenkter Flug mit Aussetzen der Nutzlast und Flugbeendigung (Freiballon)"
+        ],
+        "auswahlkriterien": [
+          "Flug in oder außerhalb direkter Sicht",
+          "Zahl der Fluggeräte je Fernpilot",
+          "Angestrebte Betriebskategorie (offen, speziell, zulassungspflichtig)",
+          "Netzabdeckung und Reichweite der Datenverbindung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E6",
+            "beschreibung": "Handfernsteuerung bei manueller Führung, Bodenkontrollstation oder zentraler Leitstand bei Überwachung mehrerer Fluggeräte."
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Umfelderfassung zum Ausweichen außerhalb direkter Sicht, redundante Flugbeendigung und Abtrennung der Nutzlast beim Freiballon."
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Abwurf und gefährliche Güter führen aus der offenen Kategorie heraus."
+          }
+        ],
+        "absatz_ids": [
+          "P11",
+          "P12"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das Fluggerät aerodynamisch oder aerostatisch getragen werden, und, falls es schweben soll: Genügen mehrere drehzahlgesteuerte Hubrotoren (Multicopter), oder wird ein Hauptrotor mit verstellbarer Rotorsteuerung für größere Nutzlast und längere Schwebeflugdauer gebraucht (unbemannter Hubschrauber)?",
+        "element_ids": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob der Block Drohne den Grundblock spezialisiert, ob ein noch nicht ausgearbeiteter Zweig mit Auftriebs- und Trimmsystem nötig ist und ob das Lenksystem eine Rotorsteuerung enthält.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Muss das Fluggerät seine Position aktiv halten und gelenkt fliegen, genügt eine ortsfeste Position an einer Fesselung, oder darf es ohne eigenen Antrieb mit dem Wind treiben?",
+        "element_ids": [
+          "E3",
+          "E5",
+          "E10"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Die Antwort entscheidet, ob Antriebssystem und Lenksystem zum Modell gehören und ob ein Kabel- und Tether-Management-System oder eine Schnellentleerung nötig ist.",
+        "variante_ids": [
+          "V1",
+          "V2"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welche Flugdauer wird verlangt, und soll die Energie an Bord gespeichert, an Bord erzeugt oder über einen Tether vom Boden zugeführt werden?",
+        "element_ids": [
+          "E4",
+          "E3",
+          "E12"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Energiespeicher und Wandler, Wärmeabfuhr, Bodenausrüstung und ein mögliches Tether-Management ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Soll das Fluggerät in direkter Sicht manuell geführt, außerhalb direkter Sicht automatisiert überwacht oder autonom ohne Eingriffsmöglichkeit betrieben werden?",
+        "element_ids": [
+          "E9",
+          "E6",
+          "E10"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort bestimmt Leitstandskonzept, Bordautomatik und Umfang der Umfelderfassung.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "In welcher Betriebskategorie soll das System betrieben werden, und sind Abwurf von Material, gefährliche Güter oder Flüge über Menschenansammlungen vorgesehen?",
+        "element_ids": [
+          "E1",
+          "E7",
+          "E10"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Zulassungsweg, Robustheit der Ausfallsicherung und zulässige Nutzlast ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Über welchen Übertragungsweg soll die Datenverbindung zwischen Leitstand und Fluggerät laufen, und welche Reaktion wird bei ihrem Verlust erwartet?",
+        "element_ids": [
+          "E9",
+          "E6",
+          "E10"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Die Antwort legt Funkausrüstung, Port der Steuer- und Kontrollfunkverbindung und die Zustände der Ausfallsicherung fest.",
+        "variante_ids": [
+          "V3"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E1",
+          "E7"
+        ],
+        "thema": "Betriebskategorie und Zulassung",
+        "kenngroessen": [
+          "Betriebskategorie",
+          "Höchstzulässige Startmasse",
+          "Betrieb in oder außerhalb direkter Sicht",
+          "Gefährliche Güter in der Nutzlast"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Durchführungsverordnung (EU) 2019/947 (EU, Betrieb unbemannter Luftfahrzeugsysteme in der Zivilluftfahrt; Kategorien offen, speziell, zulassungspflichtig)",
+            "quellen_id": "Q2",
+            "fundstelle": "Artikel 3, Artikel 4 Absatz 1, Artikel 6 Absatz 1"
+          },
+          {
+            "bezeichnung": "Verordnung (EU) 2018/1139 (EU, Zivilluftfahrt; ausgenommen Luftfahrzeuge hoheitlicher Dienste)",
+            "quellen_id": "Q1",
+            "fundstelle": "Artikel 2 Absatz 3 Buchstabe a; Artikel 3 Nummer 30"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E10",
+          "E9"
+        ],
+        "thema": "Flugbeendigung und Ausfallverhalten",
+        "kenngroessen": [
+          "Reaktion bei Verbindungsverlust",
+          "Unabhängigkeit der Beendigungseinrichtungen",
+          "Erkennbarkeit für Radar und Sicht"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "14 CFR Part 101 (USA; Fesselballone oberhalb der Größenschwelle und unbemannte Freiballone oberhalb der Nutzlastschwellen nach § 101.1(a))",
+            "quellen_id": "Q4",
+            "fundstelle": "§ 101.1 Absatz (a); § 101.19; § 101.35 Absatz (a)"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E4",
+          "E3"
+        ],
+        "thema": "Flugdauer und Energieversorgung",
+        "kenngroessen": [
+          "Flugdauer",
+          "Reichweite",
+          "Einsatzradius bei Fesselung"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Taxonomie: Unbemannte Hubschrauber, unbemannte Frei- und Fesselballone und ferngesteuerte Luftschiffe erfüllen die Taxondefinition aus P3, sind aber durch keinen Artikel abgedeckt; im Inventar klären, ob unter A-0171 weitere Kindartikel neben A-0172 vorgesehen sind.",
+    "Taxonomie: Personentragende unbemannte Luftfahrzeuge einschließlich personentragender Multicopter gehören nach den Begriffsbestimmungen zum Taxon, sind aber im Betrachtungsumfang dieser Übersicht und des Kindartikels A-0172 ausgeschlossen; im Inventar klären, ob dafür ein eigener Artikel unter A-0171 vorgesehen wird.",
+    "Recherche Norm: ICAO Doc 8643 (Aircraft Type Designators) für die Musterbezeichner FFLO und VFHC, die Q5 nur nennt; Ziel: Primärbeleg für P7.",
+    "Recherche Norm: ICAO Annex 2, Anhang zu unbemannten Freiballonen (Suchbegriffe: ICAO Annex 2 Appendix 4 unmanned free balloons), als international gültiger Beleg neben der US-Vorschrift Q4; in diesem Lauf lieferte die ICAO-Website nur eine Zugriffssperre.",
+    "Recherche Fachliteratur: Aufbau unbemannter Hubschrauber und ferngesteuerter Luftschiffe (Suchbegriffe: unmanned helicopter system architecture rotor servo; remotely piloted airship design; R. Austin: Unmanned Aircraft Systems – UAVS Design, Development and Deployment); Ziel: Beleg für P8, der bisher nur Sicherheit gering trägt.",
+    "Recherche Fachliteratur: Energieversorgung solarelektrischer Langzeitdrohnen (Suchbegriffe: solar powered HALE UAV energy storage night); Ziel: Beleg für P10.",
+    "Recherche Norm: konsolidierte Fassung der Durchführungsverordnung (EU) 2019/947 mit späteren Änderungen prüfen; Q2 ist die Originalfassung."
+  ]
+}

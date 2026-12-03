@@ -1,0 +1,3024 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0102",
+  "artikeltyp": "blatt",
+  "titel": "Multicopter",
+  "betrachtungsumfang": "Generische Referenzarchitektur des zivilen, unbemannten Multicopters (Drehflügler mit mehr als zwei horizontal getrennten Hubrotoren, gesteuert über die Rotordrehzahl) als unbemanntes Luftfahrzeugsystem mit Fluggerät und Leitstand, für Luftbild-, Inspektions-, Vermessungs- und leichte Transportaufgaben. Betrachtete Bauweisen: Tri-, Quadro-, Hexa- und Octocopter einschließlich Koaxialanordnungen, Rahmen in Plus-, X- und H-Form. Betrachtete Antriebsarten: batterieelektrisch (Energiespeicher Traktionsbatterie, Wandler Hubmotoren mit Motorreglern), kabelgebunden (Energie über Tether aus der Bodenstromversorgung, Wandler Hubmotoren), hybrid (Energiespeicher Kraftstofftank, Wandler Verbrennungsmotor mit Generator und Hubmotoren) und Brennstoffzelle (Energiespeicher Wasserstofftank, Wandler Brennstoffzellensystem und Hubmotoren). Nicht betrachtet werden personentragende Multicopter und Flugtaxis, Multicopter mit zusätzlichen Tragflügeln oder Vortriebspropellern (Quadplanes, VTOL-Flugzeuge), die Lieferdrohne als eigener Anwendungsfall, militärische Wirkmittel sowie Drehflügler mit zyklischer Blattverstellung oder waagerechten Rotorachsen (Hubschrauber, Cyclocopter).",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Multicopter",
+      "urheber": "Wikipedia, Die freie Enzyklopädie (deutschsprachig)",
+      "stand": "am Abrufdatum abgerufene Fassung (Wikitext)",
+      "url": "https://de.wikipedia.org/wiki/Multicopter",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Multirotor",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "am Abrufdatum abgerufene Fassung (Wikitext)",
+      "url": "https://en.wikipedia.org/wiki/Multirotor",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "Quadcopter",
+      "urheber": "Wikipedia, The Free Encyclopedia (englischsprachig)",
+      "stand": "am Abrufdatum abgerufene Fassung (Wikitext)",
+      "url": "https://en.wikipedia.org/wiki/Quadcopter",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "A Review on the State of the Art in Copter Drones and Flight Control Systems",
+      "urheber": "Janis Peksa, Dmytro Mamchur, Sensors 24 (11), 3349",
+      "stand": "23. Mai 2024",
+      "url": "https://www.mdpi.com/1424-8220/24/11/3349",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "fachliteratur"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Wind Tunnel and Hover Performance Test Results for Multicopter UAS Vehicles",
+      "urheber": "Carl Russell, Jaewoo Jung, Gina Willink, Brett Glasner, NASA Ames Research Center (AHS 72nd Annual Forum), NTRS 20160007399",
+      "stand": "Mai 2016",
+      "url": "https://ntrs.nasa.gov/citations/20160007399",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "Delegierte Verordnung (EU) 2019/945 der Kommission vom 12. März 2019 über unbemannte Luftfahrzeugsysteme und Drittlandbetreiber unbemannter Luftfahrzeugsysteme (englische Fassung)",
+      "urheber": "Europäische Kommission, Amtsblatt der Europäischen Union L 152/1",
+      "stand": "Fassung im Amtsblatt vom 11.6.2019 (ohne spätere Änderungen)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0945",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    },
+    {
+      "quellen_id": "Q7",
+      "titel": "Durchführungsverordnung (EU) 2019/947 der Kommission vom 24. Mai 2019 über die Vorschriften und Verfahren für den Betrieb unbemannter Luftfahrzeuge (englische Fassung)",
+      "urheber": "Europäische Kommission, Amtsblatt der Europäischen Union L 152/45",
+      "stand": "Fassung im Amtsblatt vom 11.6.2019 (ohne spätere Änderungen)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0947",
+      "abgerufen": true,
+      "abrufdatum": "2026-12-02",
+      "quellentyp": "norm"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Ein Multicopter ist ein Drehflügler mit mehr als zwei horizontal getrennten Hubrotoren. Er wird mit Akku und Elektromotoren betrieben, erzeugt über meist vier parallel angeordnete Rotoren Auftrieb und durch Neigung des Flugkörpers Vortrieb. Statt verstellbarer Rotorblätter nutzt er häufig Propeller fester Steigung und steuert über die Drehzahl der einzelnen Rotoren. Im EU-Recht bildet ein unbemanntes Luftfahrzeug mit der Ausrüstung zu seiner Fernsteuerung ein unbemanntes Luftfahrzeugsystem.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Einleitung, Absatz 1"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung, Absatz 1"
+            },
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Artikel 3 Nr. 1 bis 3"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Der Artikel beschreibt den zivilen, unbemannten Multicopter als solches System aus Fluggerät und Leitstand, bei kabelgebundenen Bauweisen samt Tether und Bodenversorgung. Weil Auftrieb, Vortrieb und Steuerung über dieselben Hubantriebe laufen, sind die Hauptsysteme vor allem elektrisch und informationstechnisch gekoppelt, daneben mechanisch, thermisch und bei Hybridbauweisen stofflich. Für eine Dekomposition, etwa in SysML, wird er in Hauptsysteme, Subsysteme und Komponenten zerlegt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P5",
+              "P24",
+              "Ein unbemanntes Luftfahrzeugsystem umfasst Fluggerät und Fernsteuerausrüstung (Q6)"
+            ],
+            "schluss": "Systemgrenze und Kopplungsarten folgen aus der Systemdefinition und daraus, dass Steuerung allein über die Drehzahl elektrischer Hubantriebe erfolgt."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E2",
+      "absaetze": [
+        {
+          "absatz_id": "P3",
+          "text": "Der Rahmen besteht aus einer Plattform für Energie- und Steuereinheiten und aus Auslegern; jeder Rotor sitzt am Ende eines Auslegers. Rahmen in Plus-Form legen einen Ausleger in die Längsachse, Rahmen in X-Form halbieren mit ihr den Winkel zwischen zwei Auslegern; Quadrocopter gibt es auch in H-Form. Motoren und Propeller liegen für beste Leistung und einfachste Regelung gleich weit auseinander. Ein Propellerschutz kann die Rotoren umschließen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt 2.2 „Multicopters“ und Abschnitt 3.1 „Quadcopters“"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt „Mechanical structure“; Abschnitt „Drones“, Absatz 4"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P4",
+          "text": "Die Fahrzeugstruktur gliedert sich in Zentralrahmen, Ausleger und optional Propellerschutz. Der Schub gelangt über die Motorhalterung in den Zentralrahmen, der Batterie, Elektronik, Nutzlast und Landegestell trägt. Die Rahmenform legt die Achszuordnung der Motoren im Flugregler fest; die X-Form hält das Kamerabild frei. Klappbare Ausleger verkleinern das Transportmaß, bringen aber Gelenke in den Lastpfad.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P5",
+              "In der X-Form verdeckt kein Propeller die Flugrichtung bei Foto- und Videoaufnahmen (Q1, Abschnitt „Konfigurationen“)",
+              "Funktionsprinzip: Schubkräfte müssen über die Struktur zur Masse geleitet werden"
+            ],
+            "schluss": "Die Struktur besteht aus tragender Plattform und Auslegern; Rahmenform und Klappbarkeit wirken auf Flugregelung, Nutzlast und Lastpfad."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Antriebssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E6",
+      "absaetze": [
+        {
+          "absatz_id": "P5",
+          "text": "Die Propeller werden meist direkt von bürstenlosen Gleichstrommotoren am äußeren Ende der Ausleger angetrieben; Servos, Gestänge und Rotorköpfe entfallen. Bei den von der NASA vermessenen Multicoptern speisen elektronische Drehzahlsteller die Motoren mit dreiphasigem, geschaltetem Gleichstrom. Je zwei Propeller drehen gegensinnig, sodass sich ihre Drehmomente aufheben. Gemeinsame Drehzahländerung lässt steigen oder sinken, Drehzahlunterschiede zwischen links- und rechtsdrehenden Propellern drehen um die Hochachse, unterschiedliche Ansteuerung der Motoren auf der jeweils anderen Achse lässt rollen oder nicken.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Technik – Antrieb“, Absätze 1 und 2; Abschnitt „Technik – Steuerung“, Absätze 1 und 2"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt „Test Overview“, Absatz zu den Modifikationen der Fahrzeuge"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Nach der Rotorzahl unterscheidet man Tri-, Quadro-, Hexa- und Octocopter. Der Tricopter steuert die Gierachse über einen per Servo geschwenkten Motorträger. Hexa- und Octocopter bieten mehr Stabilität, Nutzlast und Redundanz: Fallen Rotoren aus, können die übrigen ausgleichen und eine sichere Landung ermöglichen. Koaxiale Anordnungen mit zwei gegenläufigen Motoren je Ausleger, etwa Y6 oder X8, sind kompakter, nutzen die Motoren aber weniger effizient.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Technik – Konfigurationen“, Tabelle"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt 2.2 „Multicopters“; Abschnitt 3.2 „Hexacopters and Octocopters“"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P7",
+          "text": "Das Antriebssystem besteht damit aus dem Hubantrieb mit Motorreglern, Hubmotoren und Hubpropellern je Rotorposition. Der Flugregler gibt Drehzahlsollwerte an die Motorregler, diese speisen die Hubmotoren aus dem Stromverteiler, die Hubpropeller erzeugen Schub. Hybridbauweisen ergänzen einen Verbrennungsmotor, der den Generator antreibt. Mehr Rotoren vermehren Motorregler, Leitungen und Ausleger, erlauben aber, Einzelausfälle auszuregeln.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P6",
+              "P8",
+              "P16"
+            ],
+            "schluss": "Jede Rotorposition braucht Drehzahlsteller, Motor und Propeller; der Hybridmotor erzeugt nur elektrische Energie, weil der Hubantrieb elektrisch bleibt."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Energieversorgungssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E12",
+      "absaetze": [
+        {
+          "absatz_id": "P8",
+          "text": "Die Flugzeit ist ein Kompromiss aus mitgeführter Energie und Startgewicht; Kälte verändert die Entladeraten der Akkuzellen, Wind erhöht den Energiebedarf beim Positionshalten. Üblich sind Lithium-Polymer- oder Lithium-Eisenphosphat-Akkumulatoren, selten ein Verbrennungsmotor im Hybridbetrieb. Wasserstoff-Brennstoffzellen und hybride Benzin-Elektro-Generatoren verlängern wegen höherer Energiedichte die Flugdauer deutlich.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Technik – Energie“, Absätze 1 und 2"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Abschnitt „Records – Endurance“, Absatz 2"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P9",
+          "text": "Im batterieelektrischen Grundfall umfasst das Energieversorgungssystem den Bordenergiespeicher mit Traktionsbatterie und Batteriemanagementsystem, das den Ladezustand an den Flugregler meldet, die Energiewandlung mit einem Gleichspannungswandler für die Bordelektronik und die Ladeeinrichtung am Boden. Hybridbauweisen ergänzen Kraftstofftank und Generator, Brennstoffzellenbauweisen Wasserstofftank und Brennstoffzellensystem; der elektrische Hubantrieb bleibt, eine Pufferbatterie kann Lastspitzen decken. Die Wahl verändert Masse, Wärmeabfuhr, Lärm und Bodenausrüstung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P8",
+              "P18",
+              "Funktionsprinzip: Akkuzellen brauchen Überwachung, Bordelektronik eine niedrigere Spannung als der Antrieb",
+              "P7"
+            ],
+            "schluss": "Batterie, Überwachung, Spannungswandlung und Laden bilden den Grundaufbau; Hybrid- und Brennstoffzellenbauweisen ergänzen Speicher und Wandler vor dem unveränderten elektrischen Hubantrieb."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Leitstand",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E23",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Zum unbemannten Luftfahrzeugsystem gehört eine mobile oder stationäre Bodenstation, an der gestartet und gelandet wird und an der Kommunikations- und Steuerungstechnik samt Antennenanlage installiert ist. Der Bediener plant Flugwege und Wegpunkte, überwacht Sensor- und Kameradaten und steuert über Fernsteuerung oder Computer manuell oder automatisch. Kameradrohnen senden das aktuelle Bild in geringerer Auflösung an das Steuergerät am Boden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt 2.3 „UAV Complex“"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung, Absatz 6"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Der Leitstand gliedert sich in den Bedienplatz mit Bedienelementen und Anzeigeelementen für Bild, Fluglage, Ladezustand und Warnungen sowie die Bodenstation mit Bodenkontrollrechner für Missionsplanung und Telemetrie und Bodenantenne; bei Freizeitgeräten vereint eine Handfernsteuerung beides. Schnittstelle zum Fluggerät ist die Steuer- und Kontrollfunkverbindung; ihren Ausfall beherrscht die Ausfallsicherung an Bord.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P10",
+              "P16",
+              "P18"
+            ],
+            "schluss": "Bedienung, Planung und Funk bilden zwei Subsysteme; der Funkausfall wird an Bord behandelt, weil der Bediener dann nicht eingreifen kann."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Nutzlastsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E30",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Häufigster Einsatz sind Foto- und Filmaufnahmen; eine aktiv über drei Achsen angesteuerte kardanische Aufhängung entkoppelt die Kamera von den Flugbewegungen. Für Vermessung tragen Multicopter Lidar- oder Multispektralsensoren, Hexa- und Octocopter auch schwerere Ausrüstung; die Tragkraft kann mehrere Kilogramm betragen. In der EU erlaubt die offene Kategorie weder gefährliche Güter noch den Abwurf von Material; sonst ist eine Betriebsgenehmigung in der speziellen Kategorie nötig.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung, Absatz 6; Abschnitt „Einsatz“, Absatz 4"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt 3.1, „Mapping and Surveying“; Abschnitt 3.2, „Payload Capacity“"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Artikel 4 Absatz 1 Buchstabe f; Artikel 5 Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Das Nutzlastsystem besteht aus der Nutzlastschnittstelle am Zentralrahmen für Halterung, Strom und Daten, der Kameranutzlast mit Kamera und Kamerakardan oder alternativ einer Ausbringeinrichtung zum Abwerfen oder Versprühen. Der Kamerakardan erhält Sollwinkel vom Flugregler, das Bild geht an den Videosender. Eine Ausbringeinrichtung verschiebt den Schwerpunkt, verlangt Schubreserve und führt in die spezielle Kategorie.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P12",
+              "P14",
+              "P4",
+              "Funktionsprinzip: Masseabgabe im Flug verändert Schwerpunkt und Schubbedarf"
+            ],
+            "schluss": "Nutzlasten brauchen mechanische, elektrische und Datenanbindung; die Nutzlastart wirkt auf Antrieb, Flugregelung und Betriebsgenehmigung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Elektrik und Elektronik",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E36",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "Zur elektronischen Grundausstattung eines unbemannten Luftfahrzeugs gehören mindestens Flugregler, Akkumulator, bürstenlose Motoren mit Drehzahlstellern, Funksender, Ortungs- und Navigationssensoren sowie ein Videosystem mit Sender, Empfänger, Kamera und Antenne. Zusatzgeräte wie GNSS-Modul, Videosender oder Kamera werden über gekennzeichnete Anschlüsse des Flugreglers angebunden, typischerweise UART, USART, I2C, SBUS und CAN-Bus.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt 5.1 „Typical Set of UAV Electronic Components“"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Das Hauptsystem Elektrik und Elektronik umfasst den Stromverteiler, der die Batteriespannung auf Motorregler, Gleichspannungswandler, Nutzlast und Leuchten verteilt, den Leitungssatz entlang der Ausleger und das Bussystem. Da Motorleitungen nahe an Magnetometer und Satellitenantenne verlaufen, ist die elektromagnetische Verträglichkeit ein Auslegungsthema.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P14",
+              "P5",
+              "P9",
+              "Funktionsprinzip: schnell geschaltete Motorströme erzeugen Magnetfelder, die ein Magnetometer stören können"
+            ],
+            "schluss": "Zwischen Energiespeicher und Verbrauchern sind Verteilung, Leitungen und Datenbus nötig; die Nähe von Leistungs- und Sensorpfaden macht die Verträglichkeit zum Auslegungsthema."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E40",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "Der Flugregler empfängt Kommandos der Fernsteuerung oder fliegt autonom nach Flugplan. Er stabilisiert mit Gyroskop, Beschleunigungsmesser und Kompass, hält die Höhe per Barometer oder Satellitenortung, fliegt Wegpunkte ab, meldet Flugparameter und kehrt bei Signalverlust zurück oder landet automatisch. Die Daten der Inertialmesseinheit werden wegen wachsender Integrationsfehler mit Satellitennavigation, Magnetometer und Barometer fusioniert. Weil der Auftriebsschwerpunkt meist in der Rotorebene liegt, treten Kippmomente plötzlicher auf als beim Hubschrauber und werden anhand der Gyroskopdaten ausgeregelt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Abschnitt 5.1, Funktionen des Flugreglers; Abschnitt 6.1 „Inertial Measurement Unit“"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Technik – Sensorik“, Absatz 1"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P17",
+          "text": "Die Fahrzeugsteuerung und Information gliedert sich in das Fahrzeugmanagement mit Flugregler und optionalem Missionsrechner für Bildverarbeitung, die Navigation mit Inertialmesseinheit, GNSS-Empfänger, Barometer und Magnetometer sowie die Datenverbindung mit Fernsteuerempfänger, Telematikeinheit und Videosender. Der Flugregler regelt in Kaskade von Position über Lage und Drehrate zu Drehzahlsollwerten, die ein Mischer auf die Motorregler verteilt. Manuelle Steuerung in Sichtweite kommt mit Lageregelung aus; Wegpunktflüge verlangen Satellitennavigation, Missionsplanung und eine stärkere Ausfallsicherung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P16",
+              "P5",
+              "P10",
+              "P14",
+              "Bildverarbeitung und Objekterkennung verlangen leistungsfähige Rechenressourcen (Q4, Abschnitt 6.6)"
+            ],
+            "schluss": "Regelung, Sensorik und Funk bilden drei Subsysteme; die Führungsart bestimmt, welche davon zwingend sind."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Assistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E53",
+      "absaetze": [
+        {
+          "absatz_id": "P18",
+          "text": "Für unbemannte Luftfahrzeugsysteme der Klasse C1, die in der EU für die offene Kategorie in Verkehr gebracht werden, verlangt die Delegierte Verordnung (EU) 2019/945 (Fassung 2019) unter anderem ein zuverlässiges Verfahren, bei Verlust der Datenverbindung diese wiederherzustellen oder den Flug zu beenden, eine direkte Fernidentifizierung, die im Flug Registriernummer, Position, Höhe und Kurs aussendet, eine Geo-Sensibilisierung mit ladbaren Luftraumbeschränkungen und Warnung des Fernpiloten sowie eine Warnung bei niedrigem Batteriestand. Ultraschallsensoren sollen im Nahfeld Kollisionen verhindern, Lidar-Sensoren messen Abstände rundum, und eine satellitengestützte Rückkehrfunktion fliegt bei Empfangsverlust zum Startpunkt.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Anhang, Teil 2 (Klasse C1), Nr. 7, 12, 13 und 15"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung, Absatz 6; Abschnitte „Abstandsmessung“ und „Satellitennavigation“"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P19",
+          "text": "Das Hauptsystem Assistenz und Sicherheit umfasst die Umfeldsensorik mit Lidar-Sensor, Ultraschallsensor und Hinderniskameras, die Geo-Sensibilisierung, die Ausfallsicherung, die bei Verbindungsverlust, niedrigem Ladezustand oder Antriebsausfall Rückkehr, Landung oder Flugabbruch auslöst, und den Fernidentifizierungssender. Alle wirken über den Flugregler und laufen oft auf dessen Rechner; im Modell bleiben sie getrennt, um Sicherheitsanforderungen eindeutig zuzuordnen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P18",
+              "P16",
+              "P6",
+              "Kamerasensoren nach unten unterstützen das Positionshalten (Q1, Einleitung, Absatz 6)"
+            ],
+            "schluss": "Die geforderten Sicherheitsfunktionen brauchen Sensoren, Logik und Sender, die nur über den Flugregler auf das Fluggerät wirken können."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Beleuchtung und Sicht",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E61",
+      "absaetze": [
+        {
+          "absatz_id": "P20",
+          "text": "Systeme der Klasse C1 müssen nach derselben Verordnung Leuchten für die Steuerbarkeit des Fluggeräts und seine Erkennbarkeit bei Nacht tragen; eine Person am Boden muss es damit von einem bemannten Luftfahrzeug unterscheiden können. Beim FPV-Flug sieht der Pilot über eine Videobrille aus der Sicht der Bordkamera.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Anhang, Teil 2 (Klasse C1), Nr. 16"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Einsatz“, Absatz 3"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "funktion"
+        },
+        {
+          "absatz_id": "P21",
+          "text": "Das Hauptsystem Beleuchtung und Sicht umfasst Positionsleuchten, die dem Bediener die Ausrichtung anzeigen, eine Antikollisionsleuchte und die FPV-Kamera, deren Bild über den Videosender zu den Anzeigeelementen läuft. Die FPV-Kamera ist von der Missionskamera zu unterscheiden, auch wenn bei kleinen Geräten eine Kamera beides leistet. Die Leuchten hängen am Stromverteiler.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P20",
+              "P14",
+              "P10"
+            ],
+            "schluss": "Steuerbarkeit und Erkennbarkeit verlangen getrennte Leuchtenfunktionen, die Pilotensicht eine eigene Kamera mit Videoverbindung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Thermomanagement",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E65",
+      "absaetze": [
+        {
+          "absatz_id": "P22",
+          "text": "Das Thermomanagement führt die Verlustwärme von Hubmotoren, Motorreglern, Traktionsbatterie und Rechnern ab. Bei batterieelektrischen Bauweisen liegt Luftkühlung nahe: Die Motorkühlung nutzt den Propellerabwind, die Elektronikkühlung führt die Wärme von Motorreglern und Flugregler über Kühlkörper oder Lüfter ab. Hybrid- und Brennstoffzellenbauweisen brauchen zusätzliche Wärmeabfuhr.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P8",
+              "P9",
+              "Funktionsprinzip: elektrische Wandler und Speicher erzeugen Verlustwärme",
+              "Die Motoren sitzen am Auslegerende im Abwind der Propeller (P5)"
+            ],
+            "schluss": "Jede Verlustquelle braucht einen Wärmepfad; der Propellerabwind steht als Kühlluft zur Verfügung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P23",
+          "text": "Die Batterietemperierung hält die Traktionsbatterie im Betriebsfenster, bei Kälte durch Vorwärmen vor dem Start und isolierten Einbau, bei hoher Last durch Wärmeabfuhr aus dem geschlossenen Zentralrahmen. Ob sie im Fluggerät oder in der Ladeeinrichtung liegt, verändert Masse und Bodenausrüstung.",
+          "begruendung": "modellwissen",
+          "belege": [],
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Kabel- und Tether-Management-System",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E69",
+      "absaetze": [
+        {
+          "absatz_id": "P24",
+          "text": "Beim kabelgebundenen Flug kommt die Energie vom Boden; das verkleinert den Einsatzradius stark, ermöglicht aber nahezu unbegrenzte Flugzeiten, etwa zur Überwachung einer Großbaustelle. Für kabelgebundene Systeme der Klasse C3 verlangt die Verordnung (EU) 2019/945 ein Tether unter 50 m Länge und bei Luftfahrzeugen schwerer als Luft eine Festigkeit von mindestens dem Zehnfachen des Gewichts bei Höchstmasse.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt „Technik – Energie“, Absatz 2"
+            },
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Anhang, Teil 4 (Klasse C3), Nr. 4"
+            }
+          ],
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        },
+        {
+          "absatz_id": "P25",
+          "text": "Das Kabel- und Tether-Management-System umfasst das Tether, das Leistung und gegebenenfalls Daten überträgt und Zugkräfte aufnimmt, die Tetherwinde, die es ausgibt, einholt und spannt, und die Bodenstromversorgung. Am Fluggerät endet das Tether am Zentralrahmen und am Stromverteiler; die Traktionsbatterie dient nur noch als Reserve für die Notlandung. Betroffen sind Energieversorgung, Fahrzeugstruktur, Ausfallsicherung und Leitstand.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P24",
+              "P9",
+              "P15",
+              "Funktionsprinzip: ein Kabel zum Boden muss Leistung leiten, Zugkräfte tragen und in seiner Länge der Flughöhe folgen"
+            ],
+            "schluss": "Tetherbetrieb verlangt Leitung, Längenführung und Bodenquelle und verschiebt die Rolle der Bordbatterie zur Reserve."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Bergungs- und Landesystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E73",
+      "absaetze": [
+        {
+          "absatz_id": "P26",
+          "text": "Das Bergungs- und Landesystem umfasst vor allem das Landegestell, das den Multicopter am Boden abstützt, Nutzlast und Propeller vor Bodenkontakt schützt und Landestöße in den Zentralrahmen leitet. Da der Multicopter senkrecht startet und landet, entfallen Fahrwerk und Startvorrichtung; die Landung führt der Flugregler mit bodennahen Abstandssensoren. Einziehbare Landegestelle geben der Kamera Rundumsicht, brauchen aber einen Stellantrieb.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P16",
+              "P18",
+              "P12",
+              "Ultraschallsensoren sollen die Landung sanft gestalten (Q1, Einleitung, Absatz 6)"
+            ],
+            "schluss": "Senkrechtstart und automatische Landung ersetzen Fahrwerk und Startvorrichtung; das Landegestell bleibt als tragendes und schützendes Element."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "loesung"
+        },
+        {
+          "absatz_id": "P27",
+          "text": "Für Flüge über Menschen oder schwerere Fluggeräte kann ein Rettungsfallschirm vorgesehen werden, den die Ausfallsicherung bei Kontrollverlust nach Abschalten der Hubmotoren auslöst. Er braucht Bauraum am Zentralrahmen und eine vom Flugregler unabhängige Auslösung.",
+          "begruendung": "modellwissen",
+          "belege": [],
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "variante"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P28",
+          "text": "Der Multicopter lässt sich damit als Gesamtsystem mit den Hauptsystemen Fahrzeugstruktur, Antriebssystem, Energieversorgungssystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Beleuchtung und Sicht, Thermomanagement, Kabel- und Tether-Management-System sowie Bergungs- und Landesystem auffassen. Lenk-, Brems- sowie Neben- und Versorgungssysteme entfallen, weil Kurs und Verzögerung über die Schubverteilung entstehen und keine fluidischen Verbraucher vorhanden sind. Da der Bediener am Boden sitzt, ist die Funkverbindung zwischen Leitstand und Datenverbindung eine tragende Schnittstelle.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P2",
+              "P5",
+              "P10",
+              "P11"
+            ],
+            "schluss": "Die Hauptsysteme folgen aus den Abschnitten; entfallene Kategorien folgen aus der Steuerung über Drehzahl und dem Fehlen fluidischer Verbraucher."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P29",
+          "text": "In SysML bildet der Block `Multicopter` das Gesamtsystem mit den Hauptsystemen als Teilen. Dekompositionspfade sind etwa `Antriebssystem → Hubantrieb → Hubmotoren`, `Energieversorgungssystem → Bordenergiespeicher → Batteriemanagementsystem`, `Fahrzeugsteuerung und Information → Navigation → Inertialmesseinheit` und `Leitstand → Bodenstation → Bodenantenne`. Der Hubantrieb wird zweckmäßig als Teil mit Multiplizität gleich der Rotorzahl modelliert. Ports und Konnektoren bilden Batterieanschluss, Motorleitung, Tetheranschluss, Motorhalterung, Nutzlastschnittstelle, Motorsteuersignal, Bussystem und die Steuer- und Kontrollfunkverbindung ab. Geeignet sind Blockdefinitionsdiagramme, interne Blockdiagramme für Leistungs- und Signalpfade, Aktivitätsdiagramme für die Regelkaskade und Zustandsdiagramme für Flugmodi und Ausfallreaktionen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "P9",
+              "P11",
+              "P17",
+              "P19",
+              "P31"
+            ],
+            "schluss": "Die Pfade folgen der Zerlegung im Modellblock, die Ports den Flüssen zwischen Hauptsystemen; gleiche Antriebseinheiten legen eine Multiplizität nahe, Regelkaskade und Ausfallreaktionen verlangen Verhaltensdiagramme."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P31",
+          "text": "Elektrisch speisen Traktionsbatterie, Generator, Brennstoffzellensystem oder Tether den Stromverteiler, der Motorregler, Gleichspannungswandler, Nutzlastschnittstelle und Positionsleuchten versorgt; die Ladeeinrichtung lädt die Traktionsbatterie. Stofflich fließen Kraftstoff und Wasserstoff zu ihren Wandlern. Mechanisch treiben der Verbrennungsmotor den Generator und die Hubmotoren die Hubpropeller; der Schub geht über die Ausleger in den Zentralrahmen und das Landegestell. Informationen laufen von Sensoren, Batteriemanagementsystem und Fernsteuerempfänger zum Flugregler, von dort zu Motorreglern und Kamerakardan, von den Kameras über den Videosender und von der Telematikeinheit zum Leitstand. Wärme fließt zu den Kühlungen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P7",
+              "P9",
+              "P13",
+              "P17",
+              "P19",
+              "P22",
+              "P25"
+            ],
+            "schluss": "Jeder Fluss hat Ursprung und Ziel in den Abschnitten der Hauptsysteme."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P32",
+          "text": "Funktional werden zugeordnet: Fahrzeuglasten tragen dem Zentralrahmen und den Auslegern; Auftrieb bereitstellen und Fahrzeug fortbewegen dem Hubantrieb; Antriebsleistung erzeugen den Hubmotoren und dem Verbrennungsmotor; Fahrzeug lenken und Fahrzeug stabilisieren dem Flugregler mit Motorreglern und Inertialmesseinheit; Energie speichern Traktionsbatterie, Kraftstofftank und Wasserstofftank; Elektrische Energie erzeugen Generator und Brennstoffzellensystem; Traktionsbatterie laden der Ladeeinrichtung; Elektrische Energie verteilen Stromverteiler, Leitungssatz und Gleichspannungswandler; Fahrereingaben erfassen den Bedienelementen; Fahrerinformationen anzeigen den Anzeigeelementen; Flugbetrieb leiten dem Bodenkontrollrechner; Ladung aufnehmen der Nutzlastschnittstelle; Messdaten erfassen Kamera und Kamerakardan; Nutzlast aussetzen der Ausbringeinrichtung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P7",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P17"
+            ],
+            "schluss": "Jede Funktion ist dem Element zugeordnet, das sie nach den Abschnitten ausführt."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P33",
+          "text": "Daten übertragen Bussystem, Datenverbindung und Bodenantenne; Fahrzeugposition bestimmen der Navigation; Fahrzeugzustand überwachen Batteriemanagementsystem und Flugregler; Fahrzeugumfeld erfassen der Umfeldsensorik; Luftraumgrenzen überwachen der Geo-Sensibilisierung; Fahrzeug kenntlich machen Fernidentifizierungssender und Antikollisionsleuchte; Lichtsignale abgeben den Positionsleuchten; Fahrersicht sicherstellen der FPV-Kamera; Betriebstemperatur regeln Batterietemperierung, Elektronikkühlung und Motorkühlung; Tether ausgeben und einholen der Tetherwinde; Fahrzeug abstützen dem Landegestell; Flug abbrechen Ausfallsicherung und Rettungsfallschirm.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P15",
+              "P17",
+              "P19",
+              "P21",
+              "P22",
+              "P23",
+              "P25",
+              "P26",
+              "P27"
+            ],
+            "schluss": "Jede Funktion ist dem Element zugeordnet, das sie nach den Abschnitten ausführt."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Multicopter",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P2",
+          "P28"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P28"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Zentralrahmen",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P13"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Ausleger",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Propellerschutz",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P7",
+          "P28"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E7",
+        "name": "Hubantrieb",
+        "typ": "subsystem",
+        "eltern_id": "E6",
+        "absatz_ids": [
+          "P7",
+          "P29"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Motorregler",
+        "typ": "komponente",
+        "eltern_id": "E7",
+        "absatz_ids": [
+          "P7",
+          "P17"
+        ]
+      },
+      {
+        "id": "E9",
+        "name": "Hubmotoren",
+        "typ": "komponente",
+        "eltern_id": "E7",
+        "absatz_ids": [
+          "P7",
+          "P29"
+        ]
+      },
+      {
+        "id": "E10",
+        "name": "Hubpropeller",
+        "typ": "komponente",
+        "eltern_id": "E7",
+        "absatz_ids": [
+          "P7",
+          "P31"
+        ]
+      },
+      {
+        "id": "E11",
+        "name": "Verbrennungsmotor",
+        "typ": "komponente",
+        "eltern_id": "E6",
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "E12",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P28"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E13",
+        "name": "Bordenergiespeicher",
+        "typ": "subsystem",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P9",
+          "P29"
+        ]
+      },
+      {
+        "id": "E14",
+        "name": "Traktionsbatterie",
+        "typ": "komponente",
+        "eltern_id": "E13",
+        "absatz_ids": [
+          "P9",
+          "P25"
+        ]
+      },
+      {
+        "id": "E15",
+        "name": "Batteriemanagementsystem",
+        "typ": "komponente",
+        "eltern_id": "E13",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E16",
+        "name": "Kraftstofftank",
+        "typ": "komponente",
+        "eltern_id": "E13",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E17",
+        "name": "Wasserstofftank",
+        "typ": "komponente",
+        "eltern_id": "E13",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E18",
+        "name": "Energiewandlung",
+        "typ": "subsystem",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E19",
+        "name": "Gleichspannungswandler",
+        "typ": "komponente",
+        "eltern_id": "E18",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "Generator",
+        "typ": "komponente",
+        "eltern_id": "E18",
+        "absatz_ids": [
+          "P8",
+          "P9"
+        ]
+      },
+      {
+        "id": "E21",
+        "name": "Brennstoffzellensystem",
+        "typ": "komponente",
+        "eltern_id": "E18",
+        "absatz_ids": [
+          "P9",
+          "P31"
+        ]
+      },
+      {
+        "id": "E22",
+        "name": "Ladeeinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Leitstand",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P28"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E24",
+        "name": "Bedienplatz",
+        "typ": "subsystem",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E25",
+        "name": "Bedienelemente",
+        "typ": "komponente",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Anzeigeelemente",
+        "typ": "komponente",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P11",
+          "P21"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Bodenstation",
+        "typ": "subsystem",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "E28",
+        "name": "Bodenkontrollrechner",
+        "typ": "komponente",
+        "eltern_id": "E27",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "E29",
+        "name": "Bodenantenne",
+        "typ": "komponente",
+        "eltern_id": "E27",
+        "absatz_ids": [
+          "P11",
+          "P29"
+        ]
+      },
+      {
+        "id": "E30",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P28"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E31",
+        "name": "Nutzlastschnittstelle",
+        "typ": "komponente",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E32",
+        "name": "Kameranutzlast",
+        "typ": "subsystem",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Kamera",
+        "typ": "komponente",
+        "eltern_id": "E32",
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "E34",
+        "name": "Kamerakardan",
+        "typ": "komponente",
+        "eltern_id": "E32",
+        "absatz_ids": [
+          "P13"
+        ]
+      },
+      {
+        "id": "E35",
+        "name": "Ausbringeinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E30",
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ]
+      },
+      {
+        "id": "E36",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P28"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E37",
+        "name": "Stromverteiler",
+        "typ": "komponente",
+        "eltern_id": "E36",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Leitungssatz",
+        "typ": "komponente",
+        "eltern_id": "E36",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E39",
+        "name": "Bussystem",
+        "typ": "komponente",
+        "eltern_id": "E36",
+        "absatz_ids": [
+          "P15",
+          "P29"
+        ]
+      },
+      {
+        "id": "E40",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P28"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E41",
+        "name": "Fahrzeugmanagement",
+        "typ": "subsystem",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E42",
+        "name": "Flugregler",
+        "typ": "komponente",
+        "eltern_id": "E41",
+        "absatz_ids": [
+          "P16",
+          "P17"
+        ]
+      },
+      {
+        "id": "E43",
+        "name": "Missionsrechner",
+        "typ": "komponente",
+        "eltern_id": "E41",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E44",
+        "name": "Navigation",
+        "typ": "subsystem",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P17",
+          "P29"
+        ]
+      },
+      {
+        "id": "E45",
+        "name": "Inertialmesseinheit",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P16",
+          "P17"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "GNSS-Empfänger",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E47",
+        "name": "Barometer",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P16",
+          "P17"
+        ]
+      },
+      {
+        "id": "E48",
+        "name": "Magnetometer",
+        "typ": "komponente",
+        "eltern_id": "E44",
+        "absatz_ids": [
+          "P16",
+          "P17"
+        ]
+      },
+      {
+        "id": "E49",
+        "name": "Datenverbindung",
+        "typ": "subsystem",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P17",
+          "P11"
+        ]
+      },
+      {
+        "id": "E50",
+        "name": "Fernsteuerempfänger",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P17",
+          "P31"
+        ]
+      },
+      {
+        "id": "E51",
+        "name": "Telematikeinheit",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P17"
+        ]
+      },
+      {
+        "id": "E52",
+        "name": "Videosender",
+        "typ": "komponente",
+        "eltern_id": "E49",
+        "absatz_ids": [
+          "P14",
+          "P17"
+        ]
+      },
+      {
+        "id": "E53",
+        "name": "Assistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P28"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E54",
+        "name": "Umfeldsensorik",
+        "typ": "subsystem",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E55",
+        "name": "Lidar-Sensor",
+        "typ": "komponente",
+        "eltern_id": "E54",
+        "absatz_ids": [
+          "P18",
+          "P19"
+        ]
+      },
+      {
+        "id": "E56",
+        "name": "Ultraschallsensor",
+        "typ": "komponente",
+        "eltern_id": "E54",
+        "absatz_ids": [
+          "P18",
+          "P19"
+        ]
+      },
+      {
+        "id": "E57",
+        "name": "Hinderniskameras",
+        "typ": "komponente",
+        "eltern_id": "E54",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E58",
+        "name": "Geo-Sensibilisierung",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P18",
+          "P19"
+        ]
+      },
+      {
+        "id": "E59",
+        "name": "Ausfallsicherung",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P11",
+          "P19"
+        ]
+      },
+      {
+        "id": "E60",
+        "name": "Fernidentifizierungssender",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P19"
+        ]
+      },
+      {
+        "id": "E61",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P20",
+          "P21",
+          "P28"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E62",
+        "name": "Positionsleuchten",
+        "typ": "komponente",
+        "eltern_id": "E61",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E63",
+        "name": "Antikollisionsleuchte",
+        "typ": "komponente",
+        "eltern_id": "E61",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E64",
+        "name": "FPV-Kamera",
+        "typ": "komponente",
+        "eltern_id": "E61",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E65",
+        "name": "Thermomanagement",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P22",
+          "P23",
+          "P28"
+        ],
+        "kategorie": "thermomanagement"
+      },
+      {
+        "id": "E66",
+        "name": "Batterietemperierung",
+        "typ": "komponente",
+        "eltern_id": "E65",
+        "absatz_ids": [
+          "P23"
+        ]
+      },
+      {
+        "id": "E67",
+        "name": "Elektronikkühlung",
+        "typ": "komponente",
+        "eltern_id": "E65",
+        "absatz_ids": [
+          "P22"
+        ]
+      },
+      {
+        "id": "E68",
+        "name": "Motorkühlung",
+        "typ": "komponente",
+        "eltern_id": "E65",
+        "absatz_ids": [
+          "P22"
+        ]
+      },
+      {
+        "id": "E69",
+        "name": "Kabel- und Tether-Management-System",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P24",
+          "P25",
+          "P28"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E70",
+        "name": "Tether",
+        "typ": "komponente",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "E71",
+        "name": "Tetherwinde",
+        "typ": "komponente",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P25"
+        ]
+      },
+      {
+        "id": "E72",
+        "name": "Bodenstromversorgung",
+        "typ": "komponente",
+        "eltern_id": "E69",
+        "absatz_ids": [
+          "P25"
+        ]
+      },
+      {
+        "id": "E73",
+        "name": "Bergungs- und Landesystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P26",
+          "P27",
+          "P28"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E74",
+        "name": "Landegestell",
+        "typ": "komponente",
+        "eltern_id": "E73",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E75",
+        "name": "Rettungsfallschirm",
+        "typ": "komponente",
+        "eltern_id": "E73",
+        "absatz_ids": [
+          "P27"
+        ]
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E4"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P32"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E7",
+          "E10"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P32"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E7"
+        ],
+        "absatz_ids": [
+          "P1",
+          "P5",
+          "P32"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E9",
+          "E11"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P32"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E42",
+          "E8"
+        ],
+        "absatz_ids": [
+          "P5",
+          "P17",
+          "P32"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug stabilisieren",
+        "ausgefuehrt_von": [
+          "E42",
+          "E45"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P32"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E14",
+          "E16",
+          "E17"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P32"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Elektrische Energie erzeugen",
+        "ausgefuehrt_von": [
+          "E20",
+          "E21"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P32"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Traktionsbatterie laden",
+        "ausgefuehrt_von": [
+          "E22"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P32"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E37",
+          "E38",
+          "E19"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P15",
+          "P32"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E25"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E26"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Flugbetrieb leiten",
+        "ausgefuehrt_von": [
+          "E28"
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P32"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Ladung aufnehmen",
+        "ausgefuehrt_von": [
+          "E31"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Messdaten erfassen",
+        "ausgefuehrt_von": [
+          "E33",
+          "E34"
+        ],
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Nutzlast aussetzen",
+        "ausgefuehrt_von": [
+          "E35"
+        ],
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P32"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E39",
+          "E49",
+          "E29"
+        ],
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P17",
+          "P33"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E44"
+        ],
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P33"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E15",
+          "E42"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P16",
+          "P33"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Fahrzeugumfeld erfassen",
+        "ausgefuehrt_von": [
+          "E54"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P33"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Luftraumgrenzen überwachen",
+        "ausgefuehrt_von": [
+          "E58"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P33"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Fahrzeug kenntlich machen",
+        "ausgefuehrt_von": [
+          "E60",
+          "E63"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P20",
+          "P21",
+          "P33"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E62"
+        ],
+        "absatz_ids": [
+          "P20",
+          "P21",
+          "P33"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Fahrersicht sicherstellen",
+        "ausgefuehrt_von": [
+          "E64"
+        ],
+        "absatz_ids": [
+          "P20",
+          "P21",
+          "P33"
+        ]
+      },
+      {
+        "id": "F25",
+        "name": "Betriebstemperatur regeln",
+        "ausgefuehrt_von": [
+          "E66",
+          "E67",
+          "E68"
+        ],
+        "absatz_ids": [
+          "P22",
+          "P23",
+          "P33"
+        ]
+      },
+      {
+        "id": "F26",
+        "name": "Tether ausgeben und einholen",
+        "ausgefuehrt_von": [
+          "E71"
+        ],
+        "absatz_ids": [
+          "P25",
+          "P33"
+        ]
+      },
+      {
+        "id": "F27",
+        "name": "Fahrzeug abstützen",
+        "ausgefuehrt_von": [
+          "E74"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P33"
+        ]
+      },
+      {
+        "id": "F28",
+        "name": "Flug abbrechen",
+        "ausgefuehrt_von": [
+          "E59",
+          "E75"
+        ],
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P27",
+          "P33"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E14",
+        "nach": "E37",
+        "art": "elektrisch",
+        "medium": "Gleichstrom aus der Traktionsbatterie",
+        "absatz_ids": [
+          "P9",
+          "P15",
+          "P31"
+        ],
+        "schnittstelle": "Batterieanschluss"
+      },
+      {
+        "id": "S2",
+        "von": "E37",
+        "nach": "E8",
+        "art": "elektrisch",
+        "medium": "Gleichstrom für den Hubantrieb",
+        "absatz_ids": [
+          "P7",
+          "P15",
+          "P31"
+        ],
+        "schnittstelle": "Leistungsversorgung Hubantrieb"
+      },
+      {
+        "id": "S3",
+        "von": "E8",
+        "nach": "E9",
+        "art": "elektrisch",
+        "medium": "dreiphasiger Motorstrom",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P31"
+        ]
+      },
+      {
+        "id": "S4",
+        "von": "E9",
+        "nach": "E10",
+        "art": "mechanisch",
+        "medium": "Drehmoment",
+        "absatz_ids": [
+          "P5",
+          "P7",
+          "P31"
+        ]
+      },
+      {
+        "id": "S5",
+        "von": "E10",
+        "nach": "E4",
+        "art": "mechanisch",
+        "medium": "Schub",
+        "absatz_ids": [
+          "P4",
+          "P7",
+          "P31"
+        ],
+        "schnittstelle": "Motorhalterung"
+      },
+      {
+        "id": "S6",
+        "von": "E4",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Schub und Lasten",
+        "absatz_ids": [
+          "P4",
+          "P31"
+        ]
+      },
+      {
+        "id": "S7",
+        "von": "E42",
+        "nach": "E8",
+        "art": "information",
+        "medium": "Drehzahlsollwerte",
+        "absatz_ids": [
+          "P7",
+          "P17"
+        ],
+        "schnittstelle": "Motorsteuersignal"
+      },
+      {
+        "id": "S8",
+        "von": "E45",
+        "nach": "E42",
+        "art": "information",
+        "medium": "Drehraten und Beschleunigungen",
+        "absatz_ids": [
+          "P16",
+          "P17"
+        ]
+      },
+      {
+        "id": "S9",
+        "von": "E46",
+        "nach": "E42",
+        "art": "information",
+        "medium": "Position und Geschwindigkeit",
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P31"
+        ]
+      },
+      {
+        "id": "S10",
+        "von": "E29",
+        "nach": "E50",
+        "art": "information",
+        "medium": "Steuerkommandos",
+        "absatz_ids": [
+          "P11",
+          "P17"
+        ],
+        "schnittstelle": "Steuer- und Kontrollfunkverbindung"
+      },
+      {
+        "id": "S11",
+        "von": "E51",
+        "nach": "E28",
+        "art": "information",
+        "medium": "Telemetrie",
+        "absatz_ids": [
+          "P11",
+          "P17",
+          "P31"
+        ],
+        "schnittstelle": "Steuer- und Kontrollfunkverbindung"
+      },
+      {
+        "id": "S12",
+        "von": "E52",
+        "nach": "E26",
+        "art": "information",
+        "medium": "Videobild",
+        "absatz_ids": [
+          "P10",
+          "P21",
+          "P31"
+        ],
+        "schnittstelle": "Videofunkverbindung"
+      },
+      {
+        "id": "S13",
+        "von": "E54",
+        "nach": "E42",
+        "art": "information",
+        "medium": "Abstandsdaten",
+        "absatz_ids": [
+          "P19",
+          "P31"
+        ],
+        "schnittstelle": "Bussystem"
+      },
+      {
+        "id": "S14",
+        "von": "E58",
+        "nach": "E42",
+        "art": "information",
+        "medium": "Luftraumwarnungen und Sperrgebiete",
+        "absatz_ids": [
+          "P19",
+          "P31"
+        ],
+        "schnittstelle": "Flugreglerschnittstelle"
+      },
+      {
+        "id": "S15",
+        "von": "E15",
+        "nach": "E42",
+        "art": "information",
+        "medium": "Ladezustand und Batteriezustand",
+        "absatz_ids": [
+          "P9",
+          "P31"
+        ],
+        "schnittstelle": "Bussystem"
+      },
+      {
+        "id": "S16",
+        "von": "E50",
+        "nach": "E42",
+        "art": "information",
+        "medium": "Steuerkommandos",
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P31"
+        ]
+      },
+      {
+        "id": "S17",
+        "von": "E72",
+        "nach": "E70",
+        "art": "elektrisch",
+        "medium": "Versorgungsstrom",
+        "absatz_ids": [
+          "P25"
+        ]
+      },
+      {
+        "id": "S18",
+        "von": "E70",
+        "nach": "E37",
+        "art": "elektrisch",
+        "medium": "Versorgungsstrom vom Boden",
+        "absatz_ids": [
+          "P25",
+          "P31"
+        ],
+        "schnittstelle": "Tetheranschluss"
+      },
+      {
+        "id": "S19",
+        "von": "E71",
+        "nach": "E70",
+        "art": "mechanisch",
+        "medium": "Ausgabe, Einholen und Spannen des Tethers",
+        "absatz_ids": [
+          "P25"
+        ]
+      },
+      {
+        "id": "S20",
+        "von": "E16",
+        "nach": "E11",
+        "art": "stoff",
+        "medium": "Kraftstoff",
+        "absatz_ids": [
+          "P9",
+          "P31"
+        ],
+        "schnittstelle": "Kraftstoffleitung"
+      },
+      {
+        "id": "S21",
+        "von": "E11",
+        "nach": "E20",
+        "art": "mechanisch",
+        "medium": "Drehmoment",
+        "absatz_ids": [
+          "P7",
+          "P31"
+        ],
+        "schnittstelle": "Generatorwelle"
+      },
+      {
+        "id": "S22",
+        "von": "E20",
+        "nach": "E37",
+        "art": "elektrisch",
+        "medium": "Generatorstrom",
+        "absatz_ids": [
+          "P9",
+          "P31"
+        ],
+        "schnittstelle": "Generatoranschluss"
+      },
+      {
+        "id": "S23",
+        "von": "E17",
+        "nach": "E21",
+        "art": "stoff",
+        "medium": "Wasserstoff",
+        "absatz_ids": [
+          "P9",
+          "P31"
+        ]
+      },
+      {
+        "id": "S24",
+        "von": "E21",
+        "nach": "E37",
+        "art": "elektrisch",
+        "medium": "Brennstoffzellenstrom",
+        "absatz_ids": [
+          "P9",
+          "P31"
+        ],
+        "schnittstelle": "Brennstoffzellenanschluss"
+      },
+      {
+        "id": "S25",
+        "von": "E22",
+        "nach": "E14",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P9",
+          "P31"
+        ]
+      },
+      {
+        "id": "S26",
+        "von": "E37",
+        "nach": "E19",
+        "art": "elektrisch",
+        "medium": "Batteriespannung",
+        "absatz_ids": [
+          "P9",
+          "P15",
+          "P31"
+        ],
+        "schnittstelle": "Leistungsversorgung Bordelektronik"
+      },
+      {
+        "id": "S27",
+        "von": "E19",
+        "nach": "E42",
+        "art": "elektrisch",
+        "medium": "Niedervoltversorgung",
+        "absatz_ids": [
+          "P9",
+          "P31"
+        ],
+        "schnittstelle": "Niedervoltversorgung"
+      },
+      {
+        "id": "S28",
+        "von": "E37",
+        "nach": "E31",
+        "art": "elektrisch",
+        "medium": "Nutzlastversorgung",
+        "absatz_ids": [
+          "P13",
+          "P15",
+          "P31"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      },
+      {
+        "id": "S29",
+        "von": "E31",
+        "nach": "E3",
+        "art": "mechanisch",
+        "medium": "Nutzlastmasse",
+        "absatz_ids": [
+          "P13",
+          "P31"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      },
+      {
+        "id": "S30",
+        "von": "E42",
+        "nach": "E34",
+        "art": "information",
+        "medium": "Sollwinkel und Lagedaten",
+        "absatz_ids": [
+          "P13",
+          "P31"
+        ],
+        "schnittstelle": "Bussystem"
+      },
+      {
+        "id": "S31",
+        "von": "E33",
+        "nach": "E52",
+        "art": "information",
+        "medium": "Bilddaten",
+        "absatz_ids": [
+          "P13",
+          "P31"
+        ],
+        "schnittstelle": "Videoschnittstelle"
+      },
+      {
+        "id": "S32",
+        "von": "E64",
+        "nach": "E52",
+        "art": "information",
+        "medium": "Bilddaten der Pilotensicht",
+        "absatz_ids": [
+          "P21",
+          "P31"
+        ],
+        "schnittstelle": "Videoschnittstelle"
+      },
+      {
+        "id": "S33",
+        "von": "E37",
+        "nach": "E62",
+        "art": "elektrisch",
+        "medium": "Leuchtenversorgung",
+        "absatz_ids": [
+          "P21",
+          "P31"
+        ],
+        "schnittstelle": "Leuchtenversorgung"
+      },
+      {
+        "id": "S34",
+        "von": "E3",
+        "nach": "E74",
+        "art": "mechanisch",
+        "medium": "Gewicht und Landestöße",
+        "absatz_ids": [
+          "P26",
+          "P31"
+        ],
+        "schnittstelle": "Landegestellbefestigung"
+      },
+      {
+        "id": "S35",
+        "von": "E59",
+        "nach": "E75",
+        "art": "information",
+        "medium": "Auslösesignal",
+        "absatz_ids": [
+          "P19",
+          "P27"
+        ],
+        "schnittstelle": "Auslöseschnittstelle"
+      },
+      {
+        "id": "S36",
+        "von": "E14",
+        "nach": "E66",
+        "art": "thermisch",
+        "medium": "Verlustwärme und Vorwärmung",
+        "absatz_ids": [
+          "P23",
+          "P31"
+        ],
+        "schnittstelle": "Wärmeübergang Batterie"
+      },
+      {
+        "id": "S37",
+        "von": "E8",
+        "nach": "E67",
+        "art": "thermisch",
+        "medium": "Verlustwärme",
+        "absatz_ids": [
+          "P22",
+          "P31"
+        ],
+        "schnittstelle": "Wärmeübergang Motorregler"
+      },
+      {
+        "id": "S38",
+        "von": "E9",
+        "nach": "E68",
+        "art": "thermisch",
+        "medium": "Verlustwärme",
+        "absatz_ids": [
+          "P22",
+          "P31"
+        ],
+        "schnittstelle": "Wärmeübergang Hubmotoren"
+      },
+      {
+        "id": "S39",
+        "von": "E25",
+        "nach": "E28",
+        "art": "information",
+        "medium": "Bedienereingaben",
+        "absatz_ids": [
+          "P11"
+        ]
+      },
+      {
+        "id": "S40",
+        "von": "E28",
+        "nach": "E29",
+        "art": "information",
+        "medium": "Steuerkommandos und Missionsdaten",
+        "absatz_ids": [
+          "P11"
+        ]
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "lenkung",
+        "grund": "Kein eigenes Lenksystem: Kursänderungen entstehen durch Drehzahlunterschiede der Hubantriebe, die der Flugregler vorgibt; der Schwenkservo des Tricopters gehört zum Antriebssystem."
+      },
+      {
+        "kategorie": "bremse",
+        "grund": "Ohne Räder und Rollvorgang kein Bremssystem; Verzögerung im Flug durch Neigung und Schubänderung des Hubantriebs."
+      },
+      {
+        "kategorie": "nebensysteme",
+        "grund": "Keine Druckluft-, Hydraulik- oder Nebenabtriebe; die Bodenausrüstung ist Ladeeinrichtung, Leitstand und Kabel- und Tether-Management-System zugeordnet."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E7",
+        "bezeichnung": "Rotoranzahl und Rotoranordnung",
+        "alternativen": [
+          "Tricopter mit geschwenktem Motorträger",
+          "Quadrocopter",
+          "Hexacopter",
+          "Octocopter",
+          "Koaxialanordnung mit zwei gegenläufigen Motoren je Ausleger"
+        ],
+        "auswahlkriterien": [
+          "Ausfalltoleranz bei Verlust eines Hubantriebs",
+          "Nutzlastmasse",
+          "Kompaktheit und Transportmaß",
+          "Wirkungsgrad des Hubantriebs",
+          "Teilezahl und Kosten"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E4",
+            "beschreibung": "Anzahl, Länge und Winkel der Ausleger ändern sich."
+          },
+          {
+            "element_id": "E42",
+            "beschreibung": "Mischer und Regelparameter des Flugreglers sowie die Ausfallstrategie ändern sich."
+          },
+          {
+            "element_id": "E59",
+            "beschreibung": "Bei Hexa- und Octocoptern kann die Ausfallsicherung den Ausfall eines Hubantriebs ausregeln statt den Flug abzubrechen."
+          },
+          {
+            "element_id": "E14",
+            "beschreibung": "Leistungsbedarf und damit Auslegung der Traktionsbatterie ändern sich."
+          },
+          {
+            "element_id": "E38",
+            "beschreibung": "Zahl der Motor- und Signalleitungen im Leitungssatz ändert sich."
+          }
+        ],
+        "absatz_ids": [
+          "P6",
+          "P7"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E12",
+        "bezeichnung": "Energieversorgungsart",
+        "alternativen": [
+          "batterieelektrisch mit Traktionsbatterie",
+          "kabelgebunden über Tether und Bodenstromversorgung",
+          "hybrid mit Kraftstofftank, Verbrennungsmotor und Generator",
+          "Brennstoffzelle mit Wasserstofftank und Brennstoffzellensystem"
+        ],
+        "auswahlkriterien": [
+          "geforderte Flugdauer",
+          "Einsatzradius und Ortsfestigkeit",
+          "Lärm und Emissionen",
+          "Betankungs- und Ladeaufwand",
+          "Masse und Bauraum"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E11",
+            "beschreibung": "Nur die Hybridbauweise enthält einen Verbrennungsmotor im Antriebssystem."
+          },
+          {
+            "element_id": "E65",
+            "beschreibung": "Hybrid- und Brennstoffzellenbauweisen verlangen zusätzliche Wärmeabfuhr."
+          },
+          {
+            "element_id": "E69",
+            "beschreibung": "Die kabelgebundene Bauweise fügt Tether, Tetherwinde und Bodenstromversorgung hinzu."
+          },
+          {
+            "element_id": "E3",
+            "beschreibung": "Bauraum und Befestigung für Tank, Generator, Brennstoffzelle oder Tetheranschluss am Zentralrahmen."
+          },
+          {
+            "element_id": "E23",
+            "beschreibung": "Bodenausrüstung des Leitstands wird um Betankung oder Tetherbodenstation erweitert."
+          }
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P24",
+          "P25"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E2",
+        "bezeichnung": "Rahmenform und Klappbarkeit",
+        "alternativen": [
+          "Plus-Form",
+          "X-Form",
+          "H-Form",
+          "klappbare Ausleger"
+        ],
+        "auswahlkriterien": [
+          "freies Sichtfeld der Kamera",
+          "Einfachheit der Achszuordnung im Flugregler",
+          "Transportmaß",
+          "Steifigkeit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E42",
+            "beschreibung": "Die Zuordnung der Motoren zu Roll- und Nickachse im Mischer ändert sich."
+          },
+          {
+            "element_id": "E33",
+            "beschreibung": "In der X-Form verdeckt kein Propeller das Kamerabild nach vorn."
+          },
+          {
+            "element_id": "E38",
+            "beschreibung": "Klappbare Ausleger verlangen Leitungsführung über Gelenke."
+          }
+        ],
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E40",
+        "bezeichnung": "Führungsart",
+        "alternativen": [
+          "manuelle Fernsteuerung in Sichtweite",
+          "Steuerung nach Videobild (FPV)",
+          "automatisierter Wegpunktflug"
+        ],
+        "auswahlkriterien": [
+          "Einsatzentfernung und Sichtverbindung",
+          "Qualifikation des Bedieners",
+          "Wiederholbarkeit der Flugwege",
+          "zulässige Betriebskategorie"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E44",
+            "beschreibung": "Wegpunktflug verlangt Satellitennavigation und Höhenmessung."
+          },
+          {
+            "element_id": "E28",
+            "beschreibung": "Wegpunktflug verlangt Missionsplanung im Bodenkontrollrechner."
+          },
+          {
+            "element_id": "E59",
+            "beschreibung": "Automatisierte Flüge verlangen eine umfassendere Ausfallsicherung."
+          },
+          {
+            "element_id": "E64",
+            "beschreibung": "Steuerung nach Videobild verlangt FPV-Kamera und latenzarmen Videosender."
+          },
+          {
+            "element_id": "E54",
+            "beschreibung": "Ohne Sichtverbindung gewinnt die Umfeldsensorik an Bedeutung."
+          }
+        ],
+        "absatz_ids": [
+          "P10",
+          "P17"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E30",
+        "bezeichnung": "Nutzlastart",
+        "alternativen": [
+          "Kameranutzlast mit Kamerakardan",
+          "Mess- und Vermessungssensorik",
+          "Ausbringeinrichtung zum Abwerfen oder Versprühen"
+        ],
+        "auswahlkriterien": [
+          "Missionsaufgabe",
+          "Nutzlastmasse",
+          "Schwerpunktänderung im Flug",
+          "zulässige Betriebskategorie"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E7",
+            "beschreibung": "Schwere Nutzlasten verlangen Schubreserve und gegebenenfalls mehr Rotoren."
+          },
+          {
+            "element_id": "E42",
+            "beschreibung": "Abwurf oder Sprühen verändern Masse und Schwerpunkt, die der Flugregler ausregeln muss."
+          },
+          {
+            "element_id": "E31",
+            "beschreibung": "Mechanische, elektrische und Datenbelegung der Nutzlastschnittstelle ändern sich."
+          },
+          {
+            "element_id": "E23",
+            "beschreibung": "Der Leitstand braucht Bedienung und Anzeige für die Nutzlast."
+          }
+        ],
+        "absatz_ids": [
+          "P12",
+          "P13"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Muss die Kamera nach vorn ein freies Sichtfeld haben, und soll der Rahmen für den Transport klappbar sein?",
+        "element_ids": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Rahmenform, Gelenke im Lastpfad und Leitungsführung ab.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Muss der Multicopter nach Ausfall eines Hubantriebs noch kontrolliert weiterfliegen oder landen können?",
+        "element_ids": [
+          "E6",
+          "E7",
+          "E59"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängt ab, ob ein Quadrocopter genügt oder Hexacopter, Octocopter oder Koaxialanordnung nötig sind.",
+        "variante_ids": [
+          "V1"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Welche Nutzlastmasse muss der Multicopter tragen, und wie kompakt muss er für Transport und Einsatzort sein?",
+        "element_ids": [
+          "E7",
+          "E30"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Rotorzahl, Rotordurchmesser und Antriebsleistung ab.",
+        "variante_ids": [
+          "V1",
+          "V5"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Welche Flugdauer wird gefordert, und darf der Multicopter ortsfest am Tether oder mit Kraftstoff oder Wasserstoff betrieben werden?",
+        "element_ids": [
+          "E12",
+          "E69"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängt ab, ob batterieelektrisch, kabelgebunden, hybrid oder mit Brennstoffzelle versorgt wird.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Wird die Traktionsbatterie im Einsatz gewechselt oder im Fluggerät geladen?",
+        "element_ids": [
+          "E14",
+          "E22"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Batteriebefestigung, Ladeeinrichtung und Bodenausrüstung ab."
+      },
+      {
+        "id": "K6",
+        "frage": "Genügt eine Handfernsteuerung, oder wird eine Bodenstation mit Missionsplanung, gegebenenfalls in einem Fahrzeug, benötigt?",
+        "element_ids": [
+          "E23",
+          "E27",
+          "E28"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Aufbau des Leitstands und Umfang der Telemetrie ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Welche Nutzlasten müssen getragen werden, und soll Material im Flug abgeworfen oder versprüht werden?",
+        "element_ids": [
+          "E30",
+          "E35"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Nutzlastschnittstelle, Schubreserve und die erforderliche Betriebskategorie ab.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K8",
+        "frage": "Müssen Nutzlasten anderer Hersteller über eine offengelegte Strom- und Busschnittstelle angeschlossen werden können?",
+        "element_ids": [
+          "E36",
+          "E39",
+          "E31"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Davon hängen Steckerbelegung, Busprotokoll und Stromverteiler ab."
+      },
+      {
+        "id": "K9",
+        "frage": "Soll der Multicopter manuell in Sichtweite, nach Videobild oder automatisiert nach Wegpunkten fliegen?",
+        "element_ids": [
+          "E40",
+          "E42",
+          "E44"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Navigationssensorik, Missionsplanung und Ausfallsicherung ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K10",
+        "frage": "Muss der Multicopter auch ohne Satellitenempfang, etwa in Innenräumen oder unter Brücken, Position halten können?",
+        "element_ids": [
+          "E44",
+          "E54"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängt ab, ob kamera- oder lidargestützte Ortung zusätzlich nötig ist."
+      },
+      {
+        "id": "K11",
+        "frage": "In welchem Rechtsraum und in welcher Betriebskategorie soll der Multicopter eingesetzt werden?",
+        "element_ids": [
+          "E53",
+          "E58",
+          "E60"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Fernidentifizierung, Geo-Sensibilisierung, Höhenbegrenzung und Nachweisumfang ab."
+      },
+      {
+        "id": "K12",
+        "frage": "Wie soll der Multicopter auf Verlust der Datenverbindung reagieren: Rückkehr zum Startpunkt, Landung am Ort oder Schweben?",
+        "element_ids": [
+          "E59",
+          "E42"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Ausfalllogik, Energiereserve und Anforderungen an die Navigation ab."
+      },
+      {
+        "id": "K13",
+        "frage": "Ist Betrieb bei Nacht oder ohne direkte Sicht auf das Fluggerät vorgesehen?",
+        "element_ids": [
+          "E61",
+          "E62",
+          "E63",
+          "E64"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Leuchtenausstattung und der Bedarf an einer FPV-Kamera ab.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K14",
+        "frage": "In welchem Bereich der Umgebungstemperatur muss der Multicopter starten und fliegen können?",
+        "element_ids": [
+          "E65",
+          "E66"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Batterietemperierung und Kühlung der Motorregler ab."
+      },
+      {
+        "id": "K15",
+        "frage": "Welche Steighöhe muss der kabelgebundene Multicopter erreichen, und soll die Tetherwinde auf einem Fahrzeug mitfahren?",
+        "element_ids": [
+          "E69",
+          "E70",
+          "E71"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Davon hängen Tetherlänge, Leitungsquerschnitt und Ausführung der Bodenstation ab.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K16",
+        "frage": "Wird ein Rettungsfallschirm für Flüge über Menschen gefordert?",
+        "element_ids": [
+          "E73",
+          "E75"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Masse, Bauraum am Zentralrahmen und eine unabhängige Auslöselogik ab."
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "thema": "Strukturfestigkeit und Transportmaß",
+        "kenngroessen": [
+          "Bruchlast der Ausleger",
+          "Sicherheitsfaktor",
+          "Steifigkeit",
+          "Transportabmessungen",
+          "Leermasse"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Delegierte Verordnung (EU) 2019/945, Anforderungen an Klasse C1 (mechanische Festigkeit), EU",
+            "quellen_id": "Q6",
+            "fundstelle": "Anhang, Teil 2, Nr. 5"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E6",
+          "E7"
+        ],
+        "thema": "Schubreserve und Ausfalltoleranz",
+        "kenngroessen": [
+          "Schub-Gewicht-Verhältnis",
+          "Steiggeschwindigkeit",
+          "Steuerbarkeit nach Ausfall eines Hubantriebs",
+          "Höchstabflugmasse"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Delegierte Verordnung (EU) 2019/945, Klasse C1 (sichere Steuerbarkeit auch nach Systemausfall), EU",
+            "quellen_id": "Q6",
+            "fundstelle": "Anhang, Teil 2, Nr. 4"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E7",
+          "E10"
+        ],
+        "thema": "Lärm",
+        "kenngroessen": [
+          "A-bewerteter Schallleistungspegel"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Delegierte Verordnung (EU) 2019/945, Klasse C1 (garantierter Schallleistungspegel außer bei Starrflüglern), EU",
+            "quellen_id": "Q6",
+            "fundstelle": "Anhang, Teil 2, Nr. 8 und 9"
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E12",
+          "E14",
+          "E15"
+        ],
+        "thema": "Flugdauer und Energiereserve",
+        "kenngroessen": [
+          "Flugzeit",
+          "Energieinhalt der Traktionsbatterie",
+          "Ladezeit",
+          "Warnschwelle für niedrigen Ladezustand",
+          "Nennspannung"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Delegierte Verordnung (EU) 2019/945, Klasse C1 (Warnung bei niedrigem Batteriestand, Begrenzung der Nennspannung), EU",
+            "quellen_id": "Q6",
+            "fundstelle": "Anhang, Teil 2, Nr. 10 und 15"
+          }
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E23",
+          "E25",
+          "E26"
+        ],
+        "thema": "Bedienung und Lagebild am Leitstand",
+        "kenngroessen": [
+          "Funkreichweite",
+          "Latenz des Videobilds",
+          "angezeigte Flugparameter",
+          "Warnmeldungen"
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E30",
+          "E31",
+          "E34"
+        ],
+        "thema": "Nutzlastaufnahme und Ausbringung",
+        "kenngroessen": [
+          "Nutzlastmasse",
+          "Bildstabilisierung",
+          "Schnittstellenbelegung",
+          "Ausbringmenge"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Durchführungsverordnung (EU) 2019/947, offene Kategorie ohne gefährliche Güter und ohne Abwurf, EU",
+            "quellen_id": "Q7",
+            "fundstelle": "Artikel 4 Absatz 1 Buchstabe f"
+          }
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E36",
+          "E37",
+          "E39"
+        ],
+        "thema": "Bordnetz und elektromagnetische Verträglichkeit",
+        "kenngroessen": [
+          "Strombelastbarkeit des Stromverteilers",
+          "Leitungsquerschnitt",
+          "Störfestigkeit von Magnetometer und Satellitenempfang",
+          "Busbandbreite"
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E40",
+          "E42",
+          "E44"
+        ],
+        "thema": "Flugleistung und Navigation",
+        "kenngroessen": [
+          "Höchstgeschwindigkeit im Horizontalflug",
+          "Höhe über Startpunkt",
+          "Positionsgenauigkeit im Schwebeflug",
+          "Windtoleranz"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Delegierte Verordnung (EU) 2019/945, Klasse C1 (Höchstgeschwindigkeit, Höhenbegrenzung), EU",
+            "quellen_id": "Q6",
+            "fundstelle": "Anhang, Teil 2, Nr. 2 und 3"
+          }
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E53",
+          "E58",
+          "E59",
+          "E60"
+        ],
+        "thema": "Fernidentifizierung, Geo-Sensibilisierung und Verbindungsverlust",
+        "kenngroessen": [
+          "ausgesendete Identifizierungsdaten",
+          "Aktualität der Luftraumdaten",
+          "Reaktion bei Verbindungsverlust",
+          "Erfassungsreichweite der Umfeldsensorik"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Delegierte Verordnung (EU) 2019/945, Klasse C1 (Verbindungsverlust, direkte Fernidentifizierung, Geo-Sensibilisierung), EU",
+            "quellen_id": "Q6",
+            "fundstelle": "Anhang, Teil 2, Nr. 7, 12 und 13"
+          }
+        ]
+      },
+      {
+        "id": "R10",
+        "element_ids": [
+          "E61",
+          "E62",
+          "E63"
+        ],
+        "thema": "Erkennbarkeit und Steuerbarkeit bei Nacht",
+        "kenngroessen": [
+          "Sichtbarkeit der Leuchten",
+          "Unterscheidbarkeit von bemannten Luftfahrzeugen",
+          "Bildlatenz der FPV-Kamera"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Delegierte Verordnung (EU) 2019/945, Klasse C1 (Leuchten), EU",
+            "quellen_id": "Q6",
+            "fundstelle": "Anhang, Teil 2, Nr. 16"
+          }
+        ]
+      },
+      {
+        "id": "R11",
+        "element_ids": [
+          "E65",
+          "E66",
+          "E67",
+          "E68"
+        ],
+        "thema": "Betriebstemperatur",
+        "kenngroessen": [
+          "Umgebungstemperaturbereich",
+          "Grenztemperatur der Traktionsbatterie",
+          "Grenztemperatur von Motorreglern und Hubmotoren"
+        ]
+      },
+      {
+        "id": "R12",
+        "element_ids": [
+          "E69",
+          "E70",
+          "E71"
+        ],
+        "thema": "Tetherbetrieb",
+        "kenngroessen": [
+          "Tetherlänge",
+          "Zugfestigkeit des Tethers",
+          "übertragbare Leistung",
+          "Ausgabe- und Einholgeschwindigkeit"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "Delegierte Verordnung (EU) 2019/945, Klasse C3 (kabelgebundene Luftfahrzeuge), EU",
+            "quellen_id": "Q6",
+            "fundstelle": "Anhang, Teil 4, Nr. 4"
+          }
+        ]
+      },
+      {
+        "id": "R13",
+        "element_ids": [
+          "E73",
+          "E74",
+          "E75"
+        ],
+        "thema": "Landung und Flugabbruch",
+        "kenngroessen": [
+          "zulässige Landestoßlast",
+          "Bodenfreiheit der Nutzlast",
+          "Sinkgeschwindigkeit am Rettungsfallschirm",
+          "Auslösezeit"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Recherchebedarf Regelwerke EU: konsolidierte Fassung der Verordnungen (EU) 2019/945 und 2019/947 einschließlich der Änderungsverordnung (EU) 2020/1058 abrufen; im Lauf wurde nur die Amtsblattfassung von 2019 gelesen, die Klassenanforderungen in P18, P20 und P24 können sich geändert haben.",
+    "Recherchebedarf Regelwerke USA: FAA-Unterlagen zu 14 CFR Part 107 und Remote ID für kleine Multicopter abrufen (Suchbegriff „FAA Part 107 small unmanned aircraft remote ID“), damit Anforderungsthemen auch für die USA belegt werden können.",
+    "Recherchebedarf Thermomanagement: Fachliteratur zu Kühlung von Motorreglern und Vorwärmen von Traktionsbatterien bei Multicoptern suchen (Suchbegriffe „multirotor ESC thermal management“, „drone battery preheating cold weather“); P22 und P23 sind bisher Herleitung und Modellwissen.",
+    "Recherchebedarf Rettungsfallschirm: Norm- oder Behördenunterlagen zu Fallschirmsystemen für kleine unbemannte Luftfahrzeuge suchen (Suchbegriff „ASTM F3322 parachute small unmanned aircraft“); P27 beruht auf Modellwissen.",
+    "Recherchebedarf Tether-Systeme: Fachliteratur zum Aufbau kabelgebundener Multicopter mit Winde, Leistungs- und Datenübertragung suchen (Suchbegriff „tethered multirotor power over tether winch system“); P25 ist bisher Herleitung.",
+    "Recherchebedarf Hybrid- und Brennstoffzellenmulticopter: Primärquelle zum Systemaufbau suchen (Suchbegriffe „hydrogen fuel cell multirotor UAV architecture“, „hybrid gas-electric multicopter generator“); der Aufbau in P9 ist hergeleitet."
+  ]
+}

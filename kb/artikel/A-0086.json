@@ -1,0 +1,2789 @@
+{
+  "schema_version": "2.3",
+  "artikel_id": "A-0086",
+  "artikeltyp": "blatt",
+  "titel": "AUV (autonomes Unterwasserfahrzeug)",
+  "betrachtungsumfang": "Generische Referenzarchitektur des autonomen Unterwasserfahrzeugs (AUV) ohne Kabelverbindung zur Oberfläche für Vermessung, Inspektion und Forschung, in Marschfahrtbauweise (torpedoförmiger Rumpf, Heckpropeller, Ruderflossen) und Schwebebauweise (mehrere Thruster), vom tragbaren bis zum schiffsgestützten Fahrzeug, einschließlich Leitstand sowie Aussetz- und Bergeeinrichtung. Betrachtete Antriebsart: batterieelektrisch (Energiespeicher Traktionsbatterie, Energiewandler Traktionsmaschine beziehungsweise Thruster). Ausgeschlossen: Unterwassergleiter mit Auftriebsantrieb, Brennstoffzellen-, Halbbrennstoffzellen-, Solar- und luftunabhängige Verbrennungsantriebe, ferngesteuerte Fahrzeuge mit Kabel (ROV), Torpedos und militärische Wirkmittel.",
+  "status": "geprueft",
+  "quellenzugriff": "ja",
+  "kindartikel_ids": [],
+  "quellen": [
+    {
+      "quellen_id": "Q1",
+      "titel": "Autonomous underwater vehicle",
+      "urheber": "Wikipedia (englischsprachig)",
+      "stand": null,
+      "url": "https://en.wikipedia.org/wiki/Autonomous_underwater_vehicle",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q2",
+      "titel": "Autonomes Unterwasserfahrzeug",
+      "urheber": "Wikipedia (deutschsprachig)",
+      "stand": null,
+      "url": "https://de.wikipedia.org/wiki/Autonomes_Unterwasserfahrzeug",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "nachschlagewerk"
+    },
+    {
+      "quellen_id": "Q3",
+      "titel": "What is an AUV? (Ocean Fact)",
+      "urheber": "NOAA Ocean Exploration",
+      "stand": "2020-09-29",
+      "url": "https://oceanexplorer.noaa.gov/facts/auv.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q4",
+      "titel": "Autonomous Underwater Vehicles (Science & Technology for Exploration)",
+      "urheber": "NOAA Ocean Exploration",
+      "stand": "2026-10-14",
+      "url": "https://oceanexplorer.noaa.gov/technology/subs/auvs/auvs.html",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "behoerde"
+    },
+    {
+      "quellen_id": "Q5",
+      "titel": "Design and Experiments with LoCO AUV: A Low Cost Open-Source Autonomous Underwater Vehicle",
+      "urheber": "C. Edge, S. S. Enan, M. Fulton, J. Hong, J. Mo u. a., University of Minnesota (arXiv:2003.09041)",
+      "stand": "2020-03-19",
+      "url": "https://arxiv.org/abs/2003.09041",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "fachliteratur"
+    },
+    {
+      "quellen_id": "Q6",
+      "titel": "Design and Development of the MeCO Open-Source Autonomous Underwater Vehicle",
+      "urheber": "D. Widhalm, C. Ohnsted, C. Knutson u. a., University of Minnesota (arXiv:2503.10928)",
+      "stand": "2025-03-13",
+      "url": "https://arxiv.org/abs/2503.10928",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "fachliteratur"
+    },
+    {
+      "quellen_id": "Q7",
+      "titel": "A new era of digital underwater communications",
+      "urheber": "NATO, Centre for Maritime Research and Experimentation (CMRE)",
+      "stand": "2017-04-27",
+      "url": "https://www.nato.int/cps/en/natohq/news_143247.htm",
+      "abgerufen": true,
+      "abrufdatum": "2026-11-26",
+      "quellentyp": "behoerde"
+    }
+  ],
+  "abschnitte": [
+    {
+      "ueberschrift": "Einleitung",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P1",
+          "text": "Ein autonomes Unterwasserfahrzeug (AUV) ist ein Roboter, der sich ohne fortlaufende Eingaben eines Bedieners unter Wasser bewegt; anders als ferngesteuerte Fahrzeuge (ROV) hat es keine physische Verbindung zum Bediener. Operatoren auf einem Schiff oder an Land legen fest, wo, wann und was es aufnimmt, und es speichert alle Daten an Bord, bis sie nach der Bergung ausgelesen werden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Einleitung (Definition und Abgrenzung zu ROV und Unterwassergleitern)"
+            },
+            {
+              "quellen_id": "Q3",
+              "fundstelle": "Absätze zwei und drei (keine physische Verbindung, Programmierung durch Operatoren, Datenspeicherung an Bord)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P2",
+          "text": "Architekturell ist das AUV ein Gesamtsystem, das im Tauchgang Fortbewegung, Energieversorgung, Navigation und Messung allein trägt und nur vor und nach dem Einsatz eng mit Leitstand und Begleitplattform verbunden ist. Seine Systeme sind über mechanische, elektrische, informationstechnische, thermische und akustische Schnittstellen gekoppelt. Betrachtet werden die Marschfahrtbauweise mit Torpedorumpf, Heckpropeller und Ruderflossen und die Schwebebauweise mit mehreren Thrustern, zerlegt in Hauptsysteme, Subsysteme und Komponenten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "Q1: Abschnitt Vehicle designs (Torpedoform, abweichende Formen)",
+              "Q3: AUV können anhalten und schweben",
+              "Ohne Kabel muss jede Funktion an Bord ausgeführt werden"
+            ],
+            "schluss": "Das AUV ist als abgeschlossenes Gesamtsystem mit zeitweisen Schnittstellen zu Leitstand und Begleitplattform zu modellieren, in zwei Grundbauweisen."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugstruktur",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E2",
+      "absaetze": [
+        {
+          "absatz_id": "P3",
+          "text": "Die meisten AUV sind Vermessungs- oder Marschfahrt-AUV mit zylindrischem oder torpedoförmigem Rumpf und angetriebenem Propeller, dem besten Kompromiss aus Größe, nutzbarem Volumen, hydrodynamischer Effizienz und Handhabbarkeit; einige sind modular aufgebaut, sodass Betreiber Komponenten leicht tauschen können. Beim Forschungs-AUV LoCO sitzen die Komponenten in zwei wasserdichten Gehäusen mit Kabelöffnungen im hinteren Deckel, die sogenannte Penetratoren verschließen; eine Tragstruktur verbindet die Gehäuse und trägt die Thruster.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Vehicle designs, Absatz zur Survey-Klasse (Zylinder- oder Torpedoform, Modularität, abweichende Formen)"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitte 3.1 Overall System Layout und 3.2 Watertight Enclosures and 3D printed substructure"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P4",
+          "text": "Die Fahrzeugstruktur trägt alle Bauteile und schützt die nicht druckfesten Bauteile vor dem Wasserdruck; diese brauchen ein Druckgehäuse oder eine Druckkompensation. Das Druckgehäuse hat je eine Endkappe, durch die jede Leitung über eine Kabeldurchführung nach außen führt. Marschfahrt-AUV kommen in zwei Bauweisen vor: Entweder bildet das Druckgehäuse selbst den tragenden Außenrumpf, oder eine freiflutende Außenhülle gibt die Form und umschließt innenliegende Druckbehälter. Außenhülle und Tragrahmen sind damit bauweisenabhängig; wo ein Tragrahmen vorhanden ist, trägt er Antrieb, Auftriebskörper, Sensoren und Hebepunkt und leitet Schub-, Ruder- und Hubkräfte ab. Ob geschlossener Torpedorumpf oder offener Rahmen mit mehreren Gehäusen, bestimmt die Anordnung von Antrieb, Lenksystem und Nutzlast.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "Nicht druckfeste Bauteile brauchen ein Druckgehäuse oder eine Druckkompensation",
+              "Jede Kraft muss in eine tragende Struktur eingeleitet werden",
+              "Ein Druckgehäuse kann selbst tragend sein oder in einer freiflutenden Hülle liegen"
+            ],
+            "schluss": "Die Fahrzeugstruktur gliedert sich in Druckgehäuse mit Endkappen und Kabeldurchführungen sowie, je nach Bauweise, Außenhülle und Tragrahmen; Rumpfbauweise und Druckaufnahme sind strukturändernde Varianten."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P31",
+          "text": "Bei der druckkompensierten Bauweise liegen Elektronik und Traktionsbatterie nicht in einem großen Druckgehäuse, sondern ölgefüllt und druckausgeglichen im Wasser; Auftriebsmaterial ersetzt dann den Auftrieb, den sonst das Druckgehäuse liefert. Das spart Gehäusewand und Endkappen, verlangt aber druckfeste Bauteile, druckausgleichende Behälter und mehr Auftriebskörper, und an die Stelle einzelner Kabeldurchführungen treten druckausgeglichene Leitungsübergänge. Welche Druckaufnahme passt, hängt von Einsatztiefe, Masse und Auftriebsbedarf sowie der Zugänglichkeit für die Wartung ab.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "Ein mit inkompressibler Flüssigkeit gefülltes, druckausgeglichenes Bauteil erfährt keine Druckdifferenz",
+              "Ohne großes Druckgehäuse fehlt dessen Verdrängung als Auftrieb"
+            ],
+            "schluss": "Druckgehäuse oder druckkompensierte, ölgefüllte Komponenten mit Auftriebsmaterial sind eine strukturändernde Variante mit Folgen für Druckgehäuse, Auftriebskörper, Batteriesystem und Kabeldurchführungen."
+          },
+          "sicherheit": "gering",
+          "aussagetyp": "variante",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Auftriebs- und Trimmsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E8",
+      "absaetze": [
+        {
+          "absatz_id": "P5",
+          "text": "Beim Forschungs-AUV MeCO nehmen die Gehäuse Ballast auf, mit dem sich der Schwerpunkt anpassen lässt: Tief liegender Ballast macht das Fahrzeug vertikal stabil, ein Schwerpunkt nahe dem Auftriebsmittelpunkt lässt es beliebige Lagen halten; für Salzwasser wurde es neu ballastiert. Unterwassergleiter verändern Auftrieb und Trimm im Betrieb, indem eine Pumpe Wasser aufnimmt oder ausstößt und der Massenschwerpunkt verlagert wird.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Abschnitt Physical Characteristics (Ballast und Schwerpunkt) und Abschnitt Movement (Neuballastierung für Salzwasser)"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Propulsion, Absatz zu Unterwassergleitern"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P6",
+          "text": "Das Auftriebs- und Trimmsystem stellt die Schwimmlage ein. Auftriebskörper gleichen das Gewicht von Gehäusen, Antrieb und Nutzlast aus, Trimmballast legt vor dem Einsatz den Schwerpunkt fest und gleicht die Wasserdichte aus, ein Abwurfgewicht lässt das Fahrzeug im Notfall ohne Antrieb aufsteigen. Fest eingestellter, leicht positiver Auftrieb bringt das Fahrzeug bei Antriebsausfall nach oben, kostet aber dauernd Abtriebsschub; eine variable Auftriebseinheit nach dem Prinzip der Unterwassergleiter braucht Energie und Stellbefehle des Fahrzeugmanagements.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P5",
+              "P22",
+              "Ein Körper mit positivem Auftrieb steigt ohne Vortrieb auf",
+              "Die variable Auftriebseinheit ist von Unterwassergleitern übertragen (P5)"
+            ],
+            "schluss": "Auftriebskörper, Trimmballast und Abwurfgewicht bilden das Grundsystem; feste oder variable Auftriebseinstellung ist eine Variante mit Folgen für Antrieb, Energie und Steuerung."
+          },
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Antriebssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E12",
+      "absaetze": [
+        {
+          "absatz_id": "P7",
+          "text": "Manche AUV nutzen einen bürstenbehafteten oder bürstenlosen Elektromotor mit Getriebe, Radialwellendichtung und Propeller, der von einer Düse umgeben sein kann, andere zur Wahrung der Modularität eigenständige Thruster-Einheiten. Bei LoCO treiben bürstenlose Gleichstrommotoren die Propeller an; elektronische Drehzahlsteller regeln sie über Pulsweitenmodulation und werden von einem Autopiloten angesteuert.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Propulsion, Absatz eins"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt 3.4 Thruster Control Systems"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P8",
+          "text": "Das Antriebssystem wandelt elektrische Energie in Schub. In der Marschfahrtbauweise führt der Hauptantrieb von der Traktionsmaschine über ein Getriebe, falls vorhanden, und die Welle durch eine Wellendichtung zum Propeller am Heck; ein Motorregler setzt die Sollwerte des Fahrzeugmanagements in Drehzahl um. In der Schwebebauweise ersetzen mehrere Thruster den Hauptantrieb und erlauben Fahrt in mehreren Achsen und Positionshalten. In der Mischbauweise behält das Marschfahrt-AUV Heckpropeller und Ruderflossen und erhält zusätzliche Quer- oder Tunnelthruster für Schweben und Positionshalten. Damit ändern sich Lenksystem, Schubverteilung und Befestigung am Tragrahmen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P7",
+              "Q3: AUV können anhalten und schweben",
+              "Eine Welle aus einem trockenen Gehäuse ins Wasser braucht eine Dichtung",
+              "Ruderflossen wirken nur bei Anströmung, Schweben braucht Schub quer zur Fahrtrichtung"
+            ],
+            "schluss": "Hauptantrieb mit Heckpropeller und modulare Thruster sind die beiden Antriebsanordnungen; beide brauchen Motorregler und Sollwerte aus der Fahrzeugsteuerung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Lenksystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E20",
+      "absaetze": [
+        {
+          "absatz_id": "P9",
+          "text": "Das Lenksystem ändert Kurs und Tiefe des Marschfahrt-AUV: Ruderflossen am Heck wirken als Seiten- und Höhenruder, eine Rudermaschine verstellt sie nach Sollwerten des Fahrzeugmanagements, der Tragrahmen nimmt die Kräfte auf. Da eine Ruderflosse nur bei Anströmung wirkt, ist das Fahrzeug bei geringer Fahrt kaum steuerbar. Als Varianten ohne Quellenbeleg kommen ein schwenkbarer Propeller oder die Schubdifferenz mehrerer Thruster in Frage; bei Schubdifferenz geht das Lenksystem in Antriebssystem und Fahrzeugmanagement auf.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P3",
+              "P8",
+              "Hydrodynamische Ruderkraft entsteht nur bei Relativgeschwindigkeit zum Wasser"
+            ],
+            "schluss": "Ruderflossen mit Rudermaschine bilden das Lenksystem der Marschfahrtbauweise; die Kursführung ist eine Variante, bei Schubdifferenz entfällt ein eigenes Lenksystem."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Energieversorgungssystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E23",
+      "absaetze": [
+        {
+          "absatz_id": "P10",
+          "text": "Die gesamte für einen Einsatz benötigte Energie muss an Bord mitgeführt werden, vorzugsweise in Batterien und Akkumulatoren; eingesetzt werden auch Brennstoffzellen und luftunabhängige Dieselmotoren. Die meisten AUV nutzen wiederaufladbare Lithium-Ionen-, Lithium-Polymer- oder Nickel-Metallhydrid-Batterien mit einem Batteriemanagementsystem; Primärbatterien bieten etwa die doppelte Ausdauer bei erheblichen Mehrkosten je Einsatz.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Technische Voraussetzungen, erster Punkt (Stromversorgung)"
+            },
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Power"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P11",
+          "text": "Das Energieversorgungssystem speichert die Energie für den ganzen Tauchgang. Im Batteriesystem überwacht das Batteriemanagementsystem die Zellen der Traktionsbatterie und meldet den Ladezustand an das Fahrzeugmanagement. Ein Gleichspannungswandler versorgt Rechner und Sensoren, die Ladeeinrichtung an Deck oder in einer Station lädt zwischen den Tauchgängen. Ob im Fahrzeug geladen, ein Batteriemodul getauscht oder eine Primärbatterie ersetzt wird, ändert Zugang zum Druckgehäuse, Umlaufzeit und Trimm.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P10",
+              "P16",
+              "Ein Fahrzeug ohne Kabel hat außer dem Speicher keine Energiequelle",
+              "Unterschiedliche Verbraucher brauchen unterschiedliche Spannungen"
+            ],
+            "schluss": "Batteriesystem, Gleichspannungswandler und Ladeeinrichtung bilden das Energieversorgungssystem; die Speicherart ist eine Variante mit Folgen für Struktur, Leitstand und Trimm."
+          },
+          "sicherheit": "hoch",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Leitstand",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E29",
+      "absaetze": [
+        {
+          "absatz_id": "P12",
+          "text": "Forschende legen Bahn und Mission vor dem Tauchgang fest, setzen das AUV aus, bergen es später und laden die erhobenen Daten zur Auswertung herunter. Bei vernetzten Unterwasserrobotern kann der Einsatz bei Bedarf von Ingenieuren in einem Leitraum an Land geführt werden, die die gesamte Kommunikation überwachen; die Verbindung zum Land stellen Gateway-Bojen an der Wasseroberfläche her, die per Funk mit Unterstützungsplattformen oder Satelliten verbunden sind.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Absatz nach dem Orpheus-Bild (Missionsplanung vor dem Tauchgang, Bergung und Datenauslesung)"
+            },
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Abschnitt A network of marine robots (Leitraum an Land, Gateway-Bojen)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P13",
+          "text": "Der Leitstand ist der Arbeitsplatz der Bediener auf dem Begleitschiff, an Land oder am Ufer. Am Missionsplanungsrechner entstehen Missionsplan, Grenzwerte und Notfallverhalten; nach der Bergung liest er die Daten aus. Anzeigeelemente zeigen Position, Ladezustand und Meldungen, der Oberflächen-Transceiver empfängt akustische Statusmeldungen und sendet einfache Befehle. Weil die Verbindung im Tauchgang schmal und lückenhaft ist, überwacht der Leitstand das Fahrzeug, führt es aber nicht.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P1",
+              "P12",
+              "P19"
+            ],
+            "schluss": "Missionsplanungsrechner, Anzeigeelemente und Oberflächen-Transceiver bilden den Leitstand; er plant und überwacht, die Führung liegt beim Fahrzeugmanagement."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Nutzlastsystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E33",
+      "absaetze": [
+        {
+          "absatz_id": "P14",
+          "text": "AUV tragen Sensoren zur Navigation und Kartierung, typisch Kompass, Tiefensensoren, Seitensicht- und andere Sonare, Magnetometer, Thermistoren und Leitfähigkeitssonden, teils auch Fluorometer und Sensoren für Trübung, pH-Wert und gelösten Sauerstoff. Häufig wird der Meeresboden mit Sonar kartiert, etwa mit einem Fächerecholot; für Bildaufnahmen dienen LED-Leuchten und Kameras.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Sensors, Absatz eins"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Bildunterschrift Sentry (Fächerecholot) und Absatz zu Batterien und Sensoren (Sonar, LED-Leuchten, Kameras)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P15",
+          "text": "Das Nutzlastsystem erfüllt die Messaufgabe. Die akustische Nutzlast mit Seitensichtsonar und Fächerecholot kartiert den Meeresboden, die ozeanografische Sensorik misst Eigenschaften des Wassers, eine Kamera nimmt mit den Leuchten Bilder auf. Der Nutzlastdatenspeicher legt die Messdaten mit Zeit und Navigationslösung ab. Eine fest integrierte Nutzlast erlaubt eine optimierte Form, eine wechselbare Nutzlastsektion erleichtert Umrüstungen, verlangt aber Steckverbinder an der Fahrzeugstruktur, freie Leistung im Bordnetz und neues Austrimmen.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P14",
+              "P1",
+              "Messwerte ohne Position und Zeit sind nicht auswertbar",
+              "Jede Nutzlast ändert Masse und Volumen des Fahrzeugs"
+            ],
+            "schluss": "Akustische Nutzlast, ozeanografische Sensorik, Kamera und Nutzlastdatenspeicher bilden das Nutzlastsystem; die Integrationsart ist eine Variante mit Folgen für Struktur, Trimm und Bordnetz."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Elektrik und Elektronik",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E40",
+      "absaetze": [
+        {
+          "absatz_id": "P16",
+          "text": "Bei LoCO speisen die Akkumulatoren jedes Gehäuses eine Stromverteilerplatine, ein Abwärtswandler versorgt zusätzliche Rechner; ein magnetischer Reedschalter mit Magnetschlüssel schaltet das ganze Fahrzeug und vermeidet Leckstellen eines mechanischen Schalters. Bei MeCO laufen Energie und Signale über Leitungen durch die hinteren Schotte zwischen den Gehäusen, und ein einzelnes Seitengehäuse kann das ganze Fahrzeug versorgen, was die Zuverlässigkeit durch Redundanz erhöht.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt 3.3 Electrical Systems"
+            },
+            {
+              "quellen_id": "Q6",
+              "fundstelle": "Abschnitt Electronics, Absatz eins"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P17",
+          "text": "Elektrik und Elektronik verteilen Energie und Daten. Das Niedervolt-Bordnetz besteht aus Stromverteiler mit abgesicherten Abgängen und dem Leitungssatz, der zwischen Gehäusen nur über Kabeldurchführungen läuft. Ein Bussystem verbindet Fahrzeugmanagement, Navigation, Nutzlast und Motorregler, ein Magnetschalter schaltet das Fahrzeug, ohne das Druckgehäuse zu öffnen. Ein auf mehrere Gehäuse verteiltes Bordnetz braucht mehr Durchführungen, kann aber bei Ausfall eines Teilnetzes weiterarbeiten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P16",
+              "P4"
+            ],
+            "schluss": "Niedervolt-Bordnetz mit Stromverteiler und Leitungssatz, Bussystem und Magnetschalter bilden Elektrik und Elektronik; die Aufteilung auf Gehäuse ist eine Redundanzentscheidung."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Fahrzeugsteuerung und Information",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E46",
+      "absaetze": [
+        {
+          "absatz_id": "P18",
+          "text": "Da Funkwellen kaum ins Wasser eindringen, verliert ein AUV beim Abtauchen den GPS-Empfang und navigiert durch Koppelnavigation: Ein Inertialnavigationssystem schätzt die Bewegung, ein Doppler-Geschwindigkeitslog misst die Fahrt über Grund, ein Drucksensor die Tiefe. Akustische Positionierung mit Transpondern am Meeresboden oder relativ zu einem Begleitschiff verbessert die Schätzung, ebenso das Auftauchen für eine GPS-Position.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Navigation"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P19",
+          "text": "Die meisten AUV folgen einem geografischen Missionsplan mit Ereignissen, an denen sie Sensoren schalten, den Kurs ändern oder auftauchen; manche weichen adaptiv Hindernissen aus. Viele AUV haben akustische Modems für Befehle und Überwachung. REMUS 6000 taucht auf, um seine GPS-Position über eine Satellitenmodemverbindung zum Mutterschiff zu aktualisieren.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Vehicle designs, Absatz zur Autonomie, und Abschnitt Communications"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Bildunterschrift REMUS 6000 (Auftauchen, Satellitenmodem)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P20",
+          "text": "Das Centre for Maritime Research and Experimentation der NATO hat den digitalen Standard JANUS für akustische Unterwasserkommunikation entwickelt, der seit dem 24. März 2017 von allen NATO-Bündnispartnern als NATO-Standard anerkannt ist. Er soll Geräte verschiedener Hersteller interoperabel machen; falls er weltweit eingeführt wird, kann er darüber hinaus militärische und zivile Geräte aus NATO- und Nicht-NATO-Staaten verbinden.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q7",
+              "fundstelle": "Absatz vier (Anerkennung als NATO-Standard durch alle Bündnispartner seit 24. März 2017) und Abschnitt JANUS, the standard underwater language (Interoperabilität der Hersteller; militärische und zivile, NATO- und Nicht-NATO-Geräte nur bei globaler Einführung)"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P21",
+          "text": "Die Fahrzeugsteuerung und Information ist die logische Ebene. Das Fahrzeugmanagement führt den Missionsplan aus, regelt Kurs, Tiefe und Fahrt und zeichnet Betriebsdaten auf. Die Navigation verbindet Inertialnavigationssystem, Doppler-Geschwindigkeitslog, Drucksensor und Satellitennavigationsempfänger, die Kommunikationseinheit umfasst Akustikmodem sowie Satelliten- und Funkmodem. Für die akustische Stützung trägt das Fahrzeug einen Positionierungstransponder, der mit Bodentranspondern oder dem Oberflächen-Transceiver Laufzeiten misst. Die Navigationsstützung hat Folgen für den Einsatz: Auftauchen braucht keine Infrastruktur, Bodentransponder müssen ausgelegt werden, Stützung vom Begleitschiff bindet das Schiff an das Fahrzeug.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P18",
+              "P19",
+              "P7: Autopilot steuert die Drehzahlsteller an"
+            ],
+            "schluss": "Fahrzeugmanagement, Navigation und Kommunikationseinheit bilden die Fahrzeugsteuerung und Information; die Navigationsstützung ist eine Variante mit Folgen für Leitstand und Begleitplattform."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Assistenz und Sicherheit",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E56",
+      "absaetze": [
+        {
+          "absatz_id": "P22",
+          "text": "Die autarke Arbeitsweise stellt besondere Anforderungen an die Steuerungssoftware: Das AUV muss Hindernisse auf seiner Route erkennen und ihnen ausweichen und angemessen auf technische Probleme wie ausgefallene Sensoren reagieren. Da Kommunikation auch im Fehlerfall kaum möglich ist, müssen Notfallprotokolle eingerichtet werden; unter Polareis, wo ein AUV im Fehlerfall nicht auftauchen kann, gehen Fahrzeuge verhältnismäßig häufig verloren.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q2",
+              "fundstelle": "Abschnitt Technische Voraussetzungen, zweiter und dritter Punkt"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P23",
+          "text": "Die Umfeldsensorik, etwa ein vorausschauendes Sonar und ein Höhenmesser über Grund, meldet Hindernisse und Bodenabstand an das Fahrzeugmanagement; Leckagesensoren und Batteriemanagementsystem melden Wassereintritt und Batteriefehler. Die Notfallüberwachung prüft diese Meldungen, Tiefengrenzen und Missionsfortschritt unabhängig vom Missionsablauf und bricht im Fehlerfall die Mission ab: Sie stoppt den Antrieb, löst das Abwurfgewicht und aktiviert Ortungsbake und Signalleuchten.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P22",
+              "P19",
+              "P6",
+              "Q6: Abschnitt Physical Characteristics (Lecks in Gehäusen werden erkannt und behandelt)"
+            ],
+            "schluss": "Umfeldsensorik, Leckagesensor und Notfallüberwachung bilden Assistenz und Sicherheit; die Notfallüberwachung braucht Zugriff auf Antrieb, Abwurfgewicht und Ortungsmittel."
+          },
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Beleuchtung und Sicht",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E60",
+      "absaetze": [
+        {
+          "absatz_id": "P24",
+          "text": "Beleuchtung und Sicht dienen Bildaufnahme und Auffinden. Weil in der Tiefe kein Tageslicht ankommt, braucht die Kamera eigene Leuchten, die das Energiebudget belasten. Signalleuchten machen das aufgetauchte Fahrzeug bei Nacht und schlechter Sicht für die Bergung auffindbar. Beide hängen am Niedervolt-Bordnetz und werden von Fahrzeugmanagement oder Notfallüberwachung geschaltet.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P14",
+              "Licht dringt nur begrenzt in Wasser ein",
+              "P25: Bergung an der Oberfläche"
+            ],
+            "schluss": "Leuchten für die Bildaufnahme und Signalleuchten für das Auffinden bilden Beleuchtung und Sicht."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Bergungs- und Landesystem",
+      "abschnittstyp": "hauptsystem",
+      "element_id": "E63",
+      "absaetze": [
+        {
+          "absatz_id": "P25",
+          "text": "AUV reichen von tragbaren bis zu großen Fahrzeugen; kleine profitieren von geringerem logistischem Aufwand bei Begleitschiff und Aussetz- und Bergesystemen. Sentry wird mit Führungsleinen ausgesetzt, REMUS 6000 hält nach dem Tauchgang seine Position, bis es zur Bergung an die Oberfläche gerufen wird, und das kleine LoCO lässt sich von Hand ins Wasser bringen.",
+          "begruendung": "belegt",
+          "belege": [
+            {
+              "quellen_id": "Q1",
+              "fundstelle": "Abschnitt Vehicle designs, Absatz zwei (Größenbereich und Logistik)"
+            },
+            {
+              "quellen_id": "Q4",
+              "fundstelle": "Bildunterschriften Sentry und REMUS 6000"
+            },
+            {
+              "quellen_id": "Q5",
+              "fundstelle": "Abschnitt 7 Experiment, Einleitung"
+            }
+          ],
+          "herangezogene_artikel_ids": []
+        },
+        {
+          "absatz_id": "P26",
+          "text": "Die Aussetz- und Bergeeinrichtung reicht von Hand und Kleinboot bei tragbaren Fahrzeugen bis zu Kran oder Heckrampe auf dem Begleitschiff und greift am Hebepunkt an. Die Ortungsbake sendet akustische Signale, damit Leitstand oder Bergungsboot das Fahrzeug finden. Eine Unterwasser-Andockstation erlaubt Laden und Datenübertragung ohne Auftauchen, braucht aber Andockmittel am Rumpf, eine Ladeschnittstelle und genaue Zielführung.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P25",
+              "P22",
+              "Q5: Abschnitt 2 Related Work (andockendes AUV)"
+            ],
+            "schluss": "Aussetz- und Bergeeinrichtung, Hebepunkt und Ortungsbake bilden das Bergungs- und Landesystem; das Aussetz- und Bergeverfahren ist eine Variante."
+          },
+          "sicherheit": "gering",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Zusammenfassung der obersten Ebene",
+      "abschnittstyp": "gesamtsystem",
+      "absaetze": [
+        {
+          "absatz_id": "P27",
+          "text": "Auf oberster Ebene gliedert sich das AUV damit in Fahrzeugstruktur, Auftriebs- und Trimmsystem, Antriebssystem, Lenksystem, Energieversorgungssystem, Leitstand, Nutzlastsystem, Elektrik und Elektronik, Fahrzeugsteuerung und Information, Assistenz und Sicherheit, Beleuchtung und Sicht sowie Bergungs- und Landesystem. Bremse, Thermomanagement und Neben- und Versorgungssysteme entfallen als eigene Systeme. Weil im Tauchgang keine Verbindung zur Oberfläche trägt, bündeln sich die Abhängigkeiten im Fahrzeugmanagement und im Energiebudget.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P6",
+              "P8",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P17",
+              "P21",
+              "P23",
+              "P24",
+              "P26"
+            ],
+            "schluss": "Die Hauptsysteme der Abschnitte bilden die oberste Ebene; Fahrzeugmanagement und Energieversorgung sind die zentralen Kopplungsstellen."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Modellierungsbezug",
+      "abschnittstyp": "modellierung",
+      "absaetze": [
+        {
+          "absatz_id": "P28",
+          "text": "In SysML bildet der Block Autonomes Unterwasserfahrzeug das Gesamtsystem mit den Hauptsystemen als Teilen. Dekompositionspfade sind etwa Antriebssystem → Hauptantrieb → Wellendichtung, Energieversorgungssystem → Batteriesystem → Batteriemanagementsystem, Fahrzeugsteuerung und Information → Navigation → Doppler-Geschwindigkeitslog und Fahrzeugstruktur → Druckgehäuse → Kabeldurchführung. Ports bilden Kabeldurchführungen, Nutzlastschnittstelle, Hebepunkt und akustische Verbindung ab; Block Definition Diagrams zeigen die Zerlegung, Internal Block Diagrams die Flüsse, Zustandsautomaten Missionsphasen und Notfallabbruch.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P27",
+              "P4",
+              "P8",
+              "P11",
+              "P21",
+              "P23"
+            ],
+            "schluss": "Die Zerlegung lässt sich als Blockhierarchie mit Ports an den physischen und akustischen Schnittstellen modellieren."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": [],
+          "aussagetyp": "modellannahme"
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Flüsse",
+      "abschnittstyp": "fluesse",
+      "absaetze": [
+        {
+          "absatz_id": "P29",
+          "text": "Elektrische Energie fließt von der Traktionsbatterie über den Stromverteiler zu Motorregler, Rudermaschine, Nutzlast und Leuchten, Ladestrom von der Ladeeinrichtung zur Batterie. Mechanisch gehen Drehmoment von der Traktionsmaschine zum Propeller und Schub-, Ruder-, Auftriebs- und Hubkräfte in den Tragrahmen. Informationen fließen von Missionsplanungsrechner, Navigation, Umfeldsensorik und Batteriemanagementsystem zum Fahrzeugmanagement und als Sollwerte zu Motorregler und Rudermaschine, vom Leckagesensor über die Notfallüberwachung zu Abwurfgewicht und Ortungsbake, vom Akustikmodem und vom Positionierungstransponder zum Oberflächen-Transceiver und nach der Bergung vom Nutzlastdatenspeicher zum Leitstand. Abwärme geht über das Druckgehäuse ins Wasser.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P8",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P17",
+              "P21",
+              "P23"
+            ],
+            "schluss": "Die Flüsse verbinden die beschriebenen Komponenten über die genannten Schnittstellen."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    },
+    {
+      "ueberschrift": "Perspektiven",
+      "abschnittstyp": "perspektiven",
+      "absaetze": [
+        {
+          "absatz_id": "P30",
+          "text": "Funktionen und ausführende Elemente: Fahrzeuglasten tragen – Druckgehäuse, Tragrahmen; Auftrieb bereitstellen – Auftriebskörper; Fahrzeug trimmen – Trimmballast; Antriebsleistung erzeugen – Traktionsmaschine, Thruster; Drehmoment übertragen – Getriebe; Fahrzeug fortbewegen – Propeller, Thruster; Fahrzeug lenken – Ruderflosse, Rudermaschine; Fahrzeug manövrieren – Thruster, Fahrzeugmanagement; Energie speichern – Traktionsbatterie; Traktionsbatterie laden – Ladeeinrichtung; Elektrische Energie verteilen – Stromverteiler, Leitungssatz, Gleichspannungswandler, Magnetschalter; Daten übertragen – Bussystem, Akustikmodem, Satelliten- und Funkmodem, Oberflächen-Transceiver; Fahrzeugposition bestimmen – Navigation; Fahrzeugumfeld erfassen – Umfeldsensorik; Fahrzeugzustand überwachen – Batteriemanagementsystem, Leckagesensor, Notfallüberwachung; Mission abbrechen – Notfallüberwachung, Abwurfgewicht; Betriebsdaten aufzeichnen – Fahrzeugmanagement; Messdaten erfassen – akustische Nutzlast, ozeanografische Sensorik, Kamera, Nutzlastdatenspeicher; Fahrereingaben erfassen – Missionsplanungsrechner; Fahrerinformationen anzeigen – Anzeigeelemente; Fahrzeugumgebung ausleuchten – Leuchten; Lichtsignale abgeben – Signalleuchten; Akustische Signale abgeben – Ortungsbake; Fahrzeug aussetzen und bergen – Aussetz- und Bergeeinrichtung, Hebepunkt.",
+          "begruendung": "hergeleitet",
+          "belege": [],
+          "herleitung": {
+            "praemissen": [
+              "P4",
+              "P6",
+              "P8",
+              "P9",
+              "P11",
+              "P13",
+              "P15",
+              "P17",
+              "P21",
+              "P23",
+              "P24",
+              "P26",
+              "P29"
+            ],
+            "schluss": "Jede Funktion des Modells ist einem ausführenden Element zugeordnet."
+          },
+          "sicherheit": "mittel",
+          "herangezogene_artikel_ids": []
+        }
+      ]
+    }
+  ],
+  "modell": {
+    "elemente": [
+      {
+        "id": "E1",
+        "name": "Autonomes Unterwasserfahrzeug",
+        "typ": "gesamtsystem",
+        "eltern_id": null,
+        "absatz_ids": [
+          "P1",
+          "P2",
+          "P27",
+          "P28"
+        ]
+      },
+      {
+        "id": "E2",
+        "name": "Fahrzeugstruktur",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P3",
+          "P4",
+          "P27",
+          "P31"
+        ],
+        "kategorie": "struktur_fahrwerk"
+      },
+      {
+        "id": "E3",
+        "name": "Druckgehäuse",
+        "typ": "subsystem",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P28",
+          "P29",
+          "P31"
+        ]
+      },
+      {
+        "id": "E4",
+        "name": "Endkappe",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "E5",
+        "name": "Kabeldurchführung",
+        "typ": "komponente",
+        "eltern_id": "E3",
+        "absatz_ids": [
+          "P4",
+          "P17",
+          "P28",
+          "P31"
+        ]
+      },
+      {
+        "id": "E6",
+        "name": "Außenhülle",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4"
+        ]
+      },
+      {
+        "id": "E7",
+        "name": "Tragrahmen",
+        "typ": "komponente",
+        "eltern_id": "E2",
+        "absatz_ids": [
+          "P4",
+          "P9",
+          "P29"
+        ]
+      },
+      {
+        "id": "E8",
+        "name": "Auftriebs- und Trimmsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P5",
+          "P6",
+          "P27"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E9",
+        "name": "Auftriebskörper",
+        "typ": "komponente",
+        "eltern_id": "E8",
+        "absatz_ids": [
+          "P6",
+          "P30",
+          "P31"
+        ]
+      },
+      {
+        "id": "E10",
+        "name": "Trimmballast",
+        "typ": "komponente",
+        "eltern_id": "E8",
+        "absatz_ids": [
+          "P6",
+          "P30"
+        ]
+      },
+      {
+        "id": "E11",
+        "name": "Abwurfgewicht",
+        "typ": "komponente",
+        "eltern_id": "E8",
+        "absatz_ids": [
+          "P6",
+          "P23",
+          "P29"
+        ]
+      },
+      {
+        "id": "E12",
+        "name": "Antriebssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P7",
+          "P8",
+          "P27"
+        ],
+        "kategorie": "antrieb"
+      },
+      {
+        "id": "E13",
+        "name": "Hauptantrieb",
+        "typ": "subsystem",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P8",
+          "P28"
+        ]
+      },
+      {
+        "id": "E14",
+        "name": "Traktionsmaschine",
+        "typ": "komponente",
+        "eltern_id": "E13",
+        "absatz_ids": [
+          "P8",
+          "P29"
+        ]
+      },
+      {
+        "id": "E15",
+        "name": "Getriebe",
+        "typ": "komponente",
+        "eltern_id": "E13",
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "E16",
+        "name": "Wellendichtung",
+        "typ": "komponente",
+        "eltern_id": "E13",
+        "absatz_ids": [
+          "P8",
+          "P28"
+        ]
+      },
+      {
+        "id": "E17",
+        "name": "Propeller",
+        "typ": "komponente",
+        "eltern_id": "E13",
+        "absatz_ids": [
+          "P7",
+          "P8",
+          "P29"
+        ]
+      },
+      {
+        "id": "E18",
+        "name": "Motorregler",
+        "typ": "komponente",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P8",
+          "P17",
+          "P29"
+        ]
+      },
+      {
+        "id": "E19",
+        "name": "Thruster",
+        "typ": "komponente",
+        "eltern_id": "E12",
+        "absatz_ids": [
+          "P7",
+          "P8",
+          "P30"
+        ]
+      },
+      {
+        "id": "E20",
+        "name": "Lenksystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P9",
+          "P27"
+        ],
+        "kategorie": "lenkung"
+      },
+      {
+        "id": "E21",
+        "name": "Ruderflosse",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P9",
+          "P30"
+        ]
+      },
+      {
+        "id": "E22",
+        "name": "Rudermaschine",
+        "typ": "komponente",
+        "eltern_id": "E20",
+        "absatz_ids": [
+          "P9",
+          "P29"
+        ]
+      },
+      {
+        "id": "E23",
+        "name": "Energieversorgungssystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P27"
+        ],
+        "kategorie": "energieversorgung"
+      },
+      {
+        "id": "E24",
+        "name": "Batteriesystem",
+        "typ": "subsystem",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P11",
+          "P28"
+        ]
+      },
+      {
+        "id": "E25",
+        "name": "Traktionsbatterie",
+        "typ": "komponente",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P11",
+          "P29",
+          "P31"
+        ]
+      },
+      {
+        "id": "E26",
+        "name": "Batteriemanagementsystem",
+        "typ": "komponente",
+        "eltern_id": "E24",
+        "absatz_ids": [
+          "P10",
+          "P11",
+          "P23",
+          "P29"
+        ]
+      },
+      {
+        "id": "E27",
+        "name": "Gleichspannungswandler",
+        "typ": "komponente",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P11",
+          "P30"
+        ]
+      },
+      {
+        "id": "E28",
+        "name": "Ladeeinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E23",
+        "absatz_ids": [
+          "P11",
+          "P29"
+        ]
+      },
+      {
+        "id": "E29",
+        "name": "Leitstand",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P12",
+          "P13",
+          "P27"
+        ],
+        "kategorie": "bedienraum"
+      },
+      {
+        "id": "E30",
+        "name": "Missionsplanungsrechner",
+        "typ": "komponente",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P13",
+          "P29"
+        ]
+      },
+      {
+        "id": "E31",
+        "name": "Anzeigeelemente",
+        "typ": "komponente",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P13",
+          "P30"
+        ]
+      },
+      {
+        "id": "E32",
+        "name": "Oberflächen-Transceiver",
+        "typ": "komponente",
+        "eltern_id": "E29",
+        "absatz_ids": [
+          "P13",
+          "P29"
+        ]
+      },
+      {
+        "id": "E33",
+        "name": "Nutzlastsystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P14",
+          "P15",
+          "P27"
+        ],
+        "kategorie": "aufbau_nutzlast"
+      },
+      {
+        "id": "E34",
+        "name": "Akustische Nutzlast",
+        "typ": "subsystem",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P15",
+          "P30"
+        ]
+      },
+      {
+        "id": "E35",
+        "name": "Seitensichtsonar",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "E36",
+        "name": "Fächerecholot",
+        "typ": "komponente",
+        "eltern_id": "E34",
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "E37",
+        "name": "Ozeanografische Sensorik",
+        "typ": "komponente",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P15",
+          "P30"
+        ]
+      },
+      {
+        "id": "E38",
+        "name": "Kamera",
+        "typ": "komponente",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P15",
+          "P24"
+        ]
+      },
+      {
+        "id": "E39",
+        "name": "Nutzlastdatenspeicher",
+        "typ": "komponente",
+        "eltern_id": "E33",
+        "absatz_ids": [
+          "P15",
+          "P29"
+        ]
+      },
+      {
+        "id": "E40",
+        "name": "Elektrik und Elektronik",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P16",
+          "P17",
+          "P27"
+        ],
+        "kategorie": "elektrik_elektronik"
+      },
+      {
+        "id": "E41",
+        "name": "Niedervolt-Bordnetz",
+        "typ": "subsystem",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P17",
+          "P24"
+        ]
+      },
+      {
+        "id": "E42",
+        "name": "Stromverteiler",
+        "typ": "komponente",
+        "eltern_id": "E41",
+        "absatz_ids": [
+          "P17",
+          "P29"
+        ]
+      },
+      {
+        "id": "E43",
+        "name": "Leitungssatz",
+        "typ": "komponente",
+        "eltern_id": "E41",
+        "absatz_ids": [
+          "P17",
+          "P30"
+        ]
+      },
+      {
+        "id": "E44",
+        "name": "Bussystem",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P17",
+          "P30"
+        ]
+      },
+      {
+        "id": "E45",
+        "name": "Magnetschalter",
+        "typ": "komponente",
+        "eltern_id": "E40",
+        "absatz_ids": [
+          "P17",
+          "P30"
+        ]
+      },
+      {
+        "id": "E46",
+        "name": "Fahrzeugsteuerung und Information",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P18",
+          "P19",
+          "P20",
+          "P21",
+          "P27"
+        ],
+        "kategorie": "steuerung_information"
+      },
+      {
+        "id": "E47",
+        "name": "Fahrzeugmanagement",
+        "typ": "komponente",
+        "eltern_id": "E46",
+        "absatz_ids": [
+          "P21",
+          "P29"
+        ]
+      },
+      {
+        "id": "E48",
+        "name": "Navigation",
+        "typ": "subsystem",
+        "eltern_id": "E46",
+        "absatz_ids": [
+          "P21",
+          "P28",
+          "P29"
+        ]
+      },
+      {
+        "id": "E49",
+        "name": "Inertialnavigationssystem",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P18",
+          "P21"
+        ]
+      },
+      {
+        "id": "E50",
+        "name": "Doppler-Geschwindigkeitslog",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P18",
+          "P21",
+          "P28"
+        ]
+      },
+      {
+        "id": "E51",
+        "name": "Drucksensor",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P18",
+          "P21"
+        ]
+      },
+      {
+        "id": "E52",
+        "name": "Satellitennavigationsempfänger",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E67",
+        "name": "Positionierungstransponder",
+        "typ": "komponente",
+        "eltern_id": "E48",
+        "absatz_ids": [
+          "P21",
+          "P29"
+        ]
+      },
+      {
+        "id": "E53",
+        "name": "Kommunikationseinheit",
+        "typ": "subsystem",
+        "eltern_id": "E46",
+        "absatz_ids": [
+          "P21"
+        ]
+      },
+      {
+        "id": "E54",
+        "name": "Akustikmodem",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P21",
+          "P29"
+        ]
+      },
+      {
+        "id": "E55",
+        "name": "Satelliten- und Funkmodem",
+        "typ": "komponente",
+        "eltern_id": "E53",
+        "absatz_ids": [
+          "P21",
+          "P30"
+        ]
+      },
+      {
+        "id": "E56",
+        "name": "Assistenz und Sicherheit",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P22",
+          "P23",
+          "P27"
+        ],
+        "kategorie": "assistenz_sicherheit"
+      },
+      {
+        "id": "E57",
+        "name": "Umfeldsensorik",
+        "typ": "komponente",
+        "eltern_id": "E56",
+        "absatz_ids": [
+          "P23",
+          "P29"
+        ]
+      },
+      {
+        "id": "E58",
+        "name": "Leckagesensor",
+        "typ": "komponente",
+        "eltern_id": "E56",
+        "absatz_ids": [
+          "P23",
+          "P29"
+        ]
+      },
+      {
+        "id": "E59",
+        "name": "Notfallüberwachung",
+        "typ": "komponente",
+        "eltern_id": "E56",
+        "absatz_ids": [
+          "P23",
+          "P29"
+        ]
+      },
+      {
+        "id": "E60",
+        "name": "Beleuchtung und Sicht",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P24",
+          "P27"
+        ],
+        "kategorie": "beleuchtung_sicht"
+      },
+      {
+        "id": "E61",
+        "name": "Leuchten",
+        "typ": "komponente",
+        "eltern_id": "E60",
+        "absatz_ids": [
+          "P14",
+          "P24",
+          "P29"
+        ]
+      },
+      {
+        "id": "E62",
+        "name": "Signalleuchten",
+        "typ": "komponente",
+        "eltern_id": "E60",
+        "absatz_ids": [
+          "P23",
+          "P24",
+          "P30"
+        ]
+      },
+      {
+        "id": "E63",
+        "name": "Bergungs- und Landesystem",
+        "typ": "hauptsystem",
+        "eltern_id": "E1",
+        "absatz_ids": [
+          "P25",
+          "P26",
+          "P27"
+        ],
+        "kategorie": "sonstig"
+      },
+      {
+        "id": "E64",
+        "name": "Aussetz- und Bergeeinrichtung",
+        "typ": "komponente",
+        "eltern_id": "E63",
+        "absatz_ids": [
+          "P26"
+        ]
+      },
+      {
+        "id": "E65",
+        "name": "Hebepunkt",
+        "typ": "komponente",
+        "eltern_id": "E63",
+        "absatz_ids": [
+          "P4",
+          "P26"
+        ]
+      },
+      {
+        "id": "E66",
+        "name": "Ortungsbake",
+        "typ": "komponente",
+        "eltern_id": "E63",
+        "absatz_ids": [
+          "P23",
+          "P26",
+          "P29"
+        ]
+      }
+    ],
+    "funktionen": [
+      {
+        "id": "F1",
+        "name": "Fahrzeuglasten tragen",
+        "ausgefuehrt_von": [
+          "E3",
+          "E7"
+        ],
+        "absatz_ids": [
+          "P4",
+          "P30"
+        ]
+      },
+      {
+        "id": "F2",
+        "name": "Auftrieb bereitstellen",
+        "ausgefuehrt_von": [
+          "E9"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P30"
+        ]
+      },
+      {
+        "id": "F3",
+        "name": "Fahrzeug trimmen",
+        "ausgefuehrt_von": [
+          "E10"
+        ],
+        "absatz_ids": [
+          "P6",
+          "P30"
+        ]
+      },
+      {
+        "id": "F4",
+        "name": "Antriebsleistung erzeugen",
+        "ausgefuehrt_von": [
+          "E14",
+          "E19"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P30"
+        ]
+      },
+      {
+        "id": "F5",
+        "name": "Drehmoment übertragen",
+        "ausgefuehrt_von": [
+          "E15"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P30"
+        ]
+      },
+      {
+        "id": "F6",
+        "name": "Fahrzeug fortbewegen",
+        "ausgefuehrt_von": [
+          "E17",
+          "E19"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P30"
+        ]
+      },
+      {
+        "id": "F7",
+        "name": "Fahrzeug lenken",
+        "ausgefuehrt_von": [
+          "E21",
+          "E22"
+        ],
+        "absatz_ids": [
+          "P9",
+          "P30"
+        ]
+      },
+      {
+        "id": "F8",
+        "name": "Fahrzeug manövrieren",
+        "ausgefuehrt_von": [
+          "E19",
+          "E47"
+        ],
+        "absatz_ids": [
+          "P8",
+          "P9",
+          "P30"
+        ]
+      },
+      {
+        "id": "F9",
+        "name": "Energie speichern",
+        "ausgefuehrt_von": [
+          "E25"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P30"
+        ]
+      },
+      {
+        "id": "F10",
+        "name": "Traktionsbatterie laden",
+        "ausgefuehrt_von": [
+          "E28"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P30"
+        ]
+      },
+      {
+        "id": "F11",
+        "name": "Elektrische Energie verteilen",
+        "ausgefuehrt_von": [
+          "E42",
+          "E43",
+          "E27",
+          "E45"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P17",
+          "P30"
+        ]
+      },
+      {
+        "id": "F12",
+        "name": "Daten übertragen",
+        "ausgefuehrt_von": [
+          "E44",
+          "E54",
+          "E55",
+          "E32"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P17",
+          "P21",
+          "P30"
+        ]
+      },
+      {
+        "id": "F13",
+        "name": "Fahrzeugposition bestimmen",
+        "ausgefuehrt_von": [
+          "E48"
+        ],
+        "absatz_ids": [
+          "P21",
+          "P30"
+        ]
+      },
+      {
+        "id": "F14",
+        "name": "Fahrzeugumfeld erfassen",
+        "ausgefuehrt_von": [
+          "E57"
+        ],
+        "absatz_ids": [
+          "P23",
+          "P30"
+        ]
+      },
+      {
+        "id": "F15",
+        "name": "Fahrzeugzustand überwachen",
+        "ausgefuehrt_von": [
+          "E26",
+          "E58",
+          "E59"
+        ],
+        "absatz_ids": [
+          "P11",
+          "P23",
+          "P30"
+        ]
+      },
+      {
+        "id": "F16",
+        "name": "Mission abbrechen",
+        "ausgefuehrt_von": [
+          "E59",
+          "E11"
+        ],
+        "absatz_ids": [
+          "P23",
+          "P30"
+        ]
+      },
+      {
+        "id": "F17",
+        "name": "Betriebsdaten aufzeichnen",
+        "ausgefuehrt_von": [
+          "E47"
+        ],
+        "absatz_ids": [
+          "P21",
+          "P30"
+        ]
+      },
+      {
+        "id": "F18",
+        "name": "Messdaten erfassen",
+        "ausgefuehrt_von": [
+          "E34",
+          "E37",
+          "E38",
+          "E39"
+        ],
+        "absatz_ids": [
+          "P15",
+          "P30"
+        ]
+      },
+      {
+        "id": "F19",
+        "name": "Fahrereingaben erfassen",
+        "ausgefuehrt_von": [
+          "E30"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P30"
+        ]
+      },
+      {
+        "id": "F20",
+        "name": "Fahrerinformationen anzeigen",
+        "ausgefuehrt_von": [
+          "E31"
+        ],
+        "absatz_ids": [
+          "P13",
+          "P30"
+        ]
+      },
+      {
+        "id": "F21",
+        "name": "Fahrzeugumgebung ausleuchten",
+        "ausgefuehrt_von": [
+          "E61"
+        ],
+        "absatz_ids": [
+          "P24",
+          "P30"
+        ]
+      },
+      {
+        "id": "F22",
+        "name": "Lichtsignale abgeben",
+        "ausgefuehrt_von": [
+          "E62"
+        ],
+        "absatz_ids": [
+          "P24",
+          "P30"
+        ]
+      },
+      {
+        "id": "F23",
+        "name": "Akustische Signale abgeben",
+        "ausgefuehrt_von": [
+          "E66"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P30"
+        ]
+      },
+      {
+        "id": "F24",
+        "name": "Fahrzeug aussetzen und bergen",
+        "ausgefuehrt_von": [
+          "E64",
+          "E65"
+        ],
+        "absatz_ids": [
+          "P26",
+          "P30"
+        ]
+      }
+    ],
+    "fluesse": [
+      {
+        "id": "S1",
+        "von": "E25",
+        "nach": "E42",
+        "art": "elektrisch",
+        "medium": "Gleichstrom",
+        "absatz_ids": [
+          "P11",
+          "P29"
+        ],
+        "schnittstelle": "Batterieanschluss am Stromverteiler"
+      },
+      {
+        "id": "S2",
+        "von": "E42",
+        "nach": "E18",
+        "art": "elektrisch",
+        "medium": "Antriebsstrom",
+        "absatz_ids": [
+          "P8",
+          "P29"
+        ],
+        "schnittstelle": "Antriebsversorgung"
+      },
+      {
+        "id": "S3",
+        "von": "E18",
+        "nach": "E14",
+        "art": "elektrisch",
+        "medium": "Motorstrom",
+        "absatz_ids": [
+          "P8"
+        ]
+      },
+      {
+        "id": "S4",
+        "von": "E14",
+        "nach": "E15",
+        "art": "mechanisch",
+        "medium": "Drehmoment",
+        "absatz_ids": [
+          "P8",
+          "P29"
+        ]
+      },
+      {
+        "id": "S5",
+        "von": "E15",
+        "nach": "E17",
+        "art": "mechanisch",
+        "medium": "Drehmoment über Welle und Wellendichtung",
+        "absatz_ids": [
+          "P8",
+          "P29"
+        ]
+      },
+      {
+        "id": "S6",
+        "von": "E13",
+        "nach": "E7",
+        "art": "mechanisch",
+        "medium": "Schubkraft",
+        "absatz_ids": [
+          "P4",
+          "P29"
+        ],
+        "schnittstelle": "Antriebsbefestigung am Tragrahmen"
+      },
+      {
+        "id": "S7",
+        "von": "E47",
+        "nach": "E18",
+        "art": "information",
+        "medium": "Drehzahlsollwert",
+        "absatz_ids": [
+          "P8",
+          "P29"
+        ],
+        "schnittstelle": "Antriebsschnittstelle am Bussystem"
+      },
+      {
+        "id": "S8",
+        "von": "E47",
+        "nach": "E22",
+        "art": "information",
+        "medium": "Rudersollwert",
+        "absatz_ids": [
+          "P9",
+          "P29"
+        ],
+        "schnittstelle": "Ruderstellschnittstelle"
+      },
+      {
+        "id": "S9",
+        "von": "E42",
+        "nach": "E22",
+        "art": "elektrisch",
+        "medium": "Stellstrom",
+        "absatz_ids": [
+          "P9",
+          "P29"
+        ],
+        "schnittstelle": "Versorgung Rudermaschine"
+      },
+      {
+        "id": "S10",
+        "von": "E21",
+        "nach": "E7",
+        "art": "mechanisch",
+        "medium": "Ruderkraft",
+        "absatz_ids": [
+          "P9",
+          "P29"
+        ],
+        "schnittstelle": "Ruderlagerung"
+      },
+      {
+        "id": "S11",
+        "von": "E48",
+        "nach": "E47",
+        "art": "information",
+        "medium": "Navigationslösung",
+        "absatz_ids": [
+          "P21",
+          "P29"
+        ]
+      },
+      {
+        "id": "S12",
+        "von": "E57",
+        "nach": "E47",
+        "art": "information",
+        "medium": "Hindernis- und Bodenabstand",
+        "absatz_ids": [
+          "P23",
+          "P29"
+        ],
+        "schnittstelle": "Umfeldsensorschnittstelle"
+      },
+      {
+        "id": "S13",
+        "von": "E26",
+        "nach": "E47",
+        "art": "information",
+        "medium": "Ladezustand und Batteriefehler",
+        "absatz_ids": [
+          "P11",
+          "P29"
+        ],
+        "schnittstelle": "Batteriestatusschnittstelle"
+      },
+      {
+        "id": "S14",
+        "von": "E28",
+        "nach": "E25",
+        "art": "elektrisch",
+        "medium": "Ladestrom",
+        "absatz_ids": [
+          "P11",
+          "P29"
+        ]
+      },
+      {
+        "id": "S15",
+        "von": "E30",
+        "nach": "E47",
+        "art": "information",
+        "medium": "Missionsplan",
+        "absatz_ids": [
+          "P13",
+          "P29"
+        ],
+        "schnittstelle": "Missionsdatenschnittstelle"
+      },
+      {
+        "id": "S16",
+        "von": "E54",
+        "nach": "E32",
+        "art": "information",
+        "medium": "Statusmeldungen",
+        "absatz_ids": [
+          "P13",
+          "P19",
+          "P29"
+        ],
+        "schnittstelle": "Akustische Unterwasserverbindung"
+      },
+      {
+        "id": "S17",
+        "von": "E55",
+        "nach": "E30",
+        "art": "information",
+        "medium": "Position und Status an der Oberfläche",
+        "absatz_ids": [
+          "P13",
+          "P21"
+        ],
+        "schnittstelle": "Satelliten- und Funkverbindung"
+      },
+      {
+        "id": "S18",
+        "von": "E34",
+        "nach": "E39",
+        "art": "information",
+        "medium": "Messdaten",
+        "absatz_ids": [
+          "P15"
+        ]
+      },
+      {
+        "id": "S19",
+        "von": "E39",
+        "nach": "E30",
+        "art": "information",
+        "medium": "Messdaten nach der Bergung",
+        "absatz_ids": [
+          "P15",
+          "P29"
+        ],
+        "schnittstelle": "Datenauslesung"
+      },
+      {
+        "id": "S20",
+        "von": "E42",
+        "nach": "E33",
+        "art": "elektrisch",
+        "medium": "Nutzlastversorgung",
+        "absatz_ids": [
+          "P15",
+          "P29"
+        ],
+        "schnittstelle": "Nutzlastschnittstelle"
+      },
+      {
+        "id": "S21",
+        "von": "E42",
+        "nach": "E61",
+        "art": "elektrisch",
+        "medium": "Leuchtenversorgung",
+        "absatz_ids": [
+          "P24",
+          "P29"
+        ],
+        "schnittstelle": "Leuchtenanschluss"
+      },
+      {
+        "id": "S22",
+        "von": "E58",
+        "nach": "E59",
+        "art": "information",
+        "medium": "Leckagemeldung",
+        "absatz_ids": [
+          "P23",
+          "P29"
+        ]
+      },
+      {
+        "id": "S23",
+        "von": "E59",
+        "nach": "E11",
+        "art": "information",
+        "medium": "Auslösesignal",
+        "absatz_ids": [
+          "P23",
+          "P29"
+        ],
+        "schnittstelle": "Auslöseschnittstelle Abwurfgewicht"
+      },
+      {
+        "id": "S24",
+        "von": "E59",
+        "nach": "E66",
+        "art": "information",
+        "medium": "Aktivierungssignal",
+        "absatz_ids": [
+          "P23",
+          "P29"
+        ],
+        "schnittstelle": "Notfallsignal an Ortungsmittel"
+      },
+      {
+        "id": "S25",
+        "von": "E66",
+        "nach": "E32",
+        "art": "sonstige",
+        "medium": "Schall",
+        "absatz_ids": [
+          "P26"
+        ],
+        "schnittstelle": "Akustische Ortungsverbindung"
+      },
+      {
+        "id": "S26",
+        "von": "E9",
+        "nach": "E7",
+        "art": "mechanisch",
+        "medium": "Auftriebskraft",
+        "absatz_ids": [
+          "P6",
+          "P29"
+        ],
+        "schnittstelle": "Befestigung der Auftriebskörper"
+      },
+      {
+        "id": "S27",
+        "von": "E64",
+        "nach": "E65",
+        "art": "mechanisch",
+        "medium": "Hubkraft",
+        "absatz_ids": [
+          "P26",
+          "P29"
+        ]
+      },
+      {
+        "id": "S28",
+        "von": "E65",
+        "nach": "E7",
+        "art": "mechanisch",
+        "medium": "Hubkraft",
+        "absatz_ids": [
+          "P26",
+          "P29"
+        ],
+        "schnittstelle": "Hebepunkt am Tragrahmen"
+      },
+      {
+        "id": "S29",
+        "von": "E18",
+        "nach": "E3",
+        "art": "thermisch",
+        "medium": "Abwärme",
+        "absatz_ids": [
+          "P29"
+        ],
+        "schnittstelle": "Wärmeleitpfad Gehäusewand"
+      },
+      {
+        "id": "S30",
+        "von": "E47",
+        "nach": "E62",
+        "art": "information",
+        "medium": "Schaltbefehl",
+        "absatz_ids": [
+          "P24"
+        ],
+        "schnittstelle": "Leuchtensteuerung"
+      },
+      {
+        "id": "S31",
+        "von": "E67",
+        "nach": "E32",
+        "art": "information",
+        "medium": "Akustisches Antwortsignal zur Laufzeitmessung",
+        "absatz_ids": [
+          "P21",
+          "P29"
+        ],
+        "schnittstelle": "Akustische Positionierungsverbindung"
+      }
+    ],
+    "entfallene_kategorien": [
+      {
+        "kategorie": "bremse",
+        "grund": "Keine Bremsanlage: Verzögert wird durch Abschalten oder Umkehren des Schubs im Antriebssystem und den Wasserwiderstand; ein Festhalten entfällt bei frei schwimmendem Fahrzeug."
+      },
+      {
+        "kategorie": "thermomanagement",
+        "grund": "Keine eigene Baugruppe: Abwärme von Motorreglern, Batterie und Elektronik geht passiv über das Druckgehäuse an das Wasser (Fluss S29); Temperaturen überwacht das Batteriemanagementsystem."
+      },
+      {
+        "kategorie": "nebensysteme",
+        "grund": "Keine Druckluft-, Hydraulik- oder Nebenabtriebsversorgung an Bord; Lade- und Prüfmittel an Deck sind als Ladeeinrichtung und Leitstand modelliert."
+      }
+    ],
+    "varianten": [
+      {
+        "id": "V1",
+        "element_id": "E2",
+        "bezeichnung": "Rumpfbauweise",
+        "alternativen": [
+          "Geschlossener torpedoförmiger Rumpf mit freiflutender Außenhülle (Marschfahrtbauweise)",
+          "Offener Tragrahmen mit mehreren Druckgehäusen (Schwebebauweise)"
+        ],
+        "auswahlkriterien": [
+          "Widerstand bei Marschfahrt",
+          "Manövrierfähigkeit bei geringer Fahrt",
+          "Handhabung beim Aussetzen und Bergen",
+          "Modularität und Zugänglichkeit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E12",
+            "beschreibung": "Heckpropeller beim Torpedorumpf, mehrere Thruster am offenen Rahmen"
+          },
+          {
+            "element_id": "E20",
+            "beschreibung": "Ruderflossen nur beim Torpedorumpf"
+          },
+          {
+            "element_id": "E33",
+            "beschreibung": "Einbau der Nutzlast im Rumpf oder am Rahmen"
+          },
+          {
+            "element_id": "E41",
+            "beschreibung": "Leitungen zwischen mehreren Gehäusen beim offenen Rahmen"
+          }
+        ],
+        "absatz_ids": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "V2",
+        "element_id": "E8",
+        "bezeichnung": "Auftriebseinstellung",
+        "alternativen": [
+          "Fest eingestellter, leicht positiver Auftrieb mit Trimmballast",
+          "Variable Auftriebseinheit mit Pumpe oder Masseverlagerung"
+        ],
+        "auswahlkriterien": [
+          "Verhalten bei Antriebsausfall",
+          "Energiebedarf zum Halten der Tiefe",
+          "Einsatz bei wechselnder Wasserdichte",
+          "Bauaufwand"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E12",
+            "beschreibung": "Dauernder Abtrieb durch den Antrieb bei festem positivem Auftrieb"
+          },
+          {
+            "element_id": "E23",
+            "beschreibung": "Zusätzlicher Verbraucher bei variabler Auftriebseinheit"
+          },
+          {
+            "element_id": "E47",
+            "beschreibung": "Stellbefehle für die Auftriebseinheit"
+          },
+          {
+            "element_id": "E59",
+            "beschreibung": "Notfallverhalten hängt vom Restauftrieb ab"
+          }
+        ],
+        "absatz_ids": [
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "V3",
+        "element_id": "E12",
+        "bezeichnung": "Antriebsanordnung",
+        "alternativen": [
+          "Integrierter Hauptantrieb mit Heckpropeller",
+          "Mehrere modulare Thruster",
+          "Heckpropeller mit Ruderflossen und zusätzlichen Quer- oder Tunnelthrustern (Mischbauweise)"
+        ],
+        "auswahlkriterien": [
+          "Wirkungsgrad bei Marschfahrt",
+          "Positionshalten und Querbewegung",
+          "Modularität",
+          "Anzahl der Wellendichtungen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E20",
+            "beschreibung": "Lenksystem bleibt beim Hauptantrieb und bei der Mischbauweise, entfällt bei reinem Thrusterantrieb"
+          },
+          {
+            "element_id": "E47",
+            "beschreibung": "Schubverteilung auf mehrere Thruster"
+          },
+          {
+            "element_id": "E7",
+            "beschreibung": "Befestigung mehrerer Thruster am Tragrahmen"
+          },
+          {
+            "element_id": "E42",
+            "beschreibung": "Ein Abgang je Motorregler"
+          }
+        ],
+        "absatz_ids": [
+          "P7",
+          "P8"
+        ]
+      },
+      {
+        "id": "V4",
+        "element_id": "E20",
+        "bezeichnung": "Kursführung",
+        "alternativen": [
+          "Ruderflossen mit Rudermaschine",
+          "Schwenkbarer Propeller",
+          "Schubdifferenz mehrerer Thruster"
+        ],
+        "auswahlkriterien": [
+          "Steuerfähigkeit bei geringer Fahrt",
+          "Strömungswiderstand",
+          "Anzahl bewegter Teile und Dichtungen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E12",
+            "beschreibung": "Schwenklagerung oder mehrere Thruster im Antriebssystem"
+          },
+          {
+            "element_id": "E47",
+            "beschreibung": "Regelung über Ruderwinkel oder Schubverteilung"
+          },
+          {
+            "element_id": "E6",
+            "beschreibung": "Flossen und Ausschnitte an der Außenhülle"
+          }
+        ],
+        "absatz_ids": [
+          "P9"
+        ]
+      },
+      {
+        "id": "V5",
+        "element_id": "E23",
+        "bezeichnung": "Energiespeicherart",
+        "alternativen": [
+          "Fest eingebaute wiederaufladbare Traktionsbatterie",
+          "Wechselbares Batteriemodul",
+          "Primärbatterie"
+        ],
+        "auswahlkriterien": [
+          "Ausdauer je Tauchgang",
+          "Kosten je Einsatz",
+          "Umlaufzeit zwischen Tauchgängen",
+          "Transport- und Sicherheitsauflagen"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Zugang zum Druckgehäuse oder eigenes Batteriegehäuse"
+          },
+          {
+            "element_id": "E28",
+            "beschreibung": "Ladeeinrichtung entfällt bei Primärbatterie"
+          },
+          {
+            "element_id": "E29",
+            "beschreibung": "Umlaufplanung am Leitstand"
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Masse und Schwerpunkt im Trimm"
+          }
+        ],
+        "absatz_ids": [
+          "P10",
+          "P11"
+        ]
+      },
+      {
+        "id": "V6",
+        "element_id": "E33",
+        "bezeichnung": "Nutzlastintegration",
+        "alternativen": [
+          "Fest integrierte Nutzlast",
+          "Wechselbare Nutzlastsektion"
+        ],
+        "auswahlkriterien": [
+          "Bandbreite der Einsatzaufgaben",
+          "Umrüstzeit",
+          "Hydrodynamische Güte"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E5",
+            "beschreibung": "Zusätzliche Steckverbinder und Kabeldurchführungen"
+          },
+          {
+            "element_id": "E10",
+            "beschreibung": "Neues Austrimmen je Nutzlast"
+          },
+          {
+            "element_id": "E42",
+            "beschreibung": "Abgang mit Reserveleistung für die Nutzlast"
+          },
+          {
+            "element_id": "E44",
+            "beschreibung": "Offene Datenschnittstelle am Bussystem"
+          }
+        ],
+        "absatz_ids": [
+          "P14",
+          "P15"
+        ]
+      },
+      {
+        "id": "V7",
+        "element_id": "E48",
+        "bezeichnung": "Navigationsstützung",
+        "alternativen": [
+          "Koppelnavigation mit Auftauchen zur Satellitenpositionsbestimmung",
+          "Akustische Stützung über Bodentransponder",
+          "Akustische Stützung vom Begleitschiff"
+        ],
+        "auswahlkriterien": [
+          "Geforderte Positionsgenauigkeit",
+          "Wassertiefe",
+          "Verfügbarkeit eines Begleitschiffs",
+          "Eisbedeckung"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E32",
+            "beschreibung": "Oberflächen-Transceiver am Begleitschiff bei Schiffsstützung"
+          },
+          {
+            "element_id": "E55",
+            "beschreibung": "Satellitenverbindung beim Auftauchen"
+          },
+          {
+            "element_id": "E63",
+            "beschreibung": "Auslegen und Bergen der Bodentransponder"
+          },
+          {
+            "element_id": "E12",
+            "beschreibung": "Energie für Auftauchen und erneutes Abtauchen"
+          },
+          {
+            "element_id": "E67",
+            "beschreibung": "Positionierungstransponder an Bord bei akustischer Stützung über Bodentransponder oder vom Begleitschiff, entfällt bei reiner Stützung durch Auftauchen"
+          }
+        ],
+        "absatz_ids": [
+          "P18",
+          "P21"
+        ]
+      },
+      {
+        "id": "V8",
+        "element_id": "E63",
+        "bezeichnung": "Aussetz- und Bergeverfahren",
+        "alternativen": [
+          "Von Hand oder vom Kleinboot",
+          "Schiffsgestützte Aussetz- und Bergeeinrichtung mit Kran oder Rampe",
+          "Unterwasser-Andockstation"
+        ],
+        "auswahlkriterien": [
+          "Masse und Größe des Fahrzeugs",
+          "Seegang am Einsatzort",
+          "Einsatzdauer ohne Begleitschiff"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E2",
+            "beschreibung": "Hebepunkt, Andockmittel und Festigkeit der Fahrzeugstruktur"
+          },
+          {
+            "element_id": "E28",
+            "beschreibung": "Laden in der Andockstation"
+          },
+          {
+            "element_id": "E29",
+            "beschreibung": "Leitstand an Bord, am Ufer oder an der Station"
+          },
+          {
+            "element_id": "E46",
+            "beschreibung": "Zielführung für das Andocken"
+          }
+        ],
+        "absatz_ids": [
+          "P25",
+          "P26"
+        ]
+      },
+      {
+        "id": "V9",
+        "element_id": "E2",
+        "bezeichnung": "Druckaufnahme",
+        "alternativen": [
+          "Druckgehäuse für Elektronik und Batterie",
+          "Druckkompensierte, ölgefüllte Komponenten mit Auftriebsmaterial"
+        ],
+        "auswahlkriterien": [
+          "Einsatztiefe",
+          "Masse und Auftriebsbedarf",
+          "Zugänglichkeit"
+        ],
+        "auswirkungen": [
+          {
+            "element_id": "E3",
+            "beschreibung": "Großes Druckgehäuse oder nur druckausgleichende Behälter"
+          },
+          {
+            "element_id": "E9",
+            "beschreibung": "Mehr Auftriebsmaterial bei druckkompensierter Bauweise"
+          },
+          {
+            "element_id": "E24",
+            "beschreibung": "Batterie im Druckgehäuse oder druckfeste, ölgefüllte Batterie"
+          },
+          {
+            "element_id": "E5",
+            "beschreibung": "Kabeldurchführungen durch die Gehäusewand oder druckausgeglichene Leitungsübergänge"
+          }
+        ],
+        "absatz_ids": [
+          "P4",
+          "P31"
+        ]
+      }
+    ],
+    "klaerungsfragen": [
+      {
+        "id": "K1",
+        "frage": "Soll das AUV vorwiegend lange Vermessungsfahrten mit gleichbleibender Fahrt, Vermessungen mit gelegentlichem Schweben oder Inspektionen mit Schweben und Positionshalten ausführen?",
+        "element_ids": [
+          "E2",
+          "E12"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Rumpfbauweise, Antriebsanordnung und das Vorhandensein eines Lenksystems ab.",
+        "variante_ids": [
+          "V1",
+          "V3"
+        ]
+      },
+      {
+        "id": "K2",
+        "frage": "Welche größte Einsatztiefe müssen Druckgehäuse und Kabeldurchführungen aushalten?",
+        "element_ids": [
+          "E2"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Tiefe bestimmt Werkstoff, Wanddicke und Durchführungen und damit Masse und Auftriebsbedarf.",
+        "variante_ids": [
+          "V9"
+        ]
+      },
+      {
+        "id": "K3",
+        "frage": "Soll das Fahrzeug bei Ausfall des Antriebs selbsttätig auftauchen, oder muss es die Tiefe auch ohne Schub halten können?",
+        "element_ids": [
+          "E8"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Antwort entscheidet zwischen fester und variabler Auftriebseinstellung.",
+        "variante_ids": [
+          "V2"
+        ]
+      },
+      {
+        "id": "K4",
+        "frage": "Muss das AUV gegen Strömung auf der Stelle halten oder sich seitlich versetzen können?",
+        "element_ids": [
+          "E12"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Positionshalten und Querbewegung erfordern mehrere Thruster statt eines Heckpropellers.",
+        "variante_ids": [
+          "V3"
+        ]
+      },
+      {
+        "id": "K5",
+        "frage": "Bis zu welcher geringsten Fahrt muss das Fahrzeug kurs- und tiefensteuerfähig bleiben?",
+        "element_ids": [
+          "E20"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die geringste Fahrt entscheidet, ob Ruderflossen genügen oder Schubvektor und Thruster nötig sind.",
+        "variante_ids": [
+          "V4"
+        ]
+      },
+      {
+        "id": "K6",
+        "frage": "Wie viele Tauchgänge je Tag sollen mit einem Fahrzeug gefahren werden, und stehen am Einsatzort Zeit und Anschluss zum Laden zur Verfügung?",
+        "element_ids": [
+          "E23",
+          "E29"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Die Umlaufzeit entscheidet zwischen fest eingebauter, wechselbarer und Primärbatterie.",
+        "variante_ids": [
+          "V5"
+        ]
+      },
+      {
+        "id": "K7",
+        "frage": "Wo befindet sich der Leitstand während des Tauchgangs: auf einem Begleitschiff, an Land oder am Ufer?",
+        "element_ids": [
+          "E29"
+        ],
+        "anlass": "schnittstelle",
+        "relevanz": "Der Standort bestimmt Reichweite und Art der Verbindungen zum Fahrzeug."
+      },
+      {
+        "id": "K8",
+        "frage": "Welche Messaufgaben und Sensoren soll das Fahrzeug abdecken, und muss die Nutzlast zwischen Einsätzen gewechselt werden?",
+        "element_ids": [
+          "E33"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Davon hängen Nutzlastintegration, Steckverbinder und Trimmkonzept ab.",
+        "variante_ids": [
+          "V6"
+        ]
+      },
+      {
+        "id": "K9",
+        "frage": "Soll das Bordnetz so aufgeteilt werden, dass das Fahrzeug bei Ausfall eines Gehäuses oder Teilnetzes noch sicher auftauchen kann?",
+        "element_ids": [
+          "E40"
+        ],
+        "anlass": "architekturentscheidung",
+        "relevanz": "Die Redundanz bestimmt Anzahl der Teilnetze, Durchführungen und Batterieaufteilung."
+      },
+      {
+        "id": "K10",
+        "frage": "Welche Positionsgenauigkeit wird für die Messdaten gefordert, und darf das Fahrzeug zur Positionsbestimmung auftauchen?",
+        "element_ids": [
+          "E46",
+          "E48"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Genauigkeit entscheidet über die Art der Navigationsstützung und über den Bedarf an Transpondern oder Begleitschiff.",
+        "variante_ids": [
+          "V7"
+        ]
+      },
+      {
+        "id": "K11",
+        "frage": "Welche Entscheidungen darf das Fahrzeugmanagement ohne Bediener treffen, etwa Missionsänderung, Ausweichen oder Abbruch?",
+        "element_ids": [
+          "E46"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Der Autonomieumfang bestimmt Funktionsumfang und Absicherung des Fahrzeugmanagements."
+      },
+      {
+        "id": "K12",
+        "frage": "Welche Fehler müssen zum Missionsabbruch führen, und welches Verhalten folgt darauf in Gebieten, in denen das Fahrzeug nicht auftauchen kann?",
+        "element_ids": [
+          "E56"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Davon hängen Überwachungsumfang, Energiereserve und Notfallmittel ab."
+      },
+      {
+        "id": "K13",
+        "frage": "Sind Bildaufnahmen gefordert, und muss das aufgetauchte Fahrzeug nachts oder bei schlechter Sicht auffindbar sein?",
+        "element_ids": [
+          "E60"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort bestimmt Leuchten, Signalleuchten und deren Anteil am Energiebudget."
+      },
+      {
+        "id": "K14",
+        "frage": "Von welcher Plattform und bei welchem Seegang soll das Fahrzeug ausgesetzt und geborgen werden?",
+        "element_ids": [
+          "E63"
+        ],
+        "anlass": "betrieb",
+        "relevanz": "Plattform und Seegang entscheiden über das Aussetz- und Bergeverfahren und die Auslegung des Hebepunkts.",
+        "variante_ids": [
+          "V8"
+        ]
+      },
+      {
+        "id": "K15",
+        "frage": "Welche Einsatzdauer oder Strecke je Tauchgang und welche Marschfahrt muss das Fahrzeug einschließlich Reserve für Auftauchen und Bergung erreichen?",
+        "element_ids": [
+          "E23",
+          "E12"
+        ],
+        "anlass": "anforderung",
+        "relevanz": "Die Antwort bestimmt Energieinhalt der Traktionsbatterie, Rumpflänge und Auftriebsbedarf.",
+        "variante_ids": [
+          "V5"
+        ]
+      }
+    ],
+    "anforderungsthemen": [
+      {
+        "id": "R1",
+        "element_ids": [
+          "E2",
+          "E3"
+        ],
+        "thema": "Tauchtiefe und Druckfestigkeit",
+        "kenngroessen": [
+          "Einsatztiefe",
+          "Prüfdruck des Druckgehäuses",
+          "Dichtheit der Kabeldurchführungen"
+        ]
+      },
+      {
+        "id": "R2",
+        "element_ids": [
+          "E8"
+        ],
+        "thema": "Schwimmlage",
+        "kenngroessen": [
+          "Restauftrieb",
+          "Abstand von Schwerpunkt und Auftriebsmittelpunkt",
+          "Bereich der Wasserdichte"
+        ]
+      },
+      {
+        "id": "R3",
+        "element_ids": [
+          "E12"
+        ],
+        "thema": "Fahrleistung",
+        "kenngroessen": [
+          "Marschgeschwindigkeit",
+          "Höchstgeschwindigkeit",
+          "Schub",
+          "Geräuschabstrahlung"
+        ]
+      },
+      {
+        "id": "R4",
+        "element_ids": [
+          "E20"
+        ],
+        "thema": "Manövrierfähigkeit",
+        "kenngroessen": [
+          "Wenderadius",
+          "Mindestfahrt für Steuerfähigkeit",
+          "Tiefenhaltegenauigkeit"
+        ]
+      },
+      {
+        "id": "R5",
+        "element_ids": [
+          "E23"
+        ],
+        "thema": "Ausdauer und Reichweite",
+        "kenngroessen": [
+          "Energieinhalt",
+          "Ausdauer",
+          "Reichweite",
+          "Ladedauer"
+        ]
+      },
+      {
+        "id": "R6",
+        "element_ids": [
+          "E29"
+        ],
+        "thema": "Missionsplanung und Überwachung",
+        "kenngroessen": [
+          "Kommunikationsreichweite",
+          "Aktualisierungsrate der Statusmeldungen",
+          "Zeit für Missionsvorbereitung"
+        ]
+      },
+      {
+        "id": "R7",
+        "element_ids": [
+          "E33"
+        ],
+        "thema": "Messdatenqualität",
+        "kenngroessen": [
+          "Auflösung der Bodenkartierung",
+          "Messgenauigkeit der Sensoren",
+          "Datenspeichervolumen"
+        ]
+      },
+      {
+        "id": "R8",
+        "element_ids": [
+          "E40"
+        ],
+        "thema": "Bordnetzversorgung",
+        "kenngroessen": [
+          "Bordnetzspannung",
+          "Leistungsbedarf der Verbraucher",
+          "Redundanz der Versorgung"
+        ]
+      },
+      {
+        "id": "R9",
+        "element_ids": [
+          "E46"
+        ],
+        "thema": "Navigation und Kommunikation",
+        "kenngroessen": [
+          "Positionsgenauigkeit",
+          "Navigationsdrift",
+          "Datenrate der akustischen Verbindung",
+          "Interoperabilität der akustischen Kommunikation"
+        ],
+        "regelwerke": [
+          {
+            "bezeichnung": "JANUS, digitaler Standard für akustische Unterwasserkommunikation; seit 24. März 2017 von allen NATO-Bündnispartnern als NATO-Standard anerkannt (Geltungsbereich: NATO-Bündnispartner); Interoperabilität ziviler und Nicht-NATO-Geräte laut Q7 nur bei weltweiter Einführung; eine Verpflichtung für zivile AUV nennt Q7 nicht",
+            "quellen_id": "Q7",
+            "fundstelle": "Absatz vier (Anerkennung als NATO-Standard durch alle Bündnispartner seit 24. März 2017) und Abschnitt JANUS, the standard underwater language (Interoperabilität der Hersteller; militärische und zivile, NATO- und Nicht-NATO-Geräte nur bei globaler Einführung)"
+          }
+        ]
+      },
+      {
+        "id": "R10",
+        "element_ids": [
+          "E56"
+        ],
+        "thema": "Fehlererkennung und Notfallverhalten",
+        "kenngroessen": [
+          "Erkennungszeit für Wassereintritt",
+          "Mindestabstand zu Hindernissen",
+          "Energiereserve für das Auftauchen"
+        ]
+      },
+      {
+        "id": "R11",
+        "element_ids": [
+          "E60"
+        ],
+        "thema": "Sichtbarkeit und Bildausleuchtung",
+        "kenngroessen": [
+          "Lichtstrom der Leuchten",
+          "Erkennungsweite der Signalleuchten"
+        ]
+      },
+      {
+        "id": "R12",
+        "element_ids": [
+          "E63"
+        ],
+        "thema": "Aussetzen und Bergen",
+        "kenngroessen": [
+          "Zulässiger Seegang",
+          "Hubmasse",
+          "Ortungsreichweite der Ortungsbake"
+        ]
+      },
+      {
+        "id": "R13",
+        "element_ids": [
+          "E24",
+          "E3"
+        ],
+        "thema": "Batteriesicherheit",
+        "kenngroessen": [
+          "Zellchemie",
+          "Schutz gegen thermisches Durchgehen",
+          "Gasentlastung des Druckgehäuses",
+          "Transportklassifizierung"
+        ]
+      }
+    ]
+  },
+  "offene_punkte": [
+    "Glossarvorschlag: Mission abbrechen (Mission bei Fehler beenden und das Fahrzeug in einen sicheren Zustand bringen, etwa durch Antriebsstopp und Abwurf des Abwurfgewichts; nicht synonym mit Fahrzeugzustand überwachen, das nur erkennt, und nicht mit Flug abbrechen, das Raketen betrifft).",
+    "Glossarvorschlag: Fahrzeug trimmen (Lage von Schwerpunkt und Längsneigung über Ballast oder Masseverlagerung einstellen; in der Gruppe bereits in A-0066 und A-0083 verwendet, noch nicht in den Glossarvorgaben).",
+    "Glossarvorschlag: Messdaten erfassen (Messung und Bildaufnahme der Nutzlast, abgegrenzt von Fahrzeugumfeld erfassen; in der Gruppe bereits in A-0077 und A-0083 verwendet, noch nicht in den Glossarvorgaben).",
+    "Glossarvorschlag: Geltungsbereich des Hauptsystemnamens Leitstand ausdrücklich auf autonome, vom Bediener nur überwachte Fahrzeuge ausdehnen; verwendet ist Leitstand, die Vorgabe nennt ferngesteuerte und bodengeführte Fahrzeuge.",
+    "Recherche: Klassifikationsregeln für unbemannte Unterwasserfahrzeuge (Suchbegriffe „DNV rules unmanned underwater vehicles“, „Lloyd's Register Unmanned Marine Systems Code“) für Regelwerke zu Druckgehäuse, Notfallsystemen und Aussetzen und Bergen (R1, R10, R12).",
+    "Recherche: Gefahrgutvorschriften für Transport und Versand von Lithiumbatterien (Suchbegriff „UN Model Regulations lithium batteries sea transport“) als Regelwerk für R5 und R13 und Auswahlkriterium in V5.",
+    "Recherche: Quelle für Ruderflossen, Rudermaschine und Schwenkpropeller bei Marschfahrt-AUV (Suchbegriffe „AUV control fins actuator“, „AUV vectored thruster“) zur Absicherung von P9.",
+    "Recherche: Quelle für Abwurfgewicht, Ortungsbake und Notfallüberwachung (Suchbegriffe „AUV drop weight emergency ascent“, „AUV acoustic pinger recovery“) zur Absicherung von P6, P23 und P26.",
+    "Recherche: Quelle zu Unterwasser-Andockstationen für AUV (Suchbegriff „AUV docking station charging“) für die Variante V8.",
+    "Recherche: Quelle zur druckkompensierten Bauweise mit ölgefüllten Komponenten und Auftriebsmaterial (Suchbegriff „AUV pressure tolerant battery oil compensated“) zur Absicherung von P31 und V9.",
+    "Nicht abrufbar in diesem Lauf: GEOMAR-Seite zum AUV Abyss (https://www.geomar.de/tlz/auv-autonome-unterwasserfahrzeuge/autonome-unterwasserfahrzeuge/auv-abyss, Seite nicht vorhanden) und MBARI-Seite zum Dorado-Kartierungs-AUV (https://www.mbari.org/technology/dorado-class-mapping-auv/, Seite nicht vorhanden)."
+  ]
+}
